@@ -157,6 +157,13 @@
   "tudao-dct": ["Tudões", "13", "Tudão de Direito Coletivo do Trabalho"]
  },
  "compilados": {
+    "SIM11-DCO-Controle": ["11", "Controle de constitucionalidade"],
+    "SIM11-DCO-Organizacao": ["03", "Organização do Estado"],
+    "SIM11-DA-Terceiro-Setor": ["02", "Administração Pública e Terceiro setor"],
+    "SIM11-DPT-Competencia": ["02", "Organização e competência da Justiça do Trabalho"],
+    "SIM11-DT-Prescricao": ["10", "Prescrição"],
+    "SIM11-DCI-Pessoas": ["01", "Pessoas e domicílio"],
+    "SIM11-DCI-Direitos-Reais": ["08", "Direitos reais + garantias"],
     "3A": ["02", "Direitos sociais + nacionalidade + direitos políticos + partidos políticos"], 
   "Terceiro Setor OSC 13019 - DA": ["02", "Terceiro setor e OSCs - Lei nº 13.019/2014"],
   "24A": ["10", "Serviços públicos, concessões, PPP e consórcios"],
