@@ -473,6 +473,7 @@ async function biblioteca(){
   const docs=await (await fetch('leitor/docs/index.json',{cache:'no-cache'})).json();
   await carregarAtu();
   await prepDocs(docs);
+  docs.forEach(d=>{if(d.slug.startsWith('tudao-')){const n=LS.get('pgn:'+d.slug);if(n>0)d.paginas=n}});   // Tudões: total real, contado na última vez que foram abertos
   let UNI={};try{UNI=await (await fetch('compilado/unificados.json',{cache:'no-cache'})).json()}catch(e){}
   const chave=x=>semAcento((x||'').replace(/\s*\(.*?\)\s*/g,' ')).trim();
   const mats={};docs.forEach(d=>(mats[d.materia]=mats[d.materia]||[]).push(d));
@@ -1139,7 +1140,7 @@ function blocoNoMeio(){
 function guardarPos(){if(!meta||!folha.children.length)return;const b=blocoNoMeio();LS.set('pos:'+slug,{i:[...folha.children].indexOf(b),off:Math.round(altFixo()-b.getBoundingClientRect().top)})}
 function aoRolar(){
   if(!meta||!folha.children.length)return;
-  if(ehTudao()){const [p,n]=paginasTudao();$('#pgAtual').textContent=p;$('#pgTotal').textContent=n}
+  if(ehTudao()){const [p,n]=paginasTudao();$('#pgAtual').textContent=p;$('#pgTotal').textContent=n;if(pronto&&slug.startsWith('tudao-')&&LS.get('pgn:'+slug)!==n)LS.set('pgn:'+slug,n)}   // a biblioteca mostra esse total
   else{const p=pagDoBloco(blocoNoMeio());if(p!==pgAtual){pgAtual=p;pintaPaginas(p)}}
   const hs=titulos();let at=-1;hs.forEach((h,i)=>{if(h.getBoundingClientRect().top<altFixo()+80)at=i});
   document.querySelectorAll('#sumLista a').forEach((a,i)=>a.classList.toggle('atual',i===at));
