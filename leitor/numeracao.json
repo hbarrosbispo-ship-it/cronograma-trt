@@ -157,6 +157,15 @@
   "tudao-dct": ["Tudões", "13", "Tudão de Direito Coletivo do Trabalho"]
  },
  "compilados": {
+    "SIM11-DCO-Judiciario": ["08", "Poder Judiciário - introdução"],
+    "SIM11-DA-Agentes": ["03", "Agentes públicos"],
+    "SIM11-DT-Adicionais": ["04", "Adicionais"],
+    "SIM11-DT-Contrato": ["02", "Contrato individual de trabalho"],
+    "SIM11-DT-Estabilidade": ["11", "Estabilidade + CCP"],
+    "SIM11-DPT-Atos": ["04", "Atos processuais"],
+    "SIM11-DPT-Partes": ["03", "Sujeitos da relação processual"],
+    "SIM11-DPC-Procedimentos": ["07", "Procedimentos especiais"],
+    "SIM11-DH-Interamericano": ["05", "Sistema Interamericano"],
     "SIM11-DCO-Controle": ["11", "Controle de constitucionalidade"],
     "SIM11-DCO-Organizacao": ["03", "Organização do Estado"],
     "SIM11-DA-Terceiro-Setor": ["02", "Administração Pública e Terceiro setor"],
