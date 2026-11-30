@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compilado Direito Processual Civil: 10 - Teoria geral do processo</title><style>:root{--blue:#305496;--blue-dark:#1F4E78;--yellow:#FFF2CC;--gray:#666;--light:#F5F7FA;--border:#D9D9D9;--green:#2E7D32;--red:#C0392B;
+--f1:#7ED957;--f2:#5271FF;--f3:#FFD966;--f4:#FF9F43;--f5:#FF3131}
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--light);color:#222;margin:0;padding:0 0 60px;font-size:16px}
+header{background:var(--blue);color:#fff;padding:22px 20px 18px}
+header h1{margin:0 0 4px;font-size:23px}header p{margin:0;font-size:14px;color:#dbe4f5}
+header a{color:#dbe4f5}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+.progress-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-top:-14px;padding:16px 18px}
+.summary-stats{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:var(--gray)}
+.summary-stats b{color:var(--blue-dark);font-size:16px}
+.legenda{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--gray);align-items:center}
+.legenda strong{color:var(--blue-dark)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:5px;background:var(--f1)}
+.dot.f1{background:var(--f1)}.dot.f2{background:var(--f2)}.dot.f3{background:var(--f3)}.dot.f4{background:var(--f4)}.dot.f5{background:var(--f5)}
+.tab-bar{display:flex;gap:8px;margin-top:14px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.tab-btn{background:none;border:none;padding:10px 16px;font-size:14px;font-weight:bold;color:var(--gray);cursor:pointer;border-bottom:3px solid transparent;font-family:inherit}
+.tab-btn.active{color:var(--blue-dark);border-bottom-color:var(--blue)}.tab-btn:hover{color:var(--blue-dark)}
+.panel{display:none}.panel.active{display:block}
+.subtab-bar{display:flex;gap:8px;margin:14px 0 4px;flex-wrap:wrap;align-items:center}
+.subtab-btn{background:#fff;border:1px solid var(--border);color:var(--gray);padding:7px 14px;border-radius:8px;font-size:13.5px;font-weight:bold;cursor:pointer;font-family:inherit}
+.subtab-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}.subtab-btn:hover{border-color:var(--blue)}
+.subtab-bar input[type=search]{flex:1;min-width:180px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:13.5px}
+.small{font-size:12.5px;color:var(--gray)}.note{font-size:13px;color:var(--gray);margin:10px 0 4px;font-style:italic}
+.norma-h{background:#eef1f7;border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin:22px 0 0;font-weight:bold;color:var(--blue-dark);font-size:15px}
+.titulo-h{margin:18px 0 0;font-weight:bold;color:var(--blue-dark);font-size:14px;text-transform:uppercase;letter-spacing:.3px;padding-left:2px}
+.day-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:10px 0;overflow:hidden}
+.day-head{background:var(--blue-dark);color:#fff;padding:11px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.day-head .d-date{font-size:15.5px;font-weight:bold}.day-head .d-badge{background:rgba(255,255,255,.18);padding:3px 10px;border-radius:12px;font-size:13px}
+.secao-h{background:#eef1f7;color:var(--blue-dark);font-size:12.5px;font-weight:bold;padding:6px 16px;border-top:1px solid var(--border);text-transform:uppercase;letter-spacing:.3px}
+td.secao-h{border-top:1px solid var(--border)}
+details.art{border-top:1px solid var(--border)}
+.day-head+details.art{border-top:none}
+details.art>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:9px 16px;font-size:14px;flex-wrap:wrap}
+details.art>summary::-webkit-details-marker{display:none}
+details.art>summary::before{content:"▸";font-size:11px;color:var(--blue-dark);width:10px}
+details.art[open]>summary::before{content:"▾"}
+details.art>summary:hover{background:#f7f9fc}
+.ref{font-weight:bold;color:var(--blue-dark);white-space:nowrap}
+.inc{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:bold;border-radius:12px;padding:2px 9px 2px 7px;white-space:nowrap;color:#222;background:#f0f0f0}
+.inc .dot{margin:0}
+.inc.f1{background:#E3F6DA}.inc.f2{background:#DDE3FF}.inc.f3{background:#FFF3CC}.inc.f4{background:#FFE6CC}.inc.f5{background:#FFD9D9}
+.tit{flex:1;min-width:200px}.ctx{font-size:12px;color:var(--gray);font-style:italic}
+.dm{margin-left:auto;font-size:12.5px;color:var(--gray);white-space:nowrap}
+details.art.dom{opacity:.5}
+.body{padding:2px 18px 14px 36px;font-size:14px;line-height:1.5}
+.body h4{margin:12px 0 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--gray)}
+.body ul{margin:2px 0 2px 18px;padding:0}.body li{margin:3px 0}
+.body ul.armadilha li::marker{content:"⚠ "}
+.body p{margin:4px 0}
+.cmp{overflow-x:auto}.cmp table{font-size:13px}
+.lei-txt{border-left:3px solid var(--blue);background:#f7f9fc;padding:6px 14px;border-radius:0 8px 8px 0}
+.lei-txt p{margin:7px 0}.lei-txt .d1{margin-left:22px}.lei-txt .d2{margin-left:44px}.lei-txt .d3{margin-left:66px}
+.qs a,.links a{display:inline-block;margin:0 4px 4px 0;padding:1px 8px;border:1px solid var(--border);border-radius:6px;text-decoration:none;font-size:13px;color:var(--blue-dark);background:#fff}
+.qs a.erro{background:#FADBD8;color:var(--red);border-color:#f0b3ad}.qs a.duvida{background:var(--yellow);color:#B9770E;border-color:#ecd9a0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+thead th{background:#eef1f7;color:var(--blue-dark);text-align:left;padding:7px 8px;font-size:11.5px;text-transform:uppercase;letter-spacing:.3px;border-bottom:1px solid var(--border);white-space:nowrap}
+tbody td{padding:7px 8px;border-bottom:1px solid var(--border);vertical-align:middle}
+tbody tr:last-child td{border-bottom:none}
+.tbl-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:14px 0;overflow:hidden}
+.b{display:inline-block;border-radius:5px;padding:1px 7px;font-size:12px;font-weight:bold;margin-right:3px}
+.b.e{background:#FADBD8;color:var(--red)}.b.d{background:var(--yellow);color:#B9770E}
+.lac{background:#FFF9E6;border:1px dashed #d9b95b;border-radius:10px;padding:10px 18px;margin-top:16px}
+a{color:var(--blue-dark)}
+@media(max-width:640px){.dm{margin-left:0}.body{padding-left:18px}}
+@media print{.tab-bar,.subtab-bar{display:none}.panel{display:block!important}details.art:not([open])>*:not(summary){display:block}}
+/* ---- edição (ocultar, editar, anotações) ---- */
+.ed-b{display:none;margin-left:6px;white-space:nowrap}
+body.edicao .ed-b{display:inline}
+.ed-b button{border:0;background:#eef1f7;border-radius:4px;cursor:pointer;font-size:13px;margin-left:3px;padding:0 6px;color:var(--blue-dark);font-family:inherit}
+.ed-b button:hover{background:#dbe4f5}
+.oculto{display:none!important}
+body.ver-ocultos .oculto{display:list-item!important;opacity:.45;text-decoration:line-through}
+body.ver-ocultos p.it.oculto{display:block!important}
+.ed-t[contenteditable=true]{outline:2px solid var(--blue);padding:1px 4px;background:#fff;border-radius:4px}
+.edit-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.edit-bar .msg{font-size:12.5px;color:var(--green)}
+body.edicao .edit-bar .subtab-btn#btn-edicao{background:var(--blue);color:#fff;border-color:var(--blue)}
+body.ver-ocultos .edit-bar .subtab-btn#btn-ocultos{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+/* ---- estrutura da lei: título, capítulo, botões de expandir ---- */
+.tit-wrap{margin-top:6px}
+.titulo-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.mini{border:1px solid var(--border);background:#fff;color:var(--blue-dark);border-radius:6px;font-size:12.5px;padding:2px 9px;cursor:pointer;font-family:inherit;text-transform:none;letter-spacing:0;font-weight:bold}
+.mini:hover{border-color:var(--blue)}
+.day-head .mini{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.4)}
+.day-head .d-act{display:flex;gap:8px;align-items:center}
+select.sel,select.cap-sel{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:13.5px;background:#fff;color:#444;max-width:100%}
+
+/* ---- transcrição ---- */
+.lei-txt .extra{display:none;color:#8a8a8a}
+.lei-txt.completo .extra{display:block}
+.lei-txt .nota-extra{margin:6px 0 2px;font-size:12.5px}
+.lei-txt .nota-extra button{border:0;background:none;color:var(--blue-dark);cursor:pointer;font-weight:bold;font-family:inherit;font-size:12.5px;padding:0;text-decoration:underline}
+.resumo li{margin:4px 0}
+
+/* ---- possíveis omissões ---- */
+.omissao{background:#FFF9E6;border:1px dashed #d9b95b;border-radius:8px;padding:6px 14px;margin:4px 0}
+.omissao p{margin:6px 0}
+
+/* ---- barra do site (modo site) ---- */
+.sitenav{background:#1F4E78;display:flex;gap:4px;align-items:center;padding:0 16px;height:40px;font-family:Arial,Helvetica,sans-serif}
+.sitenav a{color:#dbe4f5;text-decoration:none;font-size:13.5px;font-weight:bold;padding:9px 14px;border-radius:6px}
+.sitenav a:hover{background:rgba(255,255,255,.12)}
+.sitenav a.on{background:rgba(255,255,255,.2);color:#fff}
+.sitenav .logo{color:#fff;margin-right:10px;letter-spacing:.4px}
+
+/* ---- cartões de resumo (página de Erros) ---- */
+.week-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:12px 16px;flex:1;min-width:220px}
+.w-title{font-size:12px;color:var(--gray);font-weight:bold;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px}
+.w-time{font-size:21px;font-weight:bold;color:var(--blue-dark)}.w-sub{font-size:12.5px;color:var(--gray);margin-top:2px}
+
+details.lei-det{margin:12px 0 4px}details.lei-det>summary{cursor:pointer;list-style:none;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--gray);font-weight:bold;padding:2px 0}details.lei-det>summary::-webkit-details-marker{display:none}details.lei-det>summary::before{content:"▸ ";color:var(--blue-dark)}details.lei-det[open]>summary::before{content:"▾ "}details.lei-det>summary:hover{color:var(--blue-dark)}
+
+.parte{display:inline-block;font:700 11px Arial,sans-serif;background:#e8eefb;color:#305496;border:1px solid #c9d6f0;border-radius:9px;padding:0 8px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+body.edicao li[data-ek] > .ed-t[contenteditable=true]{outline:1px dashed #9fb3da;border-radius:3px;padding:1px 3px;background:#fffef7;cursor:text;display:inline}
+body.edicao li[data-ek] > .ed-t[contenteditable=true]:focus{outline:2px solid var(--blue);background:#fff}
+#cx-menu{position:fixed;z-index:1000;display:none;background:#fff;border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.28);padding:6px;min-width:250px;font:14px Arial,sans-serif}
+#cx-menu button{display:flex;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:6px;cursor:pointer;font:inherit;color:#1f2937;gap:12px}
+#cx-menu button:hover{background:#eef1f7}
+#cx-menu small{margin-left:auto;color:#6b7280}
+#cx-menu hr{border:0;border-top:1px solid #e3e7ee;margin:4px 0}
+/* ============ Tema 2026-11-19 (v2): mesmo estilo do cronograma (azul #305496, cartões brancos, Arial), com seções coloridas ============ */
+.wrap{max-width:1080px}
+
+/* botões "mostrar só": igual aos botões do cronograma */
+.sec-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 4px}
+.sec-lbl{font-size:12px;font-weight:bold;color:var(--gray);text-transform:uppercase;letter-spacing:.4px;margin-right:2px}
+.sec-btn,.mini{background:#fff;border:1px solid var(--border);color:var(--gray);padding:6px 12px;border-radius:8px;font-size:13px;font-weight:bold;cursor:pointer;font-family:inherit}
+.sec-btn:hover,.mini:hover{border-color:var(--blue)}
+.sec-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.sec-btn[data-sec=armadilhas].active{background:var(--red);border-color:var(--red)}
+body[data-ver]:not([data-ver="*"]) .body .sec:not([data-sec="__x"]){display:none}
+body[data-ver=essencial] .sec-essencial,body[data-ver=observacoes] .sec-observacoes,body[data-ver=excecoes] .sec-excecoes,
+body[data-ver=armadilhas] .sec-armadilhas,body[data-ver=comparativo] .sec-comparativo,body[data-ver=texto] .sec-texto,body[data-ver=onde] .sec-onde{display:block!important}
+body[data-ver]:not([data-ver="*"]) .body>p.small{display:none}
+
+/* cartão de dispositivo */
+details.art[open]>summary{background:#f7f9fc}
+.body{padding:4px 18px 16px 18px}
+
+/* seções do dispositivo: faixa lateral colorida e título em destaque (sóbrio) */
+.sec{--sc:#305496;--sb:#f7f9fc;border-radius:8px;background:var(--sb);border:1px solid var(--border);border-left:5px solid var(--sc);padding:2px 14px 8px;margin:12px 0}
+.sec>h4{margin:8px 0 4px;font-size:12.5px;letter-spacing:.5px;text-transform:uppercase;font-weight:bold;color:var(--sc)}
+.sec ul{margin:4px 0 2px 20px}.sec li{margin:5px 0}
+.sec-essencial{--sc:#305496;--sb:#f3f6fb}
+.sec-observacoes{--sc:#0b7285;--sb:#f1fafc}
+.sec-excecoes{--sc:#6741d9;--sb:#f7f4ff}
+.sec-armadilhas{--sc:#C0392B;--sb:#fff5f3}
+.sec-armadilhas>h4::before{content:"⚠ "}
+.body ul.armadilha li::marker{content:"⚠ ";color:#C0392B}
+.sec-comparativo{--sc:#2E7D32;--sb:#f2faf3}
+.sec-omissao{--sc:#B9770E;--sb:#fffaf0}
+.sec-hist{--sc:#C0392B;--sb:#fff7f6}
+.sec-texto{--sc:#667085;--sb:#f8f9fb;padding-bottom:4px}
+.sec-texto details.lei-det{margin:6px 0}
+.sec-texto summary{font-size:12.5px;color:var(--gray);font-weight:bold;letter-spacing:.4px}
+.sec-onde{--sc:#667085;--sb:#f8f9fb}
+.sec .omissao{background:transparent;border:0;padding:0}
+.sec .tbl-card{box-shadow:none}
+
+/* questões: código clicável */
+.qc{font-weight:bold;color:var(--blue-dark);text-decoration:none}
+a.qc:hover{text-decoration:underline}
+span.qc.sem{color:var(--gray);font-weight:normal}
+.qchip{display:inline-flex;align-items:center;gap:6px;margin:0 6px 6px 0;padding:2px 4px 2px 8px;border:1px solid var(--border);border-radius:6px;background:#fff;font-size:13px}
+.qchip .ix{margin:0;border:0;padding:0 6px;background:#eef1f7;color:var(--gray);font-size:11.5px;border-radius:4px;text-decoration:none}
+.qchip.erro{background:#FADBD8;border-color:#f0b3ad}.qchip.erro .qc{color:var(--red)}
+.qchip.duvida{background:var(--yellow);border-color:#ecd9a0}.qchip.duvida .qc{color:#B9770E}
+.qchip.acerto{background:#E3F6DA;border-color:#bfe3ae}.qchip.acerto .qc{color:var(--green)}
+
+/* aviso de edição salva */
+#ed-msg{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--blue-dark);color:#fff;padding:9px 18px;border-radius:8px;font-size:13.5px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2000;pointer-events:none}
+#ed-msg:empty{display:none}
+body.edicao::before{content:"Modo edição";position:fixed;top:10px;right:14px;background:var(--red);color:#fff;font-size:12px;font-weight:bold;text-transform:uppercase;padding:4px 12px;border-radius:8px;z-index:1500}
+
+/* cartões recolhíveis (leis e capítulos, onde mais erro): cabeçalho azul-escuro como os dias do cronograma */
+details.colapsa>summary.day-head{list-style:none;cursor:pointer;justify-content:flex-start}
+details.colapsa>summary.day-head::-webkit-details-marker{display:none}
+details.colapsa>summary.day-head::before{content:"▸";margin-right:8px;color:#c9d7ec}
+details.colapsa[open]>summary.day-head::before{content:"▾"}
+details.colapsa>summary.day-head .d-badge{margin-left:auto}
+
+/* ============ Compilados por matéria (grupos recolhíveis) ============ */
+details.mat{--mc:#305496;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:12px 0;overflow:hidden;border-left:6px solid var(--mc)}
+details.mat>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:11px 16px;background:var(--blue-dark);color:#fff}
+details.mat>summary::-webkit-details-marker{display:none}
+.mat-nome{font-size:15.5px;font-weight:bold;color:#fff;display:flex;align-items:center;gap:8px}
+.mat-nome::before{content:"▸";color:#c9d7ec}
+details.mat[open] .mat-nome::before{content:"▾"}
+.mat-acoes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mat-meta{font-size:12.5px;color:#fff;background:rgba(255,255,255,.18);border-radius:12px;padding:3px 10px}
+.fil-list{display:flex;flex-direction:column}
+.fil-row{display:flex;justify-content:space-between;align-items:center;gap:8px 14px;flex-wrap:wrap;padding:9px 16px;border-top:1px solid var(--border);text-decoration:none;color:#222}
+.fil-row:first-child{border-top:none}
+.fil-row:hover{background:#f7f9fc}
+.fil-t{font-weight:bold;color:var(--blue-dark);font-size:14.5px;flex:1;min-width:220px}
+.fil-m{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;color:var(--gray);background:#eef1f7;border-radius:12px;padding:2px 9px;white-space:nowrap}
+.chip.er{background:#FADBD8;color:var(--red);font-weight:bold}
+.chip.ok{background:#E3F6DA;color:var(--green)}
+</style></head>
+<body><nav class="sitenav"><span class="logo" style="color:#fff;font-weight:bold;margin-right:10px">Cronograma TRT</span><a href="../../index.html#cronograma">Cronograma</a><a href="../../leitor.html">Biblioteca</a><a href="../../index.html#desempenho">Desempenho e Estatísticas</a><a href="../../index.html#edital">Edital</a><a href="../index.html" class=on>Compilado de Revisão</a></nav><header><div class="wrap"><h1>Compilado de Revisão: 10 - Teoria geral do processo</h1><p><a href="../index.html">Biblioteca</a> › Direito Processual Civil · resolvido em 2026-11-30 · tentativa 1 · <a href="https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670138" target="_blank" rel="noopener">abrir o caderno no qconcursos</a> · ver por lei: <a href="../leis/cpc-2015.html">CPC</a></p></div></header>
+<div class="wrap"><div class="progress-card"><div class="summary-stats"><span><b>2</b> Questões</span><span><b>10</b> Dispositivos cobrados</span><span><b>1</b> Erros</span><span><b>0</b> Acertos com dúvida</span></div><div class="legenda"><strong>Legenda (vezes cobrado):</strong><span><i class="dot f1"></i>1 vez</span><span><i class="dot f2"></i>2 vezes</span><span><i class="dot f3"></i>3 vezes</span><span><i class="dot f4"></i>4 vezes</span><span><i class="dot f5"></i>5 ou mais vezes</span></div></div><div class="tab-bar"><button class="tab-btn active" data-tab="lei">Na ordem da lei</button><button class="tab-btn" data-tab="inc">Por incidência</button><button class="tab-btn" data-tab="err">Meus erros e dúvidas (1)</button><button class="tab-btn" data-tab="idx">Índice de questões</button></div><div class="subtab-bar"><input id="busca" type="search" placeholder="Buscar artigo, tema, palavra (funciona sem acento)"><button class="subtab-btn active" data-fx="*">Todas</button><button class="subtab-btn" data-fx="1"><i class="dot f1"></i>1×</button></div><div class="sec-bar"><span class="sec-lbl">Mostrar só:</span><button class="sec-btn active" data-sec="*" type="button">Tudo</button><button class="sec-btn" data-sec="essencial" type="button">O que precisa saber</button><button class="sec-btn" data-sec="observacoes" type="button">Observações</button><button class="sec-btn" data-sec="excecoes" type="button">Exceções</button><button class="sec-btn" data-sec="armadilhas" type="button">Armadilhas de banca</button><button class="sec-btn" data-sec="comparativo" type="button">Comparativos</button><button class="sec-btn" data-sec="texto" type="button">Texto da lei</button><button class="sec-btn" data-sec="onde" type="button">Onde caiu</button></div><span class="msg" id="ed-msg"></span><section class="panel active" id="lei"><p class="note">Organizado como a própria lei: Título › Capítulo › Seção, artigos em ordem crescente. O número ao lado de cada artigo é quantas questões deste caderno o cobraram.</p><div class="norma-h">Lei nº 13.105/2015: Código de Processo Civil</div><div class="day-card" id="cap-capítulo-i-das-normas-fundamentais-do-processo-civil"><div class="day-head"><span class="d-date">Capítulo I: Das Normas Fundamentais do Processo Civil</span><span class="d-act"><span class="d-badge">4 dispositivos · 2 questões</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><details class="art" id="a-cpc-2015-2" data-f="1"><summary><span class="ref">Art. 2</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:2|titulo|74e2928a" data-raw="Iniciativa da parte e impulso oficial"><span class="ed-t">Iniciativa da parte e impulso oficial</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:2|essencial|653aaf29" data-raw="O processo **começa por iniciativa da parte** (princípio dispositivo, da demanda ou da inércia)."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">O processo <b>começa por iniciativa da parte</b> (princípio dispositivo, da demanda ou da inércia).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:2|essencial|122b9437" data-raw="Depois **se desenvolve por impulso oficial**."><span class="ed-t">Depois <b>se desenvolve por impulso oficial</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:2|essencial|f65c3d02" data-raw="Há **exceções previstas em lei**."><span class="ed-t">Há <b>exceções previstas em lei</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:2|lei|ac376022" data-raw="Art. 2. O processo começa por iniciativa da parte e se desenvolve por impulso oficial, salvo as exceções previstas em lei."><span class="ed-t">Art. 2. O processo começa por iniciativa da parte e se desenvolve por impulso oficial, salvo as exceções previstas em lei.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-observacoes" data-sec="observacoes"><h4>Observações do material e dos comentários</h4><ul class=""><li class="" data-ek="cpc-2015:2|observacoes|610e7f9f" data-raw="Nos comentários, princípio dispositivo, da demanda e da inércia aparecem como sinônimos."><span class="ed-t">Nos comentários, princípio dispositivo, da demanda e da inércia aparecem como sinônimos.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q890555</span><a class="ix" href="#q2" title="Ver no índice de questões do caderno">#2</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-2">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-cpc-2015-9" data-f="1"><summary><span class="ref">Art. 9</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:9|titulo|a265a3c7" data-raw="Contraditório prévio e suas exceções"><span class="ed-t">Contraditório prévio e suas exceções</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:9|essencial|9d97032b" data-raw="Regra: não se decide **contra** uma parte sem que ela seja **previamente ouvida**."><span class="ed-t">Regra: não se decide <b>contra</b> uma parte sem que ela seja <b>previamente ouvida</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:9|essencial|a7e14b2c" data-raw="A regra **admite exceções**: nelas o contraditório é postergado."><span class="ed-t">A regra <b>admite exceções</b>: nelas o contraditório é postergado.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:9|essencial|a72dc67c" data-raw="Exceções: **tutela provisória de urgência**; **tutela da evidência** do art. 311, incisos II e III; e a decisão do **art. 701** (ação monitória)."><span class="parte" title="Parte do artigo a que este item se refere">parágrafo único, I</span><span class="ed-t">Exceções: <b>tutela provisória de urgência</b>; <b>tutela da evidência</b> do art. 311, incisos II e III; e a decisão do <b>art. 701</b> (ação monitória).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:9|lei|8f081995" data-raw="Art. 9. Não se proferirá decisão contra uma das partes sem que ela seja previamente ouvida."><span class="ed-t">Art. 9. Não se proferirá decisão contra uma das partes sem que ela seja previamente ouvida.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0" data-ek="cpc-2015:9|lei|05f8ad3f" data-raw="Parágrafo único. O disposto no caput não se aplica:"><span class="ed-t">Parágrafo único. O disposto no caput não se aplica:</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="cpc-2015:9|lei|36f83804" data-raw="I – à tutela provisória de urgência (antecipada e cautelar);"><span class="ed-t">I – à tutela provisória de urgência (antecipada e cautelar);</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="cpc-2015:9|lei|09a92f81" data-raw="II – às hipóteses de tutela da evidência (nas situações de decisão fundamentada em pedido reipersecutório, caso repetitivo, ou súmula vinculante);"><span class="ed-t">II – às hipóteses de tutela da evidência (nas situações de decisão fundamentada em pedido reipersecutório, caso repetitivo, ou súmula vinculante);</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d2" data-ek="cpc-2015:9|lei|a4f1315e" data-raw="a) Incidente de Resolução de Demandas Repetitivas (IRDR); e"><span class="ed-t">a) Incidente de Resolução de Demandas Repetitivas (IRDR); e</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d2" data-ek="cpc-2015:9|lei|54289359" data-raw="b) Recursos Repetitivos (RR)."><span class="ed-t">b) Recursos Repetitivos (RR).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="cpc-2015:9|lei|4fb620ea" data-raw="III – à decisão (em que há evidência do direito em ação monitória)."><span class="ed-t">III – à decisão (em que há evidência do direito em ação monitória).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="cpc-2015:9|armadilhas|f493991b" data-raw="Afirmar que a oitiva prévia vale **em qualquer hipótese**."><span class="ed-t">Afirmar que a oitiva prévia vale <b>em qualquer hipótese</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip erro" title="erro"><span class="qc sem" title="Link ainda não capturado">Q1956926</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-9">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-cpc-2015-10" data-f="1"><summary><span class="ref">Art. 10</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:10|titulo|2bb325cb" data-raw="Vedação à decisão surpresa"><span class="ed-t">Vedação à decisão surpresa</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:10|essencial|324a7244" data-raw="O juiz não decide, em **grau algum** de jurisdição, com base em fundamento sobre o qual as partes não puderam se manifestar."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">O juiz não decide, em <b>grau algum</b> de jurisdição, com base em fundamento sobre o qual as partes não puderam se manifestar.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:10|essencial|cd4f346e" data-raw="Vale **ainda que** a matéria possa ser decidida **de ofício**."><span class="ed-t">Vale <b>ainda que</b> a matéria possa ser decidida <b>de ofício</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:10|lei|74adcbee" data-raw="Art. 10. O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual não se tenha dado às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva decidir de ofício."><span class="ed-t">Art. 10. O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual não se tenha dado às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva decidir de ofício.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="cpc-2015:10|armadilhas|20154b9a" data-raw="Trocar **ainda que** se trate de matéria decidível de ofício por **exceto quando**."><span class="ed-t">Trocar <b>ainda que</b> se trate de matéria decidível de ofício por <b>exceto quando</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip erro" title="erro"><span class="qc sem" title="Link ainda não capturado">Q1956926</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-10">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-cpc-2015-12" data-f="1"><summary><span class="ref">Art. 12</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:12|titulo|fb3bf1e3" data-raw="Ordem cronológica de julgamento"><span class="ed-t">Ordem cronológica de julgamento</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:12|essencial|607b422d" data-raw="A ordem cronológica de conclusão para sentença ou acórdão é atendida **preferencialmente**."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">A ordem cronológica de conclusão para sentença ou acórdão é atendida <b>preferencialmente</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:12|essencial|a9b230f5" data-raw="A lista de processos aptos a julgamento fica **permanentemente** disponível para consulta pública, em cartório e na internet."><span class="parte" title="Parte do artigo a que este item se refere">§ 1º</span><span class="ed-t">A lista de processos aptos a julgamento fica <b>permanentemente</b> disponível para consulta pública, em cartório e na internet.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:12|lei|8e520485" data-raw="Art. 12. Os juízes e os tribunais atenderão, preferencialmente, à ordem cronológica de conclusão para proferir sentença ou acórdão."><span class="ed-t">Art. 12. Os juízes e os tribunais atenderão, preferencialmente, à ordem cronológica de conclusão para proferir sentença ou acórdão.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0" data-ek="cpc-2015:12|lei|cc5b4a77" data-raw="§ 1º A lista de processos aptos a julgamento deverá estar permanentemente à disposição para consulta pública em cartório e na rede mundial de computadores."><span class="ed-t">§ 1º A lista de processos aptos a julgamento deverá estar permanentemente à disposição para consulta pública em cartório e na rede mundial de computadores.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="cpc-2015:12|lei|4d96d978" data-raw="§ 2º Estão excluídos da regra do caput:"><span class="ed-t">§ 2º Estão excluídos da regra do caput:</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|852d5f1d" data-raw="I – as sentenças proferidas em audiência, homologatórias de acordo ou de improcedência liminar do pedido;"><span class="ed-t">I – as sentenças proferidas em audiência, homologatórias de acordo ou de improcedência liminar do pedido;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|deaf30c7" data-raw="II – o julgamento de processos em bloco para aplicação de tese jurídica firmada em julgamento de casos repetitivos;"><span class="ed-t">II – o julgamento de processos em bloco para aplicação de tese jurídica firmada em julgamento de casos repetitivos;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|c2d9ce60" data-raw="III – o julgamento de recursos repetitivos ou de incidente de resolução de demandas repetitivas;"><span class="ed-t">III – o julgamento de recursos repetitivos ou de incidente de resolução de demandas repetitivas;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|8f01d2e0" data-raw="IV – as decisões proferidas com base nos arts. 485 e 932;"><span class="ed-t">IV – as decisões proferidas com base nos arts. 485 e 932;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|4b5a3a29" data-raw="V – o julgamento de embargos de declaração;"><span class="ed-t">V – o julgamento de embargos de declaração;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|60bd0fdf" data-raw="VI – o julgamento de agravo interno;"><span class="ed-t">VI – o julgamento de agravo interno;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|ae0997d3" data-raw="VII – as preferências legais (ex.: idoso e deficiente) e as metas estabelecidas pelo Conselho Nacional de Justiça;"><span class="ed-t">VII – as preferências legais (ex.: idoso e deficiente) e as metas estabelecidas pelo Conselho Nacional de Justiça;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|68a068c0" data-raw="VIII – os processos criminais, nos órgãos jurisdicionais que tenham competência penal;"><span class="ed-t">VIII – os processos criminais, nos órgãos jurisdicionais que tenham competência penal;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|5d8984b8" data-raw="IX – a causa que exija urgência no julgamento, assim reconhecida por decisão fundamentada."><span class="ed-t">IX – a causa que exija urgência no julgamento, assim reconhecida por decisão fundamentada.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="cpc-2015:12|lei|781d1b53" data-raw="§ 3º Após elaboração de lista própria, respeitar-se-á a ordem cronológica das conclusões entre as preferências legais."><span class="ed-t">§ 3º Após elaboração de lista própria, respeitar-se-á a ordem cronológica das conclusões entre as preferências legais.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="cpc-2015:12|lei|a1cd7870" data-raw="§ 4º Após a inclusão do processo na lista de que trata o § 1º, o requerimento formulado pela parte não altera a ordem cronológica para a decisão, exceto quando implicar a reabertura da instrução ou a conversão do julgamento em diligência."><span class="ed-t">§ 4º Após a inclusão do processo na lista de que trata o § 1º, o requerimento formulado pela parte não altera a ordem cronológica para a decisão, exceto quando implicar a reabertura da instrução ou a conversão do julgamento em diligência.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="cpc-2015:12|lei|fe546414" data-raw="§ 5º Decidido o requerimento previsto no § 4º, o processo retornará à mesma posição em que anteriormente se encontrava na lista."><span class="ed-t">§ 5º Decidido o requerimento previsto no § 4º, o processo retornará à mesma posição em que anteriormente se encontrava na lista.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="cpc-2015:12|lei|af782d2a" data-raw="§ 6º Ocupará o primeiro lugar na lista prevista no § 1º ou, conforme o caso, no § 3º, o processo que:"><span class="ed-t">§ 6º Ocupará o primeiro lugar na lista prevista no § 1º ou, conforme o caso, no § 3º, o processo que:</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|4c463068" data-raw="I – tiver sua sentença ou acórdão anulado, salvo quando houver necessidade de realização de diligência ou de complementação da instrução;"><span class="ed-t">I – tiver sua sentença ou acórdão anulado, salvo quando houver necessidade de realização de diligência ou de complementação da instrução;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="cpc-2015:12|lei|6448c07f" data-raw="II – se enquadrar na hipótese do art. 1.040, inciso II."><span class="ed-t">II – se enquadrar na hipótese do art. 1.040, inciso II.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="nota-extra"><button type="button" class="ver-completo">ver o artigo completo</button></p></div></details></div><div class="sec sec-observacoes" data-sec="observacoes"><h4>Observações do material e dos comentários</h4><ul class=""><li class="" data-ek="cpc-2015:12|observacoes|9bc6397f" data-raw="A redação original dizia obrigatoriamente; a Lei nº 13.256/2016 mudou para **preferencialmente**."><span class="ed-t">A redação original dizia obrigatoriamente; a Lei nº 13.256/2016 mudou para <b>preferencialmente</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="cpc-2015:12|armadilhas|a276137c" data-raw="Trocar **preferencialmente** por **obrigatoriamente**."><span class="ed-t">Trocar <b>preferencialmente</b> por <b>obrigatoriamente</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip erro" title="erro"><span class="qc sem" title="Link ainda não capturado">Q1956926</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-12">ver na página da lei (todos os cadernos)</a></p></div></div></details></div><div class="day-card" id="cap-capítulo-ii-da-aplicação-das-normas-processuais"><div class="day-head"><span class="d-date">Capítulo II: Da Aplicação das Normas Processuais</span><span class="d-act"><span class="d-badge">2 dispositivos · 1 questão</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><details class="art" id="a-cpc-2015-14" data-f="1"><summary><span class="ref">Art. 14</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:14|titulo|0f68355c" data-raw="Aplicação da lei processual no tempo"><span class="ed-t">Aplicação da lei processual no tempo</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:14|essencial|58a4791f" data-raw="A norma processual **não retroage** e se aplica **imediatamente** aos processos em curso."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">A norma processual <b>não retroage</b> e se aplica <b>imediatamente</b> aos processos em curso.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:14|essencial|ea55ee15" data-raw="São **respeitados** os atos já praticados e as situações jurídicas consolidadas sob a norma revogada."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">São <b>respeitados</b> os atos já praticados e as situações jurídicas consolidadas sob a norma revogada.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:14|essencial|72a3925d" data-raw="Base: **tempus regit actum** e **isolamento dos atos processuais**."><span class="ed-t">Base: <b>tempus regit actum</b> e <b>isolamento dos atos processuais</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:14|lei|69dadbf9" data-raw="Art. 14. A norma processual não retroagirá e será aplicável imediatamente aos processos em curso, respeitados os atos processuais praticados e as situações jurídicas consolidadas sob a vigência da norma revogada."><span class="ed-t">Art. 14. A norma processual não retroagirá e será aplicável imediatamente aos processos em curso, respeitados os atos processuais praticados e as situações jurídicas consolidadas sob a vigência da norma revogada.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="cpc-2015:14|armadilhas|3aedabd8" data-raw="Inventar retroatividade **para beneficiar o réu**."><span class="ed-t">Inventar retroatividade <b>para beneficiar o réu</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:14|armadilhas|e878eaa0" data-raw="Enfraquecer o respeito aos atos praticados com **quando possível**."><span class="ed-t">Enfraquecer o respeito aos atos praticados com <b>quando possível</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip erro" title="erro"><span class="qc sem" title="Link ainda não capturado">Q1956926</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-14">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-cpc-2015-15" data-f="1"><summary><span class="ref">Art. 15</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:15|titulo|3b7d6d09" data-raw="Aplicação supletiva e subsidiária do CPC"><span class="ed-t">Aplicação supletiva e subsidiária do CPC</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:15|essencial|b34a120f" data-raw="Faltando normas nos processos **eleitorais, trabalhistas ou administrativos**, o CPC se aplica **supletiva e subsidiariamente**."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">Faltando normas nos processos <b>eleitorais, trabalhistas ou administrativos</b>, o CPC se aplica <b>supletiva e subsidiariamente</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:15|essencial|ba99f7cd" data-raw="**Subsidiária**: a situação não é disciplinada na lei própria. **Supletiva**: é disciplinada, mas de modo **incompleto**."><span class="ed-t"><b>Subsidiária</b>: a situação não é disciplinada na lei própria. <b>Supletiva</b>: é disciplinada, mas de modo <b>incompleto</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:15|lei|c3918891" data-raw="Art. 15. Na ausência de normas que regulem processos eleitorais, trabalhistas ou administrativos, as disposições deste Código lhes serão aplicadas supletiva e subsidiariamente."><span class="ed-t">Art. 15. Na ausência de normas que regulem processos eleitorais, trabalhistas ou administrativos, as disposições deste Código lhes serão aplicadas supletiva e subsidiariamente.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-observacoes" data-sec="observacoes"><h4>Observações do material e dos comentários</h4><ul class=""><li class="" data-ek="cpc-2015:15|observacoes|1fdf8d37" data-raw="Art. 769 da CLT: a CLT exige **omissão e compatibilidade**; o art. 15 do CPC menciona só a ausência de normas."><span class="ed-t">Art. 769 da CLT: a CLT exige <b>omissão e compatibilidade</b>; o art. 15 do CPC menciona só a ausência de normas.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip erro" title="erro"><span class="qc sem" title="Link ainda não capturado">Q1956926</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-15">ver na página da lei (todos os cadernos)</a></p></div></div></details></div><div class="tit-wrap"><div class="titulo-h"><span>Título IV: Do Juiz e dos Auxiliares da Justiça</span><button type="button" class="mini" data-expand="tit">expandir artigos</button></div><div class="day-card" id="cap-capítulo-i-dos-poderes-dos-deveres-e-da-responsabilidade-do-juiztítulo-iv-do-juiz-e-dos-auxiliares-da-justiça"><div class="day-head"><span class="d-date">Capítulo I: Dos Poderes, dos Deveres e da Responsabilidade do Juiz</span><span class="d-act"><span class="d-badge">1 dispositivo · 1 questão</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><details class="art" id="a-cpc-2015-141" data-f="1"><summary><span class="ref">Art. 141</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:141|titulo|c7ce3d17" data-raw="Julgamento nos limites propostos (congruência)"><span class="ed-t">Julgamento nos limites propostos (congruência)</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:141|essencial|cbbc5d3d" data-raw="O juiz decide o mérito **nos limites propostos pelas partes**."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">O juiz decide o mérito <b>nos limites propostos pelas partes</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:141|essencial|f7c945cb" data-raw="É vedado conhecer de questão não suscitada para a qual a lei exige **iniciativa da parte**."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">É vedado conhecer de questão não suscitada para a qual a lei exige <b>iniciativa da parte</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:141|essencial|779e4c08" data-raw="O dispositivo expressa a **adstrição ou congruência** e o princípio **dispositivo**."><span class="ed-t">O dispositivo expressa a <b>adstrição ou congruência</b> e o princípio <b>dispositivo</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:141|lei|ccc93304" data-raw="Art. 141. O juiz decidirá o mérito nos limites propostos pelas partes, sendo-lhe vedado conhecer de questões não suscitadas a cujo respeito a lei exige iniciativa da parte."><span class="ed-t">Art. 141. O juiz decidirá o mérito nos limites propostos pelas partes, sendo-lhe vedado conhecer de questões não suscitadas a cujo respeito a lei exige iniciativa da parte.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q890555</span><a class="ix" href="#q2" title="Ver no índice de questões do caderno">#2</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-141">ver na página da lei (todos os cadernos)</a></p></div></div></details></div></div><div class="tit-wrap"><div class="titulo-h"><span>Título I: Do Procedimento Comum</span><button type="button" class="mini" data-expand="tit">expandir artigos</button></div><div class="day-card" id="cap-capítulo-vi-da-contestaçãotítulo-i-do-procedimento-comum"><div class="day-head"><span class="d-date">Capítulo VI: Da Contestação</span><span class="d-act"><span class="d-badge">1 dispositivo · 1 questão</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><details class="art" id="a-cpc-2015-336" data-f="1"><summary><span class="ref">Art. 336</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:336|titulo|63091799" data-raw="Eventualidade: concentração da defesa"><span class="ed-t">Eventualidade: concentração da defesa</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:336|essencial|94e4c81e" data-raw="Na contestação o réu alega **toda a matéria de defesa**, com razões de fato e de direito, e especifica as provas."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">Na contestação o réu alega <b>toda a matéria de defesa</b>, com razões de fato e de direito, e especifica as provas.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:336|essencial|42207a8f" data-raw="É o princípio da **eventualidade** ou da **concentração**."><span class="ed-t">É o princípio da <b>eventualidade</b> ou da <b>concentração</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:336|lei|cc932a08" data-raw="Art. 336. Incumbe ao réu alegar, na contestação, toda a matéria de defesa, expondo as razões de fato e de direito com que impugna o pedido do autor e especificando as provas que pretende produzir."><span class="ed-t">Art. 336. Incumbe ao réu alegar, na contestação, toda a matéria de defesa, expondo as razões de fato e de direito com que impugna o pedido do autor e especificando as provas que pretende produzir.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q890555</span><a class="ix" href="#q2" title="Ver no índice de questões do caderno">#2</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-336">ver na página da lei (todos os cadernos)</a></p></div></div></details></div><div class="day-card" id="cap-capítulo-xii-das-provastítulo-i-do-procedimento-comum"><div class="day-head"><span class="d-date">Capítulo XII: Das Provas</span><span class="d-act"><span class="d-badge">1 dispositivo · 1 questão</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><div class="secao-h">Seção I: Disposições Gerais</div><details class="art" id="a-cpc-2015-371" data-f="1"><summary><span class="ref">Art. 371</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:371|titulo|197e1635" data-raw="Persuasão racional (convencimento motivado)"><span class="ed-t">Persuasão racional (convencimento motivado)</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:371|essencial|4a6b416f" data-raw="O juiz aprecia a prova dos autos, **independentemente de quem a promoveu**."><span class="ed-t">O juiz aprecia a prova dos autos, <b>independentemente de quem a promoveu</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:371|essencial|b860f993" data-raw="Indica na decisão as **razões** da formação do seu convencimento."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">Indica na decisão as <b>razões</b> da formação do seu convencimento.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:371|essencial|5adf2f33" data-raw="É o princípio da **persuasão racional** ou do livre convencimento motivado."><span class="ed-t">É o princípio da <b>persuasão racional</b> ou do livre convencimento motivado.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:371|lei|deed570d" data-raw="Art. 371. O juiz apreciará a prova constante dos autos, independentemente do sujeito que a tiver promovido, e indicará na decisão as razões da formação de seu convencimento."><span class="ed-t">Art. 371. O juiz apreciará a prova constante dos autos, independentemente do sujeito que a tiver promovido, e indicará na decisão as razões da formação de seu convencimento.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q890555</span><a class="ix" href="#q2" title="Ver no índice de questões do caderno">#2</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-371">ver na página da lei (todos os cadernos)</a></p></div></div></details></div><div class="day-card" id="cap-capítulo-xiii-da-sentença-e-da-coisa-julgadatítulo-i-do-procedimento-comum"><div class="day-head"><span class="d-date">Capítulo XIII: Da Sentença e da Coisa Julgada</span><span class="d-act"><span class="d-badge">1 dispositivo · 1 questão</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><div class="secao-h">Seção II: Dos Elementos e dos Efeitos da Sentença</div><details class="art" id="a-cpc-2015-492" data-f="1"><summary><span class="ref">Art. 492</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="cpc-2015:492|titulo|b0bc9072" data-raw="Adstrição: limites da sentença"><span class="ed-t">Adstrição: limites da sentença</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="cpc-2015:492|essencial|a3b2f9e4" data-raw="É vedada decisão de **natureza diversa** da pedida."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">É vedada decisão de <b>natureza diversa</b> da pedida.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="cpc-2015:492|essencial|401a12ed" data-raw="É vedado condenar em **quantidade superior** ou em **objeto diverso** do demandado."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">É vedado condenar em <b>quantidade superior</b> ou em <b>objeto diverso</b> do demandado.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="cpc-2015:492|lei|ff97ac84" data-raw="Art. 492. É vedado ao juiz proferir decisão de natureza diversa da pedida, bem como condenar a parte em quantidade superior ou em objeto diverso do que lhe foi demandado."><span class="ed-t">Art. 492. É vedado ao juiz proferir decisão de natureza diversa da pedida, bem como condenar a parte em quantidade superior ou em objeto diverso do que lhe foi demandado.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="cpc-2015:492|lei|5f3ed560" data-raw="Parágrafo único. A decisão deve ser certa, ainda que resolva relação jurídica condicional. Significado de Relação jurídica condicional: é aquela que depende de evento futuro e incerto."><span class="ed-t">Parágrafo único. A decisão deve ser certa, ainda que resolva relação jurídica condicional. Significado de Relação jurídica condicional: é aquela que depende de evento futuro e incerto.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="nota-extra"><button type="button" class="ver-completo">ver o artigo completo</button></p></div></details></div><div class="sec sec-observacoes" data-sec="observacoes"><h4>Observações do material e dos comentários</h4><ul class=""><li class="" data-ek="cpc-2015:492|observacoes|304cfd6b" data-raw="O desrespeito gera sentença ultra, extra ou infra petita (comentários)."><span class="ed-t">O desrespeito gera sentença ultra, extra ou infra petita (comentários).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">10 - Teoria geral do processo:</span> <span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q890555</span><a class="ix" href="#q2" title="Ver no índice de questões do caderno">#2</a></span></div><p class="small"><a href="../leis/cpc-2015.html#a-cpc-2015-492">ver na página da lei (todos os cadernos)</a></p></div></div></details></div></div></section><section class="panel" id="inc"><div class="day-card"><div class="day-head"><span class="d-date"><i class="dot f1"></i>Cobrados 1 vez</span><span class="d-badge">10 dispositivo(s)</span></div><details class="art" data-f="1" data-src="a-cpc-2015-2"><summary><span class="ref">Art. 2</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Iniciativa da parte e impulso oficial <span class="ctx">· Capítulo I: Das Normas Fundamentais do Processo Civil</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-9"><summary><span class="ref">Art. 9</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Contraditório prévio e suas exceções <span class="ctx">· Capítulo I: Das Normas Fundamentais do Processo Civil</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-10"><summary><span class="ref">Art. 10</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Vedação à decisão surpresa <span class="ctx">· Capítulo I: Das Normas Fundamentais do Processo Civil</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-12"><summary><span class="ref">Art. 12</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Ordem cronológica de julgamento <span class="ctx">· Capítulo I: Das Normas Fundamentais do Processo Civil</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-14"><summary><span class="ref">Art. 14</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Aplicação da lei processual no tempo <span class="ctx">· Capítulo II: Da Aplicação das Normas Processuais</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-15"><summary><span class="ref">Art. 15</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Aplicação supletiva e subsidiária do CPC <span class="ctx">· Capítulo II: Da Aplicação das Normas Processuais</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-141"><summary><span class="ref">Art. 141</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Julgamento nos limites propostos (congruência) <span class="ctx">· Capítulo I: Dos Poderes, dos Deveres e da Responsabilidade do Juiz</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-336"><summary><span class="ref">Art. 336</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Eventualidade: concentração da defesa <span class="ctx">· Capítulo VI: Da Contestação</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-371"><summary><span class="ref">Art. 371</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Persuasão racional (convencimento motivado) <span class="ctx">· Capítulo XII: Das Provas › Seção I: Disposições Gerais</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-cpc-2015-492"><summary><span class="ref">Art. 492</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Adstrição: limites da sentença <span class="ctx">· Capítulo XIII: Da Sentença e da Coisa Julgada › Seção II: Dos Elementos e dos Efeitos da Sentença</span></span></summary><div class="body"></div></details></div></section><section class="panel" id="err"><p class="note">Dispositivos ligados às questões que você errou ou acertou com dúvida. Clique para abrir o conteúdo na aba <b>Na ordem da lei</b>.</p><div class="tbl-card"><table><thead><tr><th>Dispositivo</th><th>Incidência</th><th>Tópico</th><th>Onde</th><th>Histórico no cronograma</th></tr></thead><tbody><tr><td><a href="#a-cpc-2015-9"><b>Art. 9</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Contraditório prévio e suas exceções</td><td><span class="b e">erro Q1 (10 - Teoria geral do processo)</span></td><td class="small"></td></tr><tr><td><a href="#a-cpc-2015-10"><b>Art. 10</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Vedação à decisão surpresa</td><td><span class="b e">erro Q1 (10 - Teoria geral do processo)</span></td><td class="small"></td></tr><tr><td><a href="#a-cpc-2015-12"><b>Art. 12</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Ordem cronológica de julgamento</td><td><span class="b e">erro Q1 (10 - Teoria geral do processo)</span></td><td class="small"></td></tr><tr><td><a href="#a-cpc-2015-14"><b>Art. 14</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Aplicação da lei processual no tempo</td><td><span class="b e">erro Q1 (10 - Teoria geral do processo)</span></td><td class="small"></td></tr><tr><td><a href="#a-cpc-2015-15"><b>Art. 15</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Aplicação supletiva e subsidiária do CPC</td><td><span class="b e">erro Q1 (10 - Teoria geral do processo)</span></td><td class="small"></td></tr></tbody></table></div></section><section class="panel" id="idx"><div class="tbl-card"><table><thead><tr><th>Nº</th><th>Questão</th><th>Banca</th><th>Resultado</th><th>Dispositivos exigidos</th></tr></thead><tbody><tr id="q1"><td><b>1</b></td><td><span class="qc sem" title="Link ainda não capturado">Q1956926</span></td><td>FCC 2022</td><td>erro</td><td class="links"><a href="#a-cpc-2015-9">Art. 9</a> <a href="#a-cpc-2015-10">Art. 10</a> <a href="#a-cpc-2015-12">Art. 12</a> <a href="#a-cpc-2015-14">Art. 14</a> <a href="#a-cpc-2015-15">Art. 15</a></td></tr><tr id="q2"><td><b>2</b></td><td><span class="qc sem" title="Link ainda não capturado">Q890555</span></td><td>FCC 2018</td><td>certeza</td><td class="links"><a href="#a-cpc-2015-2">Art. 2</a> <a href="#a-cpc-2015-141">Art. 141</a> <a href="#a-cpc-2015-336">Art. 336</a> <a href="#a-cpc-2015-371">Art. 371</a> <a href="#a-cpc-2015-492">Art. 492</a></td></tr></tbody></table></div></section></div><script>window.__ED={"ocultar": [], "editar": {}, "notas": {}};</script><script>(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var N = function (x) { return (x || '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase(); };
+  var st = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+  var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  var rich = function (t) { return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); };
+
+  /* ---------- abas ---------- */
+  function tab(id) {
+    $$('.tab-btn').forEach(function (t) { t.classList.toggle('active', t.dataset.tab === id); });
+    $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === id); });
+    try { history.replaceState(null, '', '#' + id); } catch (e) {}
+  }
+  $$('.tab-btn').forEach(function (t) { t.onclick = function () { tab(t.dataset.tab); }; });
+
+  /* ---------- cartões ---------- */
+  var law = $$('#lei details.art'), lite = $$('#inc details.art');
+  lite.forEach(function (l) {
+    l.addEventListener('toggle', function () {
+      var b = $('.body', l);
+      if (l.open && b && !b.innerHTML.trim()) { var s = document.getElementById(l.dataset.src); if (s) b.innerHTML = $('.body', s).innerHTML; }
+    });
+  });
+
+  /* ---------- filtros e busca (sem acento) ---------- */
+  var f = { fx: '*', q: '', ocultar: false, sec: '*' };
+  function apply() {
+    var qs = N(f.q);
+    law.concat(lite).forEach(function (c) {
+      var t = c.dataset.src ? document.getElementById(c.dataset.src).textContent : c.textContent;
+      var src = c.dataset.src ? document.getElementById(c.dataset.src) : c;
+      var tem = f.sec === '*' || !!(src && $('.sec[data-sec="' + f.sec + '"]', src));
+      var ok = (f.fx === '*' || c.dataset.f === f.fx) && (!qs || N(t).indexOf(qs) > -1) && tem;
+      c.style.display = ok ? '' : 'none';
+      if (ok && f.sec !== '*' && !c.dataset.src) c.open = true;
+    });
+    $$('.day-card').forEach(function (c) {
+      if (!$('details.art', c)) return;
+      c.style.display = $$('details.art', c).some(function (d) { return d.style.display !== 'none'; }) ? '' : 'none';
+    });
+    $$('.tit-wrap').forEach(function (w) {
+      w.style.display = $$('.day-card', w).some(function (d) { return d.style.display !== 'none'; }) ? '' : 'none';
+    });
+    $$('div.secao-h').forEach(function (h) {
+      var n = h.nextElementSibling, any = false;
+      while (n && !n.classList.contains('secao-h')) { if (n.matches('details.art') && n.style.display !== 'none') any = true; n = n.nextElementSibling; }
+      h.style.display = any ? '' : 'none';
+    });
+  }
+  $$('[data-fx]').forEach(function (b) {
+    b.onclick = function () { f.fx = b.dataset.fx; $$('[data-fx]').forEach(function (x) { x.classList.toggle('active', x.dataset.fx === f.fx); }); apply(); };
+  });
+  var s = $('#busca'); if (s) s.oninput = function () { f.q = s.value; apply(); };
+  $$('.sec-btn').forEach(function (b) {
+    b.onclick = function () {
+      f.sec = b.dataset.sec; document.body.setAttribute('data-ver', f.sec);
+      $$('.sec-btn').forEach(function (x) { x.classList.toggle('active', x === b); });
+      apply();
+    };
+  });
+
+  /* ---------- expandir / recolher partes da lei (botão de cada título e de cada capítulo) ---------- */
+  function setOpen(list, open) { list.forEach(function (d) { d.open = open; }); }
+  $$('[data-expand]').forEach(function (b) {
+    b.onclick = function (e) {
+      e.stopPropagation();
+      var box = b.closest(b.dataset.expand === 'tit' ? '.tit-wrap' : '.day-card');
+      var ds = $$('details.art', box);
+      var open = !ds.every(function (d) { return d.open; });
+      setOpen(ds, open);
+      b.textContent = open ? 'recolher' : 'expandir artigos';
+    };
+  });
+
+  /* ---------- edição: botão direito liga o modo edição; com ele ligado todo item é editável direto ---------- */
+  var BASE = window.__ED || { ocultar: [], editar: {}, notas: {} };
+  var LOC = { ocultar: {}, editar: {} };
+  try { var raw = JSON.parse(st('cr:ed:v1') || 'null'); if (raw) LOC = raw; } catch (e) {}
+  LOC.ocultar = LOC.ocultar || {}; LOC.editar = LOC.editar || {};
+  function persist() { st('cr:ed:v1', JSON.stringify(LOC)); }
+  function setText(el, raw) { el.dataset.raw = raw; var t = $('.ed-t', el); if (t) t.innerHTML = rich(raw); }
+  $$('[data-ek]').forEach(function (el) {
+    var k = el.dataset.ek;
+    if (k in LOC.ocultar) el.classList.toggle('oculto', !!LOC.ocultar[k]);
+    if (k in LOC.editar) setText(el, LOC.editar[k]);
+  });
+
+  function msg(t) { var m = $('#ed-msg'); if (m) { m.textContent = t; setTimeout(function () { m.textContent = ''; }, 6000); } }
+  function toggleOculto(el) {
+    var k = el.dataset.ek, now = el.classList.contains('oculto');
+    LOC.ocultar[k] = !now; el.classList.toggle('oculto', !now); persist();
+    msg(now ? 'Item restaurado.' : 'Item ocultado (use "Mostrar ocultos" para restaurar).');
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.classList && t.classList.contains('ed-del')) { e.preventDefault(); e.stopPropagation(); toggleOculto(t.closest('[data-ek]')); }
+  }, true);
+
+  // itens de lista (li) ficam editáveis no modo edição: mostra o texto cru (com **negrito**) e salva a cada digitação
+  function campos() { return $$('li[data-ek] > .ed-t'); }
+  function editMode(on) {
+    document.body.classList.toggle('edicao', on);
+    campos().forEach(function (sp) {
+      var li = sp.parentNode;
+      if (on) { sp.textContent = li.dataset.raw; sp.contentEditable = 'true'; sp.spellcheck = true; }
+      else { sp.contentEditable = 'false'; setText(li, li.dataset.raw); }
+    });
+    if (on) msg('Modo edição ligado: clique em qualquer item para editar. Botão direito para sair.');
+    else { persist(); msg('Edições salvas.'); }
+  }
+  document.addEventListener('input', function (e) {
+    var sp = e.target.closest && e.target.closest('li[data-ek] > .ed-t');
+    if (!sp || !document.body.classList.contains('edicao')) return;
+    var li = sp.parentNode, novo = (sp.innerText || sp.textContent).replace(/\s+/g, ' ').trim();
+    if (novo) { LOC.editar[li.dataset.ek] = novo; li.dataset.raw = novo; persist(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    var sp = e.target.closest && e.target.closest('li[data-ek] > .ed-t');
+    if (sp && e.key === 'Enter') { e.preventDefault(); sp.blur(); }
+  });
+  var be = $('#btn-edicao'); if (be) be.onclick = function () { editMode(!document.body.classList.contains('edicao')); };
+  var bo = $('#btn-ocultos'); if (bo) bo.onclick = function () { document.body.classList.toggle('ver-ocultos'); };
+  function merged() {
+    var o = BASE.ocultar.filter(function (k) { return !(k in LOC.ocultar) || LOC.ocultar[k]; });
+    Object.keys(LOC.ocultar).forEach(function (k) { if (LOC.ocultar[k] && o.indexOf(k) < 0) o.push(k); });
+    return { ocultar: o, editar: Object.assign({}, BASE.editar, LOC.editar), notas: BASE.notas || {} };
+  }
+  function baixar(txt) {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'application/json' }));
+    a.download = 'compilado-edicoes.json'; document.body.appendChild(a); a.click(); a.remove();
+    msg('Arquivo "compilado-edicoes.json" baixado. Ele é importado sozinho na próxima geração do compilado.');
+  }
+  function salvar() {
+    var txt = JSON.stringify(merged(), null, 1);
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: 'edicoes.json', types: [{ description: 'JSON', accept: { 'application/json': ['.json'] } }] })
+        .then(function (h) { return h.createWritable().then(function (w) { return w.write(txt).then(function () { return w.close(); }); }); })
+        .then(function () { msg('Edições salvas no arquivo escolhido.'); })
+        .catch(function (e) { if (!e || e.name !== 'AbortError') baixar(txt); });
+    } else baixar(txt);
+  }
+  var bs = $('#btn-salvar'); if (bs) bs.onclick = salvar;
+
+  /* menu do botão direito */
+  var cx = document.createElement('div'); cx.id = 'cx-menu'; document.body.appendChild(cx);
+  var cxAlvo = null;
+  function fechaCx() { cx.style.display = 'none'; }
+  function item(txt, fn, extra) {
+    var b = document.createElement('button'); b.type = 'button'; b.innerHTML = txt + (extra ? '<small>' + extra + '</small>' : '');
+    b.onmousedown = function (e) { e.preventDefault(); };
+    b.onclick = function () { fechaCx(); fn(); }; cx.appendChild(b);
+  }
+  function hr() { cx.appendChild(document.createElement('hr')); }
+  document.addEventListener('contextmenu', function (e) {
+    if (e.shiftKey) return;                       // Shift + botão direito: menu normal do navegador
+    e.preventDefault(); cx.innerHTML = '';
+    var on = document.body.classList.contains('edicao'), el = e.target.closest ? e.target.closest('[data-ek]') : null;
+    item(on ? '✓ Sair do modo edição' : '✎ Ativar modo edição (editar tudo direto)', function () { editMode(!on); });
+    if (el) { var oc = el.classList.contains('oculto'); item(oc ? 'Restaurar este item' : 'Ocultar este item', function () { toggleOculto(el); }); }
+    item(document.body.classList.contains('ver-ocultos') ? 'Esconder itens ocultos' : 'Mostrar itens ocultos', function () { document.body.classList.toggle('ver-ocultos'); });
+    hr();
+    item('Copiar', function () { document.execCommand('copy'); }, 'Ctrl+C');
+    if (on) {
+      item('Recortar', function () { document.execCommand('cut'); }, 'Ctrl+X');
+      item('Colar', function () { if (navigator.clipboard && navigator.clipboard.readText) navigator.clipboard.readText().then(function (t) { document.execCommand('insertText', false, t); }); }, 'Ctrl+V');
+    }
+    hr(); item('Exportar edições (arquivo de backup)', salvar);
+    cx.style.display = 'block';
+    cx.style.left = Math.max(6, Math.min(innerWidth - cx.offsetWidth - 6, e.clientX)) + 'px';
+    cx.style.top = Math.max(6, Math.min(innerHeight - cx.offsetHeight - 6, e.clientY)) + 'px';
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('#cx-menu')) fechaCx(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechaCx(); });
+  window.addEventListener('scroll', fechaCx, true);
+
+  /* ---------- links entre abas/páginas ---------- */
+  $$('a[href^="#a-"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); tab('lei');
+      var c = document.getElementById(a.getAttribute('href').slice(1));
+      if (c) { c.style.display = ''; c.open = true; setTimeout(function () { c.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); }
+    });
+  });
+  $$('a[href^="#q"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); tab('idx');
+      var c = document.getElementById(a.getAttribute('href').slice(1));
+      if (c) setTimeout(function () { c.scrollIntoView({ block: 'center' }); }, 30);
+    });
+  });
+  $$('.lei-txt').forEach(function (b) {
+    var btn = $('.ver-completo', b);
+    if (btn) btn.onclick = function () { b.classList.toggle('completo'); btn.textContent = b.classList.contains('completo') ? 'mostrar só os trechos cobrados' : 'ver o artigo completo'; };
+  });
+
+  var h = (location.hash || '').slice(1);
+  if (h && $('#' + h + '.panel')) tab(h);
+  if (h.indexOf('a-') === 0) { var c0 = document.getElementById(h); if (c0) { tab('lei'); c0.open = true; setTimeout(function () { c0.scrollIntoView(); }, 50); } }
+  if (/^q\d+$/.test(h)) { tab('idx'); var q0 = document.getElementById(h); if (q0) setTimeout(function () { q0.scrollIntoView({ block: 'center' }); }, 50); }
+  apply();
+})();
+</script></body></html>
