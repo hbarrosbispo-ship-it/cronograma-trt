@@ -217,9 +217,10 @@ body.tud-h #folha p[data-tit="linha"][data-tn="9"]{border-top:0;padding-top:0}
 /* Tudões com títulos de verdade (Título / Subtítulo / Subtítulo 2): numeração 1, 1.1, 1.1.1 automática */
 body.tud #folha h2[data-num],body.tud #folha h3[data-num],body.tud #folha h4[data-num]{position:relative;text-align:left}
 body.tud #folha h2[data-num]{font-size:13pt;color:#111;border-top:2.5px solid #305496;padding-top:.55em;margin:1.8em 0 .7em}
-body.tud #folha h3[data-num]{font-size:12pt;color:#111;border-top:1px solid #b9c7e0;padding-top:.7em;margin:2.5em 0 .55em}
+body.tud #folha h3[data-num]{font-size:12pt;color:#111;border-top:1px solid #b9c7e0;padding-top:.6em;margin:1.9em 0 .55em}
 body.tud #folha h2[data-num]+h3[data-num]{margin-top:1.1em}
-body.tud #folha h4[data-num]{font-size:11pt;color:#111;margin:1.1em 0 .4em}
+body.tud #folha h4[data-num]{font-size:11pt;color:#111;margin:1.7em 0 .45em}
+body.tud #folha h3[data-num]+h4[data-num]{margin-top:.8em}
 body.tud #folha [data-num]::before{content:attr(data-num) "\00a0\00a0";color:#111}
 body.tud #folha [data-incv]::after{content:attr(data-incv) "×";position:absolute;left:-64px;top:var(--inc-top,.62em);font:700 8.5pt Arial,sans-serif;line-height:1.25;padding:0 5px;border-radius:9px;border:1px solid transparent;user-select:none;pointer-events:none}
 body.tud #folha h4[data-incv]::after{--inc-top:.1em;top:.1em}
