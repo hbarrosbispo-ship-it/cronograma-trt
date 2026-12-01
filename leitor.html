@@ -217,7 +217,8 @@ body.tud-h #folha p[data-tit="linha"][data-tn="9"]{border-top:0;padding-top:0}
 /* Tudões com títulos de verdade (Título / Subtítulo / Subtítulo 2): numeração 1, 1.1, 1.1.1 automática */
 body.tud #folha h2[data-num],body.tud #folha h3[data-num],body.tud #folha h4[data-num]{position:relative;text-align:left}
 body.tud #folha h2[data-num]{font-size:13pt;color:#111;border-top:2.5px solid #305496;padding-top:.55em;margin:1.8em 0 .7em}
-body.tud #folha h3[data-num]{font-size:12pt;color:#111;border-top:1px solid #b9c7e0;padding-top:.5em;margin:1.4em 0 .55em}
+body.tud #folha h3[data-num]{font-size:12pt;color:#111;border-top:1px solid #b9c7e0;padding-top:.7em;margin:2.5em 0 .55em}
+body.tud #folha h2[data-num]+h3[data-num]{margin-top:1.1em}
 body.tud #folha h4[data-num]{font-size:11pt;color:#111;margin:1.1em 0 .4em}
 body.tud #folha [data-num]::before{content:attr(data-num) "\00a0\00a0";color:#111}
 body.tud #folha [data-incv]::after{content:attr(data-incv) "×";position:absolute;left:-64px;top:var(--inc-top,.62em);font:700 8.5pt Arial,sans-serif;line-height:1.25;padding:0 5px;border-radius:9px;border:1px solid transparent;user-select:none;pointer-events:none}
@@ -640,10 +641,10 @@ function nosDaSelecao(){
 function corRgb(c){const d=document.createElement('span');d.style.color=c;document.body.appendChild(d);const v=getComputedStyle(d).color;d.remove();return v}
 const EH_BLOCO=/^(P|DIV|LI|TD|TH|TABLE|H[1-6])$/;
 function temMarca(no,k){
+  if(k==='bd')return !!no.parentElement&&parseInt(getComputedStyle(no.parentElement).fontWeight,10)>=600;   // vale o que aparece em negrito, venha de onde vier
   for(let e=no.parentElement;e&&e!==folha;e=e.parentElement){
     const st=e.style||{};
     if(k==='hl'){if((e.tagName==='MARK'||st.backgroundColor)&&!EH_BLOCO.test(e.tagName)){const bg=getComputedStyle(e).backgroundColor;if(bg&&bg!=='rgba(0, 0, 0, 0)'&&bg!=='transparent')return bg===corRgb(tool.c)}}
-    else if(k==='bd'){if(e.tagName==='B'||e.tagName==='STRONG'||/bold|[6-9]00/.test(st.fontWeight||''))return true}
     else if(k==='ul'){if(e.tagName==='U'||/underline/.test((st.textDecorationLine||'')+(st.textDecoration||'')))return true}
     else if(k==='st'){if(/^(S|STRIKE|DEL)$/.test(e.tagName)||/line-through/.test((st.textDecorationLine||'')+(st.textDecoration||'')))return true}
     if(EH_BLOCO.test(e.tagName))break}
@@ -1374,7 +1375,7 @@ async function atualizarIncidencia(){
   const padrao=PADRAO_LEI[meta&&meta.codigo]||null;let total=0,leis=new Set();
   const modo=LS.get('incModo')||'ambas',usaComp=modo!=='trt',usaTR=modo!=='comp';
   // em capítulo de lei seca não há selos por citação (os artigos citados dentro do texto são acessórios): o selo fica só no próprio artigo
-  for(const bloco of (usaComp&&!LEISECA?blocosFolha():[])){
+  for(const bloco of (usaComp&&!LEISECA&&!ehTudao()?blocosFolha():[])){
     const tw=document.createTreeWalker(bloco,NodeFilter.SHOW_TEXT);const mapa=[];let full='',n;
     while((n=tw.nextNode())){mapa.push({node:n,ini:full.length});full+=n.data}
     if(!/Art|art|Súmula|SÚMULA/.test(full))continue;
@@ -1433,7 +1434,6 @@ async function atualizarIncidencia(){
     }
     // o selo mostra só a incidência da citação principal do bloco (a primeira); as demais citadas no texto são acessórias
     for(let i=ins.length-1;i>=0;i--)if(ins[i].mi!==primeiro){ins.splice(i,1);total--}
-    if(ehTudao()){if(/^H[2-4]$/.test(bloco.tagName)){total-=ins.length;ins.length=0}else ins.forEach(x=>{x.pos=Math.max(0,ini0)})}
     ins.sort((a,b)=>b.pos-a.pos).forEach(x=>inserirNaPosicao(mapa,x.pos,x.el));
   }
   const leiBase=(LEISECA&&usaComp)?leiPadrao(inc):null;
@@ -1488,8 +1488,8 @@ async function atualizarIncidencia(){
       BARRAS=novo}}
   // onde o compilado não tem incidência, mostra a legenda do TRTeiros (cores que já vinham no PDF)
   const cobertos=new Set();BARRAS.filter(b=>b.n).forEach(b=>b.els.forEach(e=>cobertos.add(e)));
-  [...folha.children].forEach(el=>{const man=!!(el.dataset&&el.dataset.trm);if(man?!usaComp:!usaTR)return;if(cobertos.has(el)&&!man)return;const t=+(el.dataset&&el.dataset.tr||0);if(t)BARRAS_TR.push({el,n:t,man});
-    el.querySelectorAll('.trs[data-tr]').forEach(sp=>{const q=+sp.dataset.tr;if(!!sp.dataset.trm?!usaComp:!usaTR)return;if(q)BARRAS_TR.push({el:sp,n:q,man:!!sp.dataset.trm})})});
+  [...folha.children].forEach(el=>{const man=!!(el.dataset&&el.dataset.trm);if(man?!usaComp:(!usaTR||ehTudao()))return;if(cobertos.has(el)&&!man)return;const t=+(el.dataset&&el.dataset.tr||0);if(t)BARRAS_TR.push({el,n:t,man});
+    el.querySelectorAll('.trs[data-tr]').forEach(sp=>{const q=+sp.dataset.tr;if(!!sp.dataset.trm?!usaComp:(!usaTR||ehTudao()))return;if(q)BARRAS_TR.push({el:sp,n:q,man:!!sp.dataset.trm})})});
   await carregarRec();REC=achaRecentes();
   const comBarra=BARRAS.filter(b=>b.n).length;
   const partes=[];if(total)partes.push(LEISECA?`${total} selos de artigo`:`${total} citações`);if(comBarra)partes.push(`${comBarra} ${porItem?'itens':'artigos'} pelo compilado`);{const nm=BARRAS_TR.filter(x=>x.man).length,nt=BARRAS_TR.length-nm;if(nm)partes.push(`${nm} linhas postas por você`);if(nt)partes.push(`${nt} trechos pela legenda TRTeiros`)}if(REC.length)partes.push(`${REC.length} alterações recentes`);
