@@ -1314,7 +1314,7 @@ const PLANO_REVISAO = [
 {"rid":"u012","de":"t485","date":"04/12/2026","mins":82,"amount":30},
 {"rid":"u013","de":"t593","date":"23/12/2026","mins":3,"amount":2},
 {"rid":"u014","de":"t617","date":"23/12/2026","mins":30,"amount":18},
-{"rid":"u015","de":"t483","date":"01/12/2026","mins":121,"amount":62},
+{"rid":"u015","de":"t483","date":"01/12/2026","mins":78,"amount":40},
 {"rid":"u016","de":"t634","date":"21/12/2026","mins":48,"amount":14},
 {"rid":"u017","de":"t441","date":"02/12/2026","mins":76,"amount":24},
 {"rid":"u018","de":"t444","date":"17/12/2026","mins":60,"amount":29},
@@ -1480,9 +1480,9 @@ const PLANO_REVISAO = [
 {"rid":"w130","de":null,"date":"16/01/2027","mins":6,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: DCT","amount":null,"unit":"","bib":"tudao-dct"},
 {"rid":"w131","de":null,"date":"16/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: DT","amount":null,"unit":"","bib":"tudao-dt"},
 {"rid":"w132","de":null,"date":"16/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: DPT","amount":null,"unit":"","bib":"tudao-dpt"},
-{"rid":"u134","date":"01/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Teletrabalho","amount":5,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802513","topics":"Teletrabalho","mins":11},
-{"rid":"u135","date":"01/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Trabalho temporário","amount":2,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802514","topics":"Trabalho temporário","mins":5},
-{"rid":"u136","date":"01/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Grupo econômico, sucessão e IDPJ","amount":27,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15803390","topics":"Grupo econômico, sucessão e IDPJ","mins":57}
+{"rid":"u134","date":"01/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Teletrabalho","amount":14,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802513","topics":"Teletrabalho","mins":31},
+{"rid":"u135","date":"01/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Trabalho temporário","amount":5,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802514","topics":"Trabalho temporário","mins":12},
+{"rid":"u136","date":"04/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Grupo econômico, sucessão e IDPJ","amount":27,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15803390","topics":"Grupo econômico, sucessão e IDPJ","mins":57}
 ];
 PLANO_REVISAO.forEach(n=>{
   const molde = n.de ? BUILTIN_TASKS.find(t=>t.id===n.de) : null;
