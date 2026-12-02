@@ -3034,14 +3034,19 @@ function topicFromFiltroDesc(desc){
 }
 
 function subjectStats(subj){
-  let totQ=0, totA=0, answered=0;
+  let totQ=0, totA=0, answered=0, seguros=0, duvida=0;
   tasks.filter(t=>t.type==='Questões' && t.subj===subj).forEach(t=>{
     const amt = effectiveAmount(t);
     totQ += amt;
     const v = acertosTotalStr(t);
-    if(v!==''){ totA += Math.min(Number(v), amt); answered += amt; }
+    if(v!==''){
+      totA += Math.min(Number(v), amt); answered += amt;
+      const segN = Math.min(Number(acertosSeguros(t)||0), amt);
+      seguros += segN;
+      duvida += Math.min(Number(acertosDuvida(t)||0), amt-segN);
+    }
   });
-  return { totQ, totA, answered, pct: answered ? (totA/answered*100) : null };
+  return { totQ, totA, answered, seguros, duvida, pct: answered ? (totA/answered*100) : null };
 }
 
 // Estatísticas por bloco de dificuldade (a letra do filtro: A = mais fácil, B, C = mais difícil).
@@ -3081,7 +3086,7 @@ function renderDesempenho(){
   SUBJECTS.forEach(subj=>{
     const st = subjectStats(subj);
     const subtitle = st.answered
-      ? `${st.totA} acertos de ${st.answered} questões respondidas (${st.pct.toFixed(1)}%) · ${st.totQ} questões no cronograma`
+      ? `${st.seguros} seguros, ${st.duvida} com dúvida e ${st.answered - st.totA} erros em ${st.answered} questões respondidas (${st.pct.toFixed(1)}% de acerto) · ${st.totQ} questões no cronograma`
       : `Nenhum acerto registrado ainda · ${st.totQ} questões no cronograma`;
     const card = document.createElement('div');
     card.className = 'chart-card';
@@ -3092,14 +3097,13 @@ function renderDesempenho(){
     `;
     grid.appendChild(card);
     if(!st.answered) return;
-    const acertosVal = st.totA;
     const errosVal = st.answered - st.totA;
     const ctx = document.getElementById('chart-'+subj);
     subjectCharts[subj] = new Chart(ctx, {
       type: 'pie',
       data: {
-        labels: ['Acertos', 'Erros'],
-        datasets: [{ data: [acertosVal, errosVal], backgroundColor: ['#2E7D32', '#C0392B'] }]
+        labels: ['Acertos seguros', 'Acertos com dúvida', 'Erros'],
+        datasets: [{ data: [st.seguros, st.duvida, errosVal], backgroundColor: ['#2E7D32', '#E0A800', '#C0392B'] }]
       },
       options: {
         responsive: true,
