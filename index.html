@@ -154,6 +154,9 @@
   .day-head .d-name{font-size:12px;color:#c9d7ec;}
   .day-head .d-badge{background:rgba(255,255,255,.18);padding:3px 10px;border-radius:12px;font-size:12px;}
   .day-head .d-badge-studied{background:#2E7D32;font-weight:bold;}
+  .day-head .d-studied-wrap{position:relative;display:inline-flex;}
+  .day-head .d-totals{position:absolute;right:calc(100% + 8px);top:0;white-space:nowrap;display:none;}
+  .day-head .d-badge-studied:hover + .d-totals{display:block;}
   .btn-day-del{background:rgba(192,57,43,.25);border:1px solid rgba(255,255,255,.4);color:#fff;font-size:12px;line-height:1;cursor:pointer;padding:5px 10px;border-radius:12px;font-weight:bold;}
   .btn-day-del:hover{background:var(--red);border-color:var(--red);}
 
@@ -1427,18 +1430,18 @@ const PLANO_REVISAO = [
 {rid:'u126', de:null, date:'02/01/2027', mins:120, subj:"-", type:'Questões', desc:'Simulado: TRT-20 (2024)', amount:60, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?exam_ids%5B%5D=125725'},
 {rid:'u127', de:null, date:'09/01/2027', mins:120, subj:"-", type:'Questões', desc:'Simulado: TRT-7 (2024)', amount:60, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?exam_ids%5B%5D=118757'},
 {"rid":"u133","de":"t438","date":"13/01/2027","mins":45,"desc":"Revisão dos Estudos de Caso"},
-{"rid":"v001","de":null,"date":"04/01/2027","mins":74,"subj":"DPT","type":"Questões","desc":"Caderno geral por incidência: Processo do Trabalho (montar em janeiro)","amount":35,"unit":"questões"},
-{"rid":"v002","de":null,"date":"04/01/2027","mins":21,"subj":"PCD","type":"Questões","desc":"Caderno geral por incidência: PCD (montar em janeiro)","amount":10,"unit":"questões"},
-{"rid":"v003","de":null,"date":"04/01/2027","mins":21,"subj":"INF","type":"Questões","desc":"Caderno geral por incidência: Informática (montar em janeiro)","amount":10,"unit":"questões"},
-{"rid":"v004","de":null,"date":"04/01/2027","mins":63,"subj":"DPC","type":"Questões","desc":"Caderno geral por incidência: Processo Civil (montar em janeiro)","amount":30,"unit":"questões"},
-{"rid":"v005","de":null,"date":"04/01/2027","mins":32,"subj":"LEG","type":"Questões","desc":"Caderno geral por incidência: Legislação (montar em janeiro)","amount":15,"unit":"questões"},
-{"rid":"v006","de":null,"date":"04/01/2027","mins":21,"subj":"DH","type":"Questões","desc":"Caderno geral por incidência: Direitos Humanos (montar em janeiro)","amount":10,"unit":"questões"},
-{"rid":"v007","de":null,"date":"05/01/2027","mins":52,"subj":"DCI","type":"Questões","desc":"Caderno geral por incidência: Direito Civil (montar em janeiro)","amount":25,"unit":"questões"},
-{"rid":"v008","de":null,"date":"05/01/2027","mins":63,"subj":"PORT","type":"Questões","desc":"Caderno geral por incidência: Português (montar em janeiro)","amount":30,"unit":"questões"},
-{"rid":"v009","de":null,"date":"05/01/2027","mins":63,"subj":"DA","type":"Questões","desc":"Caderno geral por incidência: Administrativo (montar em janeiro)","amount":30,"unit":"questões"},
-{"rid":"v010","de":null,"date":"05/01/2027","mins":52,"subj":"DCO","type":"Questões","desc":"Caderno geral por incidência: Constitucional (montar em janeiro)","amount":25,"unit":"questões"},
-{"rid":"v011","de":null,"date":"06/01/2027","mins":74,"subj":"DT","type":"Questões","desc":"Caderno geral por incidência: Direito do Trabalho (montar em janeiro)","amount":35,"unit":"questões"},
-{"rid":"v012","de":null,"date":"06/01/2027","mins":21,"subj":"DCT","type":"Questões","desc":"Caderno geral por incidência: Direito Coletivo (montar em janeiro)","amount":10,"unit":"questões"},
+{"rid":"v001","de":null,"date":"08/01/2027","mins":74,"subj":"DPT","type":"Questões","desc":"Caderno geral por incidência: Processo do Trabalho (montar em janeiro)","amount":35,"unit":"questões"},
+{"rid":"v002","de":null,"date":"08/01/2027","mins":21,"subj":"PCD","type":"Questões","desc":"Caderno geral por incidência: PCD (montar em janeiro)","amount":10,"unit":"questões"},
+{"rid":"v003","de":null,"date":"08/01/2027","mins":21,"subj":"INF","type":"Questões","desc":"Caderno geral por incidência: Informática (montar em janeiro)","amount":10,"unit":"questões"},
+{"rid":"v004","de":null,"date":"08/01/2027","mins":63,"subj":"DPC","type":"Questões","desc":"Caderno geral por incidência: Processo Civil (montar em janeiro)","amount":30,"unit":"questões"},
+{"rid":"v005","de":null,"date":"08/01/2027","mins":32,"subj":"LEG","type":"Questões","desc":"Caderno geral por incidência: Legislação (montar em janeiro)","amount":15,"unit":"questões"},
+{"rid":"v006","de":null,"date":"11/01/2027","mins":21,"subj":"DH","type":"Questões","desc":"Caderno geral por incidência: Direitos Humanos (montar em janeiro)","amount":10,"unit":"questões"},
+{"rid":"v007","de":null,"date":"11/01/2027","mins":52,"subj":"DCI","type":"Questões","desc":"Caderno geral por incidência: Direito Civil (montar em janeiro)","amount":25,"unit":"questões"},
+{"rid":"v008","de":null,"date":"12/01/2027","mins":63,"subj":"PORT","type":"Questões","desc":"Caderno geral por incidência: Português (montar em janeiro)","amount":30,"unit":"questões"},
+{"rid":"v009","de":null,"date":"12/01/2027","mins":63,"subj":"DA","type":"Questões","desc":"Caderno geral por incidência: Administrativo (montar em janeiro)","amount":30,"unit":"questões"},
+{"rid":"v010","de":null,"date":"13/01/2027","mins":52,"subj":"DCO","type":"Questões","desc":"Caderno geral por incidência: Constitucional (montar em janeiro)","amount":25,"unit":"questões"},
+{"rid":"v011","de":null,"date":"13/01/2027","mins":74,"subj":"DT","type":"Questões","desc":"Caderno geral por incidência: Direito do Trabalho (montar em janeiro)","amount":35,"unit":"questões"},
+{"rid":"v012","de":null,"date":"13/01/2027","mins":21,"subj":"DCT","type":"Questões","desc":"Caderno geral por incidência: Direito Coletivo (montar em janeiro)","amount":10,"unit":"questões"},
 {"rid":"w006","de":null,"date":"12/01/2027","mins":120,"subj":"-","type":"Questões","desc":"Simulado: TRT-8 (2022, Cebraspe) AJAJ, última prova do TRT-8","amount":60,"unit":"questões"},
 {"rid":"w010","de":null,"date":"11/01/2027","mins":120,"subj":"-","type":"Questões","desc":"Simulado: TRT-8 (2022, Cebraspe) TJAA, última prova do TRT-8","amount":60,"unit":"questões"},
 {"rid":"w012","de":null,"date":"14/01/2027","mins":63,"subj":"DPT","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Processo do Trabalho (montar em janeiro)","amount":30,"unit":"questões"},
@@ -1453,19 +1456,19 @@ const PLANO_REVISAO = [
 {"rid":"w021","de":null,"date":"15/01/2027","mins":25,"subj":"LEG","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Legislação (montar em janeiro)","amount":12,"unit":"questões"},
 {"rid":"w022","de":null,"date":"15/01/2027","mins":17,"subj":"DH","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Direitos Humanos (montar em janeiro)","amount":8,"unit":"questões"},
 {"rid":"w023","de":null,"date":"15/01/2027","mins":17,"subj":"DCT","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Direito Coletivo (montar em janeiro)","amount":8,"unit":"questões"},
-{"rid":"w101","de":null,"date":"06/01/2027","mins":80,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCI","amount":null,"unit":"","bib":"tudao-dci"},
-{"rid":"w102","de":null,"date":"06/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: RLM","amount":null,"unit":"","bib":"tudao-rlm"},
-{"rid":"w103","de":null,"date":"07/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCO","amount":null,"unit":"","bib":"tudao-dco"},
-{"rid":"w104","de":null,"date":"07/01/2027","mins":50,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português","amount":null,"unit":"","bib":"tudao-port"},
-{"rid":"w105","de":null,"date":"07/01/2027","mins":50,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Legislação","amount":null,"unit":"","bib":"tudao-leg"},
-{"rid":"w106","de":null,"date":"08/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPC","amount":null,"unit":"","bib":"tudao-dpc"},
-{"rid":"w107","de":null,"date":"08/01/2027","mins":40,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Direitos Humanos","amount":null,"unit":"","bib":"tudao-dh"},
-{"rid":"w108","de":null,"date":"08/01/2027","mins":40,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Informática","amount":null,"unit":"","bib":"tudao-inf"},
-{"rid":"w109","de":null,"date":"08/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: PCD","amount":null,"unit":"","bib":"tudao-pcd"},
-{"rid":"w110","de":null,"date":"11/01/2027","mins":100,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA","amount":null,"unit":"","bib":"tudao-da"},
-{"rid":"w111","de":null,"date":"12/01/2027","mins":120,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPT","amount":null,"unit":"","bib":"tudao-dpt"},
-{"rid":"w112","de":null,"date":"13/01/2027","mins":120,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DT","amount":null,"unit":"","bib":"tudao-dt"},
-{"rid":"w113","de":null,"date":"13/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCT","amount":null,"unit":"","bib":"tudao-dct"},
+{"rid":"w101","de":null,"date":"04/01/2027","mins":80,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCI","amount":null,"unit":"","bib":"tudao-dci"},
+{"rid":"w102","de":null,"date":"04/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: RLM","amount":null,"unit":"","bib":"tudao-rlm"},
+{"rid":"w103","de":null,"date":"04/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCO","amount":null,"unit":"","bib":"tudao-dco"},
+{"rid":"w104","de":null,"date":"04/01/2027","mins":50,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português","amount":null,"unit":"","bib":"tudao-port"},
+{"rid":"w105","de":null,"date":"05/01/2027","mins":50,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Legislação","amount":null,"unit":"","bib":"tudao-leg"},
+{"rid":"w106","de":null,"date":"05/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPC","amount":null,"unit":"","bib":"tudao-dpc"},
+{"rid":"w107","de":null,"date":"05/01/2027","mins":40,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Direitos Humanos","amount":null,"unit":"","bib":"tudao-dh"},
+{"rid":"w108","de":null,"date":"05/01/2027","mins":40,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Informática","amount":null,"unit":"","bib":"tudao-inf"},
+{"rid":"w109","de":null,"date":"06/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: PCD","amount":null,"unit":"","bib":"tudao-pcd"},
+{"rid":"w110","de":null,"date":"07/01/2027","mins":100,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA","amount":null,"unit":"","bib":"tudao-da"},
+{"rid":"w111","de":null,"date":"06/01/2027","mins":120,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPT","amount":null,"unit":"","bib":"tudao-dpt"},
+{"rid":"w112","de":null,"date":"07/01/2027","mins":120,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DT","amount":null,"unit":"","bib":"tudao-dt"},
+{"rid":"w113","de":null,"date":"06/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCT","amount":null,"unit":"","bib":"tudao-dct"},
 {"rid":"w114","de":null,"date":"13/01/2027","mins":45,"subj":"RLM","type":"Questões","desc":"Refazer só as erradas: RLM (matemática)","amount":11,"unit":"questões"},
 {"rid":"w120","de":null,"date":"16/01/2027","mins":6,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: PCD","amount":null,"unit":"","bib":"tudao-pcd"},
 {"rid":"w121","de":null,"date":"16/01/2027","mins":6,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: Informática","amount":null,"unit":"","bib":"tudao-inf"},
@@ -2390,7 +2393,7 @@ function renderDiariaInto(panel){
               <span class="d-name">${info.day}</span>
             </div>
             <span class="d-badge">${items.length} atividade${items.length!==1?'s':''} &middot; ~${fmtMin(dayEffort)} estimados</span>
-            <span class="d-badge d-badge-studied">${fmtMin(dayStudied)} estudados hoje</span>
+            <span class="d-studied-wrap"><span class="d-badge d-badge-studied">${fmtMin(dayStudied)} estudados hoje</span><span class="d-badge d-totals">${totaisDoDia(items)}</span></span>
             ${items.length===0 ? `<button type="button" class="btn-day-del" data-date="${date}" title="Excluir este dia do cronograma (só é permitido quando não há nenhuma atividade nele)">Excluir dia ✕</button>` : ''}
           </div>
           ${items.length ? `<table>
@@ -2625,6 +2628,16 @@ function rowHtml(t, firstCol, draggableRow){
   `;
 }
 
+// Total do dia, mostrado ao passar o mouse em "estudados hoje"
+function totaisDoDia(items){
+  let q=0, pg=0, sem=0;
+  items.forEach(t=>{
+    const n = Number(effectiveAmount(t))||0;
+    if(t.type==='Questões' || t.type==='Simulado') q+=n;
+    else if(t.type==='Leitura'){ if(n && /^p[aá]g/i.test(t.unit||'páginas')) pg+=n; else sem++; }
+  });
+  return q+(q===1?' questão':' questões')+' &middot; '+pg+(pg===1?' página':' páginas')+(sem?' &middot; '+sem+(sem===1?' leitura':' leituras')+' sem nº de páginas':'');
+}
 function taskMinutes(t){
   const v = lsGet('min_'+t.id,'');
   return v==='' ? 0 : Number(v);
@@ -4017,6 +4030,44 @@ function compiladoDaTarefa(t){
   });
   return bs>=0.7 ? best : null;
 }
+// ---------- PDF da Biblioteca do assunto do caderno (nº do capítulo na pasta da matéria) ----------
+const BIB_MATERIA = {DA:'Direito Administrativo',DCI:'Direito Civil',DCT:'Direito Coletivo do Trabalho',DCO:'Direito Constitucional',DPC:'Direito Processual Civil',DPT:'Direito Processual do Trabalho',DT:'Direito do Trabalho',DH:'Direitos Humanos',INF:'Informática',LEG:'Noções de Legislação',PCD:'Pessoas com Deficiência (PCD)',PORT:'Português',RLM:'RLM'};
+const BIB_ASSUNTO = {
+  DA:[[/Contratos (Licitat|Administrativos)/i,'11'],[/14\.133|Licita/i,'18'],[/8\.429|Improbidade/i,'12'],[/9\.784|Processo Administrativo/i,'19'],[/Controle/i,'07'],[/Agentes|8\.112/i,'03 13'],[/Atos Admin/i,'04'],[/Bens P/i,'08'],[/Interven/i,'09'],[/Introdu/i,'01'],[/Poderes/i,'05'],[/Responsabilidade/i,'06'],[/usu[aá]rios/i,'17'],[/Servi[cç]os P/i,'10'],[/LGPD|13\.709/i,'14'],[/Abuso|13\.869/i,'15'],[/LAI|12\.527/i,'16'],[/Terceiro setor|13\.019/i,'02'],[/Administra[cç][aã]o P[uú]blica/i,'02 20']],
+  DCI:[[/Bem de fam|8\.009/i,'14'],[/Nome empresarial/i,'12'],[/Empresa/i,'11'],[/fam[ií]lia/i,'09'],[/sucess/i,'10'],[/LINDB/i,'13'],[/Contratos/i,'06'],[/Reais/i,'08'],[/Responsabilidade/i,'07'],[/Fatos/i,'03'],[/Obriga/i,'05'],[/Pessoas/i,'01 02'],[/Prescri/i,'04']],
+  DCT:[[/Greve/i,'02'],[/coletivo/i,'01']],
+  DCO:[[/Controle/i,'11'],[/Teoria da Const/i,'12'],[/Administra/i,'04'],[/Sociais/i,'02'],[/Fun[cç][oõ]es/i,'10'],[/Organiza[cç][aã]o do Estado/i,'03'],[/Executivo/i,'07'],[/Judici[aá]rio/i,'08 09'],[/Legislativo/i,'05 06'],[/Princ[ií]pios/i,'01']],
+  DPC:[[/ACP|7\.347/i,'12'],[/Mandado de Seg/i,'13'],[/9\.099/i,'11'],[/Teoria Geral/i,'10'],[/Normas Fund/i,'01'],[/Sujeitos/i,'02'],[/Atos/i,'03'],[/Tutela/i,'04'],[/Procedimento Comum/i,'05'],[/Liquida/i,'06'],[/especiais/i,'07'],[/Execu/i,'08'],[/Tribunais/i,'09']],
+  DPT:[[/IN 39/i,'10'],[/LC 75/i,'14'],[/Seguro Garantia/i,'16'],[/legisla[cç][aã]o aplicada/i,''],[/Atos Process/i,'04 15'],[/Liquida/i,'07'],[/Organiza/i,'02'],[/Procedimentos/i,'06'],[/Reclama/i,'05'],[/Recursos/i,'08'],[/Sujeitos/i,'03']],
+  DT:[[/FGTS/i,'15'],[/611-A/i,'13'],[/Conven[cç][aã]o 87/i,'16'],[/Avulso/i,'17'],[/484-A|Contrato Individual/i,'02'],[/Terceiriza|tempor[aá]rio/i,'14'],[/Grupo econ|Fontes/i,'01'],[/Meio ambiente|Representa/i,'10'],[/Dura[cç][aã]o/i,'07 08'],[/Teletrabalho/i,'08'],[/Adicionais/i,'04'],[/Dano Moral/i,'06'],[/Estabilidade/i,'11'],[/F[eé]rias/i,'05'],[/Normas Especiais/i,'09'],[/Remunera/i,'03']],
+  DH:[[/Caps?\. 01 a 03/i,'01 02 03']],
+  INF:[[/Internet I a III/i,'01.1 01.2 01.3'],[/Internet IV/i,'01.4'],[/Seguran/i,'02'],[/Redes/i,'03'],[/Sistemas Oper/i,'04']],
+  LEG:[[/Penal Internacional/i,'04','Direitos Humanos'],[/CNJ 492/i,'06'],[/CSJT 368/i,'04'],[/CNJ 400/i,'05'],[/Regimento Interno/i,'03.1 03.2'],[/[EÉ]tica/i,'02'],[/65\/2025/i,'07']],
+  PCD:[[/Defici/i,'01 02']],
+  PORT:[[/Pt\.1/i,'01'],[/Pt\.2/i,'02'],[/Pt\.3/i,'03'],[/Pt\.4/i,'04'],[/Pt\.5/i,'05'],[/Pt\.6/i,'06'],[/Pt\.7/i,'07']],
+  RLM:[[/Quest[oõ]es \d/i,'01']]
+};
+let BIB_NUM = null;
+fetch('leitor/numeracao.json').then(r=>r.ok?r.json():null).then(n=>{ BIB_NUM = n && n.docs; }).catch(()=>{});
+function pdfsDaTarefa(t){
+  if(t.type!=='Questões' || !BIB_NUM || /incid[eê]ncia|s[oó] as erradas|simulado/i.test(t.desc)) return [];
+  // O nome na tela (inclusive editado) vale primeiro; sem correspondência, usa os assuntos do filtro.
+  let achado = null;
+  for(const txt of [effectiveDesc(t), effectiveTopics(t)]){
+    achado = (BIB_ASSUNTO[t.subj]||[]).find(r=>r[0].test(txt||''));
+    if(achado) break;
+  }
+  if(!achado) return [];
+  const mat = achado[2] || BIB_MATERIA[t.subj];
+  const out = [];
+  achado[1].split(' ').forEach(num=>{
+    Object.entries(BIB_NUM)
+      .filter(([slug,v])=>v[0]===mat && (v[1]===num || (num && v[1].startsWith(num+'.'))) && (num || /Legisla[cç][aã]o aplicada/i.test(v[2])))
+      .sort((a,b)=>a[1][1].localeCompare(b[1][1]))
+      .forEach(([slug,v])=>out.push([slug, (v[1]+' '+v[2]).trim()]));
+  });
+  return out;
+}
 // ---------- Botão direito numa tarefa: duplicar (e editar o nome, se for no nome) ----------
 (function(){
   const menu = document.createElement('div');
@@ -4040,6 +4091,7 @@ function compiladoDaTarefa(t){
     if(!t) return;
     e.preventDefault();
     menu.innerHTML = '';
+    pdfsDaTarefa(t).forEach(([slug,nome])=>item('Abrir PDF: '+(nome.length>60?nome.slice(0,58)+'…':nome)+' ↗', ()=>{ window.open(new URL('leitor.html?doc='+slug, location.href).href,'_blank','noopener'); }));
     const desc = e.target.closest('span.descedit');
     if(desc) item('Editar nome', ()=>{ desc.dispatchEvent(new MouseEvent('dblclick',{bubbles:true})); });
     if(t.type!=='Flashcards') item('Duplicar tarefa', ()=>{
