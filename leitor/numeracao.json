@@ -777,14 +777,26 @@
   ]
  },
  "compilados": {
-  "DA Poderes Administrativos": ["05", "Poderes administrativos"],
-  "DPC Liquidação e Cumprimento de Sentença": ["06", "Liquidação de sentença + cumprimento de sentença"],
-  "DA Responsabilidade Civil do Estado": ["06", "Responsabilidade extracontratual do Estado"],
+  "DA Poderes Administrativos": [
+   "05",
+   "Poderes administrativos"
+  ],
+  "DPC Liquidação e Cumprimento de Sentença": [
+   "06",
+   "Liquidação de sentença + cumprimento de sentença"
+  ],
+  "DA Responsabilidade Civil do Estado": [
+   "06",
+   "Responsabilidade extracontratual do Estado"
+  ],
   "DCO Funções Essenciais à Justiça": [
    "10",
    "Funções essenciais à Justiça"
   ],
-  "DCI Prescrição e Decadência": ["04", "Prescrição e decadência"],
+  "DCI Prescrição e Decadência": [
+   "04",
+   "Prescrição e decadência"
+  ],
   "Caderno DCI LINDB": [
    "13",
    "LINDB - Decreto-Lei nº 4.657/1942"
@@ -829,7 +841,10 @@
    "08",
    "Teletrabalho"
   ],
-  "DT Terceirização": ["14.2", "Terceirização de serviços"],
+  "DT Terceirização": [
+   "14.2",
+   "Terceirização de serviços"
+  ],
   "DT Trabalho Temporário": [
    "14.1",
    "Trabalho temporário"
@@ -1000,8 +1015,11 @@
    "01",
    "Normas fundamentais + jurisdição + limites da jurisdição + competência"
   ],
-  "DPC Tutela Provisória e Formação": ["04", "Tutela provisória + Formação, suspensão e extinção do processo"],
-    "DPC Teoria Geral do Processo": [
+  "DPC Tutela Provisória e Formação": [
+   "04",
+   "Tutela provisória + Formação, suspensão e extinção do processo"
+  ],
+  "DPC Teoria Geral do Processo": [
    "10",
    "Teoria geral do processo"
   ],
@@ -1137,6 +1155,10 @@
   "DCO Controle de Constitucionalidade": [
    "11",
    "Controle de constitucionalidade"
+  ],
+  "DT Remuneração": [
+   "03",
+   "Remuneração"
   ]
  }
 }
