@@ -4059,8 +4059,8 @@ const BIB_ASSUNTO = {
   PORT:[[/Pt\.1/i,'01'],[/Pt\.2/i,'02'],[/Pt\.3/i,'03'],[/Pt\.4/i,'04'],[/Pt\.5/i,'05'],[/Pt\.6/i,'06'],[/Pt\.7/i,'07']],
   RLM:[[/Quest[oõ]es \d/i,'01']]
 };
-let BIB_NUM = null;
-fetch('leitor/numeracao.json').then(r=>r.ok?r.json():null).then(n=>{ BIB_NUM = n && n.docs; }).catch(()=>{});
+let BIB_NUM = null, BIB_GRUPOS = {};
+fetch('leitor/numeracao.json').then(r=>r.ok?r.json():null).then(n=>{ BIB_NUM = n && n.docs; BIB_GRUPOS = (n && n.grupos) || {}; }).catch(()=>{});
 function pdfsDaTarefa(t){
   if(t.type!=='Questões' || !BIB_NUM || /incid[eê]ncia|s[oó] as erradas|simulado/i.test(t.desc)) return [];
   // O nome na tela (inclusive editado) vale primeiro; sem correspondência, usa os assuntos do filtro.
@@ -4071,12 +4071,19 @@ function pdfsDaTarefa(t){
   }
   if(!achado) return [];
   const mat = achado[2] || BIB_MATERIA[t.subj];
-  const out = [];
+  let out = [];
   achado[1].split(' ').forEach(num=>{
     Object.entries(BIB_NUM)
       .filter(([slug,v])=>v[0]===mat && (v[1]===num || (num && v[1].startsWith(num+'.'))) && (num || /Legisla[cç][aã]o aplicada/i.test(v[2])))
       .sort((a,b)=>a[1][1].localeCompare(b[1][1]))
       .forEach(([slug,v])=>out.push([slug, (v[1]+' '+v[2]).trim()]));
+  });
+  // Capítulos que a biblioteca mostra como um só (numeracao.json › grupos): um link só.
+  Object.entries(BIB_GRUPOS).forEach(([id,g])=>{
+    const i = out.findIndex(([slug])=>g.partes.includes(slug));
+    if(i<0) return;
+    out = out.filter(([slug])=>!g.partes.includes(slug));
+    out.splice(i, 0, [id, g.num+' '+g.nome]);
   });
   return out;
 }
