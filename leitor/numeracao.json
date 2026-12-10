@@ -869,7 +869,8 @@
    "11",
    "Estabilidade + CCP"
   ],
-  "DPT Procedimentos Trabalhistas": [
+  "DPT Reclamação Trabalhista": ["05", "Reclamação trabalhista"],
+    "DPT Procedimentos Trabalhistas": [
    "06",
    "Procedimentos trabalhistas"
   ],
