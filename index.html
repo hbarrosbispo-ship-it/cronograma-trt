@@ -3460,6 +3460,10 @@ const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
 const AC_MOTIVOS = ['Não sabia','Confundi os conceitos','Interpretei errado','Sem motivo registrado'];
 const AC_MOTIVO_COR = { 'Não sabia':'#D64545', 'Confundi os conceitos':'#E67E22', 'Interpretei errado':'#6C63FF', 'Sem motivo registrado':'#B8C0CC' };
 function acMotivoNorm(m){ m = (m||'').trim(); if(/^li errado$/i.test(m)) return 'Interpretei errado'; return AC_MOTIVOS.indexOf(m)>=0 && m!=='Sem motivo registrado' ? m : 'Sem motivo registrado'; }
+const AC_TIPOS = ['Lei seca','Doutrina','Jurisprudência'];
+const AC_TIPO_COR = { 'Lei seca':'#305496', 'Doutrina':'#E67E22', 'Jurisprudência':'#2A9D8F' };
+const AC_SEM_TIPO = /portugu|inform[aá]tica|racioc[ií]nio|matem[aá]tica|\brlm\b/i;   // nessas matérias o tipo não se aplica
+function acTipoNorm(t){ t = (t||'').trim().toLowerCase(); return AC_TIPOS.find(x=>x.toLowerCase()===t) || ''; }
 function acertosPorSemana(){
   const out = {};
   tasks.forEach(t=>{
@@ -3483,13 +3487,13 @@ function acMake(id, cfg){ const el = document.getElementById(id); if(el) acChart
 function acCarregarErros(){
   if(acErrosCache!==null || acErrosLoading) return;
   acErrosLoading = true;
-  const motivos = {};
+  const motivos = {}, tipos = {};
   const pCap = fetch(WEBAPP_URL + '?action=capturas&limite=5000&ak=' + encodeURIComponent(accessKey())).then(r=>r.json()).then(j=>{
-    (j && j.capturas || []).forEach(c=>{ if(c.motivo && c.codigo) motivos[c.codigo] = c.motivo; });
+    (j && j.capturas || []).forEach(c=>{ if(!c.codigo) return; if(c.motivo) motivos[c.codigo] = c.motivo; if(c.tipo) tipos[c.codigo] = c.tipo; });
   }).catch(()=>{});
   const pDados = fetch('compilado/dados-erros.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   Promise.all([pDados, pCap]).then(([lista])=>{
-    acErrosCache = lista.map(e=>({ ...e, mo: acMotivoNorm(motivos[e.c] || e.mo) }));
+    acErrosCache = lista.map(e=>({ ...e, mo: acMotivoNorm(motivos[e.c] || e.mo), tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
     acErrosLoading = false;
     try{ renderAcertos(); }catch(e){}
   });
@@ -3536,20 +3540,20 @@ function renderAcertos(){
   box.insertAdjacentHTML('beforeend', `<div class="chart-card" style="margin-top:14px;overflow-x:auto"><h3>Questões por semana e matéria</h3><div class="chart-sub">Total de questões; ao lado, <span style="color:${AC_COR.certeza}">certeza</span>·<span style="color:#B7860B">dúvida</span>·<span style="color:${AC_COR.erro}">erro</span></div>
     <table class="ed-tab" style="margin-top:8px"><thead><tr><th>Semana</th>${cab}<th>Total</th></tr></thead><tbody>${linhas}</tbody></table></div>`);
   // erros
-  box.insertAdjacentHTML('beforeend', '<h3 style="margin:26px 0 4px;color:var(--blue-dark)">Onde e por que você erra</h3><div class="note" style="margin-top:0">Baseado nos erros e dúvidas dos compilados de revisão; o motivo vem do que você marcou ao terminar cada caderno.</div><div id="acErrosBox"></div>');
+  box.insertAdjacentHTML('beforeend', '<h3 style="margin:26px 0 4px;color:var(--blue-dark)">Onde e por que você erra</h3><div class="note" style="margin-top:0">Baseado nos erros e dúvidas dos compilados de revisão; o motivo e o tipo (lei seca, doutrina ou jurisprudência) vêm do que você marcou ao terminar cada caderno.</div><div id="acErrosBox"></div>');
   renderAcErros(document.getElementById('acErrosBox'));
 }
 function renderAcErros(box){
   if(acErrosCache===null){ box.innerHTML = '<div class="chart-empty">Carregando os erros dos compilados...</div>'; return; }
   const SEM = 'Sem motivo registrado';
   const motivos = AC_MOTIVOS.filter(m=>m!==SEM);
-  const todos = acErrosCache.filter(e=>e.r==='erro'), duv = acErrosCache.filter(e=>e.r==='duvida');
+  const todos = acErrosCache.filter(e=>e.r==='erro');
   const erros = todos.filter(e=>motivos.includes(e.mo));   // erros sem motivo registrado não entram nas contas de motivo
   if(!acErrosCache.length){ box.innerHTML = '<div class="chart-empty">Ainda não há erros nos compilados.</div>'; return; }
   if(!erros.length){ box.insertAdjacentHTML('beforeend','<div class="chart-empty">Nenhum erro com motivo registrado ainda. Diga o motivo de cada erro ao fim do caderno para preencher os gráficos de motivo.</div>'); }
   else{
   box.insertAdjacentHTML('beforeend', `<div class="week-summary">
-    <div class="week-card"><div class="w-title">Erros com motivo</div><div class="w-time" style="color:${AC_COR.erro}">${erros.length}</div><div class="w-sub">${duv.length} acertos com dúvida nos compilados</div></div></div>`);
+    <div class="week-card"><div class="w-title">Erros com motivo</div><div class="w-time" style="color:${AC_COR.erro}">${erros.length}</div></div></div>`);
   // motivos (rosca)
   const porMot = motivos.map(m=>erros.filter(e=>e.mo===m).length);
   acCard(box, 'ac-mot', 'Motivo dos erros', 'Por que você errou (só os erros com motivo registrado)', 300);
@@ -3560,6 +3564,16 @@ function renderAcErros(box){
   acCard(box, 'ac-mat', 'Erros por matéria', 'Quantos erros em cada matéria, separados pelo motivo', Math.max(240, mats.length*34+90));
   acMake('ac-mat', { type:'bar', data:{ labels:mats, datasets: motivos.map(m=>({ label:m, backgroundColor:AC_MOTIVO_COR[m], data: mats.map(x=>erros.filter(e=>e.m===x && e.mo===m).length) })) },
     options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{position:'bottom'} } } });
+  }
+  // tipo de conteúdo: lei seca, doutrina ou jurisprudência (erros sem tipo registrado ficam fora)
+  const comTipo = todos.filter(e=>e.tp);
+  if(comTipo.length){
+    const nT = AC_TIPOS.map(t=>comTipo.filter(e=>e.tp===t).length);
+    box.insertAdjacentHTML('beforeend', `<div class="week-summary" id="acTipoCards" style="margin-top:14px">${AC_TIPOS.map((t,i)=>`<div class="week-card"><div class="w-title">Erros de ${t.toLowerCase()}</div><div class="w-time" style="color:${AC_TIPO_COR[t]}">${nT[i]}</div><div class="w-sub">${(nT[i]/comTipo.length*100).toFixed(0)}% dos ${comTipo.length} erros com tipo registrado</div></div>`).join('')}</div>`);
+    const matsT = [...new Set(comTipo.map(e=>e.m))].sort((a,b)=>comTipo.filter(e=>e.m===b).length-comTipo.filter(e=>e.m===a).length);
+    acCard(box, 'ac-tipo', 'Lei seca, doutrina ou jurisprudência', 'Tipo de conteúdo dos erros em cada matéria (só os erros com tipo registrado; não se aplica a Português, Informática e Raciocínio Lógico)', Math.max(200, matsT.length*34+90));
+    acMake('ac-tipo', { type:'bar', data:{ labels:matsT, datasets: AC_TIPOS.map(t=>({ label:t, backgroundColor:AC_TIPO_COR[t], data: matsT.map(x=>comTipo.filter(e=>e.m===x && e.tp===t).length) })) },
+      options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{position:'bottom'} } } });
   }
   // temas (lei › capítulo)
   const cont = {};
