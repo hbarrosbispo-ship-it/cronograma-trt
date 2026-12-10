@@ -466,8 +466,27 @@ function ordemMateria(l){
   });
   return out;
 }
+// capítulos que aparecem como um só na biblioteca (numeracao.json › grupos)
+let GRUPOS={};
+function juntaGrupos(docs){
+  let res=docs;
+  Object.entries(GRUPOS).forEach(([id,g])=>{
+    const ps=g.partes.map(s=>docs.find(d=>d.slug===s));if(ps.some(d=>!d))return;
+    let off=0;const sumario=ps.map(d=>{const s={n:'h2',t:d.num+' - '+d.nome.split(' - ').pop(),pg:off+1};off+=d.paginas||0;return s});
+    res=res.filter(d=>!g.partes.includes(d.slug)).concat({slug:id,materia:g.materia,num:g.num,nome:g.nome,titulo:g.nome,codigo:g.codigo,grupo:'',paginas:off,sumario,
+      busca:ps.map(d=>d.titulo+' '+d.sumario.map(s=>s.t).join(' ')).join(' ')})});
+  return res}
+// dados por capítulo (cortes de quadro, avisos de atualização) reunidos no grupo, com as páginas deslocadas
+function dadosDoGrupo(id){
+  let off=0;const cortes=[],atu=[],dif={n:0,c:0,r:0,rm:[]};let temDif=false;
+  UNI_L.forEach(d=>{
+    ((CORTES&&CORTES[d.slug])||[]).forEach(p=>cortes.push(p+off));
+    (ATU[d.slug]||[]).forEach(a=>atu.push({...a,pg:String(a.pg).replace(/\d+/g,x=>+x+off)}));
+    const x=DIFF[d.slug];if(x){temDif=true;dif.n+=x.n||0;dif.c+=x.c||0;dif.r+=x.r||0;dif.rm.push(...(x.rm||[]))}
+    off+=d.paginas||0});
+  if(CORTES)CORTES[id]=cortes;if(atu.length)ATU[id]=atu;if(temDif)DIFF[id]=dif}
 async function prepDocs(docs){
-  let tab={};try{tab=(await (await fetch('leitor/numeracao.json',{cache:'no-cache'})).json()).docs||{}}catch(e){}
+  let tab={};try{const j=await (await fetch('leitor/numeracao.json',{cache:'no-cache'})).json();tab=j.docs||{};GRUPOS=j.grupos||{}}catch(e){}
   docs.forEach(d=>{const m=/[\\/]TRT[\\/]([^\\/]+)[\\/](?:(.*)[\\/])?[^\\/]+$/.exec(d.arquivo||'');if(m){d.materia=m[1];d.grupo=(m[2]||'').split(/[\\/]/).filter(Boolean).join(' / ')}
     const n=tab[d.slug];d.nome=d.titulo;if(n){[d.materia,d.num,d.nome]=n;d.grupo=''}})}
 async function biblioteca(){
@@ -475,13 +494,14 @@ async function biblioteca(){
   const docs=await (await fetch('leitor/docs/index.json',{cache:'no-cache'})).json();
   await carregarAtu();
   await prepDocs(docs);
-  docs.forEach(d=>{if(d.slug.startsWith('tudao-')){const n=LS.get('pgn:'+d.slug);if(n>0)d.paginas=n}});   // Tudões: total real, contado na última vez que foram abertos
+  const todos=juntaGrupos(docs);
+  todos.forEach(d=>{if(d.slug.startsWith('tudao-')){const n=LS.get('pgn:'+d.slug);if(n>0)d.paginas=n}});   // Tudões: total real, contado na última vez que foram abertos
   let UNI={};try{UNI=await (await fetch('compilado/unificados.json',{cache:'no-cache'})).json()}catch(e){}
   const chave=x=>semAcento((x||'').replace(/\s*\(.*?\)\s*/g,' ')).trim();
-  const mats={};docs.forEach(d=>(mats[d.materia]=mats[d.materia]||[]).push(d));
+  const mats={};todos.forEach(d=>(mats[d.materia]=mats[d.materia]||[]).push(d));
   Object.values(mats).forEach(l=>ordemMateria(l));
   const nomes=Object.keys(mats).sort((a,b)=>{const i=ORDEM.indexOf(a),j=ORDEM.indexOf(b);return (i<0?99:i)-(j<0?99:j)||a.localeCompare(b)});
-  const alvo=d=>semAcento(d.nome+' '+d.titulo+' '+d.codigo+' '+d.sumario.map(s=>s.t).join(' '));
+  const alvo=d=>semAcento(d.nome+' '+d.titulo+' '+d.codigo+' '+d.sumario.map(s=>s.t).join(' ')+' '+(d.busca||''));
   const abertos=new Set();
   function render(){
     const t=semAcento($('#busca').value);let h='';
@@ -1084,8 +1104,14 @@ async function salvar(){
 folha.addEventListener('input',marcar);
 folha.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t)});
 let UNI_L=null;
-async function original(){
-  if(UNI_L){const ps=await Promise.all(UNI_L.map(d=>fetch('leitor/docs/'+d.slug+'.html',{cache:'no-cache'}).then(r=>r.ok?r.text():'')));
+// comSalvos: na primeira abertura de um grupo, usa o texto que o leitor já tinha grifado/editado em cada parte
+async function original(comSalvos){
+  if(UNI_L){const ps=await Promise.all(UNI_L.map(async d=>{
+      const r=await fetch('leitor/docs/'+d.slug+'.html',{cache:'no-cache'});if(!r.ok&&GRUPOS[slug])throw 0;const o=r.ok?await r.text():'';
+      if(!comSalvos)return o;
+      const s=await Cofre.ler('doc:'+d.slug);
+      if(!s)return semMarcas(o);
+      return d.ver&&LS.get('dv:'+d.slug)!==d.ver?fundirAtualizacao(s,o,(DIFF[d.slug]||{}).rm):s}));
     let off=0;
     return UNI_L.map((d,i)=>{const o=off;off+=(d.paginas||0);
       return `<h2 class="unif" data-pg="${o+1}"><strong>${d._ns?esc(d._ns)+' - ':''}${esc(d.nome)}</strong></h2>`+ps[i].replace(/data-pg="(\d+)"/g,(m,n)=>`data-pg="${+n+o}"`)}).join('')}
@@ -1152,6 +1178,9 @@ addEventListener('scroll',aoRolar,{passive:true});
 addEventListener('beforeunload',guardarPos);
 function restaurarPosicao(params){
   const h=params.get('h');
+  // ?parte=N: veio de um link para uma das partes do grupo
+  const parte=params.get('parte');
+  if(parte!==null&&!params.get('pg')){const el=folha.querySelectorAll('h2.unif')[+parte];if(el){window.scrollTo(0,el.getBoundingClientRect().top+scrollY-altFixo());return}}
   if(h!==null){const el=titulos()[+h];if(el){window.scrollTo(0,el.getBoundingClientRect().top+scrollY-altFixo());return}}
   // ?pg=N&q=trecho: abre na página N do PDF, no bloco que contém o trecho (vem do Mapa temático)
   const pg=params.get('pg');
@@ -1586,7 +1615,7 @@ async function prepararBotoes(){
   try{
     const [mapa,html]=await Promise.all([fetch('leitor/docs/mapa.json').then(r=>r.json()),fetch('index.html').then(r=>r.text())]);
     const tarefas=html.split(/\r?\n/).filter(l=>l.includes("{date:'")).map(l=>({data:dataBR(campoTarefa(l,'date')),subj:campoTarefa(l,'subj'),tipo:campoTarefa(l,'type'),desc:campoTarefa(l,'desc'),topics:campoTarefa(l,'topics'),link:campoTarefa(l,'link'),file:campoTarefa(l,'file')}));
-    const leit=tarefas.filter(t=>t.tipo==='Leitura'&&t.file&&mapa[t.file.split(BARRA).pop().toLowerCase()]===slug).sort((a,b)=>a.data-b.data)[0];
+    const leit=tarefas.filter(t=>t.tipo==='Leitura'&&t.file&&(s=>s===slug||!!(meta.partes&&meta.partes.includes(s)))(mapa[t.file.split(BARRA).pop().toLowerCase()])).sort((a,b)=>a.data-b.data)[0];
     if(!leit)return;
     const base=raizes(leit.desc+' '+meta.titulo);let melhor=null,nota=0;
     tarefas.filter(t=>t.tipo==='Questões'&&t.subj===leit.subj&&t.link&&t.data>=leit.data-3*864e5).forEach(t=>{
@@ -1610,7 +1639,17 @@ async function editor(){
   const docs=await (await fetch('leitor/docs/index.json',{cache:'no-cache'})).json();
   await carregarAtu();
   await prepDocs(docs);
-  if(slug.startsWith('uni:')){const m=slug.slice(4);UNI_L=ordemMateria(docs.filter(d=>d.materia===m));
+  // parte de um grupo (link antigo, cronograma, mapa): abre o capítulo único já no trecho dela
+  const dono=Object.entries(GRUPOS).find(([,g])=>g.partes.includes(slug));
+  if(dono){const [id,g]=dono,i=g.partes.indexOf(slug);
+    const q=new URLSearchParams({doc:id,parte:i});
+    const off=g.partes.slice(0,i).reduce((z,s)=>z+((docs.find(d=>d.slug===s)||{}).paginas||0),0);
+    if(params.get('pg')){q.set('pg',+params.get('pg')+off);if(params.get('q'))q.set('q',params.get('q'))}
+    location.replace('?'+q);return}
+  const grupo=GRUPOS[slug];
+  if(grupo){UNI_L=grupo.partes.map(s=>docs.find(d=>d.slug===s));UNI_L.forEach(d=>d._ns=d.num);
+    meta={...grupo,titulo:grupo.nome,paginas:UNI_L.reduce((a,d)=>a+(d.paginas||0),0),ver:UNI_L.map(d=>d.ver||'').join(',')}}
+  else if(slug.startsWith('uni:')){const m=slug.slice(4);UNI_L=ordemMateria(docs.filter(d=>d.materia===m));
     meta={titulo:'Unificado · '+m,paginas:UNI_L.reduce((a,d)=>a+(d.paginas||0),0)}}
   else meta=docs.find(d=>d.slug===slug)||{titulo:slug,paginas:1};
   const rotulo=meta.nome?(meta.num?meta.num+' - ':'')+meta.nome:meta.titulo;
@@ -1618,6 +1657,7 @@ async function editor(){
   $('#titulo').textContent=rotulo;$('#titulo').title=rotulo;$('#pgTotal').textContent=meta.paginas;
   await carregarDiff();
   try{CORTES=await fetch('leitor/docs/cortes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null)}catch(e){CORTES=null}
+  if(grupo)dadosDoGrupo(slug);
   let salvo=null;
   try{await Cofre.migrar();salvo=await Cofre.ler('doc:'+slug)}
   catch(e){   // sem acesso ao texto salvo: mostra o original só para leitura e não grava nada por cima
@@ -1633,7 +1673,7 @@ async function editor(){
       folha.querySelectorAll('[data-u]').forEach(e=>{if(!e.title)e.title=e.dataset.old?'Trecho alterado pelo TRTeiros. Antes: '+e.dataset.old:'Trecho novo do TRTeiros'});
       pronto=true;salvar();
     }else if(salvo){folha.innerHTML=salvo;pronto=true}
-    else{folha.innerHTML=semMarcas(orig);if(meta.ver)LS.set('dv:'+slug,meta.ver);pronto=true}
+    else{folha.innerHTML=grupo?await original(true):semMarcas(orig);if(meta.ver)LS.set('dv:'+slug,meta.ver);pronto=true;if(grupo)salvar()}
   }catch(e){
     if(salvo){folha.innerHTML=salvo;pronto=true}else folha.textContent='Capítulo não encontrado.'}
   try{ // texto salvo vazio/corrompido: volta ao original em vez de mostrar folha em branco

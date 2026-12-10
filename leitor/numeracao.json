@@ -1164,5 +1164,21 @@
    "07",
    "Duração do trabalho"
   ]
+ },
+ "grupos": {
+ "uni:da-l8112": {
+  "materia": "Direito Administrativo",
+  "num": "13",
+  "nome": "Estatuto dos servidores públicos federais - Lei nº 8.112/1990",
+  "codigo": "DA",
+  "partes": [
+   "da-l8112-01-estatuto-dos-servidores-publicos-federais-titulos-i-e-ii-15-pgs",
+   "da-l8112-02-estatuto-dos-servidores-publicos-federais-titulo-iii-27-pgs",
+   "da-l8112-03-estatuto-dos-servidores-publicos-federais-titulo-iv-13-pgs",
+   "da-l8112-04-estatuto-dos-servidores-publicos-federais-titulo-v-14-pgs",
+   "da-l8112-05-estatuto-dos-servidores-publicos-federais-titulo-vi-8-pgs"
+  ],
+  "arquivo": "C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.112-1990 - Estatuto dos Servidores Públicos Federais da União\\DA.L8112 - Estatuto dos servidores públicos federais (completo).pdf"
  }
+}
 }
