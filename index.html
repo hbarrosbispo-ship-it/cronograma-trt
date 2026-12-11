@@ -3454,12 +3454,9 @@ function ritmosHtml(){
     <div style="font-size:12px;color:var(--gray);margin-top:8px">Média das tarefas concluídas com tempo registrado, só o que você realmente fez.</div></div>`;
 }
 
-// ---------- Acertos e erros (semana a semana; motivos e onde mais erra) ----------
+// ---------- Acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
 let acCharts = {}, acSel = lsGet('acSel','*'), acErrosCache = null, acErrosLoading = false;
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
-const AC_MOTIVOS = ['Não sabia','Confundi os conceitos','Interpretei errado','Sem motivo registrado'];
-const AC_MOTIVO_COR = { 'Não sabia':'#D64545', 'Confundi os conceitos':'#E67E22', 'Interpretei errado':'#6C63FF', 'Sem motivo registrado':'#B8C0CC' };
-function acMotivoNorm(m){ m = (m||'').trim(); if(/^li errado$/i.test(m)) return 'Interpretei errado'; return AC_MOTIVOS.indexOf(m)>=0 && m!=='Sem motivo registrado' ? m : 'Sem motivo registrado'; }
 const AC_TIPOS = ['Lei seca','Doutrina','Jurisprudência'];
 const AC_TIPO_COR = { 'Lei seca':'#305496', 'Doutrina':'#E67E22', 'Jurisprudência':'#2A9D8F' };
 const AC_SEM_TIPO = /portugu|inform[aá]tica|racioc[ií]nio|matem[aá]tica|\brlm\b/i;   // nessas matérias o tipo não se aplica
@@ -3487,13 +3484,13 @@ function acMake(id, cfg){ const el = document.getElementById(id); if(el) acChart
 function acCarregarErros(){
   if(acErrosCache!==null || acErrosLoading) return;
   acErrosLoading = true;
-  const motivos = {}, tipos = {};
+  const tipos = {};
   const pCap = fetch(WEBAPP_URL + '?action=capturas&limite=5000&ak=' + encodeURIComponent(accessKey())).then(r=>r.json()).then(j=>{
-    (j && j.capturas || []).forEach(c=>{ if(!c.codigo) return; if(c.motivo) motivos[c.codigo] = c.motivo; if(c.tipo) tipos[c.codigo] = c.tipo; });
+    (j && j.capturas || []).forEach(c=>{ if(!c.codigo) return; if(c.tipo) tipos[c.codigo] = c.tipo; });
   }).catch(()=>{});
   const pDados = fetch('compilado/dados-erros.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   Promise.all([pDados, pCap]).then(([lista])=>{
-    acErrosCache = lista.map(e=>({ ...e, mo: acMotivoNorm(motivos[e.c] || e.mo), tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
+    acErrosCache = lista.map(e=>({ ...e, tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
     acErrosLoading = false;
     try{ renderAcertos(); }catch(e){}
   });
@@ -3540,30 +3537,20 @@ function renderAcertos(){
   box.insertAdjacentHTML('beforeend', `<div class="chart-card" style="margin-top:14px;overflow-x:auto"><h3>Questões por semana e matéria</h3><div class="chart-sub">Total de questões; ao lado, <span style="color:${AC_COR.certeza}">certeza</span>·<span style="color:#B7860B">dúvida</span>·<span style="color:${AC_COR.erro}">erro</span></div>
     <table class="ed-tab" style="margin-top:8px"><thead><tr><th>Semana</th>${cab}<th>Total</th></tr></thead><tbody>${linhas}</tbody></table></div>`);
   // erros
-  box.insertAdjacentHTML('beforeend', '<h3 style="margin:26px 0 4px;color:var(--blue-dark)">Onde e por que você erra</h3><div class="note" style="margin-top:0">Baseado nos erros e dúvidas dos compilados de revisão; o motivo e o tipo (lei seca, doutrina ou jurisprudência) vêm do que você marcou ao terminar cada caderno.</div><div id="acErrosBox"></div>');
+  box.insertAdjacentHTML('beforeend', '<h3 style="margin:26px 0 4px;color:var(--blue-dark)">Onde você erra</h3><div class="note" style="margin-top:0">Baseado nos erros e dúvidas dos compilados de revisão; o tipo (lei seca, doutrina ou jurisprudência) vem do que você marcou ao errar cada questão.</div><div id="acErrosBox"></div>');
   renderAcErros(document.getElementById('acErrosBox'));
 }
 function renderAcErros(box){
   if(acErrosCache===null){ box.innerHTML = '<div class="chart-empty">Carregando os erros dos compilados...</div>'; return; }
-  const SEM = 'Sem motivo registrado';
-  const motivos = AC_MOTIVOS.filter(m=>m!==SEM);
   const todos = acErrosCache.filter(e=>e.r==='erro');
-  const erros = todos.filter(e=>motivos.includes(e.mo));   // erros sem motivo registrado não entram nas contas de motivo
   if(!acErrosCache.length){ box.innerHTML = '<div class="chart-empty">Ainda não há erros nos compilados.</div>'; return; }
-  if(!erros.length){ box.insertAdjacentHTML('beforeend','<div class="chart-empty">Nenhum erro com motivo registrado ainda. Diga o motivo de cada erro ao fim do caderno para preencher os gráficos de motivo.</div>'); }
-  else{
+  if(todos.length){
   box.insertAdjacentHTML('beforeend', `<div class="week-summary">
-    <div class="week-card"><div class="w-title">Erros com motivo</div><div class="w-time" style="color:${AC_COR.erro}">${erros.length}</div></div></div>`);
-  // motivos (rosca)
-  const porMot = motivos.map(m=>erros.filter(e=>e.mo===m).length);
-  acCard(box, 'ac-mot', 'Motivo dos erros', 'Por que você errou (só os erros com motivo registrado)', 300);
-  acMake('ac-mot', { type:'doughnut', data:{ labels:motivos, datasets:[{ data:porMot, backgroundColor:motivos.map(m=>AC_MOTIVO_COR[m]) }] },
-    options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom'} } } });
-  // matéria x motivo
-  const mats = [...new Set(erros.map(e=>e.m))].sort((a,b)=>erros.filter(e=>e.m===b).length-erros.filter(e=>e.m===a).length);
-  acCard(box, 'ac-mat', 'Erros por matéria', 'Quantos erros em cada matéria, separados pelo motivo', Math.max(240, mats.length*34+90));
-  acMake('ac-mat', { type:'bar', data:{ labels:mats, datasets: motivos.map(m=>({ label:m, backgroundColor:AC_MOTIVO_COR[m], data: mats.map(x=>erros.filter(e=>e.m===x && e.mo===m).length) })) },
-    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{position:'bottom'} } } });
+    <div class="week-card"><div class="w-title">Erros nos compilados</div><div class="w-time" style="color:${AC_COR.erro}">${todos.length}</div></div></div>`);
+  const mats = [...new Set(todos.map(e=>e.m))].sort((a,b)=>todos.filter(e=>e.m===b).length-todos.filter(e=>e.m===a).length);
+  acCard(box, 'ac-mat', 'Erros por matéria', 'Quantos erros em cada matéria', Math.max(240, mats.length*34+90));
+  acMake('ac-mat', { type:'bar', data:{ labels:mats, datasets:[{ label:'Erros', backgroundColor:AC_COR.erro, data: mats.map(x=>todos.filter(e=>e.m===x).length) }] },
+    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{ticks:{precision:0}} }, plugins:{ legend:{display:false} } } });
   }
   // tipo de conteúdo: lei seca, doutrina ou jurisprudência (erros sem tipo registrado ficam fora)
   const comTipo = todos.filter(e=>e.tp);
@@ -3577,9 +3564,9 @@ function renderAcErros(box){
   }
   // temas (lei › capítulo)
   const cont = {};
-  acErrosCache.filter(e=>e.r==='duvida' || motivos.includes(e.mo)).forEach(e=>{ (e.tm.length?e.tm:['Sem dispositivo (conceitual)']).forEach(t=>{ const c = cont[t] = cont[t] || {e:0,d:0}; if(e.r==='erro') c.e++; else c.d++; }); });
+  acErrosCache.filter(e=>e.r==='duvida' || e.r==='erro').forEach(e=>{ (e.tm.length?e.tm:['Sem dispositivo (conceitual)']).forEach(t=>{ const c = cont[t] = cont[t] || {e:0,d:0}; if(e.r==='erro') c.e++; else c.d++; }); });
   const top = Object.entries(cont).sort((a,b)=>(b[1].e*2+b[1].d)-(a[1].e*2+a[1].d)).slice(0,14);
-  acCard(box, 'ac-tema', 'Onde mais erra: lei e capítulo', 'Os 14 trechos (lei › capítulo) com mais erros (com motivo registrado) e dúvidas', Math.max(300, top.length*30+90));
+  acCard(box, 'ac-tema', 'Onde mais erra: lei e capítulo', 'Os 14 trechos (lei › capítulo) com mais erros e dúvidas', Math.max(300, top.length*30+90));
   acMake('ac-tema', { type:'bar', data:{ labels: top.map(x=>x[0].length>58 ? x[0].slice(0,56)+'…' : x[0]), datasets:[
       { label:'Erros', backgroundColor:AC_COR.erro, data: top.map(x=>x[1].e) }, { label:'Dúvidas', backgroundColor:AC_COR.duvida, data: top.map(x=>x[1].d) } ] },
     options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{position:'bottom'} } } });

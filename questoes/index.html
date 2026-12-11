@@ -132,7 +132,7 @@ function showSync(){const e=document.getElementById('sY');if(!e)return;e.textCon
 function enqueue(q,noflush){const s=S[q.key]||{};if(s.res!=='ok'&&s.res!=='er')return;
  const nb=DATA.find(n=>n.id===q.nb),cut=s.cut||[],vivas=q.alts.length-cut.length;
  const id=String(q.code||'').replace(/\D/g,'')||String(q.key);
- const item={id,codigo:q.code||id,ts:new Date().toISOString(),sessao:SESSAO,resultado:s.res==='ok'?'acerto':'erro',marcada:s.sel||null,gabarito:q.g||(s.res==='ok'?s.sel:''),duvida:cut.length>0&&vivas>=2,vivas,motivo:s.res==='er'?(s.motivo||''):'',disciplina:(q.disc||[]).join(' › '),info:q.info||'',enunciado:plain(eEn(q)),alternativas:q.alts.map(([l,t])=>({l,t:eAl(q,l,t),d:cut.includes(l)})),pagina:'/cronograma-trt/questoes/#nb'+q.nb,filtro:nb?nb.desc+(nb.subj?' · '+nb.subj:''):'Filtro não identificado'};
+ const item={id,codigo:q.code||id,ts:new Date().toISOString(),sessao:SESSAO,resultado:s.res==='ok'?'acerto':'erro',marcada:s.sel||null,gabarito:q.g||(s.res==='ok'?s.sel:''),duvida:cut.length>0&&vivas>=2,vivas,tipo:s.res==='er'?(s.tipo||''):'',disciplina:(q.disc||[]).join(' › '),info:q.info||'',enunciado:plain(eEn(q)),alternativas:q.alts.map(([l,t])=>({l,t:eAl(q,l,t),d:cut.includes(l)})),pagina:'/cronograma-trt/questoes/#nb'+q.nb,filtro:nb?nb.desc+(nb.subj?' · '+nb.subj:''):'Filtro não identificado'};
  const com={id,codigo:item.codigo,comentarios:(q.c||[]).slice(0,5).map(c=>({autor:c.a,data:c.d,curtidas:c.l,texto:c.t})),ts:item.ts};
  SQ=SQ.filter(x=>!(x.item.id===id&&x.item.sessao===SESSAO));SQ.push({item,com});saveQ();showSync();if(!noflush)flush()}
 async function flush(){if(fl||!SQ.length||!navigator.onLine){showSync();return}fl=true;
@@ -211,22 +211,22 @@ function startEdit(e,el){if(!el||el.isContentEditable)return;const art=el.closes
  el.addEventListener('blur',fin);el.addEventListener('keydown',ev=>{if(ev.key==='Escape'){ev.preventDefault();el.blur()}else if(ev.key==='Enter'&&kind==='alt'){ev.preventDefault();el.blur()}})}
 list.addEventListener('dblclick',e=>startEdit(e,e.target.closest('[data-ed]')));
 list.addEventListener('contextmenu',e=>{const alt=e.target.closest('.alt');if(!alt||e.target.closest('.cut'))return;e.preventDefault();startEdit(e,alt.querySelector('[data-ed="alt"]'))});
-const MOT=['Não sabia','Confundi os conceitos','Interpretei errado'];
+const MOT=['Lei seca','Doutrina','Jurisprudência'];const NAOJUR=/portugu|\bport\b|inform|\binf\b|racioc|\brlm\b|matem/i;const jur=q=>!NAOJUR.test((q.disc||[]).join(' ')+' '+(DATA.find(n=>n.id===q.nb)||{}).subj);
 function balHtml(nb){const qs=Q.filter(q=>q.nb===nb.id);if(!qs.length||!qs.every(q=>st(q).res))return '';
  let ce=0,cd=[],er=[],nf=0;
  qs.forEach(q=>{const s=st(q);if(s.res==='nf'){nf++;return}if(s.res==='er'){er.push(q);return}const cut=s.cut||[];if(cut.length>0&&q.alts.length-cut.length>=2)cd.push(q);else ce++});
  const num=a=>a.map(q=>q.idx).join(', ');
- const sem=er.filter(q=>!st(q).motivo).length;
+ const erj=er.filter(jur);const sem=erj.filter(q=>!st(q).tipo).length;
  return `<section class="bal" id="bal"><h3>Balanço do caderno · ${esc(nb.desc)}</h3><div class="bb">
  <div class="grid"><div class="box"><b>${qs.length}</b><span>questões respondidas</span></div><div class="box ok"><b>${ce}</b><span>acertos com certeza</span></div><div class="box du"><b>${cd.length}</b><span>acertos com dúvida</span></div><div class="box er"><b>${er.length}</b><span>erros</span></div></div>
  ${cd.length?`<div class="lst">Acertos com dúvida: questões ${num(cd)}</div>`:''}
  ${nf?`<div class="pend">${nf} questão(ões) sem gabarito confirmado ficaram fora da conta: registre "Acertei" ou "Errei" nelas.</div>`:''}
- ${er.length?`<h4>Qual foi o motivo de cada erro?</h4>`+er.map(q=>{const m=st(q).motivo;return `<div class="er-row" data-k="${esc(q.key)}"><div class="t"><b>Questão ${q.idx}</b> · ${esc(q.code)} · ${esc((q.disc||[]).join(' › '))}</div><div class="mot">${MOT.map(x=>`<button data-mot="${esc(x)}" class="${m===x?'on':''}">${x}</button>`).join('')}</div></div>`}).join('')+(sem?`<div class="pend">${sem} erro(s) ainda sem motivo.</div>`:'<div class="lst">Todos os erros têm motivo. Pode avisar "terminei" no chat.</div>'):'<div class="lst">Nenhum erro neste caderno. Pode avisar "terminei" no chat.</div>'}
+ ${erj.length?`<h4>Tipo de conteúdo de cada erro</h4>`+erj.map(q=>{const m=st(q).tipo;return `<div class="er-row" data-k="${esc(q.key)}"><div class="t"><b>Questão ${q.idx}</b> · ${esc(q.code)} · ${esc((q.disc||[]).join(' › '))}</div><div class="mot">${MOT.map(x=>`<button data-mot="${esc(x)}" class="${m===x?'on':''}">${x}</button>`).join('')}</div></div>`}).join('')+(sem?`<div class="pend">${sem} erro(s) ainda sem tipo.</div>`:'<div class="lst">Todos os erros têm tipo. Pode avisar "terminei" no chat.</div>'):'<div class="lst">'+(er.length?'Erros sem tipo a marcar (matéria não jurídica).':'Nenhum erro neste caderno.')+' Pode avisar "terminei" no chat.</div>'}
  </div></section>`}
 function updBal(scroll){const old=document.getElementById('bal');const nb=curNb==='all'?null:DATA.find(n=>n.id===curNb);const h=nb?balHtml(nb):'';
  if(old)old.remove();if(!h)return false;list.insertAdjacentHTML('beforeend',h);if(scroll&&!old){document.getElementById('bal').scrollIntoView({behavior:'smooth',block:'start'});return true}return false}
 list.addEventListener('click',e=>{const b=e.target.closest('[data-mot]');if(!b)return;const row=b.closest('.er-row');const q=Q.find(x=>String(x.key)===row.dataset.k);const s=S[q.key];if(!s)return;
- s.motivo=s.motivo===b.dataset.mot?'':b.dataset.mot;save();const keep=scrollY;updBal(false);scrollTo(0,keep);enqueue(q)});
+ s.tipo=s.tipo===b.dataset.mot?'':b.dataset.mot;save();const keep=scrollY;updBal(false);scrollTo(0,keep);enqueue(q)});
 function rerender(art,q){const keep=scrollY;const t=document.createElement('div');t.innerHTML=card(q);art.replaceWith(t.firstElementChild);stats();side();updBal(false);scrollTo(0,keep)}
 try{hd.checked=localStorage.getItem('qoffline_hd')==='1'}catch(e){}
 fs.onchange=render;fq.oninput=render;hd.onchange=()=>{try{localStorage.setItem('qoffline_hd',hd.checked?'1':'0')}catch(e){}render()};
