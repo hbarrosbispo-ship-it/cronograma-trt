@@ -162,7 +162,16 @@ body.tool-on #folha{cursor:cell}
 #folha .call p,#folha.leiseca .call p,#folha>div:not(.band) p,#folha.leiseca>div:not(.band) p{margin:0 0 .85em}
 #folha .call p:last-child,#folha>div:not(.band) p:last-child{margin-bottom:0}
 /* Estudos de Caso: cada questão num quadro branco, bem separado do próximo */
-#folha>div.ecq{background:#fff;border:1.5px solid #8a9ab5;border-radius:8px;padding:12px 16px 10px;margin:0 0 2.2em;box-shadow:0 2px 6px rgba(31,56,100,.08)}
+#folha>div.ecq{background:#fff;border:1.5px solid #8a9ab5;border-radius:8px;padding:14px 18px 12px;margin:0 0 7em;box-shadow:0 2px 6px rgba(31,56,100,.08);position:relative}
+#folha>div.ecq+div.ecq::before{content:'';position:absolute;left:12%;right:12%;top:-3.6em;border-top:2px dashed #c3cddd}
+/* padrão de resposta: fica umas linhas abaixo do enunciado e só aparece com um clique */
+#folha>div.ecq .ec-gab{margin-top:9em;border:1.5px dashed #b8c2d3;border-radius:6px;background:#f7f9fc;user-select:none}
+#folha>div.ecq .ec-gab-t{margin:0!important;padding:8px 12px;color:#5b6b85;cursor:pointer;font-size:10.5pt}
+#folha>div.ecq .ec-gab-t::before{content:'▸ '}
+#folha>div.ecq .ec-gab.aberto .ec-gab-t::before{content:'▾ '}
+#folha>div.ecq .ec-gab-c{display:none;padding:2px 14px 10px;user-select:text;border-top:1px solid #dde3ee;background:#fff}
+#folha>div.ecq .ec-gab.aberto .ec-gab-c{display:block}
+#folha>div.ecq .ec-gab-c .ec-fonte{color:#6b7280;font-size:10pt;margin-top:.6em}
 #folha>div.ecq h3{margin:0 0 .3em;font-size:12pt}
 #folha>div.ecq .ec-ref{color:#4b5563;margin-bottom:.8em;border-bottom:1px solid #d5ddeb;padding-bottom:.5em}
 #folha>div.ecq table{font-size:10pt}
@@ -1095,13 +1104,15 @@ addEventListener('pagehide',salvarJa);document.addEventListener('visibilitychang
 function aviso(txt){let a=$('#avisoSalvar');if(!txt){if(a)a.remove();return}
   if(!a){a=document.createElement('div');a.id='avisoSalvar';a.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:200;background:#b42318;color:#fff;font-weight:bold;padding:10px 16px;border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.3);max-width:92vw';document.body.appendChild(a)}
   a.textContent=txt}
-function htmlLimpo(){const c=folha.cloneNode(true);c.querySelectorAll('.inc-anc,.inc-badge').forEach(b=>b.remove());c.querySelectorAll('[data-fo]').forEach(b=>b.removeAttribute('data-fo'));c.querySelectorAll('[data-tit]').forEach(b=>b.removeAttribute('data-tit'));c.querySelectorAll('nav.tud-sum').forEach(b=>b.remove());c.querySelectorAll('[data-tn],[data-num],[data-incv],[data-incf]').forEach(b=>{['data-tn','data-num','data-incv','data-incf'].forEach(a=>b.removeAttribute(a))});if(ehTudao())aparaFimTudao(c);return c.innerHTML}
+function htmlLimpo(){const c=folha.cloneNode(true);c.querySelectorAll('.inc-anc,.inc-badge').forEach(b=>b.remove());c.querySelectorAll('[data-fo]').forEach(b=>b.removeAttribute('data-fo'));c.querySelectorAll('[data-tit]').forEach(b=>b.removeAttribute('data-tit'));c.querySelectorAll('nav.tud-sum').forEach(b=>b.remove());c.querySelectorAll('.ec-gab.aberto').forEach(b=>b.classList.remove('aberto'));c.querySelectorAll('[data-tn],[data-num],[data-incv],[data-incf]').forEach(b=>{['data-tn','data-num','data-incv','data-incf'].forEach(a=>b.removeAttribute(a))});if(ehTudao())aparaFimTudao(c);return c.innerHTML}
 async function salvar(){
   if(!pronto)return;
   const k='doc:'+slug,h=htmlLimpo();
   try{await Cofre.gravar(k,h);$('#status').textContent='salvo neste navegador';aviso('')}
   catch(e){$('#status').textContent='não foi possível salvar';aviso('Não foi possível salvar. Não feche a aba: use ⋯ Mais › Baixar este capítulo.')}}
 folha.addEventListener('input',marcar);
+// Estudos de Caso: clique no rótulo abre/fecha o padrão de resposta (o estado aberto não é salvo)
+folha.addEventListener('click',e=>{const t=e.target.closest('.ec-gab-t');if(!t)return;e.preventDefault();t.closest('.ec-gab').classList.toggle('aberto')});
 folha.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t)});
 let UNI_L=null;
 // comSalvos: na primeira abertura de um grupo, usa o texto que o leitor já tinha grifado/editado em cada parte
