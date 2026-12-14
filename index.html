@@ -609,6 +609,7 @@ body > .wrap > .tab-bar{display:none}
   </div>
 </div>
 
+<script src="leitor/acrescimos.js"></script>
 <script>
 // ---------- Dados ----------
 // Quantidade de páginas conferida com os arquivos reais da pasta (não com o cronograma sugerido original).
@@ -4190,6 +4191,9 @@ document.getElementById('tfSubmit').addEventListener('click', ()=>{
 // ---------- Init ----------
 initDragAndDrop();
 boot();
+// Tudões: aplica os pacotes de acréscimo publicados (leitor/docs/acrescimos.json) e manda a cópia de cada
+// Tudão ao backend, sem precisar abrir o Tudão. Roda depois de o cronograma carregar, sem atrasar nada.
+setTimeout(()=>{if(window.TudaoAcrescimos)TudaoAcrescimos.sincronizarTudo().catch(e=>console.warn('Tudões:',e))},4000);
 </script>
 <script>
 (function(){
