@@ -2600,7 +2600,7 @@ function rowHtml(t, firstCol, draggableRow){
   const leiP = (LEI_POR_MATERIA[t.subj]||[]).filter(()=>t.type!=='Flashcards').map(k=>LEI_URL[k]);
   const leiHtml = leiP.map(([nome,url])=>` <a href="${url}" target="_blank" rel="noopener" class="lei-link" title="Abrir ${nome} (legislação principal da matéria)">${nome} ↗</a>`).join('');
   const fileHtml = fileHtml0;
-  const topicsHtml = t.type==='Questões' && !(descCaderno(t) && !lsGet('desc_'+t.id,'')) ? `<textarea class="topicsedit" data-id="${t.id}" rows="1" placeholder="Assuntos abordados pelo filtro">${escapeHtml(effectiveTopics(t))}</textarea>` : '';
+  const topicsHtml = '';
   const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito: mais opções)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${fileHtml}${topicsHtml}`;
   const amt = effectiveAmount(t);
   const qtdHtml = isQ

@@ -1090,10 +1090,15 @@ function montarSumarioTudao(hs){
 folha.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('nav.tud-sum a');if(!a)return;e.preventDefault();const nav=a.closest('nav');irPara(nav._itens&&nav._itens[+a.dataset.i])});
 let _nt=null;addEventListener('resize',()=>{clearTimeout(_nt);_nt=setTimeout(numerarTudao,250)});
 // Tudão: tira as linhas vazias acumuladas no fim (deixa uma para continuar escrevendo)
+// (as quebras de página <hr> do modelo também contam como vazias); no Tudão unificado, também antes do título de cada matéria
 function aparaFimTudao(raiz){
-  let u=raiz.lastElementChild;
-  const vazio=e=>e&&!e.textContent.trim()&&!e.querySelector('img,table,hr')&&/^(P|DIV|BR|H[1-6])$/.test(e.tagName);
-  while(u&&vazio(u)&&vazio(u.previousElementSibling)){const a=u.previousElementSibling;u.remove();u=a}
+  const vazio=e=>e&&(e.tagName==='HR'||(/^(P|DIV|BR|H[1-6])$/.test(e.tagName)&&!e.textContent.replace(/[\s\u00a0\u200b\ufeff]/g,'')&&!e.querySelector('img,table,svg,iframe,video')));
+  let mudou=false;
+  const apara=(ult,fica)=>{let u=ult;while(u&&vazio(u)&&(!fica||vazio(u.previousElementSibling))){const a=u.previousElementSibling;u.remove();mudou=true;u=a}};
+  [...raiz.querySelectorAll(':scope>h2.unif')].forEach(h=>apara(h.previousElementSibling,false));
+  apara(raiz.lastElementChild,true);
+  const u=raiz.lastElementChild;if(u&&u.tagName==='HR'){u.after(document.createElement('p'));u.nextElementSibling.innerHTML='<br>'}
+  return mudou
 }
 // ---- salvar texto ----
 function marcar(){$('#status').textContent='salvando…';clearTimeout(timer);pendente=true;timer=setTimeout(()=>{pendente=false;marcarTitulos();salvar();if(ehTudao())aoRolar()},500);montarSumario()}
@@ -1692,7 +1697,7 @@ async function editor(){
   }catch(e){}
   if(pronto)try{await aplicarAcrescimos()}catch(e){console.warn('acréscimos do Tudão:',e)}
   if(pronto)agendarEnvioTudao(3000);
-  if(ehTudao())aparaFimTudao(folha);
+  if(ehTudao()&&aparaFimTudao(folha)&&pronto&&slug.startsWith('tudao-'))salvar();
   marcarTitulos();montarSumario();marcarLeiSeca();mostrarAtu();{const bu=$('#btnUlt');document.body.classList.remove('ver-ult');bu.classList.remove('on');
   if((ATU[slug]&&ATU[slug].length)||folha.querySelector('.upd')){bu.hidden=false;bu.onmousedown=e=>e.preventDefault();bu.onclick=()=>{
     const on=!document.body.classList.contains('ver-ult');document.body.classList.toggle('ver-ult',on);bu.classList.toggle('on',on);
