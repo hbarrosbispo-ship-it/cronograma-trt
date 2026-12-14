@@ -1108,7 +1108,7 @@ function htmlLimpo(){const c=folha.cloneNode(true);c.querySelectorAll('.inc-anc,
 async function salvar(){
   if(!pronto)return;
   const k='doc:'+slug,h=htmlLimpo();
-  try{await Cofre.gravar(k,h);$('#status').textContent='salvo neste navegador';aviso('')}
+  try{await Cofre.gravar(k,h);$('#status').textContent='salvo neste navegador';aviso('');agendarEnvioTudao()}
   catch(e){$('#status').textContent='não foi possível salvar';aviso('Não foi possível salvar. Não feche a aba: use ⋯ Mais › Baixar este capítulo.')}}
 folha.addEventListener('input',marcar);
 // Estudos de Caso: clique no rótulo abre/fecha o padrão de resposta (o estado aberto não é salvo)
@@ -1691,6 +1691,7 @@ async function editor(){
     if(pronto&&folha.innerText.trim().length<30){const o=await original();if(o&&o.length>100){folha.innerHTML=semMarcas(o);try{await Cofre.apagar('doc:'+slug)}catch(e){}}}
   }catch(e){}
   if(pronto)try{await aplicarAcrescimos()}catch(e){console.warn('acréscimos do Tudão:',e)}
+  if(pronto)agendarEnvioTudao(3000);
   if(ehTudao())aparaFimTudao(folha);
   marcarTitulos();montarSumario();marcarLeiSeca();mostrarAtu();{const bu=$('#btnUlt');document.body.classList.remove('ver-ult');bu.classList.remove('on');
   if((ATU[slug]&&ATU[slug].length)||folha.querySelector('.upd')){bu.hidden=false;bu.onmousedown=e=>e.preventDefault();bu.onclick=()=>{
@@ -1702,6 +1703,19 @@ async function editor(){
   requestAnimationFrame(()=>{fixoAltura();restaurarPosicao(params);aoRolar()});
 }
 
+// ---- Cópia do Tudão no backend: o Claude lê a estrutura atual dele (?action=tudao) sem abrir o Chrome. ----
+// Vai 20 s depois da última gravação e ao abrir o Tudão; só se este navegador tiver a chave do cronograma.
+const URL_BACKEND='https://script.google.com/macros/s/AKfycbwrbaghAE1EsQzcvOCsTLn-B6lYzT29bXtrA_hPVM5A0qMlxBl_dfJ4P-zFi6VjdXuVqA/exec';
+let timerEnvio=null,backendTemTudao=null;
+function agendarEnvioTudao(ms){if(!slug||!slug.startsWith('tudao-'))return;clearTimeout(timerEnvio);timerEnvio=setTimeout(enviarTudao,ms===undefined?20000:ms)}
+async function enviarTudao(){
+  let ak='';try{ak=localStorage.getItem('cronoKey')||''}catch(e){}
+  if(!ak||!pronto)return;
+  // o backend antigo trataria este envio como gravação de campo: só envia se ele já conhece a ação 'tudao'
+  if(backendTemTudao===null){try{const j=await (await fetch(URL_BACKEND+'?action=tudao&slug='+encodeURIComponent(slug)+'&ak='+encodeURIComponent(ak))).json();backendTemTudao=!!(j&&('slug' in j||'erro' in j)&&!('info' in j))}catch(e){return}}
+  if(!backendTemTudao)return;
+  try{await fetch(URL_BACKEND,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ak,action:'tudao',slug,html:htmlLimpo()})})}
+  catch(e){console.warn('cópia do Tudão no backend:',e)}}
 // ---- Pacotes de acréscimo do Tudão (leitor/docs/acrescimos.json) ----
 // O Claude publica o conteúdo novo do Tudão como um pacote; ao abrir o Tudão, o leitor aplica cada pacote
 // uma vez só sobre o texto salvo neste navegador (guardando antes uma cópia), sem apagar nada do que já existe.
