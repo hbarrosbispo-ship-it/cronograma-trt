@@ -106,11 +106,12 @@
   async function enviarCopia(slug, html) {
     let ak = ''; try { ak = localStorage.getItem('cronoKey') || ''; } catch (e) {}
     if (!ak || !html) return;
-    if (backendOk === null) { // o backend antigo trataria o envio como gravação de campo: só envia se ele conhece 'tudao'
+    if (!backendOk) { // o backend antigo trataria o envio como gravação de campo: só envia se ele conhece 'tudao'
+      // (só o "sim" fica guardado: logo depois de publicar, o Google às vezes ainda responde com a versão antiga)
       try { const j = await (await fetch(URL_BACKEND + '?action=tudao&slug=' + encodeURIComponent(slug) + '&ak=' + encodeURIComponent(ak))).json(); backendOk = !!(j && ('slug' in j || 'erro' in j) && !('info' in j)); }
       catch (e) { return; }
+      if (!backendOk) return;
     }
-    if (!backendOk) return;
     const marca = html.length + ':' + hash(html);
     if (ls('enviado:' + slug) === marca) return; // já está lá igual
     try {
