@@ -1690,6 +1690,7 @@ async function editor(){
   try{ // texto salvo vazio/corrompido: volta ao original em vez de mostrar folha em branco
     if(pronto&&folha.innerText.trim().length<30){const o=await original();if(o&&o.length>100){folha.innerHTML=semMarcas(o);try{await Cofre.apagar('doc:'+slug)}catch(e){}}}
   }catch(e){}
+  if(pronto)try{await aplicarAcrescimos()}catch(e){console.warn('acréscimos do Tudão:',e)}
   if(ehTudao())aparaFimTudao(folha);
   marcarTitulos();montarSumario();marcarLeiSeca();mostrarAtu();{const bu=$('#btnUlt');document.body.classList.remove('ver-ult');bu.classList.remove('on');
   if((ATU[slug]&&ATU[slug].length)||folha.querySelector('.upd')){bu.hidden=false;bu.onmousedown=e=>e.preventDefault();bu.onclick=()=>{
@@ -1701,6 +1702,56 @@ async function editor(){
   requestAnimationFrame(()=>{fixoAltura();restaurarPosicao(params);aoRolar()});
 }
 
+// ---- Pacotes de acréscimo do Tudão (leitor/docs/acrescimos.json) ----
+// O Claude publica o conteúdo novo do Tudão como um pacote; ao abrir o Tudão, o leitor aplica cada pacote
+// uma vez só sobre o texto salvo neste navegador (guardando antes uma cópia), sem apagar nada do que já existe.
+// Tudo ou nada: se alguma âncora não for achada (ou for achada duas vezes), o pacote não é aplicado e um aviso aparece.
+// Operações: antes (insere html antes do título), fim_secao (no fim da seção do título), inicio_lista (itens no
+// começo da primeira lista da seção), inc (soma ao data-inc do título).
+const semAc=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim().toLowerCase();
+function acharTitulo(raiz,a){
+  const alvo=semAc(a.texto),tags=a.tag?[a.tag.toUpperCase()]:['H2','H3','H4'];
+  const hs=[...raiz.querySelectorAll('h2,h3,h4')].filter(h=>tags.includes(h.tagName)&&semAc(h.textContent).startsWith(alvo));
+  return hs.length===1?hs[0]:(hs.length?'várias':null)}
+const nivelTit=h=>+h.tagName[1];
+function fimDaSecao(h){let n=h.nextElementSibling,ult=h;while(n&&!(/^H[2-4]$/.test(n.tagName)&&nivelTit(n)<=nivelTit(h))){ult=n;n=n.nextElementSibling}return ult}
+async function aplicarAcrescimos(){
+  if(!slug||!slug.startsWith('tudao-'))return;
+  let todos;try{todos=await (await fetch('leitor/docs/acrescimos.json',{cache:'no-cache'})).json()}catch(e){return}
+  const pacs=(todos&&todos[slug])||[];if(!pacs.length)return;
+  const kApl='acrescimos-aplicados:'+slug;let apl=[];
+  try{apl=JSON.parse(await Cofre.ler(kApl)||'[]')}catch(e){return}
+  const novos=pacs.filter(p=>!apl.includes(p.id));if(!novos.length)return;
+  const feitos=[],falhas=[];
+  for(const p of novos){
+    const tmp=document.createElement('div');tmp.innerHTML=folha.innerHTML;
+    let erro=null;
+    for(const op of p.ops){
+      const h=acharTitulo(tmp,op.ancora||{});
+      if(!h||h==='várias'){erro=(h?'mais de um título começa com':'não achei o título')+' "'+(op.ancora||{}).texto+'"';break}
+      if(op.tipo==='inc'){h.dataset.inc=String((parseInt(h.dataset.inc,10)||0)+(op.soma||0));continue}
+      const t=document.createElement('template');t.innerHTML=op.html||'';
+      if(op.tipo==='antes')h.before(t.content);
+      else if(op.tipo==='fim_secao')fimDaSecao(h).after(t.content);
+      else if(op.tipo==='inicio_lista'){let n=h.nextElementSibling,ul=null;
+        while(n&&!/^H[2-4]$/.test(n.tagName)){if(n.tagName==='UL'||n.tagName==='OL'){ul=n;break}n=n.nextElementSibling}
+        if(!ul){erro='não há lista logo abaixo de "'+op.ancora.texto+'"';break}
+        ul.prepend(t.content)}
+      else{erro='operação desconhecida: '+op.tipo;break}}
+    if(erro){falhas.push((p.titulo||p.id)+': '+erro);continue}
+    try{await Cofre.gravar('backup-'+p.id+':doc:'+slug,folha.innerHTML)}catch(e){falhas.push((p.titulo||p.id)+': não consegui guardar a cópia de segurança');continue}
+    folha.innerHTML=tmp.innerHTML;apl.push(p.id);feitos.push(p.titulo||p.id)}
+  if(feitos.length){await Cofre.gravar(kApl,JSON.stringify(apl));await salvar()}
+  if(feitos.length||falhas.length)avisoAcrescimo(feitos,falhas)}
+function avisoAcrescimo(feitos,falhas){
+  const a=document.createElement('div');a.id='avisoAcr';
+  a.style.cssText='position:fixed;right:16px;bottom:16px;z-index:210;max-width:min(460px,92vw);background:'+(falhas.length?'#8a5a00':'#1b7f3b')+';color:#fff;padding:12px 16px 12px 14px;border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.3);font:14px/1.4 Arial,sans-serif;cursor:pointer';
+  a.title='Clique para fechar';
+  const lin=(t,b)=>{const p=document.createElement('div');p.textContent=t;if(b)p.style.fontWeight='bold';a.appendChild(p)};
+  if(feitos.length){lin('Conteúdo novo no Tudão:',true);feitos.forEach(f=>lin('• '+f))}
+  if(falhas.length){lin('Não apliquei (nada foi alterado):',true);falhas.forEach(f=>lin('• '+f))}
+  a.onclick=()=>a.remove();document.body.appendChild(a);
+  if(!falhas.length)setTimeout(()=>a.remove(),15000)}
 slug=new URLSearchParams(location.search).get('doc');
 if(!slug)Cofre.migrar();
 slug?editor():biblioteca();
