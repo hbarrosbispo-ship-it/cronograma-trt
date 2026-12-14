@@ -1199,6 +1199,10 @@
   "DPT Liquidação e Execução": [
    "07",
    "Liquidação + Execução trabalhista"
+  ],
+  "DPC Procedimento Comum": [
+   "05",
+   "Procedimento comum"
   ]
  },
  "grupos": {
