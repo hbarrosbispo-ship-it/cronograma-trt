@@ -1207,6 +1207,10 @@
   "DCI Pessoas, Domicílios e Bens": [
    "01",
    "Pessoas e domicílio"
+  ],
+  "DCI Fatos Jurídicos e Atos": [
+   "03",
+   "Fatos jurídicos + atos jurídicos lícitos e ilícitos"
   ]
  },
  "grupos": {
