@@ -1211,6 +1211,10 @@
   "DCI Fatos Jurídicos e Atos": [
    "03",
    "Fatos jurídicos + atos jurídicos lícitos e ilícitos"
+  ],
+  "DPC Execução": [
+   "08",
+   "Execução"
   ]
  },
  "grupos": {
