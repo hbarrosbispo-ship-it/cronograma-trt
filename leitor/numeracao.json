@@ -801,10 +801,6 @@
    "04",
    "Prescrição e decadência"
   ],
-  "Caderno DCI LINDB": [
-   "13",
-   "LINDB - Decreto-Lei nº 4.657/1942"
-  ],
   "DCO Princípios e Direitos Individuais": [
    "01",
    "Princípios e Direitos Individuais"
@@ -925,107 +921,9 @@
    "08",
    "Direitos reais + garantias"
   ],
-  "3A": [
-   "02",
-   "Direitos sociais + nacionalidade + direitos políticos + partidos políticos"
-  ],
-  "Terceiro Setor OSC 13019 - DA": [
-   "02",
-   "Terceiro setor e OSCs - Lei nº 13.019/2014"
-  ],
-  "24A": [
-   "10",
-   "Serviços públicos, concessões, PPP e consórcios"
-  ],
-  "19A": [
-   "11",
-   "Contratos licitatórios - Lei nº 14.133/2021"
-  ],
-  "LGPD - DA": [
-   "14",
-   "Proteção de Dados (LGPD) - Lei nº 13.709/2018"
-  ],
-  "Abuso de autoridade - DA": [
-   "15",
-   "Abuso de Autoridade - Lei nº 13.869/2019"
-  ],
-  "LAI - DA": [
-   "16",
-   "Acesso à Informação - Lei nº 12.527/2011"
-  ],
-  "16A": [
-   "19",
-   "Processo administrativo federal - Lei nº 9.784/1999"
-  ],
   "DA Processo Administrativo (Lei 9.784)": [
    "19",
    "Processo administrativo federal - Lei nº 9.784/1999"
-  ],
-  "Adm Pública TJAA": [
-   "20",
-   "Administração Pública - TJAA",
-   "Direito Administrativo"
-  ],
-  "Cap. 09 Direito de família - DCI": [
-   "09",
-   "Direito de família - CC, arts. 1.511 e seguintes"
-  ],
-  "Cap. 10 Direito das sucessões - DCI": [
-   "10",
-   "Direito das sucessões - CC, arts. 1.784 e seguintes"
-  ],
-  "Direito de Empresa - DCI": [
-   "11",
-   "Direito de Empresa - CC, arts. 966 e seguintes"
-  ],
-  "Nome empresarial - DCI": [
-   "12",
-   "Nome empresarial - sociedade limitada"
-  ],
-  "Bem de Familia Lei 8009": [
-   "14",
-   "Bem de família - Lei nº 8.009/1990 e Código Civil"
-  ],
-  "Lei de Greve - DCT": [
-   "02",
-   "Greve - Lei nº 7.783/1989",
-   "Direito Coletivo do Trabalho"
-  ],
-  "Rescisão por acordo (art. 484-A) - DT": [
-   "02",
-   "Rescisão por acordo - art. 484-A da CLT"
-  ],
-  "Igualdade salarial Lei 14.611 - DT": [
-   "03",
-   "Igualdade salarial - Lei nº 14.611/2023"
-  ],
-  "Meio ambiente do trabalho - DT": [
-   "04",
-   "Meio ambiente do trabalho - insalubridade e periculosidade"
-  ],
-  "Emprega Mais Mulheres Lei 14.457 - DT": [
-   "09.1",
-   "Emprega + Mulheres - Lei nº 14.457/2022"
-  ],
-  "Trabalho escravo contemporâneo - DT": [
-   "09.2",
-   "Trabalho escravo contemporâneo - caderno sem PDF"
-  ],
-  "Cap. 13 arts. 611-A e 611-B - DT": [
-   "13",
-   "Arts. 611-A e 611-B da CLT - negociado sobre o legislado"
-  ],
-  "Cap. 15 Lei do FGTS - DT": [
-   "15",
-   "FGTS - Lei nº 8.036/1990"
-  ],
-  "Convenção 87 da OIT - DT": [
-   "16",
-   "Convenção nº 87 da OIT - liberdade sindical"
-  ],
-  "Trabalho Avulso 12023 - DT": [
-   "17",
-   "Trabalho avulso - Lei nº 12.023/2009"
   ],
   "DPC Normas, Jurisdição e Competência": [
    "01",
@@ -1043,126 +941,13 @@
    "12",
    "Teoria da Constituição"
   ],
-  "62A": [
-   "08",
-   "Execução - CPC/2015"
-  ],
-  "63A": [
-   "09",
-   "Procedimentos nos Tribunais - recursos, ação rescisória, IRDR e reclamação"
-  ],
-  "Lei-9099-DPC": [
-   "11",
-   "Juizados Especiais Cíveis - Lei nº 9.099/1995"
-  ],
-  "Mandado de Segurança - DPC": [
-   "13",
-   "Mandado de Segurança - Lei nº 12.016/2009"
-  ],
-  "IN39": [
-   "10",
-   "Instrução Normativa nº 39/2016 do TST"
-  ],
-  "LC75": [
-   "14",
-   "Lei Orgânica do MPU - Lei Complementar nº 75/1993"
-  ],
-  "SeguroGarantia": [
-   "16",
-   "Seguro garantia judicial - Ato Conjunto TST.CSJT.CGJT nº 1/2019"
-  ],
-  "Direitos Humanos Caps 01 a 03 - DH": [
-   "01",
-   "Direitos Humanos - Caps. 01 a 03"
-  ],
-  "Tribunal Penal Internacional - LEG": [
-   "04",
-   "Tribunal Penal Internacional - Estatuto de Roma",
-   "Direitos Humanos"
-  ],
-  "Caderno Leg CE TRT8 Codigo de Etica": [
-   "02",
-   "Código de Ética do TRT8"
-  ],
-  "Regimento Interno do TRT-8 · LEG": [
-   "03",
-   "Regimento Interno do TRT8"
-  ],
-  "Res. CSJT 368 - LEG": [
-   "04",
-   "Resolução nº 368/2023 do CSJT - Equidade de Raça, Gênero e Diversidade"
-  ],
-  "Res. CNJ 400 · LEG": [
-   "05",
-   "Resolução nº 400/2021 do CNJ - Sustentabilidade"
-  ],
-  "Res. CNJ 492 - LEG": [
-   "06",
-   "Resolução nº 492/2023 do CNJ - Perspectiva de Gênero"
-  ],
-  "Res. TRT8 65 - LEG": [
-   "07",
-   "Resolução nº 65/2025 do TRT8 - questões de normas equivalentes"
-  ],
-  "Pessoa com Deficiência - PCD": [
-   "01",
-   "Estatuto da Pessoa com Deficiência e legislação extravagante"
-  ],
-  "INF-Internet-I-III": [
-   "01.1",
-   "Internet I a III - navegadores, e-mail e busca"
-  ],
-  "INF-Internet-IV": [
-   "01.4",
-   "Internet IV - Google Workspace"
-  ],
-  "INF-Seguranca-da-Informacao": [
-   "02",
-   "Segurança da Informação"
-  ],
-  "INF-Redes-de-Computadores": [
-   "03",
-   "Redes de Computadores"
-  ],
-  "INF-Sistemas-Operacionais": [
-   "04",
-   "Sistemas Operacionais"
-  ],
-  "PORT-Pt1": [
-   "01",
-   "Ortografia, Crase e Pontuação"
-  ],
-  "PORT-Pt2": [
-   "02",
-   "Morfologia - Verbos e Conjunções"
-  ],
-  "PORT-Pt3": [
-   "03",
-   "Sintaxe"
-  ],
-  "PORT-Pt4": [
-   "04",
-   "Reescritura de texto"
-  ],
-  "PORT-Pt6": [
-   "06",
-   "Discurso"
-  ],
   "DPT Organização e Competência": [
    "02",
    "Organização e competência da Justiça do Trabalho"
   ],
-  "Caderno DA Intervenção na Propriedade Privada": [
-   "09",
-   "Intervenção do Estado na propriedade"
-  ],
   "DCO Poder Legislativo": [
    "06",
    "Poder Legislativo - processo legislativo + Tribunal de Contas"
-  ],
-  "Caderno DPC Procedimentos Especiais": [
-   "07",
-   "Procedimentos especiais"
   ],
   "DT Adicionais": [
    "04",
@@ -1219,6 +1004,221 @@
   "DT Representação, Medicina e Segurança": [
    "10",
    "Comissão de representação dos empregados, Segurança e Medicina do trabalho e Prescrição"
+  ],
+  "DA Contratos Licitatórios": [
+   "11",
+   "Contratos licitatórios - Lei nº 14.133/2021"
+  ],
+  "DPC Execução (1ª versão)": [
+   "08",
+   "Execução - CPC/2015"
+  ],
+  "DA Processo Administrativo (Lei 9.784) (1ª versão)": [
+   "19",
+   "Processo administrativo federal - Lei nº 9.784/1999"
+  ],
+  "DA Serviços Públicos (1ª versão)": [
+   "10",
+   "Serviços públicos, concessões, PPP e consórcios"
+  ],
+  "DPC Procedimentos nos Tribunais": [
+   "09",
+   "Procedimentos nos Tribunais - recursos, ação rescisória, IRDR e reclamação"
+  ],
+  "INF Internet I-III": [
+   "01.1",
+   "Internet I a III - navegadores, e-mail e busca"
+  ],
+  "INF Internet IV Workspace": [
+   "01.4",
+   "Internet IV - Google Workspace"
+  ],
+  "INF Redes de Computadores": [
+   "03",
+   "Redes de Computadores"
+  ],
+  "INF Seguranca da Informacao": [
+   "02",
+   "Segurança da Informação"
+  ],
+  "INF Sistemas Operacionais": [
+   "04",
+   "Sistemas Operacionais"
+  ],
+  "PORT Verbos e Conjunções": [
+   "02",
+   "Morfologia - Verbos e Conjunções"
+  ],
+  "PORT Sintaxe": [
+   "03",
+   "Sintaxe"
+  ],
+  "PORT Reescritura de Texto": [
+   "04",
+   "Reescritura de texto"
+  ],
+  "PORT Discurso": [
+   "06",
+   "Discurso"
+  ],
+  "DPT IN 39": [
+   "10",
+   "Instrução Normativa nº 39/2016 do TST"
+  ],
+  "DPT LC 75 MPT": [
+   "14",
+   "Lei Orgânica do MPU - Lei Complementar nº 75/1993"
+  ],
+  "DPT Seguro Garantia Judicial": [
+   "16",
+   "Seguro garantia judicial - Ato Conjunto TST.CSJT.CGJT nº 1/2019"
+  ],
+  "DT Lei do FGTS": [
+   "15",
+   "FGTS - Lei nº 8.036/1990"
+  ],
+  "DT Rescisao por acordo 484-A": [
+   "02",
+   "Rescisão por acordo - art. 484-A da CLT"
+  ],
+  "DCI Bem de Família Lei 8.009": [
+   "14",
+   "Bem de família - Lei nº 8.009/1990 e Código Civil"
+  ],
+  "DT 611-A e 611-B": [
+   "13",
+   "Arts. 611-A e 611-B da CLT - negociado sobre o legislado"
+  ],
+  "DCT Lei de Greve": [
+   "02",
+   "Greve - Lei nº 7.783/1989",
+   "Direito Coletivo do Trabalho"
+  ],
+  "CIV Nome Empresarial": [
+   "12",
+   "Nome empresarial - sociedade limitada"
+  ],
+  "LEG Res 492 CNJ": [
+   "06",
+   "Resolução nº 492/2023 do CNJ - Perspectiva de Gênero"
+  ],
+  "DT OIT 87": [
+   "16",
+   "Convenção nº 87 da OIT - liberdade sindical"
+  ],
+  "LEG Res 368 CSJT": [
+   "04",
+   "Resolução nº 368/2023 do CSJT - Equidade de Raça, Gênero e Diversidade"
+  ],
+  "LEG TPI": [
+   "04",
+   "Tribunal Penal Internacional - Estatuto de Roma",
+   "Direitos Humanos"
+  ],
+  "DA LAI": [
+   "16",
+   "Acesso à Informação - Lei nº 12.527/2011"
+  ],
+  "DPC Lei 9.099 JEC": [
+   "11",
+   "Juizados Especiais Cíveis - Lei nº 9.099/1995"
+  ],
+  "DPC Mandado de Seguranca": [
+   "13",
+   "Mandado de Segurança - Lei nº 12.016/2009"
+  ],
+  "DH Direitos Humanos": [
+   "01",
+   "Direitos Humanos - Caps. 01 a 03"
+  ],
+  "DA LGPD": [
+   "14",
+   "Proteção de Dados (LGPD) - Lei nº 13.709/2018"
+  ],
+  "DA Abuso de Autoridade 13869": [
+   "15",
+   "Abuso de Autoridade - Lei nº 13.869/2019"
+  ],
+  "CIV Direito de Familia": [
+   "09",
+   "Direito de família - CC, arts. 1.511 e seguintes"
+  ],
+  "CIV Direito das Sucessoes": [
+   "10",
+   "Direito das sucessões - CC, arts. 1.784 e seguintes"
+  ],
+  "LEG Res 400 CNJ": [
+   "05",
+   "Resolução nº 400/2021 do CNJ - Sustentabilidade"
+  ],
+  "DT Emprega Mais Mulheres 14457": [
+   "09.1",
+   "Emprega + Mulheres - Lei nº 14.457/2022"
+  ],
+  "DT Igualdade salarial Lei 14.611 (sem PDF)": [
+   "03",
+   "Igualdade salarial - Lei nº 14.611/2023"
+  ],
+  "DT Meio ambiente do trabalho (sem PDF)": [
+   "04",
+   "Meio ambiente do trabalho - insalubridade e periculosidade"
+  ],
+  "Leg RI TRT8 Regimento Interno": [
+   "03",
+   "Regimento Interno do TRT8"
+  ],
+  "Assédio TRT8 (Res 65-2025)": [
+   "07",
+   "Resolução nº 65/2025 do TRT8 - questões de normas equivalentes"
+  ],
+  "DA Terceiro Setor OSC 13019": [
+   "02",
+   "Terceiro setor e OSCs - Lei nº 13.019/2014"
+  ],
+  "DT Trabalho Avulso 12023": [
+   "17",
+   "Trabalho avulso - Lei nº 12.023/2009"
+  ],
+  "DT Trabalho escravo contemporaneo (sem PDF)": [
+   "09.2",
+   "Trabalho escravo contemporâneo - caderno sem PDF"
+  ],
+  "Adm Pública TJAA (sem PDF)": [
+   "20",
+   "Administração Pública - TJAA",
+   "Direito Administrativo"
+  ],
+  "DCI Direito de Empresa (sem PDF)": [
+   "11",
+   "Direito de Empresa - CC, arts. 966 e seguintes"
+  ],
+  "Leg PCD Pessoa com Deficiencia": [
+   "01",
+   "Estatuto da Pessoa com Deficiência e legislação extravagante"
+  ],
+  "Leg CE TRT8 Codigo de Etica": [
+   "02",
+   "Código de Ética do TRT8"
+  ],
+  "DCO Direitos Sociais e Políticos": [
+   "02",
+   "Direitos sociais + nacionalidade + direitos políticos + partidos políticos"
+  ],
+  "PORT Ortografia, Crase e Pontuação": [
+   "01",
+   "Ortografia, Crase e Pontuação"
+  ],
+  "DCI LINDB": [
+   "13",
+   "LINDB - Decreto-Lei nº 4.657/1942"
+  ],
+  "DA Intervenção na Propriedade Privada": [
+   "09",
+   "Intervenção do Estado na propriedade"
+  ],
+  "DPC Procedimentos Especiais": [
+   "07",
+   "Procedimentos especiais"
   ]
  },
  "grupos": {
