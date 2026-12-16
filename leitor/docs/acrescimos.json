@@ -178,5 +178,85 @@
     }
    ]
   }
+ ],
+ "tudao-dt": [
+  {
+   "id": "2026-12-16-DT Representação, Medicina e Segurança",
+   "titulo": "DT Representação, Medicina e Segurança: CIPA, prescrição e alteração contratual",
+   "ops": [
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cipeiro: composição da CIPA"
+     },
+     "html": "<li>Mandato de <b>1 ano</b>, com <b>1 reeleição</b>; o <b>suplente</b> só fica impedido de se reeleger se participou de <b>menos da metade das reuniões</b> no mandato. O presidente é designado <b>anualmente</b>.</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cipeiro: composição da CIPA"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos, termo inicial e prescrição contra o menor"
+     },
+     "html": "<li>Prazo <b>prescricional</b> (não decadencial), igual para trabalhadores <b>urbanos e rurais</b> (CF, Art. 7º, XXIX).</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos, termo inicial e prescrição contra o menor"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Interrupção, suspensão, prescrição total e intercorrente"
+     },
+     "html": "<li>Intercorrente: os 2 anos começam quando o <b>exequente deixa de cumprir determinação judicial</b> no curso da execução, não do trânsito em julgado nem do início da execução.</li><li>A regra da prescrição total na alteração do pactuado (Art. 11, § 2º) repete a <b>Súmula 294 do TST</b>.</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Interrupção, suspensão, prescrição total e intercorrente"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Alteração do contrato e jus variandi"
+     },
+     "html": "<p><b>Alterações na jurisprudência do TST</b></p><ul><li>Novo <b>regulamento</b> que revoga ou altera vantagem só atinge os <b>admitidos depois</b> da alteração (Súmula 51, I).</li><li><b>Professor</b>: com a diminuição do número de alunos, a redução da carga horária é <b>válida</b>, porque o valor da <b>hora-aula</b> não cai (OJ 244 da SDI-1).</li><li><b>Servidor público</b> celetista (administração direta, autárquica e fundacional): o retorno à <b>jornada inicialmente contratada</b> é lícito e não ofende o art. 468 (OJ 308 da SDI-1).</li></ul>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Alteração do contrato e jus variandi"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Supressão do adicional noturno e das horas extras habituais"
+     },
+     "soma": 1
+    }
+   ]
+  }
  ]
 }
