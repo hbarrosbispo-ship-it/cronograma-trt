@@ -534,7 +534,7 @@ body > .wrap > .tab-bar{display:none}
           </div>
         </div>
         <label for="tfDesc">Descrição</label>
-        <input type="text" id="tfDesc" placeholder="Ex.: Filtro 64A, ou o nome do assunto">
+        <input type="text" id="tfDesc" placeholder="Ex.: DT Estabilidade (nome do caderno no qconcursos)">
         <div class="tf-row">
           <div>
             <label for="tfAmount">Quantidade (opcional)</label>
@@ -547,7 +547,7 @@ body > .wrap > .tab-bar{display:none}
         </div>
         <label for="tfLink">Link do caderno (opcional)</label>
         <input type="text" id="tfLink" placeholder="https://www.qconcursos.com/...">
-        <label for="tfTopics">Assuntos (opcional - preenchido sozinho se a descrição for "Filtro N")</label>
+        <label for="tfTopics">Assuntos (opcional)</label>
         <input type="text" id="tfTopics">
         <div class="tf-actions">
           <button type="button" id="tfCancel">Cancelar</button>
@@ -625,31 +625,31 @@ const BUILTIN_TASKS = [
   {date:'15/07/2026', subj:'DPT', type:'Leitura', desc:'Sujeitos da relação processual', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Capítulo 03 - Direito processual do trabalho (Sujeitos da relação processual) (13 pgs).pdf'},
   {date:'15/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
-  {date:'16/07/2026', subj:'DT', type:'Questões', desc:'Filtro 25A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670091', topics:'Fontes e Princípios'},
-  {date:'16/07/2026', subj:'DCO', type:'Questões', desc:'Filtro 1A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670074', topics:'Teoria da Constituição'},
+  {date:'16/07/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Fontes e Princípios', ordem:25, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670091', topics:'Fontes e Princípios'},
+  {date:'16/07/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Teoria da Constituição', ordem:1, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670074', topics:'Teoria da Constituição'},
   {date:'16/07/2026', subj:'DCO', type:'Leitura', desc:'Princípios fundamentais + direitos e deveres individuais e coletivos', amount:15, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 01 - Princípios fundamentais + direitos e deveres individuais e coletivos (15 pgs).pdf'},
-  {date:'16/07/2026', subj:'DPT', type:'Questões', desc:'Filtro 37A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670093', topics:'Organização e Competência'},
-  {date:'16/07/2026', subj:'DPT', type:'Questões', desc:'Filtro 38A', amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670098', topics:'Sujeitos da Relação Processual'},
+  {date:'16/07/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Organização e Competência', ordem:37, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670093', topics:'Organização e Competência'},
+  {date:'16/07/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Sujeitos da Relação Processual', ordem:38, amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670098', topics:'Sujeitos da Relação Processual'},
   {date:'16/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   {date:'17/07/2026', subj:'DA', type:'Leitura', desc:'Administração Pública + Terceiro Setor', amount:27, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 02 - Direito administrativo (Administração Pública e Terceiro setor) (27 pgs).pdf'},
-  {date:'17/07/2026', subj:'DA', type:'Questões', desc:'Filtro 11A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670103', topics:'Introdução e Princípios'},
-  {date:'17/07/2026', subj:'DPT', type:'Questões', desc:'Filtro 39A', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670107', topics:'Atos Processuais & Processo Eletrônico'},
+  {date:'17/07/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Introdução e Princípios', ordem:11, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670103', topics:'Introdução e Princípios'},
+  {date:'17/07/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Atos Processuais e Processo Eletrônico', ordem:39, amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670107', topics:'Atos Processuais & Processo Eletrônico'},
   {date:'17/07/2026', subj:'DT', type:'Leitura', desc:'Estabilidade + CCP', amount:16, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 11 (extra) - Direito do trabalho (Estabilidade + CCP) (16 pgs).pdf'},
   {date:'17/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
-  {date:'20/07/2026', subj:'DCO', type:'Questões', desc:'Filtro 2A', amount:26, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670111', topics:'Princípios e Direitos Individuais'},
+  {date:'20/07/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Princípios e Direitos Individuais', ordem:2, amount:26, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670111', topics:'Princípios e Direitos Individuais'},
   {date:'20/07/2026', subj:'DCO', type:'Leitura', desc:'Direitos sociais + nacionalidade + direitos políticos + partidos políticos', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 02 - Direitos sociais + nacionalidade + direitos políticos + partidos políticos (17 pgs).pdf'},
-  {date:'20/07/2026', subj:'DA', type:'Questões', desc:'Filtro 12A', amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670116', topics:'Administração Pública'},
+  {date:'20/07/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Administração Pública', ordem:12, amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670116', topics:'Administração Pública'},
   {date:'20/07/2026', subj:'DPT', type:'Leitura', desc:'Atos processuais', amount:12, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Capítulo 04 - Direito processual do trabalho (Atos processuais) (12 pgs).pdf'},
   {date:'20/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   {date:'21/07/2026', subj:'DPT', type:'Leitura', desc:'Processo eletrônico (Lei 11.419)', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Processo eletrônico (lei 11.419) (extra) (7 pgs).pdf'},
-  {date:'21/07/2026', subj:'DT', type:'Questões', desc:'Filtro 36A', amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670122', topics:'Estabilidade'},
-  {date:'21/07/2026', subj:'DCO', type:'Questões', desc:'Filtro 3A', amount:54, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670125', topics:'Direitos Sociais e Políticos'},
+  {date:'21/07/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Estabilidade', ordem:36, amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670122', topics:'Estabilidade'},
+  {date:'21/07/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Direitos Sociais e Políticos', ordem:3, amount:54, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670125', topics:'Direitos Sociais e Políticos'},
   {date:'21/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
-  {date:'22/07/2026', subj:'DPT', type:'Questões', desc:'Filtro 40A', amount:31, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670129', topics:'Reclamação Trabalhista'},
+  {date:'22/07/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Reclamação Trabalhista', ordem:40, amount:31, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670129', topics:'Reclamação Trabalhista'},
   {date:'22/07/2026', subj:'DT', type:'Leitura', desc:'Contrato individual de trabalho', amount:43, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 02 - Direito do trabalho (Contrato individual de trabalho) (43 pgs).pdf'},
   {date:'22/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
@@ -657,9 +657,9 @@ const BUILTIN_TASKS = [
   {date:'23/07/2026', subj:'DA', type:'Leitura', desc:'Poderes administrativos', amount:14, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 05 - Direito administrativo (Poderes administrativos) (14 pgs).docx.pdf'},
   {date:'23/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
-  {date:'24/07/2026', subj:'DT', type:'Questões', desc:'Filtro 26A', amount:65, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670131', topics:'Contrato Individual de Trabalho'},
-  {date:'24/07/2026', subj:'DA', type:'Questões', desc:'Filtro 13A', amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670136', topics:'Atos Administrativos'},
-  {date:'24/07/2026', subj:'DA', type:'Questões', desc:'Filtro 14A', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670137', topics:'Poderes Administrativos'},
+  {date:'24/07/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Contrato Individual de Trabalho', ordem:26, amount:65, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670131', topics:'Contrato Individual de Trabalho'},
+  {date:'24/07/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Atos Administrativos', ordem:13, amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670136', topics:'Atos Administrativos'},
+  {date:'24/07/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Poderes Administrativos', ordem:14, amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670137', topics:'Poderes Administrativos'},
   {date:'24/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 3 (27/07 a 01/08/2026) ----
@@ -669,69 +669,69 @@ const BUILTIN_TASKS = [
   {date:'28/07/2026', subj:'DCI', type:'Leitura', desc:'Pessoas e domicílio', amount:18, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 01 - Pessoas e domicílio (18 pgs).pdf'},
   {date:'28/07/2026', subj:'DCI', type:'Leitura', desc:'Bens', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 02 - Bens (7 pgs).pdf'},
   {date:'28/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'29/07/2026', subj:'DPC', type:'Questões', desc:'Filtro 54A', amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670138', topics:'Teoria Geral do Processo'},
-  {date:'29/07/2026', subj:'DCO', type:'Questões', desc:'Filtro 10A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670144', topics:'Controle de Constitucionalidade'},
+  {date:'29/07/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Teoria Geral do Processo', ordem:54, amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670138', topics:'Teoria Geral do Processo'},
+  {date:'29/07/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Controle de Constitucionalidade', ordem:10, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670144', topics:'Controle de Constitucionalidade'},
   {date:'29/07/2026', subj:'DPC', type:'Leitura', desc:'Normas fundamentais + jurisdição + limites da jurisdição + competência', amount:19, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 01 - Normas fundamentais + jurisdição + limites da jurisdição + competência (19 pgs).pdf'},
   {date:'29/07/2026', subj:'DA', type:'Leitura', desc:'Bens públicos', amount:6, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 08 - Direito administrativo (Bens públicos) (6 pgs).pdf'},
   {date:'29/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'30/07/2026', subj:'DCI', type:'Questões', desc:'Filtro 45A', amount:31, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670147', topics:'Pessoas, Domicílios e Bens'},
+  {date:'30/07/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Pessoas, Domicílios e Bens', ordem:45, amount:31, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670147', topics:'Pessoas, Domicílios e Bens'},
   {date:'30/07/2026', subj:'DCO', type:'Leitura', desc:'Administração pública', amount:18, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 04 - Administração pública (18 pgs).pdf'},
   {date:'30/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'31/07/2026', subj:'DPC', type:'Questões', desc:'Filtro 55A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670149', topics:'Normas Fundamentais, Jurisdição e Competência'},
-  {date:'31/07/2026', subj:'DA', type:'Questões', desc:'Filtro 22A', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670152', topics:'Bens Públicos'},
+  {date:'31/07/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Normas, Jurisdição e Competência', ordem:55, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670149', topics:'Normas Fundamentais, Jurisdição e Competência'},
+  {date:'31/07/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Bens Públicos', ordem:22, amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670152', topics:'Bens Públicos'},
   {date:'31/07/2026', subj:'DCI', type:'Leitura', desc:'Fatos jurídicos + atos jurídicos lícitos e ilícitos', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 03 - fatos jurídicos + atos jurídicos lícitos e ilícitos (17 pgs).pdf'},
   {date:'31/07/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'01/08/2026', subj:'DCO', type:'Questões', desc:'Filtro 5A', amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670157', topics:'Administração Pública'},
+  {date:'01/08/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Administração Pública', ordem:5, amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670157', topics:'Administração Pública'},
   {date:'01/08/2026', subj:'DCI', type:'Leitura', desc:'LINDB', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Lei de Introdução às Normas do Direito Brasileiro - LINDB (9 pgs).pdf'},
   {date:'01/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 4 (03/08 a 08/08/2026) ----
-  {date:'03/08/2026', subj:'DCI', type:'Questões', desc:'Filtro 46A', amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670159', topics:'Fatos Jurídicos e Atos'},
-  {date:'03/08/2026', subj:'DCI', type:'Questões', desc:'Filtro 44A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670163', topics:'LINDB'},
+  {date:'03/08/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Fatos Jurídicos e Atos', ordem:46, amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670159', topics:'Fatos Jurídicos e Atos'},
+  {date:'03/08/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI LINDB', ordem:44, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670163', topics:'LINDB'},
   {date:'03/08/2026', subj:'DA', type:'Leitura', desc:'Responsabilidade extracontratual do Estado', amount:12, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 06 - Direito administrativo (Responsabilidade extracontratual do Estado) (12 pgs).pdf'},
   {date:'03/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'04/08/2026', subj:'DT', type:'Leitura', desc:'Remuneração', amount:36, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 03 - Direito do trabalho (Remuneração) (36 pgs).pdf'},
   {date:'04/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'05/08/2026', subj:'DA', type:'Questões', desc:'Filtro 20A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670167', topics:'Responsabilidade Civil do Estado'},
+  {date:'05/08/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Responsabilidade Civil do Estado', ordem:20, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670167', topics:'Responsabilidade Civil do Estado'},
   {date:'05/08/2026', subj:'DPC', type:'Leitura', desc:'Sujeitos do processo', amount:42, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 02 - Sujeitos do processo (42 pgs).pdf'},
   {date:'05/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'06/08/2026', subj:'DT', type:'Questões', desc:'Filtro 27A', amount:51, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670169', topics:'Remuneração'},
+  {date:'06/08/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Remuneração', ordem:27, amount:51, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670169', topics:'Remuneração'},
   {date:'06/08/2026', subj:'DCI', type:'Leitura', desc:'Prescrição e decadência', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 04 - Prescrição e decadência (9 pgs).pdf'},
   {date:'06/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'07/08/2026', subj:'DPC', type:'Leitura', desc:'Continuação: Sujeitos do processo', amount:null, unit:'', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 02 - Sujeitos do processo (42 pgs).pdf'},
   {date:'07/08/2026', subj:'DCI', type:'Leitura', desc:'Responsabilidade civil + atos unilaterais', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 07 - Responsabilidade civil + atos unilaterais (9 pgs).pdf'},
   {date:'07/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'08/08/2026', subj:'DCI', type:'Questões', desc:'Filtro 47A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670172', topics:'Prescrição e Decadência'},
+  {date:'08/08/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Prescrição e Decadência', ordem:47, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670172', topics:'Prescrição e Decadência'},
   {date:'08/08/2026', subj:'DPC', type:'Leitura', desc:'Tutela provisória + formação', amount:10, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 04 - Tutela provisória + Formação, suspensão e extinção do processo (10 pgs).pdf'},
   {date:'08/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 5 (10/08 a 16/08/2026) ----
-  {date:'10/08/2026', subj:'DPC', type:'Questões', desc:'Filtro 56A', amount:39, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670175', topics:'Sujeitos'},
-  {date:'10/08/2026', subj:'DCI', type:'Questões', desc:'Filtro 51A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670179', topics:'Responsabilidade Civil e Atos'},
-  {date:'10/08/2026', subj:'DPC', type:'Questões', desc:'Filtro 58A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670183', topics:'Tutela Provisória e Formação'},
+  {date:'10/08/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Sujeitos do Processo', ordem:56, amount:39, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670175', topics:'Sujeitos'},
+  {date:'10/08/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Responsabilidade Civil e Atos', ordem:51, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670179', topics:'Responsabilidade Civil e Atos'},
+  {date:'10/08/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Tutela Provisória e Formação', ordem:58, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670183', topics:'Tutela Provisória e Formação'},
   {date:'10/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'11/08/2026', subj:'DPT', type:'Leitura', desc:'Reclamação trabalhista', amount:39, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Capítulo 05 - Direito processual do trabalho (Reclamação trabalhista) (39 pgs).pdf'},
   {date:'11/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'12/08/2026', subj:'DT', type:'Leitura', desc:'Adicionais', amount:16, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 04 - Direito do trabalho (Adicionais) (16 pgs).pdf'},
   {date:'12/08/2026', subj:'DT', type:'Leitura', desc:'Férias', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 05 - Direito do trabalho (Férias) (17 pgs).pdf'},
   {date:'12/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'13/08/2026', subj:'DPT', type:'Questões', desc:'Filtro 40A', amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670129', topics:'Reclamação Trabalhista'},
+  {date:'13/08/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Reclamação Trabalhista', ordem:40, amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670129', topics:'Reclamação Trabalhista'},
   {date:'13/08/2026', subj:'DPC', type:'Leitura', desc:'Atos processuais', amount:33, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 03 - Atos processuais (33 pgs).pdf'},
   {date:'13/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'14/08/2026', subj:'DT', type:'Questões', desc:'Filtro 29A', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670188', topics:'Adicionais'},
-  {date:'14/08/2026', subj:'DT', type:'Questões', desc:'Filtro 28A', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670194', topics:'Férias'},
+  {date:'14/08/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Adicionais', ordem:29, amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670188', topics:'Adicionais'},
+  {date:'14/08/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Férias', ordem:28, amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670194', topics:'Férias'},
   {date:'14/08/2026', subj:'DPC', type:'Leitura', desc:'Continuação: Atos processuais', amount:null, unit:'', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 03 - Atos processuais (33 pgs).pdf'},
   {date:'14/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'16/08/2026', subj:'DCI', type:'Leitura', desc:'Obrigações - Títulos I e II', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 05.1 - Obrigações (Títulos I + II) (17 pgs).pdf'},
   {date:'16/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 6 (17/08 a 22/08/2026) ----
-  {date:'17/08/2026', subj:'DPC', type:'Questões', desc:'Filtro 57A', amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670197', topics:'Atos'},
+  {date:'17/08/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Atos Processuais', ordem:57, amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670197', topics:'Atos'},
   {date:'17/08/2026', subj:'DCI', type:'Leitura', desc:'Obrigações - Títulos III e IV', amount:24, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 05.2 - Obrigações (Títulos III + IV) (24 pgs).pdf'},
   {date:'17/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'18/08/2026', subj:'DA', type:'Leitura', desc:'Agentes públicos', amount:33, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 03 - Direito administrativo (Agentes públicos) (33 pgs).pdf'},
   {date:'18/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'19/08/2026', subj:'DCI', type:'Questões', desc:'Filtro 48A', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670200', topics:'Obrigações'},
+  {date:'19/08/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Obrigações', ordem:48, amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670200', topics:'Obrigações'},
   {date:'19/08/2026', subj:'DA', type:'Leitura', desc:'Estatuto dos servidores federais (Títulos I e II)', amount:15, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.112-1990 - Estatuto dos Servidores Públicos Federais da União\\DA.L8112.01) Estatuto dos servidores públicos federais (Títulos I e II) (15 pgs).docx_'},
   {date:'19/08/2026', subj:'DCO', type:'Leitura', desc:'Funções essenciais à justiça', amount:11, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 10 - Funções essenciais à Justiça (11 pgs).pdf'},
   {date:'19/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
@@ -742,49 +742,49 @@ const BUILTIN_TASKS = [
   {date:'21/08/2026', subj:'DA', type:'Leitura', desc:'Estatuto dos servidores federais (Título V)', amount:14, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.112-1990 - Estatuto dos Servidores Públicos Federais da União\\DA.L8112.04) Estatuto dos servidores públicos federais (Título V) (14 pgs).pdf'},
   {date:'21/08/2026', subj:'DA', type:'Leitura', desc:'Estatuto dos servidores federais (Título VI)', amount:8, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.112-1990 - Estatuto dos Servidores Públicos Federais da União\\DA.L8112.05) Estatuto dos servidores públicos federais (Título VI) (8 pgs).pdf'},
   {date:'21/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'22/08/2026', subj:'DCO', type:'Questões', desc:'Filtro 9A', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670202', topics:'Funções Essenciais à Justiça'},
-  {date:'22/08/2026', subj:'DT', type:'Questões', desc:'Filtro 30A', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670204', topics:'Dano Moral'},
+  {date:'22/08/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Funções Essenciais à Justiça', ordem:9, amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670202', topics:'Funções Essenciais à Justiça'},
+  {date:'22/08/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Dano Moral', ordem:30, amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670204', topics:'Dano Moral'},
   {date:'22/08/2026', subj:'DT', type:'Leitura', desc:'Teletrabalho', amount:2, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 08 - Direito do trabalho (Teletrabalho) (2 pgs).pdf'},
   {date:'22/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 7 (24/08 a 29/08/2026) ----
-  {date:'24/08/2026', subj:'DA', type:'Questões', desc:'Filtro 15A', amount:68, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670208', topics:'Agentes Públicos + (Lei nº 8.112/90) Regime Jurídico Único dos Servidores'},
+  {date:'24/08/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Agentes Públicos (Lei 8.112)', ordem:15, amount:68, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670208', topics:'Agentes Públicos + (Lei nº 8.112/90) Regime Jurídico Único dos Servidores'},
   {date:'24/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'25/08/2026', subj:'DT', type:'Leitura', desc:'Duração do trabalho', amount:32, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 07 - Direito do trabalho (Duração do trabalho) (32 pgs).pdf'},
   {date:'25/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'26/08/2026', subj:'DPC', type:'Leitura', desc:'Procedimento comum', amount:59, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 05 - Procedimento comum (59 pgs).pdf'},
   {date:'26/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'27/08/2026', subj:'DT', type:'Questões', desc:'Filtro 31A', amount:33, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670210', topics:'Duração do Trabalho & Teletrabalho'},
+  {date:'27/08/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Duração do Trabalho', ordem:31, amount:33, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670210', topics:'Duração do Trabalho & Teletrabalho'},
   {date:'27/08/2026', subj:'DCO', type:'Leitura', desc:'Organização do Estado', amount:22, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 03 - Organização do Estado (22 pgs).pdf'},
   {date:'27/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'28/08/2026', subj:'DPC', type:'Leitura', desc:'Continuação: Procedimento comum', amount:null, unit:'', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 05 - Procedimento comum (59 pgs).pdf'},
   {date:'28/08/2026', subj:'DT', type:'Leitura', desc:'Terceirização', amount:10, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 14 (extra) - Direito do trabalho (Terceirização de serviços e empregado temporário) (10 pgs).pdf'},
   {date:'28/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'29/08/2026', subj:'DCO', type:'Questões', desc:'Filtro 4A', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670214', topics:'Organização do Estado'},
+  {date:'29/08/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Organização do Estado', ordem:4, amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670214', topics:'Organização do Estado'},
   {date:'29/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 8 (31/08 a 05/09/2026) ----
-  {date:'31/08/2026', subj:'DPC', type:'Questões', desc:'Filtro 59A', amount:42, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670215', topics:'Procedimento Comum'},
-  {date:'31/08/2026', subj:'DT', type:'Questões', desc:'Filtro 34A', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670217', topics:'Terceirização'},
+  {date:'31/08/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Procedimento Comum', ordem:59, amount:42, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670215', topics:'Procedimento Comum'},
+  {date:'31/08/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Terceirização', ordem:34, amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670217', topics:'Terceirização'},
   {date:'31/08/2026', subj:'DCO', type:'Leitura', desc:'Poder Executivo', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 07 - Poder Executivo (9 pgs).pdf'},
   {date:'31/08/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'01/09/2026', subj:'DPT', type:'Leitura', desc:'Procedimentos trabalhistas', amount:22, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Capítulo 06 - Direito processual do trabalho (Procedimentos trabalhistas) (22 pgs).pdf'},
   {date:'01/09/2026', subj:'DCO', type:'Leitura', desc:'Poder Judiciário (Introdução)', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 08 - Poder Judiciário (introdução) (13 pgs).pdf'},
   {date:'01/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'02/09/2026', subj:'DCO', type:'Questões', desc:'Filtro 7A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670222', topics:'Poder Executivo'},
+  {date:'02/09/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Poder Executivo', ordem:7, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670222', topics:'Poder Executivo'},
   {date:'02/09/2026', subj:'DCI', type:'Leitura', desc:'Direitos reais + garantias', amount:26, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 08 - Direitos reais + garantias (26 pgs).pdf'},
   {date:'02/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'03/09/2026', subj:'DPT', type:'Questões', desc:'Filtro 41A', amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670225', topics:'Procedimentos Trabalhistas'},
+  {date:'03/09/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Procedimentos Trabalhistas', ordem:41, amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670225', topics:'Procedimentos Trabalhistas'},
   {date:'03/09/2026', subj:'DA', type:'Leitura', desc:'Improbidade administrativa', amount:27, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.429-1992 - Improbidade Administrativa\\DA.Improbidade administrativa (Lei nº 8.429) (27 pgs).pdf'},
   {date:'03/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'04/09/2026', subj:'DCO', type:'Leitura', desc:'Poder Judiciário (Tribunais)', amount:29, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 09 - Poder Judiciário (tribunais) (29 pgs).pdf'},
   {date:'04/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'05/09/2026', subj:'DCI', type:'Questões', desc:'Filtro 50A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670228', topics:'Direitos Reais e Garantias'},
-  {date:'05/09/2026', subj:'DA', type:'Questões', desc:'Filtro 17A', amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670232', topics:'(Lei nº 8.429/92) Lei de Improbidade Administrativa'},
+  {date:'05/09/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Direitos Reais e Garantias', ordem:50, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670228', topics:'Direitos Reais e Garantias'},
+  {date:'05/09/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Lei de Improbidade Administrativa', ordem:17, amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670232', topics:'(Lei nº 8.429/92) Lei de Improbidade Administrativa'},
   {date:'05/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 9 (07/09 a 12/09/2026) ----
-  {date:'07/09/2026', subj:'DCO', type:'Questões', desc:'Filtro 8A', amount:38, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670233', topics:'Poder Judiciário'},
+  {date:'07/09/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Poder Judiciário', ordem:8, amount:38, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670233', topics:'Poder Judiciário'},
   {date:'07/09/2026', subj:'DCO', type:'Leitura', desc:'Poder Legislativo (Organização das Casas Legislativas)', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 05 - Poder Legislativo (organização das casas legislativas) (17 pgs).docx.pdf'},
   {date:'07/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'08/09/2026', subj:'DCO', type:'Leitura', desc:'Poder Legislativo (Processo Legislativo + Tribunal de Contas)', amount:14, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Constitucional\\DCO.Capítulo 06 - Poder Legislativo (processo legislativo + Tribunal de Contas) (14 pgs).pdf'},
@@ -793,12 +793,12 @@ const BUILTIN_TASKS = [
   {date:'09/09/2026', subj:'DPC', type:'Leitura', desc:'Liquidação de sentença + cumprimento de sentença', amount:16, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 06 - Liquidação de sentença + cumprimento de sentença (16 pgs).pdf'},
   {date:'09/09/2026', subj:'DT', type:'Leitura', desc:'Comissão de representação dos empregados, Segurança e Medicina do trabalho e Prescrição', amount:22, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 10 - Direito do trabalho (Comissão de representação dos empregados, Segurança e Medicina do trabalho e Prescrição) (22 pgs).pdf'},
   {date:'09/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'10/09/2026', subj:'DCO', type:'Questões', desc:'Filtro 6A', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670234', topics:'Poder Legislativo'},
-  {date:'10/09/2026', subj:'DPT', type:'Questões', desc:'Filtro 42A', amount:28, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670238', topics:'Liquidação e Execução'},
+  {date:'10/09/2026', subj:'DCO', type:'Questões', desc:'Fazer caderno sobre DCO Poder Legislativo', ordem:6, amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670234', topics:'Poder Legislativo'},
+  {date:'10/09/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Liquidação e Execução', ordem:42, amount:28, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670238', topics:'Liquidação e Execução'},
   {date:'10/09/2026', subj:'DCI', type:'Leitura', desc:'Contratos em geral', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 06.1 - Contratos (contratos em geral) (13 pgs).pdf'},
   {date:'10/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'11/09/2026', subj:'DPC', type:'Questões', desc:'Filtro 60A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670240', topics:'Liquidação e Cumprimento de Sentença'},
-  {date:'11/09/2026', subj:'DT', type:'Questões', desc:'Filtro 33A', amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670242', topics:'Representação dos Empregados, Medicina e Segurança do Trabalho & Prescrição'},
+  {date:'11/09/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Liquidação e Cumprimento de Sentença', ordem:60, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670240', topics:'Liquidação e Cumprimento de Sentença'},
+  {date:'11/09/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Representação, Medicina e Segurança', ordem:33, amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670242', topics:'Representação dos Empregados, Medicina e Segurança do Trabalho & Prescrição'},
   {date:'11/09/2026', subj:'DCI', type:'Leitura', desc:'Contratos em espécie (compra e venda + estimatório + doação)', amount:14, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 06.2 - Contratos (compra e venda + estimatório + doação) (14 pgs).pdf'},
   {date:'11/09/2026', subj:'DCI', type:'Leitura', desc:'Contratos em espécie (locação + empreitada + prestação de serviços + depósito + mandato + transporte + comissão)', amount:19, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 06.3 - Contratos (loc + emp + prest de serv + empreit + dep + mand + trans + comp) (19 pgs).pdf'},
   {date:'11/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
@@ -806,7 +806,7 @@ const BUILTIN_TASKS = [
   {date:'12/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 10 (14/09/2026) ----
-  {date:'14/09/2026', subj:'DCI', type:'Questões', desc:'Filtro 49A', amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670243', topics:'Contratos'},
+  {date:'14/09/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Contratos', ordem:49, amount:24, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670243', topics:'Contratos'},
   {date:'14/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'07/09/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de caso — resolução da questão', amount:null, unit:''},
   {date:'07/09/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de caso — assistir aula', amount:null, unit:''},
@@ -820,17 +820,17 @@ const BUILTIN_TASKS = [
   {date:'16/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'17/09/2026', subj:'DT', type:'Leitura', desc:'Normas especiais e outros contratos', amount:35, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 09 - Direito do trabalho (Normas especiais e outros contratos) (35 pgs).pdf'},
   {date:'17/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'18/09/2026', subj:'DA', type:'Questões', desc:'Filtro 21A', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670249', topics:'Controle da Administração'},
+  {date:'18/09/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Controle da Administração', ordem:21, amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670249', topics:'Controle da Administração'},
   {date:'18/09/2026', subj:'DPC', type:'Leitura', desc:'Procedimentos especiais', amount:15, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 07 - Procedimentos especiais (15 pgs).pdf'},
   {date:'18/09/2026', subj:'DA', type:'Leitura', desc:'Licitações (disposições preliminares)', amount:15, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 14.133-2021 - Licitações e contratos administrativos\\DA.NLL.01) Licitações (disposições preliminares) (15 pgs).pdf'},
   {date:'18/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'19/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 11 (21 a 27/09/2026) - cronograma 3 (mentoria) ----
-  {date:'21/09/2026', subj:'DT', type:'Questões', desc:'Filtro 32A', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670252', topics:'Normas Especiais'},
+  {date:'21/09/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Normas Especiais', ordem:32, amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670252', topics:'Normas Especiais'},
   {date:'21/09/2026', subj:'DA', type:'Leitura', desc:'Licitações (processo licitatório)', amount:30, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 14.133-2021 - Licitações e contratos administrativos\\DA.NLL.02) Licitações (processo licitatório) (30 pgs).pdf'},
   {date:'21/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'22/09/2026', subj:'DPC', type:'Questões', desc:'Filtro 61A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670259', topics:'Procedimentos Especiais'},
+  {date:'22/09/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Procedimentos Especiais', ordem:61, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670259', topics:'Procedimentos Especiais'},
   {date:'22/09/2026', subj:'DA', type:'Leitura', desc:'Licitações (contratação direta)', amount:8, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 14.133-2021 - Licitações e contratos administrativos\\DA.NLL.03) Licitações (contratação direta) (8 pgs).pdf'},
   {date:'22/09/2026', subj:'DA', type:'Leitura', desc:'Licitações (alienação + procedimentos auxiliares)', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 14.133-2021 - Licitações e contratos administrativos\\DA.NLL.04) Licitações (alienação + procedimentos auxiliares) (9 pgs).pdf'},
   {date:'22/09/2026', subj:'DA', type:'Leitura', desc:'Intervenção do Estado na propriedade', amount:16, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 09 - Direito administrativo (Intervenção do Estado na propriedade) (16 pgs).pdf'},
@@ -838,8 +838,8 @@ const BUILTIN_TASKS = [
   {date:'23/09/2026', subj:'DPT', type:'Leitura', desc:'Recursos', amount:26, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Capítulo 08 - Direito processual do trabalho (Recursos) (46 pgs).pdf'},
   {date:'23/09/2026', subj:'DPT', type:'Leitura', desc:'Instrução Normativa nº 38', amount:10, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.IN 38 (extra) (10 pgs).pdf'},
   {date:'23/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'24/09/2026', subj:'DA', type:'Questões', desc:'Filtro 18A', amount:65, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670262', topics:'(Lei nº 14.133/2021) Licitações'},
-  {date:'24/09/2026', subj:'DA', type:'Questões', desc:'Filtro 23A', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670266', topics:'Intervenção na Propriedade Privada'},
+  {date:'24/09/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Licitações', ordem:18, amount:65, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670262', topics:'(Lei nº 14.133/2021) Licitações'},
+  {date:'24/09/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Intervenção na Propriedade Privada', ordem:23, amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670266', topics:'Intervenção na Propriedade Privada'},
   {date:'24/09/2026', subj:'DPT', type:'Leitura', desc:'Instrução Normativa nº 40', amount:5, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.IN 40 (extra) (5 pgs).pdf'},
   {date:'24/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'25/09/2026', subj:'DPT', type:'Leitura', desc:'Continuação: Recursos', amount:20, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Capítulo 08 - Direito processual do trabalho (Recursos) (46 pgs).pdf'},
@@ -849,7 +849,7 @@ const BUILTIN_TASKS = [
   {date:'27/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 12 (28/09 a 04/10/2026) - cronograma 3 (mentoria) ----
-  {date:'28/09/2026', subj:'DPT', type:'Questões', desc:'Filtro 43A', amount:51, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670269', topics:'Recursos'},
+  {date:'28/09/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Recursos', ordem:43, amount:51, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670269', topics:'Recursos'},
   {date:'28/09/2026', subj:'DPC', type:'Leitura', desc:'Continuação: Execução', amount:15, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 08 - Execução (46 pgs).pdf'},
   {date:'28/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'29/09/2026', subj:'DPC', type:'Leitura', desc:'Continuação: Execução', amount:11, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 08 - Execução (46 pgs).pdf'},
@@ -858,25 +858,25 @@ const BUILTIN_TASKS = [
   {date:'30/09/2026', subj:'DA', type:'Leitura', desc:'Contratos Administrativos', amount:30, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 14.133-2021 - Licitações e contratos administrativos\\DA.Contratos Administrativos (30 pgs).pdf'},
   {date:'30/09/2026', subj:'DA', type:'Leitura', desc:'Lei dos usuários dos serviços públicos', amount:10, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 13.460-2017 - Lei dos Usuários dos Serviços Públicos\\DA.Lei dos direitos do usuário dos serviços públicos (Lei nº 13.460) (10 pgs).pdf'},
   {date:'30/09/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'01/10/2026', subj:'DPC', type:'Questões', desc:'Filtro 62A', amount:28, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670272', topics:'Execução'},
-  {date:'01/10/2026', subj:'DA', type:'Questões', desc:'Filtro 16A', amount:28, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670275', topics:'(Lei nº 9.784/99) Processo Administrativo no Âmbito Federal'},
+  {date:'01/10/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Execução', ordem:62, amount:28, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670272', topics:'Execução'},
+  {date:'01/10/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Processo Administrativo (Lei 9.784)', ordem:16, amount:28, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670275', topics:'(Lei nº 9.784/99) Processo Administrativo no Âmbito Federal'},
   {date:'01/10/2026', subj:'DA', type:'Leitura', desc:'Serviços Públicos', amount:41, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 10 - Direito administrativo (Serviços públicos) + Lei de usuários (41 pgs).pdf'},
   {date:'01/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'02/10/2026', subj:'DA', type:'Questões', desc:'Filtro 19A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670277', topics:'(Lei nº 14.133/2021) Contratos Licitatórios'},
+  {date:'02/10/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Contratos Licitatórios', ordem:19, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670277', topics:'(Lei nº 14.133/2021) Contratos Licitatórios'},
   {date:'02/10/2026', subj:'DA', type:'Leitura', desc:'Continuação: Serviços Públicos', amount:null, unit:'', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Doutrina\\DA.Capítulo 10 - Direito administrativo (Serviços públicos) + Lei de usuários (41 pgs).pdf'},
   {date:'02/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'03/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'04/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
 
   // ---- Semana 13 (05 a 10/10/2026) - cronograma 3 (mentoria) ----
-  {date:'05/10/2026', subj:'DA', type:'Questões', desc:'Filtro 24A', amount:40, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670278', topics:'Serviços Públicos'},
+  {date:'05/10/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Serviços Públicos', ordem:24, amount:40, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670278', topics:'Serviços Públicos'},
   {date:'05/10/2026', subj:'DPC', type:'Leitura', desc:'Procedimentos nos Tribunais', amount:33, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 09 - Procedimentos nos Tribunais (33 pgs).pdf'},
   {date:'05/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'06/10/2026', subj:'DPC', type:'Leitura', desc:'Continuação: Procedimentos nos Tribunais', amount:null, unit:'', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Capítulo 09 - Procedimentos nos Tribunais (33 pgs).pdf'},
   {date:'06/10/2026', subj:'DT', type:'Leitura', desc:'Teses de Repercussão Geral do STF em matéria trabalhista', amount:19, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Jurisprudência\\Teses de Repercussão Geral do STF em matéria trabalhista por assunto (19 pgs).pdf'},
   {date:'06/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'07/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
-  {date:'08/10/2026', subj:'DPC', type:'Questões', desc:'Filtro 63A', amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670281', topics:'Procedimentos nos Tribunais'},
+  {date:'08/10/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Procedimentos nos Tribunais', ordem:63, amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670281', topics:'Procedimentos nos Tribunais'},
   {date:'08/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'09/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
   {date:'10/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:''},
@@ -896,7 +896,7 @@ const BUILTIN_TASKS = [
   {date:'10/10/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso: refazer um que você já fez', amount:null, unit:'', mins:45},
   {date:'11/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'12/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards (feriado: N. Sra. Aparecida)', amount:null, unit:'', mins:30},
-  {date:'13/10/2026', subj:'INF', type:'Questões', desc:'Internet I a III', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15245742', mins:20},
+  {date:'13/10/2026', subj:'INF', type:'Questões', desc:'Fazer caderno sobre INF Internet I-III', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15245742', mins:20},
   {date:'13/10/2026', subj:'INF', type:'Leitura', desc:'Internet IV - Google Workspace', amount:14, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Informática\\CAPÍTULO 01 - Internet - Parte IV - Google Workspace (14 págs).pdf', mins:45},
   {date:'13/10/2026', subj:'INF', type:'Leitura', desc:'Segurança da Informação', amount:12, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Informática\\CAPÍTULO 02 - Segurança da Informação (12 págs).pdf', mins:39},
   {date:'13/10/2026', subj:'INF', type:'Leitura', desc:'Redes de Computadores', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Informática\\CAPÍTULO 03 - Redes de Computadores (9 págs).pdf', mins:29},
@@ -905,47 +905,47 @@ const BUILTIN_TASKS = [
   {date:'14/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.1 Ortografia, Crase e Pontuação', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 1 - Ortografia, Crase e Pontuação (7 páginas).pdf', mins:23},
   {date:'14/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.2 Morfologia: Verbos e Conjunções (parte 1)', amount:20, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 2 - Morfologia - Verbos e Conjunções (31 páginas).pdf', mins:65},
   {date:'14/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:30},
-  {date:'15/10/2026', subj:'INF', type:'Questões', desc:'Internet IV - Google Workspace', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250999', mins:28},
-  {date:'15/10/2026', subj:'INF', type:'Questões', desc:'Segurança da Informação', amount:9, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250985', mins:21},
-  {date:'15/10/2026', subj:'INF', type:'Questões', desc:'Redes de Computadores', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250993', mins:9},
+  {date:'15/10/2026', subj:'INF', type:'Questões', desc:'Fazer caderno sobre INF Internet IV Workspace', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250999', mins:28},
+  {date:'15/10/2026', subj:'INF', type:'Questões', desc:'Fazer caderno sobre INF Seguranca da Informacao', amount:9, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250985', mins:21},
+  {date:'15/10/2026', subj:'INF', type:'Questões', desc:'Fazer caderno sobre INF Redes de Computadores', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250993', mins:9},
   {date:'15/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.2 Morfologia: Verbos e Conjunções (parte 2)', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 2 - Morfologia - Verbos e Conjunções (31 páginas).pdf', mins:49},
   {date:'15/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.3 Sintaxe', amount:12, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 3 - Sintaxe (12 páginas).pdf', mins:46},
   {date:'15/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'16/10/2026', subj:'PORT', type:'Questões', desc:'Pt.1 Ortografia, Crase e Pontuação', amount:17, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251217', mins:27},
+  {date:'16/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Ortografia, Crase e Pontuação', amount:17, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251217', mins:27},
   {date:'16/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.4 Reescritura de texto', amount:5, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 4 - Reescritura de texto (5 páginas).pdf', mins:19},
   {date:'16/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.5 Figuras de Linguagem', amount:12, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 5 - Figuras de Linguagem (12 páginas).pdf', mins:46},
   {date:'16/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.6 Discurso', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 6 - Discurso (7 páginas).pdf', mins:27},
   {date:'16/10/2026', subj:'PORT', type:'Leitura', desc:'Pt.7 Compreensão e Interpretação Textual', amount:6, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Português\\Português pt. 7 - Compreensão e Interpretação Textual (6 páginas).pdf', mins:23},
   {date:'16/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'17/10/2026', subj:'INF', type:'Questões', desc:'Sistemas Operacionais', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250995', mins:25},
+  {date:'17/10/2026', subj:'INF', type:'Questões', desc:'Fazer caderno sobre INF Sistemas Operacionais', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250995', mins:25},
   {date:'17/10/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso: refazer um que você já fez', amount:null, unit:'', mins:45},
   {date:'17/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'18/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'19/10/2026', subj:'PORT', type:'Questões', desc:'Pt.2 Morfologia: Verbos e Conjunções', amount:44, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251225', mins:145},
-  {date:'19/10/2026', subj:'PORT', type:'Questões', desc:'Pt.3 Sintaxe', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251259', mins:19},
-  {date:'19/10/2026', subj:'PORT', type:'Questões', desc:'Pt.4 Reescritura de texto', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:11},
+  {date:'19/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Verbos e Conjunções', amount:44, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251225', mins:145},
+  {date:'19/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Sintaxe', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251259', mins:19},
+  {date:'19/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Reescritura de Texto', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:11},
   {date:'19/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'19/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
-  {date:'20/10/2026', subj:'PORT', type:'Questões', desc:'Pt.7 Compreensão e Interpretação Textual', amount:43, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251268', mins:142},
+  {date:'20/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Interpretação Textual', amount:43, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251268', mins:142},
   {date:'20/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
   {date:'20/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'21/10/2026', subj:'PORT', type:'Questões', desc:'Pt.5 Figuras de Linguagem', amount:42, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251229', mins:139},
+  {date:'21/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Figuras de Linguagem', amount:42, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251229', mins:139},
   {date:'21/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
   {date:'21/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'22/10/2026', subj:'PORT', type:'Questões', desc:'Pt.6 Discurso', amount:36, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251239', mins:119},
+  {date:'22/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Discurso', amount:36, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251239', mins:119},
   {date:'22/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
   {date:'22/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'23/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
-  {date:'23/10/2026', subj:'PORT', type:'Questões', desc:'Pt.1 Ortografia, Crase e Pontuação (complemento: só as não resolvidas)', amount:33, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251217', mins:109},
+  {date:'23/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Ortografia, Crase e Pontuação (complemento: só as não resolvidas)', amount:33, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251217', mins:109},
   {date:'23/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'24/10/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso nº 1 (curso Rezende), enviar até 27/10', amount:null, unit:'', mins:45},
   {date:'24/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'25/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'26/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
-  {date:'26/10/2026', subj:'PORT', type:'Questões', desc:'Pt.3 Sintaxe (complemento: só as não resolvidas)', amount:40, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251259', mins:132},
+  {date:'26/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Sintaxe (complemento: só as não resolvidas)', amount:40, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251259', mins:132},
   {date:'26/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'27/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
-  {date:'27/10/2026', subj:'PORT', type:'Questões', desc:'Pt.4 Reescritura de texto (complemento: só as não resolvidas)', amount:35, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:116},
+  {date:'27/10/2026', subj:'PORT', type:'Questões', desc:'Fazer caderno sobre PORT Reescritura de Texto (complemento: só as não resolvidas)', amount:35, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:116},
   {date:'27/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'28/10/2026', subj:'-', type:'Estudo de Caso', desc:'Ver videoaula do curso Rezende de Estudo de Caso', amount:null, unit:'', mins:30},
   {date:'28/10/2026', subj:'RLM', type:'Questões', desc:'Questões 1 a 6', amount:6, unit:'questões', file:'C:\\Users\\Administrador\\Desktop\\TRT\\RLM\\Raciocínio Lógico Matemático (RLM) por assunto (110 pgs).pdf', mins:37},
@@ -969,21 +969,21 @@ const BUILTIN_TASKS = [
   {date:'29/10/2026', subj:'DPT', type:'Leitura', desc:'Seguro Garantia Judicial', amount:3, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual do Trabalho\\DPT.Seguro Garantia Judicial (extra) (3 pgs).pdf', mins:7},
   {date:'29/10/2026', subj:'DT', type:'Leitura', desc:'Cap. 12 Comissão de Conciliação Prévia', amount:2, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 12 (extra) - Direito do trabalho (Comissão de Conciliação Prévia) (2 pgs).pdf', mins:5},
   {date:'29/10/2026', subj:'DT', type:'Leitura', desc:'Cap. 15 Lei do FGTS', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 15 (extra) - Direito do trabalho (Lei do FGTS) (7 pgs).pdf', mins:19},
-  {date:'30/10/2026', subj:'DPT', type:'Questões', desc:'IN 39', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251654', mins:31},
+  {date:'30/10/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT IN 39', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251654', mins:31},
   {date:'30/10/2026', subj:'DT', type:'Leitura', desc:'Cap. 13 arts. 611-A e 611-B', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT.Capítulo 13 (extra) - Direito do trabalho (arts. 611-A e 611-B da CLT) (13 pgs).pdf', mins:35},
   {date:'30/10/2026', subj:'DCT', type:'Leitura', desc:'Direito coletivo do trabalho (CLT)', amount:16, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Coletivo do Trabalho\\DCT.Direito coletivo do trabalho (CLT) (16 pgs).pdf', mins:53},
   {date:'30/10/2026', subj:'DCT', type:'Leitura', desc:'Súmulas + OJs + IRR', amount:10, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Coletivo do Trabalho\\DCT. Súmulas + OJs + IRR (10 pgs).pdf', mins:33},
   {date:'30/10/2026', subj:'DT', type:'Leitura', desc:'Legislação aplicada (CLT) (parte 1)', amount:4, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT. Capítulo extra - Direito do Trabalho (Legislação aplicada - CLT) (60 pgs).pdf', mins:11},
-  {date:'31/10/2026', subj:'DPT', type:'Questões', desc:'LC 75', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251647', mins:4},
-  {date:'31/10/2026', subj:'DPT', type:'Questões', desc:'Seguro Garantia Judicial', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251590', mins:1},
+  {date:'31/10/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT LC 75 MPT', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251647', mins:4},
+  {date:'31/10/2026', subj:'DPT', type:'Questões', desc:'Fazer caderno sobre DPT Seguro Garantia Judicial', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251590', mins:1},
   {date:'31/10/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso: refazer um que você já fez', amount:null, unit:'', mins:45},
   {date:'31/10/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'01/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'02/11/2026', subj:'DPT', type:'Questões', desc:'CLT: legislação aplicada', amount:34, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15344484', mins:48},
-  {date:'02/11/2026', subj:'DT', type:'Questões', desc:'Cap. 15 Lei do FGTS', amount:17, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251309', mins:23},
+  {date:'02/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Lei do FGTS', amount:17, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251309', mins:23},
   {date:'02/11/2026', subj:'DT', type:'Leitura', desc:'Legislação aplicada (CLT) (parte 2)', amount:34, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT. Capítulo extra - Direito do Trabalho (Legislação aplicada - CLT) (60 pgs).pdf', mins:93},
   {date:'02/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards (feriado: Finados)', amount:null, unit:'', mins:15},
-  {date:'05/11/2026', subj:'DT', type:'Questões', desc:'Cap. 13 arts. 611-A e 611-B', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251313', mins:20},
+  {date:'05/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT 611-A e 611-B', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251313', mins:20},
   {date:'03/11/2026', subj:'DCT', type:'Questões', desc:'Direito coletivo do trabalho', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251317', mins:15},
   {date:'05/11/2026', subj:'DT', type:'Leitura', desc:'Legislação aplicada (CLT) (parte 3)', amount:22, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\DT. Capítulo extra - Direito do Trabalho (Legislação aplicada - CLT) (60 pgs).pdf', mins:60},
   {date:'03/11/2026', subj:'DCT', type:'Leitura', desc:'Lei de Greve', amount:4, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Coletivo do Trabalho\\DCT.Lei de Greve (4 pgs).pdf', mins:13},
@@ -996,69 +996,69 @@ const BUILTIN_TASKS = [
   {date:'13/11/2026', subj:'DCI', type:'Leitura', desc:'Cap. 10 Direito das sucessões', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Civil\\DCI.Capítulo 10 - Direito das sucessões (17 pgs).pdf', mins:65},
   {date:'04/11/2026', subj:'DPC', type:'Leitura', desc:'Lei da ACP (7.347/85)', amount:6, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Lei ACP (7347_85) (6 pgs).pdf', mins:20},
   {date:'04/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'04/11/2026', subj:'DT', type:'Questões', desc:'Rescisão por acordo (art. 484-A)', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15344477', mins:14},
-  {date:'05/11/2026', subj:'DCT', type:'Questões', desc:'Lei de Greve', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251320', mins:10},
-  {date:'05/11/2026', subj:'DCI', type:'Questões', desc:'Lei do Bem de família (Lei 8.009 - impenhorabilidade do bem de família)', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15508590', mins:6},
-  {date:'05/11/2026', subj:'DCI', type:'Questões', desc:'Nome empresarial', amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262244', mins:2},
+  {date:'04/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Rescisao por acordo 484-A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15344477', mins:14},
+  {date:'05/11/2026', subj:'DCT', type:'Questões', desc:'Fazer caderno sobre DCT Lei de Greve', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251320', mins:10},
+  {date:'05/11/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre Lei do Bem de família (Lei 8.0', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15508590', mins:6},
+  {date:'05/11/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre CIV Nome Empresarial', amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262244', mins:2},
   {date:'06/11/2026', subj:'DPC', type:'Leitura', desc:'Lei 9.099 (JEC)', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Lei 9099 (Juizados Especiais Cíveis) (13 pgs).pdf', mins:43},
   {date:'10/11/2026', subj:'DPC', type:'Leitura', desc:'Mandado de Segurança', amount:10, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Processual Civil\\DPC.Mandado de Seguranca (10 pgs).pdf', mins:33},
   {date:'06/11/2026', subj:'DT', type:'Leitura', desc:'Convenção 87 da OIT', amount:8, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\Letra de Lei\\Convenção nº 87 da OIT (8 pgs).pdf', mins:22},
   {date:'12/11/2026', subj:'LEG', type:'Leitura', desc:'Tribunal Penal Internacional', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direitos Humanos\\Letra de Lei\\Tribunal Penal Internacional (7 páginas).pdf', mins:23},
   {date:'06/11/2026', subj:'DA', type:'Leitura', desc:'LAI (Lei 12.527) (parte 1)', amount:3, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei de Acesso à Informação - Lei nº 12.527_2011 (20 páginas).pdf', mins:11},
   {date:'05/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'13/11/2026', subj:'DCI', type:'Questões', desc:'Cap. 09 Direito de família', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251283', mins:18},
+  {date:'13/11/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre CIV Direito de Familia', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251283', mins:18},
   {date:'06/11/2026', subj:'DA', type:'Leitura', desc:'LAI (Lei 12.527) (parte 2)', amount:17, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei de Acesso à Informação - Lei nº 12.527_2011 (20 páginas).pdf', mins:63},
   {date:'11/11/2026', subj:'DH', type:'Leitura', desc:'Cap. 03 DUDH, PIDCP e PIDESC', amount:20, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direitos Humanos\\Doutrina\\Capítulo 03 - Direitos humanos (Declaração Universal dos Direitos Humanos + PIDCP e PIDESC) (20 pgs).pdf', mins:66},
   {date:'05/11/2026', subj:'LEG', type:'Leitura', desc:'Res. CNJ 492 (perspectiva de gênero)', amount:4, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Resoluções\\Resolução nº 492 do CNJ (4 páginas).pdf', mins:13},
   {date:'06/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'16/11/2026', subj:'DCI', type:'Questões', desc:'Cap. 10 Direito das sucessões', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251285', mins:13},
-  {date:'05/11/2026', subj:'DPC', type:'Questões', desc:'Lei da ACP', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251572', mins:4},
-  {date:'12/11/2026', subj:'DPC', type:'Questões', desc:'Mandado de Segurança', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251527', mins:5},
+  {date:'16/11/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre CIV Direito das Sucessoes', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251285', mins:13},
+  {date:'05/11/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Acao Civil Publica', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251572', mins:4},
+  {date:'12/11/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Mandado de Seguranca', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251527', mins:5},
   {date:'07/11/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso nº 2 (curso Rezende), enviar até 10/11', amount:null, unit:'', mins:45},
   {date:'07/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'08/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'09/11/2026', subj:'DPC', type:'Questões', desc:'Lei 9.099', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251584', mins:13},
-  {date:'09/11/2026', subj:'DT', type:'Questões', desc:'Convenção 87 da OIT', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262245', mins:5},
-  {date:'14/11/2026', subj:'LEG', type:'Questões', desc:'Tribunal Penal Internacional', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262216', mins:8},
-  {date:'09/11/2026', subj:'DA', type:'Questões', desc:'LAI', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262242', mins:29},
-  {date:'13/11/2026', subj:'DH', type:'Questões', desc:'Direitos Humanos, Caps. 01 a 03', amount:32, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262241', mins:44},
-  {date:'07/11/2026', subj:'LEG', type:'Questões', desc:'Res. CNJ 492', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262247', mins:4},
+  {date:'09/11/2026', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre DPC Lei 9.099 JEC', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251584', mins:13},
+  {date:'09/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT OIT 87', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262245', mins:5},
+  {date:'14/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre LEG TPI', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262216', mins:8},
+  {date:'09/11/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA LAI', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262242', mins:29},
+  {date:'13/11/2026', subj:'DH', type:'Questões', desc:'Fazer caderno sobre DH Direitos Humanos', amount:32, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262241', mins:44},
+  {date:'07/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre LEG Res 492 CNJ', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262247', mins:4},
   {date:'06/11/2026', subj:'LEG', type:'Leitura', desc:'Res. CSJT 368 (equidade)', amount:11, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Resoluções\\Resolução nº 368 do CSJT (11 páginas).pdf', mins:36},
   {date:'12/11/2026', subj:'DA', type:'Leitura', desc:'Abuso de autoridade (Lei 13.869)', amount:14, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei de Abuso de Autoridade (+CRIMES) - Lei nº 13.869_2019.pdf', mins:52},
   {date:'09/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'09/11/2026', subj:'DA', type:'Leitura', desc:'LGPD (Lei 13.709)', amount:26, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei Geral de Proteção de Dados (LGPD) - Lei nº 13.709_2018 (26 páginas).docx (1).pdf', mins:96},
   {date:'16/11/2026', subj:'LEG', type:'Leitura', desc:'Res. CNJ 400 (sustentabilidade)', amount:13, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Resoluções\\Resolução nº 400 do CNJ (Alterada pela Resolução nº 550) (13 páginas).pdf', mins:43},
-  {date:'18/11/2026', subj:'DA', type:'Questões', desc:'Administração Pública (TJAA)', amount:41, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496270', mins:55},
+  {date:'18/11/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre Adm Pública TJAA (sem PDF)', amount:41, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496270', mins:55},
   {date:'10/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'09/11/2026', subj:'LEG', type:'Questões', desc:'Res. CSJT 368', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262236', mins:8},
-  {date:'14/11/2026', subj:'DA', type:'Questões', desc:'Abuso de autoridade (Lei 13.869)', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406585', mins:22},
+  {date:'09/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre LEG Res 368 CSJT', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262236', mins:8},
+  {date:'14/11/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Abuso de Autoridade 13869', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406585', mins:22},
   {date:'16/11/2026', subj:'LEG', type:'Leitura', desc:'Regimento Interno do TRT-8 (maior incidência)', amount:34, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Regimento Interno\\RI TRT8 - maior incidencia (34 pgs).pdf', mins:112},
   {date:'18/11/2026', subj:'LEG', type:'Leitura', desc:'Código de Ética do TRT-8 (com a cartilha) (parte 1)', amount:6, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Código de Ética\\Código de Ética TRT8 (11 pgs).pdf', mins:20},
   {date:'11/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'11/11/2026', subj:'DA', type:'Questões', desc:'LGPD', amount:30, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262243', mins:48},
-  {date:'18/11/2026', subj:'LEG', type:'Questões', desc:'Res. CNJ 400', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262246', mins:24},
+  {date:'11/11/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA LGPD', amount:30, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262243', mins:48},
+  {date:'18/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre LEG Res 400 CNJ', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262246', mins:24},
   {date:'19/11/2026', subj:'LEG', type:'Leitura', desc:'Código de Ética do TRT-8 (com a cartilha) (parte 2)', amount:12, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Código de Ética\\Código de Ética TRT8 (11 pgs).pdf', mins:39},
   {date:'20/11/2026', subj:'LEG', type:'Leitura', desc:'Resolução nº 65/2025 do TRT-8 (política de assédio)', amount:16, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Noções de Legislação\\Resoluções\\Resolução nº 65_2025 do TRT8 (16 pgs).pdf', mins:53},
   {date:'12/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'23/11/2026', subj:'PCD', type:'Leitura', desc:'Estatuto da Pessoa com Deficiência (Lei 13.146)', amount:31, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Pessoas com Deficiência (PCD)\\Letra de Lei\\Estatuto da Pessoa com Deficiência (Lei nº 13.146) (31 páginas).pdf', mins:102},
-  {date:'26/11/2026', subj:'DCI', type:'Questões', desc:'Direito de Empresa (CC arts. 966 e ss.)', amount:27, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496276', mins:36},
+  {date:'26/11/2026', subj:'DCI', type:'Questões', desc:'Fazer caderno sobre DCI Direito de Empresa (sem PDF)', amount:27, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496276', mins:36},
   {date:'13/11/2026', subj:'DT', type:'Leitura', desc:'Lei do Trabalho Avulso (Lei 12.023)', amount:7, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Direito do Trabalho\\Letra de Lei\\Lei do Trabalho Avulso (Lei nº 12.023) (7 pgs).pdf', mins:19},
   {date:'13/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'18/11/2026', subj:'LEG', type:'Questões', desc:'Regimento Interno do TRT-8', amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406434', mins:27},
+  {date:'18/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre Leg RI TRT8 Regimento Interno', amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406434', mins:27},
   {date:'14/11/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso: refazer um que você já fez', amount:null, unit:'', mins:45},
   {date:'14/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'15/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'21/11/2026', subj:'LEG', type:'Questões', desc:'Código de Ética do TRT-8', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406435', mins:7},
-  {date:'24/11/2026', subj:'DT', type:'Questões', desc:'Lei do Trabalho Avulso (Lei 12.023)', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15407249', mins:4},
+  {date:'21/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre Leg CE TRT8 Codigo de Etica', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406435', mins:7},
+  {date:'24/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Trabalho Avulso 12023', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15407249', mins:4},
   {date:'23/11/2026', subj:'PCD', type:'Leitura', desc:'Legislação extravagante de PCD', amount:35, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Pessoas com Deficiência (PCD)\\Letra de Lei\\Legislação Extravagante de PCD (35 páginas).pdf', mins:115},
   {date:'09/11/2026', subj:'DCT', type:'Leitura', desc:'Jurisprudência: DCT: Súmulas + OJs + IRR', amount:9, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Jurisprudência\\Direito coletivo do trabalho (Súmulas + OJs + IRR) (9 pgs).pdf', mins:30},
   {date:'16/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'24/11/2026', subj:'DA', type:'Questões', desc:'Terceiro setor e OSCs (Lei 13.019)', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406589', mins:10},
-  {date:'20/11/2026', subj:'DT', type:'Questões', desc:'Lei Emprega + Mulheres (Lei 14.457)', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406592', mins:4},
-  {date:'19/11/2026', subj:'DT', type:'Questões', desc:'Igualdade salarial (Lei 14.611)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496289', mins:2},
+  {date:'24/11/2026', subj:'DA', type:'Questões', desc:'Fazer caderno sobre DA Terceiro Setor OSC 13019', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406589', mins:10},
+  {date:'20/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Emprega Mais Mulheres 14457', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406592', mins:4},
+  {date:'19/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Igualdade salarial Lei 14.611 (sem PDF)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496289', mins:2},
   {date:'10/11/2026', subj:'DT', type:'Leitura', desc:'Jurisprudência: DT: Súmulas + OJs + IRR (parte 1)', amount:25, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Jurisprudência\\Direito do trabalho (Súmulas + OJs + IRR) (75 pgs).pdf', mins:82},
   {date:'17/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'25/11/2026', subj:'PCD', type:'Questões', desc:'Pessoa com Deficiência (Estatuto e legislação extravagante)', amount:62, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406568', mins:84},
+  {date:'25/11/2026', subj:'PCD', type:'Questões', desc:'Fazer caderno sobre Leg PCD Pessoa com Deficiencia', amount:62, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406568', mins:84},
   {date:'10/11/2026', subj:'DT', type:'Leitura', desc:'Jurisprudência: DT: Súmulas + OJs + IRR (parte 2)', amount:24, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Jurisprudência\\Direito do trabalho (Súmulas + OJs + IRR) (75 pgs).pdf', mins:79},
   {date:'18/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'12/11/2026', subj:'DT', type:'Leitura', desc:'Jurisprudência: DT: Súmulas + OJs + IRR (parte 3)', amount:26, unit:'páginas', file:'C:\\Users\\Administrador\\Desktop\\TRT\\Jurisprudência\\Direito do trabalho (Súmulas + OJs + IRR) (75 pgs).pdf', mins:86},
@@ -1092,83 +1092,83 @@ const BUILTIN_TASKS = [
   {date:'28/11/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso: refazer um que você já fez', amount:null, unit:'', mins:45},
   {date:'28/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'20/12/2026', subj:'RLM', type:'Questões', desc:'Refazer só as erradas: RLM', amount:11, unit:'questões', mins:53},
-  {date:'20/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 13A', amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670136', topics:'Atos Administrativos', mins:37},
+  {date:'20/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Atos Administrativos', ordem:13, amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670136', topics:'Atos Administrativos', mins:37},
   {date:'29/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 15A', amount:69, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670208', topics:'Agentes Públicos + (Lei nº 8.112/90) Regime Jurídico Único dos Servidores', mins:110},
-  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 16A', amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670275', topics:'(Lei nº 9.784/99) Processo Administrativo no Âmbito Federal', mins:46},
+  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Agentes Públicos (Lei 8.112)', ordem:15, amount:69, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670208', topics:'Agentes Públicos + (Lei nº 8.112/90) Regime Jurídico Único dos Servidores', mins:110},
+  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Processo Administrativo (Lei 9.784)', ordem:16, amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670275', topics:'(Lei nº 9.784/99) Processo Administrativo no Âmbito Federal', mins:46},
   {date:'30/11/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'21/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 18A', amount:66, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670262', topics:'(Lei nº 14.133/2021) Licitações', mins:105},
-  {date:'21/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 12A', amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670116', topics:'Administração Pública', mins:40},
-  {date:'21/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 20A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670167', topics:'Responsabilidade Civil do Estado', mins:19},
+  {date:'21/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Licitações', ordem:18, amount:66, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670262', topics:'(Lei nº 14.133/2021) Licitações', mins:105},
+  {date:'21/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Administração Pública', ordem:12, amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670116', topics:'Administração Pública', mins:40},
+  {date:'21/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Responsabilidade Civil do Estado', ordem:20, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670167', topics:'Responsabilidade Civil do Estado', mins:19},
   {date:'01/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 24A', amount:40, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670278', topics:'Serviços Públicos', mins:64},
-  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 17A', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670232', topics:'(Lei nº 8.429/92) Lei de Improbidade Administrativa', mins:35},
-  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 19A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670277', topics:'(Lei nº 14.133/2021) Contratos Licitatórios', mins:30},
-  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 21A', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670249', topics:'Controle da Administração', mins:25},
-  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 22A', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670152', topics:'Bens Públicos', mins:11},
+  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Serviços Públicos', ordem:24, amount:40, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670278', topics:'Serviços Públicos', mins:64},
+  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Lei de Improbidade Administrativa', ordem:17, amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670232', topics:'(Lei nº 8.429/92) Lei de Improbidade Administrativa', mins:35},
+  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Contratos Licitatórios', ordem:19, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670277', topics:'(Lei nº 14.133/2021) Contratos Licitatórios', mins:30},
+  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Controle da Administração', ordem:21, amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670249', topics:'Controle da Administração', mins:25},
+  {date:'22/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Bens Públicos', ordem:22, amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670152', topics:'Bens Públicos', mins:11},
   {date:'02/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 14A', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670137', topics:'Poderes Administrativos', mins:24},
-  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 11A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670103', topics:'Introdução e Princípios', mins:16},
-  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer Filtro 23A', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670266', topics:'Intervenção na Propriedade Privada', mins:6},
-  {date:'23/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 3A', amount:56, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670125', topics:'Direitos Sociais e Políticos', mins:67},
-  {date:'23/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 8A', amount:39, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670233', topics:'Poder Judiciário', mins:46},
+  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Poderes Administrativos', ordem:14, amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670137', topics:'Poderes Administrativos', mins:24},
+  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Introdução e Princípios', ordem:11, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670103', topics:'Introdução e Princípios', mins:16},
+  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Intervenção na Propriedade Privada', ordem:23, amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670266', topics:'Intervenção na Propriedade Privada', mins:6},
+  {date:'23/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Direitos Sociais e Políticos', ordem:3, amount:56, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670125', topics:'Direitos Sociais e Políticos', mins:67},
+  {date:'23/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Poder Judiciário', ordem:8, amount:39, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670233', topics:'Poder Judiciário', mins:46},
   {date:'03/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 2A', amount:27, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670111', topics:'Princípios e Direitos Individuais', mins:32},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 4A', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670214', topics:'Organização do Estado', mins:26},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 6A', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670234', topics:'Poder Legislativo', mins:19},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 9A', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670202', topics:'Funções Essenciais à Justiça', mins:17},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 5A', amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670157', topics:'Administração Pública', mins:15},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 10A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670144', topics:'Controle de Constitucionalidade', mins:12},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 7A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670222', topics:'Poder Executivo', mins:12},
-  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer Filtro 1A', amount:9, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670074', topics:'Teoria da Constituição', mins:11},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Princípios e Direitos Individuais', ordem:2, amount:27, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670111', topics:'Princípios e Direitos Individuais', mins:32},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Organização do Estado', ordem:4, amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670214', topics:'Organização do Estado', mins:26},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Poder Legislativo', ordem:6, amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670234', topics:'Poder Legislativo', mins:19},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Funções Essenciais à Justiça', ordem:9, amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670202', topics:'Funções Essenciais à Justiça', mins:17},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Administração Pública', ordem:5, amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670157', topics:'Administração Pública', mins:15},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Controle de Constitucionalidade', ordem:10, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670144', topics:'Controle de Constitucionalidade', mins:12},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Poder Executivo', ordem:7, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670222', topics:'Poder Executivo', mins:12},
+  {date:'24/12/2026', subj:'DCO', type:'Questões', desc:'Refazer caderno sobre DCO Teoria da Constituição', ordem:1, amount:9, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670074', topics:'Teoria da Constituição', mins:11},
   {date:'04/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'26/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 41A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670225', topics:'Procedimentos Trabalhistas', mins:27},
+  {date:'26/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Procedimentos Trabalhistas', ordem:41, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670225', topics:'Procedimentos Trabalhistas', mins:27},
   {date:'05/12/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso nº 4 (curso Rezende), enviar até 08/12', amount:null, unit:'', mins:45},
   {date:'05/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'27/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 40A', amount:63, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670129', topics:'Reclamação Trabalhista', mins:89},
+  {date:'27/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Reclamação Trabalhista', ordem:40, amount:63, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670129', topics:'Reclamação Trabalhista', mins:89},
   {date:'06/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'28/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 43A', amount:55, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670269', topics:'Recursos', mins:78},
-  {date:'28/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 42A', amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670238', topics:'Liquidação e Execução', mins:41},
-  {date:'28/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 36A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670122', topics:'Estabilidade', mins:16},
+  {date:'28/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Recursos', ordem:43, amount:55, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670269', topics:'Recursos', mins:78},
+  {date:'28/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Liquidação e Execução', ordem:42, amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670238', topics:'Liquidação e Execução', mins:41},
+  {date:'28/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Estabilidade', ordem:36, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670122', topics:'Estabilidade', mins:16},
   {date:'07/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'29/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 38A', amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670098', topics:'Sujeitos da Relação Processual', mins:33},
-  {date:'29/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 39A', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670107', topics:'Atos Processuais & Processo Eletrônico', mins:20},
-  {date:'29/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Filtro 37A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670093', topics:'Organização e Competência', mins:16},
-  {date:'29/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 26A', amount:64, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670131', topics:'Contrato Individual de Trabalho', mins:87},
+  {date:'29/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Sujeitos da Relação Processual', ordem:38, amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670098', topics:'Sujeitos da Relação Processual', mins:33},
+  {date:'29/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Atos Processuais e Processo Eletrônico', ordem:39, amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670107', topics:'Atos Processuais & Processo Eletrônico', mins:20},
+  {date:'29/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Organização e Competência', ordem:37, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670093', topics:'Organização e Competência', mins:16},
+  {date:'29/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Contrato Individual de Trabalho', ordem:26, amount:64, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670131', topics:'Contrato Individual de Trabalho', mins:87},
   {date:'08/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 27A', amount:51, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670169', topics:'Remuneração', mins:69},
-  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 31A', amount:34, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670210', topics:'Duração do Trabalho & Teletrabalho', mins:46},
-  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 29A', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670188', topics:'Adicionais', mins:30},
-  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 25A', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670091', topics:'Fontes e Princípios', mins:19},
+  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Remuneração', ordem:27, amount:51, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670169', topics:'Remuneração', mins:69},
+  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Duração do Trabalho', ordem:31, amount:34, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670210', topics:'Duração do Trabalho & Teletrabalho', mins:46},
+  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Adicionais', ordem:29, amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670188', topics:'Adicionais', mins:30},
+  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Fontes e Princípios', ordem:25, amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670091', topics:'Fontes e Princípios', mins:19},
   {date:'09/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 28A', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670194', topics:'Férias', mins:24},
-  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 32A', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670252', topics:'Normas Especiais', mins:22},
-  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 33A', amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670242', topics:'Representação dos Empregados, Medicina e Segurança do Trabalho & Prescrição', mins:18},
-  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 30A', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670204', topics:'Dano Moral', mins:7},
-  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer Filtro 34A', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670217', topics:'Terceirização', mins:7},
-  {date:'31/12/2026', subj:'DPC', type:'Questões', desc:'Refazer Filtro 59A', amount:45, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670215', topics:'Procedimento Comum', mins:54},
-  {date:'31/12/2026', subj:'DPC', type:'Questões', desc:'Refazer Filtro 63A', amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670281', topics:'Procedimentos nos Tribunais', mins:30},
+  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Férias', ordem:28, amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670194', topics:'Férias', mins:24},
+  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Normas Especiais', ordem:32, amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670252', topics:'Normas Especiais', mins:22},
+  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Representação, Medicina e Segurança', ordem:33, amount:13, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670242', topics:'Representação dos Empregados, Medicina e Segurança do Trabalho & Prescrição', mins:18},
+  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Dano Moral', ordem:30, amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670204', topics:'Dano Moral', mins:7},
+  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Terceirização', ordem:34, amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670217', topics:'Terceirização', mins:7},
+  {date:'31/12/2026', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Procedimento Comum', ordem:59, amount:45, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670215', topics:'Procedimento Comum', mins:54},
+  {date:'31/12/2026', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Procedimentos nos Tribunais', ordem:63, amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670281', topics:'Procedimentos nos Tribunais', mins:30},
   {date:'10/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'04/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 56A', amount:39, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670175', topics:'Sujeitos', mins:47},
-  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 62A', amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670272', topics:'Execução', mins:35},
-  {date:'04/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 57A', amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670197', topics:'Atos', mins:28},
-  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 55A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670149', topics:'Normas Fundamentais, Jurisdição e Competência', mins:23},
-  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 61A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670259', topics:'Procedimentos Especiais', mins:15},
-  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 58A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670183', topics:'Tutela Provisória e Formação', mins:13},
-  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 54A', amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670138', topics:'Teoria Geral do Processo', mins:2},
+  {date:'04/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Sujeitos do Processo', ordem:56, amount:39, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670175', topics:'Sujeitos', mins:47},
+  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Execução', ordem:62, amount:29, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670272', topics:'Execução', mins:35},
+  {date:'04/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Atos Processuais', ordem:57, amount:23, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670197', topics:'Atos', mins:28},
+  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Normas, Jurisdição e Competência', ordem:55, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670149', topics:'Normas Fundamentais, Jurisdição e Competência', mins:23},
+  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Procedimentos Especiais', ordem:61, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670259', topics:'Procedimentos Especiais', mins:15},
+  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Tutela Provisória e Formação', ordem:58, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670183', topics:'Tutela Provisória e Formação', mins:13},
+  {date:'01/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Teoria Geral do Processo', ordem:54, amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670138', topics:'Teoria Geral do Processo', mins:2},
   {date:'11/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'02/01/2027', subj:'DPC', type:'Questões', desc:'Refazer Filtro 60A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670240', topics:'Liquidação e Cumprimento de Sentença', mins:12},
+  {date:'02/01/2027', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Liquidação e Cumprimento de Sentença', ordem:60, amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670240', topics:'Liquidação e Cumprimento de Sentença', mins:12},
   {date:'12/12/2026', subj:'-', type:'Estudo de Caso', desc:'Estudo de Caso: refazer um que você já fez', amount:null, unit:'', mins:45},
   {date:'12/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'03/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 45A', amount:32, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670147', topics:'Pessoas, Domicílios e Bens', mins:35},
-  {date:'03/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 49A', amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670243', topics:'Contratos', mins:28},
-  {date:'03/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 48A', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670200', topics:'Obrigações', mins:24},
+  {date:'03/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Pessoas, Domicílios e Bens', ordem:45, amount:32, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670147', topics:'Pessoas, Domicílios e Bens', mins:35},
+  {date:'03/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Contratos', ordem:49, amount:25, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670243', topics:'Contratos', mins:28},
+  {date:'03/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Obrigações', ordem:48, amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670200', topics:'Obrigações', mins:24},
   {date:'13/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 46A', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670159', topics:'Fatos Jurídicos e Atos', mins:23},
-  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 50A', amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670228', topics:'Direitos Reais e Garantias', mins:21},
-  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 51A', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670179', topics:'Responsabilidade Civil e Atos', mins:13},
-  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 44A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670163', topics:'LINDB', mins:12},
-  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Filtro 47A', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670172', topics:'Prescrição e Decadência', mins:12},
+  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Fatos Jurídicos e Atos', ordem:46, amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670159', topics:'Fatos Jurídicos e Atos', mins:23},
+  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Direitos Reais e Garantias', ordem:50, amount:19, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670228', topics:'Direitos Reais e Garantias', mins:21},
+  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Responsabilidade Civil e Atos', ordem:51, amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670179', topics:'Responsabilidade Civil e Atos', mins:13},
+  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI LINDB', ordem:44, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670163', topics:'LINDB', mins:12},
+  {date:'04/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Prescrição e Decadência', ordem:47, amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15670172', topics:'Prescrição e Decadência', mins:12},
   {date:'14/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'27/11/2026', subj:'DA', type:'Leitura', desc:'Tudão de DA (parte 2/2)', amount:null, unit:'', mins:150, bib:'tudao-da'},
   {date:'15/12/2026', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
@@ -1234,48 +1234,48 @@ const BUILTIN_TASKS = [
   {date:'15/01/2027', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
   {date:'16/01/2027', subj:'-', type:'Leitura', desc:'Véspera: revisão rápida de todos os tudões', amount:null, unit:'', mins:90, bib:'tudao-da,tudao-dco,tudao-dci,tudao-dpt,tudao-dpc,tudao-dt,tudao-port,tudao-dh,tudao-leg,tudao-pcd,tudao-inf,tudao-rlm'},
   {date:'16/01/2027', subj:'-', type:'Flashcards', desc:'Revisão diária de flashcards', amount:null, unit:'', mins:15},
-  {date:'19/11/2026', subj:'DT', type:'Questões', desc:'Meio ambiente do trabalho', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496291', mins:2},
-  {date:'24/11/2026', subj:'DT', type:'Questões', desc:'Trabalho escravo contemporâneo', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496292', mins:2},
+  {date:'19/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Meio ambiente do trabalho (sem PDF)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496291', mins:2},
+  {date:'24/11/2026', subj:'DT', type:'Questões', desc:'Fazer caderno sobre DT Trabalho escravo contemporaneo (sem PDF)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496292', mins:2},
   {date:'18/11/2026', subj:'LEG', type:'Questões', desc:'Regimento Interno do TRT-8 (simulado offline)', amount:30, unit:'questões', off:'questoes/simulado-ri-trt8.html', mins:41},
-  {date:'16/11/2026', subj:'LEG', type:'Questões', desc:'Res. TRT8 65/2025 (assédio)', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15627107', mins:15},
+  {date:'16/11/2026', subj:'LEG', type:'Questões', desc:'Fazer caderno sobre Assédio TRT8 (Res 65-2025)', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15627107', mins:15},
   {date:'19/11/2026', subj:'DCI', type:'Leitura', desc:'Código Civil: Direito de Empresa (artigos cobrados no filtro)', amount:6, unit:'páginas', bib:'dci-codigo-civil-direito-de-empresa-artigos-cobrados'},
-  {date:'02/01/2027', subj:'-', type:'Questões', desc:'Fazer caderno sobre Administração Pública (sem PDF)', amount:33, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496270', topics:'Administração Pública (sem PDF)'},
+  {date:'02/01/2027', subj:'-', type:'Questões', desc:'Fazer caderno sobre Adm Pública TJAA (sem PDF)', amount:33, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496270', topics:'Administração Pública (sem PDF)'},
   {date:'03/01/2027', subj:'DA', type:'Questões', desc:'Fazer caderno sobre a Lei nº 11.416/2006 (1 FCC + 9 de estilo parecido)', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15679478', topics:'Lei nº 11.416/2006 (carreiras dos servidores do Poder Judiciário)'},
   {date:'03/01/2027', subj:'DPC', type:'Questões', desc:'Fazer caderno sobre a Lei nº 13.140/2015, Mediação (só FCC)', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15679487', topics:'Lei nº 13.140/2015 (Mediação)'},
-  {date:'30/12/2026', subj:'DH', type:'Questões', desc:'Refazer Caderno - Direitos Humanos, Caps. 01 a 03', amount:32, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262241', mins:44},
-  {date:'17/12/2026', subj:'DCI', type:'Questões', desc:'Refazer Caderno - Cap. 10 Direito das sucessões', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251285', mins:13},
-  {date:'18/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Res. CNJ 492', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262247', mins:4},
-  {date:'17/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Igualdade salarial (Lei 14.611)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496289', mins:2},
-  {date:'23/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Regimento Interno do TRT-8', amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406434', mins:27},
-  {date:'22/12/2026', subj:'DCI', type:'Questões', desc:'Refazer Caderno - Cap. 09 Direito de família', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251283', mins:18},
-  {date:'24/12/2026', subj:'DCI', type:'Questões', desc:'Refazer Caderno - Lei do Bem de família (Lei 8.009 - impenhorabilidade do bem de família)', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15508590', mins:6},
-  {date:'24/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Lei do Trabalho Avulso (Lei 12.023)', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15407249', mins:4},
-  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Cap. 15 Lei do FGTS', amount:17, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251309', mins:23},
-  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer Caderno - Abuso de autoridade (Lei 13.869)', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406585', mins:22},
-  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Convenção 87 da OIT', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262245', mins:5},
-  {date:'22/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Caderno - LC 75', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251647', mins:4},
-  {date:'21/12/2026', subj:'DCI', type:'Questões', desc:'Refazer Caderno - Direito de Empresa (CC arts. 966 e ss.)', amount:27, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496276', mins:36},
-  {date:'31/12/2026', subj:'DPC', type:'Questões', desc:'Refazer Caderno - Lei 9.099', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251584', mins:13},
-  {date:'29/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Res. CSJT 368', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262236', mins:8},
-  {date:'21/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Meio ambiente do trabalho', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496291', mins:2},
-  {date:'18/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Caderno - Seguro Garantia Judicial', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251590', mins:1},
-  {date:'08/01/2027', subj:'PCD', type:'Questões', desc:'Refazer Caderno - Pessoa com Deficiência (Estatuto e legislação extravagante)', amount:62, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406568', mins:84},
-  {date:'29/12/2026', subj:'DA', type:'Questões', desc:'Refazer Caderno - LGPD', amount:30, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262243', mins:48},
-  {date:'05/01/2027', subj:'DCT', type:'Questões', desc:'Refazer Caderno - Lei de Greve', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251320', mins:10},
-  {date:'24/12/2026', subj:'DPC', type:'Questões', desc:'Refazer Caderno - Mandado de Segurança', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251527', mins:5},
-  {date:'24/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Trabalho escravo contemporâneo', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496292', mins:2},
-  {date:'22/12/2026', subj:'DPT', type:'Questões', desc:'Refazer Caderno - IN 39', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251654', mins:31},
-  {date:'17/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Rescisão por acordo (art. 484-A)', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15344477', mins:14},
-  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer Caderno - Terceiro setor e OSCs (Lei 13.019)', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406589', mins:10},
-  {date:'08/01/2027', subj:'DCI', type:'Questões', desc:'Refazer Caderno - Nome empresarial', amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262244', mins:2},
-  {date:'31/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Res. CNJ 400', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262246', mins:24},
-  {date:'24/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Cap. 13 arts. 611-A e 611-B', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251313', mins:20},
-  {date:'18/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Código de Ética do TRT-8', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406435', mins:7},
-  {date:'24/12/2026', subj:'DPC', type:'Questões', desc:'Refazer Caderno - Lei da ACP', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251572', mins:4},
-  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer Caderno - LAI', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262242', mins:29},
-  {date:'17/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Res. TRT8 65/2025 (assédio)', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15627107', mins:15},
-  {date:'30/12/2026', subj:'LEG', type:'Questões', desc:'Refazer Caderno - Tribunal Penal Internacional', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262216', mins:8},
-  {date:'23/12/2026', subj:'DT', type:'Questões', desc:'Refazer Caderno - Lei Emprega + Mulheres (Lei 14.457)', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406592', mins:4},
+  {date:'30/12/2026', subj:'DH', type:'Questões', desc:'Refazer caderno sobre DH Direitos Humanos', amount:32, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262241', mins:44},
+  {date:'17/12/2026', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre CIV Direito das Sucessoes', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251285', mins:13},
+  {date:'18/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre LEG Res 492 CNJ', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262247', mins:4},
+  {date:'17/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Igualdade salarial Lei 14.611 (sem PDF)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496289', mins:2},
+  {date:'23/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre Leg RI TRT8 Regimento Interno', amount:20, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406434', mins:27},
+  {date:'22/12/2026', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre CIV Direito de Familia', amount:16, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251283', mins:18},
+  {date:'24/12/2026', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre Lei do Bem de família (Lei 8.0', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15508590', mins:6},
+  {date:'24/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Trabalho Avulso 12023', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15407249', mins:4},
+  {date:'31/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Lei do FGTS', amount:17, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251309', mins:23},
+  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Abuso de Autoridade 13869', amount:14, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406585', mins:22},
+  {date:'30/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT OIT 87', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262245', mins:5},
+  {date:'22/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT LC 75 MPT', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251647', mins:4},
+  {date:'21/12/2026', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre DCI Direito de Empresa (sem PDF)', amount:27, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496276', mins:36},
+  {date:'31/12/2026', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Lei 9.099 JEC', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251584', mins:13},
+  {date:'29/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre LEG Res 368 CSJT', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262236', mins:8},
+  {date:'21/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Meio ambiente do trabalho (sem PDF)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496291', mins:2},
+  {date:'18/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT Seguro Garantia Judicial', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251590', mins:1},
+  {date:'08/01/2027', subj:'PCD', type:'Questões', desc:'Refazer caderno sobre Leg PCD Pessoa com Deficiencia', amount:62, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406568', mins:84},
+  {date:'29/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA LGPD', amount:30, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262243', mins:48},
+  {date:'05/01/2027', subj:'DCT', type:'Questões', desc:'Refazer caderno sobre DCT Lei de Greve', amount:7, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251320', mins:10},
+  {date:'24/12/2026', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Mandado de Seguranca', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251527', mins:5},
+  {date:'24/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Trabalho escravo contemporaneo (sem PDF)', amount:1, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15496292', mins:2},
+  {date:'22/12/2026', subj:'DPT', type:'Questões', desc:'Refazer caderno sobre DPT IN 39', amount:22, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251654', mins:31},
+  {date:'17/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Rescisao por acordo 484-A', amount:10, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15344477', mins:14},
+  {date:'18/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA Terceiro Setor OSC 13019', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406589', mins:10},
+  {date:'08/01/2027', subj:'DCI', type:'Questões', desc:'Refazer caderno sobre CIV Nome Empresarial', amount:2, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262244', mins:2},
+  {date:'31/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre LEG Res 400 CNJ', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262246', mins:24},
+  {date:'24/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT 611-A e 611-B', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251313', mins:20},
+  {date:'18/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre Leg CE TRT8 Codigo de Etica', amount:5, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406435', mins:7},
+  {date:'24/12/2026', subj:'DPC', type:'Questões', desc:'Refazer caderno sobre DPC Acao Civil Publica', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251572', mins:4},
+  {date:'23/12/2026', subj:'DA', type:'Questões', desc:'Refazer caderno sobre DA LAI', amount:18, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262242', mins:29},
+  {date:'17/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre Assédio TRT8 (Res 65-2025)', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15627107', mins:15},
+  {date:'30/12/2026', subj:'LEG', type:'Questões', desc:'Refazer caderno sobre LEG TPI', amount:6, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15262216', mins:8},
+  {date:'23/12/2026', subj:'DT', type:'Questões', desc:'Refazer caderno sobre DT Emprega Mais Mulheres 14457', amount:3, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15406592', mins:4},
   {date:'07/01/2027', subj:'-', type:'Questões', desc:'Simulado + correção (60 questões)', amount:60, unit:'questões', mins:120},
   {date:'10/01/2027', subj:'-', type:'Leitura', desc:'Revisão do tudão: DT (foco) + DH', amount:null, unit:'', mins:120, bib:'tudao-dt,tudao-dh'},
   {date:'15/01/2027', subj:'-', type:'Leitura', desc:'Revisão do tudão: DA (foco)', amount:null, unit:'', mins:90, bib:'tudao-da'},
@@ -1285,16 +1285,16 @@ const BUILTIN_TASKS = [
   {date:'13/01/2027', subj:'-', type:'Questões', desc:'Meio simulado + correção (30 questões)', amount:30, unit:'questões', mins:60},
   {date:'14/01/2027', subj:'-', type:'Questões', desc:'Meio simulado + correção (30 questões)', amount:30, unit:'questões', mins:60},
   {date:'15/01/2027', subj:'-', type:'Questões', desc:'Meio simulado + correção (30 questões)', amount:30, unit:'questões', mins:60},
-  {date:'18/12/2026', subj:'INF', type:'Questões', desc:'Refazer Caderno - Internet I a III', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15245742', mins:20},
-  {date:'17/12/2026', subj:'INF', type:'Questões', desc:'Refazer Caderno - Internet IV - Google Workspace', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250999', mins:28},
-  {date:'21/12/2026', subj:'INF', type:'Questões', desc:'Refazer Caderno - Segurança da Informação', amount:9, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250985', mins:21},
-  {date:'24/12/2026', subj:'INF', type:'Questões', desc:'Refazer Caderno - Redes de Computadores', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250993', mins:9},
-  {date:'24/12/2026', subj:'INF', type:'Questões', desc:'Refazer Caderno - Sistemas Operacionais', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250995', mins:25},
-  {date:'08/01/2027', subj:'PORT', type:'Questões', desc:'Refazer Caderno - Pt.1 Ortografia, Crase e Pontuação', amount:50, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251217', mins:136},
-  {date:'17/12/2026', subj:'PORT', type:'Questões', desc:'Refazer Caderno - Pt.2 Morfologia: Verbos e Conjunções', amount:44, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251225', mins:145},
-  {date:'05/01/2027', subj:'PORT', type:'Questões', desc:'Refazer Caderno - Pt.3 Sintaxe', amount:52, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251259', mins:151},
-  {date:'28/12/2026', subj:'PORT', type:'Questões', desc:'Refazer Caderno - Pt.4 Reescritura de texto (parte 1)', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:64},
-  {date:'05/01/2027', subj:'PORT', type:'Questões', desc:'Refazer Caderno - Pt.4 Reescritura de texto (parte 2)', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:63},
+  {date:'18/12/2026', subj:'INF', type:'Questões', desc:'Refazer caderno sobre INF Internet I-III', amount:15, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15245742', mins:20},
+  {date:'17/12/2026', subj:'INF', type:'Questões', desc:'Refazer caderno sobre INF Internet IV Workspace', amount:12, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250999', mins:28},
+  {date:'21/12/2026', subj:'INF', type:'Questões', desc:'Refazer caderno sobre INF Seguranca da Informacao', amount:9, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250985', mins:21},
+  {date:'24/12/2026', subj:'INF', type:'Questões', desc:'Refazer caderno sobre INF Redes de Computadores', amount:4, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250993', mins:9},
+  {date:'24/12/2026', subj:'INF', type:'Questões', desc:'Refazer caderno sobre INF Sistemas Operacionais', amount:11, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15250995', mins:25},
+  {date:'08/01/2027', subj:'PORT', type:'Questões', desc:'Refazer caderno sobre PORT Ortografia, Crase e Pontuação', amount:50, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251217', mins:136},
+  {date:'17/12/2026', subj:'PORT', type:'Questões', desc:'Refazer caderno sobre PORT Verbos e Conjunções', amount:44, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251225', mins:145},
+  {date:'05/01/2027', subj:'PORT', type:'Questões', desc:'Refazer caderno sobre PORT Sintaxe', amount:52, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251259', mins:151},
+  {date:'28/12/2026', subj:'PORT', type:'Questões', desc:'Refazer caderno sobre PORT Reescritura de Texto (parte 1)', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:64},
+  {date:'05/01/2027', subj:'PORT', type:'Questões', desc:'Refazer caderno sobre PORT Reescritura de Texto (parte 2)', amount:21, unit:'questões', link:'https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251261', mins:63},
 ];
 function estudoCasoEffort(desc){ return /assistir aula/i.test(desc||'') ? 120 : 60; }
 BUILTIN_TASKS.forEach((t,i)=>{ t.id='t'+i; t.effort = t.mins!=null ? t.mins : t.type==='Leitura' ? t.amount*6 : (t.type==='Questões' ? t.amount*3 : (t.type==='Estudo de Caso' ? estudoCasoEffort(t.desc) : 20)); });
@@ -1377,7 +1377,7 @@ const PLANO_REVISAO = [
 {"rid":"u071","de":"t618","date":"24/12/2026","mins":30,"amount":14},
 {"rid":"u072","de":"t465","date":"07/12/2026","mins":23,"amount":14},
 {"rid":"u073","de":"t467","date":"04/12/2026","mins":24,"amount":9},
-{"rid":"u074","de":"t642","date":"21/12/2026","mins":104,"amount":34,"desc":"Refazer Caderno - Pt.4 Reescritura de texto"},
+{"rid":"u074","de":"t642","date":"21/12/2026","mins":104,"amount":34,"desc":"Refazer caderno sobre PORT Reescritura de Texto"},
 {"rid":"u075","de":"t466","date":"11/12/2026","mins":25,"amount":14},
 {"rid":"u076","de":"t468","date":"21/12/2026","mins":17,"amount":10},
 {"rid":"u077","de":"t469","date":"01/12/2026","mins":27,"amount":9},
@@ -1410,7 +1410,7 @@ const PLANO_REVISAO = [
 {"rid":"u104","de":"t622","date":"29/12/2026","mins":16,"amount":9},
 {"rid":"u105","de":"t623","date":"28/12/2026","mins":8,"amount":5},
 {"rid":"u107","de":"t454","date":"16/12/2026","mins":18,"amount":7},
-{"rid":"u108","de":"t588","date":"29/12/2026","mins":81,"amount":32,"desc":"Fazer Caderno - Administração Pública (sem PDF)"},
+{"rid":"u108","de":"t588","date":"29/12/2026","mins":81,"amount":32,"desc":"Fazer caderno sobre Adm Pública TJAA (sem PDF)"},
 {"rid":"u109","de":"t592","date":"28/12/2026","mins":25,"amount":10},
 {"rid":"u110","de":"t596","date":"22/12/2026","mins":30,"amount":13},
 {"rid":"u111","de":"t616","date":"14/12/2026","mins":2,"amount":1},
@@ -1480,9 +1480,9 @@ const PLANO_REVISAO = [
 {"rid":"w130","de":null,"date":"16/01/2027","mins":6,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: DCT","amount":null,"unit":"","bib":"tudao-dct"},
 {"rid":"w131","de":null,"date":"16/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: DT","amount":null,"unit":"","bib":"tudao-dt"},
 {"rid":"w132","de":null,"date":"16/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Revisão leve do tudão: DPT","amount":null,"unit":"","bib":"tudao-dpt"},
-{"rid":"u134","date":"28/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Teletrabalho","amount":14,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802513","topics":"Teletrabalho","mins":31},
-{"rid":"u135","date":"29/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Trabalho temporário","amount":5,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802514","topics":"Trabalho temporário","mins":12},
-{"rid":"u136","date":"23/12/2026","subj":"DT","type":"Questões","desc":"Refazer Caderno - Grupo econômico, sucessão e IDPJ","amount":27,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15803390","topics":"Grupo econômico, sucessão e IDPJ","mins":57},
+{"rid":"u134","date":"28/12/2026","subj":"DT","type":"Questões","desc":"Refazer caderno sobre DT Teletrabalho","amount":14,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802513","topics":"Teletrabalho","mins":31},
+{"rid":"u135","date":"29/12/2026","subj":"DT","type":"Questões","desc":"Refazer caderno sobre DT Trabalho Temporário","amount":5,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15802514","topics":"Trabalho temporário","mins":12},
+{"rid":"u136","date":"23/12/2026","subj":"DT","type":"Questões","desc":"Refazer caderno sobre DT Grupo Econômico, Sucessão e IDPJ","amount":27,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15803390","topics":"Grupo econômico, sucessão e IDPJ","mins":57},
 {"rid":"w140","de":null,"date":"08/01/2027","mins":85,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA (2ª metade dos temas)","amount":null,"unit":"","bib":"tudao-da"},
 {"rid":"v020","de":null,"date":"08/01/2027","mins":57,"subj":"DA","type":"Questões","desc":"Caderno geral por incidência: Administrativo, 2ª parte (temas da 2ª metade do Tudão) (montar em janeiro)","amount":27,"unit":"questões"},
 {"rid":"x000","de":null,"date":"28/12/2026","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: pedir ao Claude para refazer a conta dos cadernos de 30/12 a 01/01 (texto pronto em Sistema do cronograma\\LEMBRETE_28-12_refazer_conta.md)","amount":null,"unit":""},
@@ -2126,7 +2126,7 @@ function effectiveDate(t){
   const moved = lsGet('moveto_'+t.id, '');
   return moved && DAY_INFO[moved] ? moved : t.date;
 }
-// "Filtro 50A" aparece como "Fazer caderno sobre <assunto>" (o número do filtro não é mais usado na tela)
+// Legado: tarefa antiga criada à mão como "Filtro 50A" aparece como "Fazer caderno sobre <assunto>"
 function descCaderno(t){
   const m = /^(Refazer )?Filtro\s*\d+[A-Za-z]*(\s*\((parte \d+)\))?\s*$/i.exec(t.desc||'');
   const tp = m && effectiveTopics(t);
@@ -2440,15 +2440,9 @@ function chapterNumFromFile(file){
   if(!m) return null;
   return Number(m[1]) + (m[2] ? Number(m[2])/10 : 0);
 }
-// Extrai número + letra do filtro a partir da descrição (ex.: "Filtro 57A" -> {num:57, letter:'A'}).
-function filtroKeyFromDesc(desc){
-  const m = (desc||'').match(/Filtro\s*(\d+)\s*([A-Za-z]*)/i);
-  if(!m) return null;
-  return { num: Number(m[1]), letter: (m[2]||'').toUpperCase() };
-}
 // Ordena os itens de uma matéria colocando as leituras com capítulo identificado em ordem
-// crescente de capítulo primeiro, depois as Questões em ordem crescente de número de filtro
-// (1, 2, 3...); o resto (leituras sem capítulo no nome, flashcards, estudo de caso) vem por
+// crescente de capítulo primeiro, depois os cadernos de Questões na ordem do edital (campo
+// `ordem`); o resto (leituras sem capítulo no nome, flashcards, estudo de caso) vem por
 // último, na ordem de tipo/data de sempre.
 function sortByCapitulo(items){
   const RANK = {Leitura:0, 'Questões':1, Simulado:1.2, 'Estudo de Caso':1.5, Flashcards:2};
@@ -2460,11 +2454,10 @@ function sortByCapitulo(items){
     if(ra===0 && ca!==cb) return ca-cb;
     if(a.type!==b.type) return (RANK[a.type]??9)-(RANK[b.type]??9);
     if(a.type==='Questões'){
-      const fa = filtroKeyFromDesc(a.desc), fb = filtroKeyFromDesc(b.desc);
-      if(fa && fb && fa.num!==fb.num) return fa.num-fb.num;
-      if(fa && fb) return fa.letter.localeCompare(fb.letter);
-      if(fa && !fb) return -1;
-      if(!fa && fb) return 1;
+      const oa = a.ordem ?? null, ob = b.ordem ?? null;
+      if(oa!==null && ob!==null && oa!==ob) return oa-ob;
+      if(oa!==null && ob===null) return -1;
+      if(oa===null && ob!==null) return 1;
     }
     const da = effectiveDate(a), db = effectiveDate(b);
     return DATE_ORDER.indexOf(da)-DATE_ORDER.indexOf(db);
@@ -2552,14 +2545,14 @@ const LEI_URL = {
 // Regras pela descrição (valem primeiro); se nenhuma casar, usa a matéria (LEI_POR_MATERIA).
 const LEI_POR_DESC = [
   [/Lei 9\.?099|JEC/i,['L9099']],
-  [/ACP|7\.347/i,['ACP']],
+  [/ACP|7\.347|A[cç][aã]o Civil P[uú]blica/i,['ACP']],
   [/Mandado de Seguran/i,['MS','CPC']],
   [/11\.419|Processo eletr/i,['L11419']],
   [/LC 75/i,['LC75']],
   [/FGTS/i,['FGTS']],
   [/Greve/i,['GREVE']],
   [/12\.023|Trabalho Avulso/i,['AVULSO']],
-  [/Emprega \+ Mulheres|14\.457/i,['EMPREGAMAIS']],
+  [/Emprega (\+|Mais) Mulheres|14\.?457/i,['EMPREGAMAIS']],
   [/Igualdade salarial|14\.611/i,['IGUALSAL']],
   [/13\.146|Pessoa com Defici/i,['LBI']],
   [/Bem de fam/i,['L8009']],
@@ -3035,40 +3028,6 @@ const SUBJECTS = ['DCO','DA','DT','DPT','DCI','DPC','DCT','INF','PORT','RLM','DH
 const SUBJECT_NAMES = {DA:'Direito Administrativo', DCO:'Direito Constitucional', DCI:'Direito Civil', DPC:'Direito Processual Civil', DPT:'Direito Processual do Trabalho', DT:'Direito do Trabalho', DCT:'Direito Coletivo do Trabalho', INF:'Informática', PORT:'Português', RLM:'Raciocínio Lógico', DH:'Direitos Humanos', LEG:'Legislação (TRT-8, CNJ, CSJT)', PCD:'Pessoas com Deficiência'};
 let subjectCharts = {};
 
-// Mapa filtro (número) -> assunto, extraído do PDF "Filtros identificadores" (blocos A/B/C são o
-// nível de dificuldade de cada filtro, não o assunto - A é o mais fácil, C o mais difícil). Serve de
-// fonte única pro campo "topics" das tarefas de Questões, inclusive pra novas tarefas criadas daqui
-// pra frente (ver addCustomTask / o formulário de nova tarefa).
-const FILTRO_TOPICS = {
-  1:'Teoria da Constituição', 2:'Princípios e Direitos Individuais', 3:'Direitos Sociais e Políticos',
-  4:'Organização do Estado', 5:'Administração Pública', 6:'Poder Legislativo', 7:'Poder Executivo',
-  8:'Poder Judiciário', 9:'Funções Essenciais à Justiça', 10:'Controle de Constitucionalidade',
-  11:'Introdução e Princípios', 12:'Administração Pública', 13:'Atos Administrativos',
-  14:'Poderes Administrativos', 15:'Agentes Públicos + (Lei nº 8.112/90) Regime Jurídico Único dos Servidores',
-  16:'(Lei nº 9.784/99) Processo Administrativo no Âmbito Federal', 17:'(Lei nº 8.429/92) Lei de Improbidade Administrativa',
-  18:'(Lei nº 14.133/2021) Licitações', 19:'(Lei nº 14.133/2021) Contratos Licitatórios',
-  20:'Responsabilidade Civil do Estado', 21:'Controle da Administração', 22:'Bens Públicos',
-  23:'Intervenção na Propriedade Privada', 24:'Serviços Públicos', 25:'Fontes e Princípios',
-  26:'Contrato Individual de Trabalho', 27:'Remuneração', 28:'Férias', 29:'Adicionais', 30:'Dano Moral',
-  31:'Duração do Trabalho & Teletrabalho', 32:'Normas Especiais',
-  33:'Representação dos Empregados, Medicina e Segurança do Trabalho & Prescrição', 34:'Terceirização',
-  35:'Estabilidade', 36:'Integração e Princípios', 37:'Organização e Competência',
-  38:'Sujeitos da Relação Processual', 39:'Atos Processuais & Processo Eletrônico',
-  40:'Reclamação Trabalhista', 41:'Procedimentos Trabalhistas', 42:'Liquidação e Execução', 43:'Recursos',
-  44:'LINDB', 45:'Pessoas, Domicílios e Bens', 46:'Fatos Jurídicos e Atos', 47:'Prescrição e Decadência',
-  48:'Obrigações', 49:'Contratos', 50:'Direitos Reais e Garantias', 51:'Responsabilidade Civil e Atos',
-  52:'Direito de Família', 53:'Direito das Sucessões', 54:'Teoria Geral do Processo',
-  55:'Normas Fundamentais, Jurisdição e Competência', 56:'Sujeitos', 57:'Atos',
-  58:'Tutela Provisória e Formação', 59:'Procedimento Comum', 60:'Liquidação e Cumprimento de Sentença',
-  61:'Procedimentos Especiais', 62:'Execução', 63:'Procedimentos nos Tribunais',
-  85:'Ortografia, Crase e Pontuação', 86:'Verbos', 87:'Sintaxe', 88:'Reescritura de Texto',
-  89:'Gênero e Figura de Linguagem', 90:'Discurso', 91:'Interpretação'
-};
-function topicFromFiltroDesc(desc){
-  const fk = filtroKeyFromDesc(desc);
-  return (fk && FILTRO_TOPICS[fk.num]) ? FILTRO_TOPICS[fk.num] : null;
-}
-
 function subjectStats(subj){
   let totQ=0, totA=0, answered=0, seguros=0, duvida=0;
   tasks.filter(t=>t.type==='Questões' && t.subj===subj).forEach(t=>{
@@ -3083,28 +3042,6 @@ function subjectStats(subj){
     }
   });
   return { totQ, totA, answered, seguros, duvida, pct: answered ? (totA/answered*100) : null };
-}
-
-// Estatísticas por bloco de dificuldade (a letra do filtro: A = mais fácil, B, C = mais difícil).
-const BLOCOS = ['A','B','C'];
-function subjectBlocoStats(subj, bloco){
-  let totQ=0, seguros=0, duvida=0, respondidas=0;
-  tasks.filter(t=>t.type==='Questões' && t.subj===subj).forEach(t=>{
-    const fk = filtroKeyFromDesc(t.desc);
-    if(!fk || fk.letter!==bloco) return;
-    const amt = effectiveAmount(t);
-    totQ += amt;
-    const total = acertosTotalStr(t);
-    if(total==='') return;
-    const segN = Math.min(Number(acertosSeguros(t)||0), amt);
-    const dudN = Math.min(Number(acertosDuvida(t)||0), amt-segN);
-    seguros += segN;
-    duvida += dudN;
-    respondidas += amt;
-  });
-  const erros = Math.max(0, respondidas - seguros - duvida);
-  const pct = respondidas ? ((seguros+duvida)/respondidas*100) : null;
-  return { totQ, seguros, duvida, erros, respondidas, pct };
 }
 
 function renderDesempenho(){
@@ -3327,7 +3264,7 @@ function planoFases(){
   const dtOf = t=>parseBR(effectiveDate(t));
   const ts = tasks.filter(t=>dtOf(t)>=ini);
   const range = fn=>{ const x = ts.filter(fn).map(dtOf).sort((a,b)=>a-b); return x.length ? [x[0], x[x.length-1]] : null; };
-  const tud = range(t=>/^Tudão/.test(t.desc||'')), red = range(t=>/^Refazer (Filtro|Caderno)/.test(t.desc||'')), sim = range(t=>/^Simulado \+/.test(t.desc||'')), ult = range(t=>/^Último simulado/.test(t.desc||''));
+  const tud = range(t=>/^Tudão/.test(t.desc||'')), red = range(t=>/^Refazer (Filtro|Caderno)/i.test(t.desc||'')), sim = range(t=>/^Simulado \+/.test(t.desc||'')), ult = range(t=>/^Último simulado/.test(t.desc||''));
   const prova = parseBR(DATA_PROVA);
   const dia = n=>new Date(n.getFullYear(), n.getMonth(), n.getDate()+1);
   const menos = n=>new Date(n.getFullYear(), n.getMonth(), n.getDate()-1);
@@ -3620,12 +3557,10 @@ function cmpCaderno(a,b){
 }
 function filterAttemptsBySubject(){
   const map = {};
-  // Filtros (Filtro 12A...) e cadernos (qualquer outro conjunto de questões de uma matéria, ex.: "Pt.2 Morfologia").
+  // Cada caderno é agrupado pelo nome (1ª vez e refeitos juntos).
   tasks.filter(t=>t.type==='Questões').forEach(t=>{
-    const fk = filtroKeyFromDesc(t.desc);
     let key, init;
-    if(fk){ key = fk.num + fk.letter; init = { num: fk.num, letter: fk.letter, key, caderno: false, firstParts: [], redos: [] }; }
-    else {
+    {
       const nome = effectiveDesc(t).replace(/^Refazer\s+(Caderno\s*-\s*)?/i,'').replace(/^Fazer\s+Caderno\s*-\s*/i,'').replace(/\s*\(complemento[^)]*\)\s*$/i,'').replace(/\s*\(parte \d+\)\s*$/i,'').trim();
       if(!nome || !SUBJECTS.includes(t.subj)) return;
       key = 'c:' + nome.toLowerCase(); init = { num: null, letter: '', nome, key, caderno: true, ord: parseInt(String(t.id).slice(1))||99999, firstParts: [], redos: [] };
@@ -3692,8 +3627,8 @@ function renderHistorico(){
       const resp = f.attempts.filter(x=>x.total!==null);
       if(histSoRefeitos && resp.length<2) return;
       if(histPct && !histPctOk(resp.length ? pctOf(resp[resp.length-1]) : null)) return;
-      const topic = f.caderno ? f.nome : (FILTRO_TOPICS[f.num] || '');
-      const nome = f.caderno ? 'Caderno' : 'Caderno '+f.num+f.letter;
+      const topic = f.nome;
+      const nome = 'Caderno';
       if(histBusca && !(nome+' '+topic).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(histBusca)) return;
       const chips = f.attempts.map((a,i)=>{
         const pc = pctOf(a);
@@ -4084,14 +4019,14 @@ const BIB_ASSUNTO = {
   DCI:[[/Bem de fam|8\.009/i,'14'],[/Nome empresarial/i,'12'],[/Empresa/i,'11'],[/fam[ií]lia/i,'09'],[/sucess/i,'10'],[/LINDB/i,'13'],[/Contratos/i,'06'],[/Reais/i,'08'],[/Responsabilidade/i,'07'],[/Fatos/i,'03'],[/Obriga/i,'05'],[/Pessoas/i,'01 02'],[/Prescri/i,'04']],
   DCT:[[/Greve/i,'02'],[/coletivo/i,'01']],
   DCO:[[/Controle/i,'11'],[/Teoria da Const/i,'12'],[/Administra/i,'04'],[/Sociais/i,'02'],[/Fun[cç][oõ]es/i,'10'],[/Organiza[cç][aã]o do Estado/i,'03'],[/Executivo/i,'07'],[/Judici[aá]rio/i,'08 09'],[/Legislativo/i,'05 06'],[/Princ[ií]pios/i,'01']],
-  DPC:[[/ACP|7\.347/i,'12'],[/Mandado de Seg/i,'13'],[/9\.099/i,'11'],[/Teoria Geral/i,'10'],[/Normas Fund/i,'01'],[/Sujeitos/i,'02'],[/Atos/i,'03'],[/Tutela/i,'04'],[/Procedimento Comum/i,'05'],[/Liquida/i,'06'],[/especiais/i,'07'],[/Execu/i,'08'],[/Tribunais/i,'09']],
+  DPC:[[/ACP|7\.347|A[cç][aã]o Civil P[uú]blica/i,'12'],[/Mandado de Seg/i,'13'],[/9\.099/i,'11'],[/Teoria Geral/i,'10'],[/Normas Fund/i,'01'],[/Sujeitos/i,'02'],[/Atos/i,'03'],[/Tutela/i,'04'],[/Procedimento Comum/i,'05'],[/Liquida/i,'06'],[/especiais/i,'07'],[/Execu/i,'08'],[/Tribunais/i,'09']],
   DPT:[[/IN 39/i,'10'],[/LC 75/i,'14'],[/Seguro Garantia/i,'16'],[/legisla[cç][aã]o aplicada/i,''],[/Atos Process/i,'04 15'],[/Liquida/i,'07'],[/Organiza/i,'02'],[/Procedimentos/i,'06'],[/Reclama/i,'05'],[/Recursos/i,'08'],[/Sujeitos/i,'03']],
-  DT:[[/FGTS/i,'15'],[/611-A/i,'13'],[/Conven[cç][aã]o 87/i,'16'],[/Avulso/i,'17'],[/484-A|Contrato Individual/i,'02'],[/Terceiriza|tempor[aá]rio/i,'14'],[/Grupo econ|Fontes/i,'01'],[/Meio ambiente|Representa/i,'10'],[/Dura[cç][aã]o/i,'07'],[/Teletrabalho/i,'08'],[/Adicionais/i,'04'],[/Dano Moral/i,'06'],[/Estabilidade/i,'11'],[/F[eé]rias/i,'05'],[/Normas Especiais/i,'09'],[/Remunera/i,'03']],
-  DH:[[/Caps?\. 01 a 03/i,'01 02 03']],
-  INF:[[/Internet I a III/i,'01.1 01.2 01.3'],[/Internet IV/i,'01.4'],[/Seguran/i,'02'],[/Redes/i,'03'],[/Sistemas Oper/i,'04']],
-  LEG:[[/Penal Internacional/i,'04','Direitos Humanos'],[/CNJ 492/i,'06'],[/CSJT 368/i,'04'],[/CNJ 400/i,'05'],[/Regimento Interno/i,'03.1 03.2'],[/[EÉ]tica/i,'02'],[/65\/2025/i,'07']],
+  DT:[[/FGTS/i,'15'],[/611-A/i,'13'],[/Conven[cç][aã]o 87|OIT 87/i,'16'],[/Avulso/i,'17'],[/484-A|Contrato Individual/i,'02'],[/Terceiriza|tempor[aá]rio/i,'14'],[/Grupo econ|Fontes/i,'01'],[/Meio ambiente|Representa/i,'10'],[/Dura[cç][aã]o/i,'07'],[/Teletrabalho/i,'08'],[/Adicionais/i,'04'],[/Dano Moral/i,'06'],[/Estabilidade/i,'11'],[/F[eé]rias/i,'05'],[/Normas Especiais/i,'09'],[/Remunera/i,'03']],
+  DH:[[/Caps?\. 01 a 03|DH Direitos Humanos/i,'01 02 03']],
+  INF:[[/Internet I ?(a|-) ?III/i,'01.1 01.2 01.3'],[/Internet IV/i,'01.4'],[/Seguran/i,'02'],[/Redes/i,'03'],[/Sistemas Oper/i,'04']],
+  LEG:[[/Penal Internacional|\bTPI\b/i,'04','Direitos Humanos'],[/CNJ 492|Res 492 CNJ/i,'06'],[/CSJT 368|Res 368 CSJT/i,'04'],[/CNJ 400|Res 400 CNJ/i,'05'],[/Regimento Interno/i,'03.1 03.2'],[/[EÉ]tica/i,'02'],[/65[\/-]2025/i,'07']],
   PCD:[[/Defici/i,'01 02']],
-  PORT:[[/Pt\.1/i,'01'],[/Pt\.2/i,'02'],[/Pt\.3/i,'03'],[/Pt\.4/i,'04'],[/Pt\.5/i,'05'],[/Pt\.6/i,'06'],[/Pt\.7/i,'07']],
+  PORT:[[/Pt\.1|Ortografia/i,'01'],[/Pt\.2|Verbos/i,'02'],[/Pt\.3|Sintaxe/i,'03'],[/Pt\.4|Reescritura/i,'04'],[/Pt\.5|Figuras/i,'05'],[/Pt\.6|Discurso/i,'06'],[/Pt\.7|Interpreta/i,'07']],
   RLM:[[/Quest[oõ]es \d/i,'01']]
 };
 let BIB_NUM = null, BIB_GRUPOS = {};
@@ -4182,15 +4117,6 @@ function pdfsDaTarefa(t){
 document.getElementById('tfCancel').addEventListener('click', closeTaskForm);
 document.getElementById('taskFormOverlay').addEventListener('click', (e)=>{
   if(e.target.id==='taskFormOverlay') closeTaskForm();
-});
-// Se a descrição for "Filtro N" e o campo de assuntos ainda estiver vazio, preenche sozinho com
-// base no PDF de filtros identificadores (FILTRO_TOPICS).
-document.getElementById('tfDesc').addEventListener('input', ()=>{
-  const topicsInp = document.getElementById('tfTopics');
-  if(document.getElementById('tfType').value==='Questões' && !topicsInp.value){
-    const auto = topicFromFiltroDesc(document.getElementById('tfDesc').value);
-    if(auto) topicsInp.value = auto;
-  }
 });
 document.getElementById('tfSubmit').addEventListener('click', ()=>{
   const date = document.getElementById('tfDate').value;
