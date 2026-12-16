@@ -3987,28 +3987,46 @@ function compTokens(txt){
     .replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w && !COMP_STOP.has(w)));
 }
 function compJaccard(a,b){ if(!a.size||!b.size) return 0; let i=0; a.forEach(x=>{ if(b.has(x)) i++; }); return i/(a.size+b.size-i); }
+// compilados.json (gerado junto com os compilados): id = nome do caderno, caderno = nº do caderno no
+// qconcursos, href da página; em ordem de data (o último de cada caderno é o mais recente).
+let COMP_LISTA = [];
+fetch('compilado/compilados.json').then(r=>r.ok?r.json():[]).then(l=>{ COMP_LISTA = Array.isArray(l) ? l : []; }).catch(()=>{});
+// Índice da biblioteca de compilados (links "NN - Nome"), para as tarefas sem caderno (leituras).
 fetch('compilado/index.html').then(r=>r.ok?r.text():'').then(h=>{
   if(!h) return;
   const doc = new DOMParser().parseFromString(h,'text/html');
-  doc.querySelectorAll('tr').forEach(tr=>{
-    const a = tr.querySelector('a[href$=".html"]'); if(!a) return;
-    const href = a.getAttribute('href'); const pasta = decodeURIComponent(href.split('/')[0]);
+  const vistos = new Set();
+  doc.querySelectorAll('a.fil-row[href$=".html"]').forEach(a=>{
+    const href = a.getAttribute('href'); if(vistos.has(href)) return; vistos.add(href);
+    const pasta = decodeURIComponent(href.split('/')[0]);
     if(!COMP_PASTA_SUBJ[pasta]) return;
-    const tds = tr.querySelectorAll('td');
-    const titulo = a.textContent.replace(/\s+-\s+[A-Z]{2,4}\s*$/,'');
-    COMP_IDX.push({href, subjs:COMP_PASTA_SUBJ[pasta], t1:compTokens(titulo), t2:compTokens(tds[1]?tds[1].textContent:'')});
+    const el = a.querySelector('.fil-t');
+    const titulo = (el ? el.textContent : a.textContent).replace(/^\s*\d+(\.\d+)?\s*-\s*/,'');
+    COMP_IDX.push({href, subjs:COMP_PASTA_SUBJ[pasta], t1:compTokens(titulo), t2:new Set()});
   });
 }).catch(()=>{});
+function compNorm(s){ return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim(); }
 function compiladoDaTarefa(t){
   if(t.type==='Flashcards' || /^Jurisprud/i.test(t.desc) || /refazer s[oó] as erradas|tud[aã]o|estudo de caso|simulado/i.test(t.desc)) return null;
-  const tk = compTokens(t.desc); let best=null, bs=0;
+  const ultimo = l => l.length ? { href: l[l.length-1].href } : null;
+  // 1) pelo nº do caderno no link da tarefa
+  const nb = ((t.link||'').match(/notebook_ids(?:%5B%5D|\[\])=(\d+)/)||[])[1];
+  if(nb){ const c = ultimo(COMP_LISTA.filter(x=>x.caderno===nb)); if(c) return c; }
+  // 2) pelo nome do caderno (o compilado tem o nome do caderno)
+  if(t.type==='Questões'){
+    const nome = compNorm(effectiveDesc(t).replace(/^(Re)?fazer Caderno - /i,'').replace(/^Refazer /i,'').replace(/\s*\((complemento|parte)[^)]*\)\s*$/i,''));
+    const c = ultimo(COMP_LISTA.filter(x=>compNorm(x.id)===nome)); if(c) return c;
+  }
+  // 3) aproximado, pelo título na biblioteca de compilados (leituras e casos sem caderno)
+  const tk = compTokens(t.desc); let best=null, bs=0, braw=0;
   COMP_IDX.forEach(c=>{
     if(!c.subjs.includes(t.subj)) return;
-    let sc = Math.max(compJaccard(tk,c.t1), compJaccard(tk,c.t2)*0.9);
+    const raw = compJaccard(tk,c.t1); let sc = raw;
     if(/compl/i.test(c.href) && !/compl/i.test(t.desc)) sc *= 0.95;
-    if(sc>bs){ bs=sc; best=c; }
+    if(/\/[0-9-]+_sim\d/i.test(c.href)) sc *= 0.9;          // compilado de simulado só se não houver o do caderno
+    if(sc>bs){ bs=sc; braw=raw; best=c; }
   });
-  return bs>=0.7 ? best : null;
+  return braw>=0.7 ? best : null;
 }
 // ---------- PDF da Biblioteca do assunto do caderno (nº do capítulo na pasta da matéria) ----------
 const BIB_MATERIA = {DA:'Direito Administrativo',DCI:'Direito Civil',DCT:'Direito Coletivo do Trabalho',DCO:'Direito Constitucional',DPC:'Direito Processual Civil',DPT:'Direito Processual do Trabalho',DT:'Direito do Trabalho',DH:'Direitos Humanos',INF:'Informática',LEG:'Noções de Legislação',PCD:'Pessoas com Deficiência (PCD)',PORT:'Português',RLM:'RLM'};
