@@ -1223,6 +1223,10 @@
   "DA Bens Públicos": [
    "08",
    "Bens públicos"
+  ],
+  "DPC Sujeitos do Processo": [
+   "02",
+   "Sujeitos do processo"
   ]
  },
  "grupos": {
