@@ -1235,6 +1235,10 @@
   "DCI Direitos Reais e Garantias": [
    "08",
    "Direitos reais + garantias"
+  ],
+  "DCI Contratos": [
+   "06",
+   "Contratos"
   ]
  },
  "grupos": {
@@ -1251,6 +1255,27 @@
     "da-l8112-05-estatuto-dos-servidores-publicos-federais-titulo-vi-8-pgs"
    ],
    "arquivo": "C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.112-1990 - Estatuto dos Servidores Públicos Federais da União\\DA.L8112 - Estatuto dos servidores públicos federais (completo).pdf"
+  },
+  "uni:dci-05-obrigacoes": {
+   "materia": "Direito Civil",
+   "num": "05",
+   "nome": "Obrigações",
+   "codigo": "DCI",
+   "partes": [
+    "dci-capitulo-05-1-obrigacoes-titulos-i-ii-17-pgs",
+    "dci-capitulo-05-2-obrigacoes-titulos-iii-iv-24-pgs"
+   ]
+  },
+  "uni:dci-06-contratos": {
+   "materia": "Direito Civil",
+   "num": "06",
+   "nome": "Contratos",
+   "codigo": "DCI",
+   "partes": [
+    "dci-capitulo-06-1-contratos-contratos-em-geral-13-pgs",
+    "dci-capitulo-06-2-contratos-compra-e-venda-estimatorio-doacao-14-pgs",
+    "dci-capitulo-06-3-contratos-loc-emp-prest-de-serv-empreit-dep-mand-trans-comp-19-pgs"
+   ]
   }
  }
 }
