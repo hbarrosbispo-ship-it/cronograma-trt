@@ -1,0 +1,1256 @@
+{
+ "docs": {
+  "da-capitulo-01-direito-administrativo-introducao-e-principios-17-pgs": [
+   "Direito Administrativo",
+   "01",
+   "Introdução e princípios"
+  ],
+  "da-capitulo-02-direito-administrativo-administracao-publica-e-terceiro-setor-27-pgs": [
+   "Direito Administrativo",
+   "02",
+   "Administração Pública e Terceiro setor"
+  ],
+  "da-capitulo-03-direito-administrativo-agentes-publicos-33-pgs": [
+   "Direito Administrativo",
+   "03",
+   "Agentes públicos"
+  ],
+  "da-capitulo-04-direito-administrativo-atos-administrativos-22-pgs": [
+   "Direito Administrativo",
+   "04",
+   "Atos administrativos"
+  ],
+  "da-capitulo-05-direito-administrativo-poderes-administrativos-14-pgs": [
+   "Direito Administrativo",
+   "05",
+   "Poderes administrativos"
+  ],
+  "da-capitulo-06-direito-administrativo-responsabilidade-extracontratual-do-estado-12-pgs": [
+   "Direito Administrativo",
+   "06",
+   "Responsabilidade extracontratual do Estado"
+  ],
+  "da-capitulo-07-direito-administrativo-controle-da-administracao-publica-26-pgs": [
+   "Direito Administrativo",
+   "07",
+   "Controle da Administração Pública"
+  ],
+  "da-capitulo-08-direito-administrativo-bens-publicos-6-pgs": [
+   "Direito Administrativo",
+   "08",
+   "Bens públicos"
+  ],
+  "da-capitulo-09-direito-administrativo-intervencao-do-estado-na-propriedade-16-pgs": [
+   "Direito Administrativo",
+   "09",
+   "Intervenção do Estado na propriedade"
+  ],
+  "da-capitulo-10-direito-administrativo-servicos-publicos-lei-de-usuarios-41-pgs": [
+   "Direito Administrativo",
+   "10",
+   "Serviços públicos + Lei de usuários"
+  ],
+  "da-contratos-administrativos-30-pgs": [
+   "Direito Administrativo",
+   "11",
+   "Contratos administrativos"
+  ],
+  "da-improbidade-administrativa-lei-n-8-429-35-pgs": [
+   "Direito Administrativo",
+   "12",
+   "Improbidade administrativa - Lei nº 8.429/1992"
+  ],
+  "da-l8112-01-estatuto-dos-servidores-publicos-federais-titulos-i-e-ii-15-pgs": [
+   "Direito Administrativo",
+   "13.1",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990 - Títulos I e II"
+  ],
+  "da-l8112-02-estatuto-dos-servidores-publicos-federais-titulo-iii-27-pgs": [
+   "Direito Administrativo",
+   "13.2",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990 - Título III"
+  ],
+  "da-l8112-03-estatuto-dos-servidores-publicos-federais-titulo-iv-13-pgs": [
+   "Direito Administrativo",
+   "13.3",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990 - Título IV"
+  ],
+  "da-l8112-04-estatuto-dos-servidores-publicos-federais-titulo-v-14-pgs": [
+   "Direito Administrativo",
+   "13.4",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990 - Título V"
+  ],
+  "da-l8112-05-estatuto-dos-servidores-publicos-federais-titulo-vi-8-pgs": [
+   "Direito Administrativo",
+   "13.5",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990 - Título VI"
+  ],
+  "lei-geral-de-protecao-de-dados-lgpd-lei-n-13-709-2018-26-paginas": [
+   "Direito Administrativo",
+   "14",
+   "Proteção de Dados (LGPD) - Lei nº 13.709/2018"
+  ],
+  "lei-de-abuso-de-autoridade-crimes-lei-n-13-869-2019": [
+   "Direito Administrativo",
+   "15",
+   "Abuso de Autoridade - Lei nº 13.869/2019"
+  ],
+  "lei-de-acesso-a-informacao-lei-n-12-527-2011-20-paginas": [
+   "Direito Administrativo",
+   "16",
+   "Acesso à Informação - Lei nº 12.527/2011"
+  ],
+  "da-lei-dos-direitos-do-usuario-dos-servicos-publicos-lei-n-13-460-10-pgs": [
+   "Direito Administrativo",
+   "17",
+   "Direitos do usuário dos serviços públicos - Lei nº 13.460/2017"
+  ],
+  "da-nll-01-licitacoes-disposicoes-preliminares-15-pgs": [
+   "Direito Administrativo",
+   "18.1",
+   "Nova Lei de Licitações - Lei nº 14.133/2021 - Disposições preliminares"
+  ],
+  "da-nll-02-licitacoes-processo-licitatorio-30-pgs": [
+   "Direito Administrativo",
+   "18.2",
+   "Nova Lei de Licitações - Lei nº 14.133/2021 - Processo licitatório"
+  ],
+  "da-nll-03-licitacoes-contratacao-direta-8-pgs": [
+   "Direito Administrativo",
+   "18.3",
+   "Nova Lei de Licitações - Lei nº 14.133/2021 - Contratação direta"
+  ],
+  "da-nll-04-licitacoes-alienacao-procedimentos-auxiliares-9-pgs": [
+   "Direito Administrativo",
+   "18.4",
+   "Nova Lei de Licitações - Lei nº 14.133/2021 - Alienação e procedimentos auxiliares"
+  ],
+  "da-processo-administrativo-no-ambito-da-administracao-publica-federal-lei-n-9-784-27-pgs": [
+   "Direito Administrativo",
+   "19",
+   "Processo administrativo federal - Lei nº 9.784/1999"
+  ],
+  "administracao-publica-capitulo-extra-trt-8": [
+   "Direito Administrativo",
+   "20",
+   "Administração Pública - TRT-8"
+  ],
+  "dci-capitulo-01-pessoas-e-domicilio-18-pgs": [
+   "Direito Civil",
+   "01",
+   "Pessoas e domicílio"
+  ],
+  "dci-capitulo-02-bens-7-pgs": [
+   "Direito Civil",
+   "02",
+   "Bens"
+  ],
+  "dci-capitulo-03-fatos-juridicos-atos-juridicos-licitos-e-ilicitos-17-pgs": [
+   "Direito Civil",
+   "03",
+   "Fatos jurídicos + atos jurídicos lícitos e ilícitos"
+  ],
+  "dci-capitulo-04-prescricao-e-decadencia-9-pgs": [
+   "Direito Civil",
+   "04",
+   "Prescrição e decadência"
+  ],
+  "dci-capitulo-05-1-obrigacoes-titulos-i-ii-17-pgs": [
+   "Direito Civil",
+   "05.1",
+   "Obrigações - Títulos I e II"
+  ],
+  "dci-capitulo-05-2-obrigacoes-titulos-iii-iv-24-pgs": [
+   "Direito Civil",
+   "05.2",
+   "Obrigações - Títulos III e IV"
+  ],
+  "dci-capitulo-06-1-contratos-contratos-em-geral-13-pgs": [
+   "Direito Civil",
+   "06.1",
+   "Contratos - Contratos em geral"
+  ],
+  "dci-capitulo-06-2-contratos-compra-e-venda-estimatorio-doacao-14-pgs": [
+   "Direito Civil",
+   "06.2",
+   "Contratos - Compra e venda, estimatório e doação"
+  ],
+  "dci-capitulo-06-3-contratos-loc-emp-prest-de-serv-empreit-dep-mand-trans-comp-19-pgs": [
+   "Direito Civil",
+   "06.3",
+   "Contratos - Locação, empréstimo, serviço, empreitada, depósito, mandato e outros"
+  ],
+  "dci-capitulo-07-responsabilidade-civil-atos-unilaterais-9-pgs": [
+   "Direito Civil",
+   "07",
+   "Responsabilidade civil + atos unilaterais"
+  ],
+  "dci-capitulo-08-direitos-reais-garantias-26-pgs": [
+   "Direito Civil",
+   "08",
+   "Direitos reais + garantias"
+  ],
+  "dci-capitulo-09-direito-de-familia-23-pgs": [
+   "Direito Civil",
+   "09",
+   "Direito de família"
+  ],
+  "dci-capitulo-10-direito-das-sucessoes-17-pgs": [
+   "Direito Civil",
+   "10",
+   "Direito das sucessões"
+  ],
+  "dci-codigo-civil-direito-de-empresa-artigos-cobrados": [
+   "Direito Civil",
+   "11",
+   "Direito de Empresa - artigos cobrados no filtro"
+  ],
+  "direito-civil-capitulo-extra-nome-empresarial-3-paginas": [
+   "Direito Civil",
+   "12",
+   "Nome empresarial"
+  ],
+  "dci-lei-de-introducao-as-normas-do-direito-brasileiro-lindb-9-pgs": [
+   "Direito Civil",
+   "13",
+   "LINDB - Decreto-Lei nº 4.657/1942"
+  ],
+  "dci-lei-do-bem-de-familia-4-pgs": [
+   "Direito Civil",
+   "14",
+   "Bem de família - Lei nº 8.009/1990"
+  ],
+  "dct-direito-coletivo-do-trabalho-clt-16-pgs": [
+   "Direito Coletivo do Trabalho",
+   "01",
+   "Direito coletivo do trabalho - CLT"
+  ],
+  "dct-lei-de-greve-4-pgs": [
+   "Direito Coletivo do Trabalho",
+   "02",
+   "Greve - Lei nº 7.783/1989"
+  ],
+  "dct-sumulas-ojs-irr-10-pgs": [
+   "Direito Coletivo do Trabalho",
+   "03",
+   "Súmulas, OJs e IRR"
+  ],
+  "dco-capitulo-01-principios-fundamentais-direitos-e-deveres-individuais-e-coletivos-15-pgs": [
+   "Direito Constitucional",
+   "01",
+   "Princípios fundamentais + direitos e deveres individuais e coletivos"
+  ],
+  "dco-capitulo-02-direitos-sociais-nacionalidade-direitos-politicos-partidos-politicos-17-pg": [
+   "Direito Constitucional",
+   "02",
+   "Direitos sociais + nacionalidade + direitos políticos + partidos políticos"
+  ],
+  "dco-capitulo-03-organizacao-do-estado-22-pgs": [
+   "Direito Constitucional",
+   "03",
+   "Organização do Estado"
+  ],
+  "dco-capitulo-04-administracao-publica-18-pgs": [
+   "Direito Constitucional",
+   "04",
+   "Administração pública"
+  ],
+  "dco-capitulo-05-poder-legislativo-organizacao-das-casas-legislativas-17-pgs": [
+   "Direito Constitucional",
+   "05",
+   "Poder Legislativo - organização das casas legislativas"
+  ],
+  "dco-capitulo-06-poder-legislativo-processo-legislativo-tribunal-de-contas-14-pgs": [
+   "Direito Constitucional",
+   "06",
+   "Poder Legislativo - processo legislativo + Tribunal de Contas"
+  ],
+  "dco-capitulo-07-poder-executivo-9-pgs": [
+   "Direito Constitucional",
+   "07",
+   "Poder Executivo"
+  ],
+  "dco-capitulo-08-poder-judiciario-introducao-13-pgs": [
+   "Direito Constitucional",
+   "08",
+   "Poder Judiciário - introdução"
+  ],
+  "dco-capitulo-09-poder-judiciario-tribunais-29-pgs": [
+   "Direito Constitucional",
+   "09",
+   "Poder Judiciário - tribunais"
+  ],
+  "dco-capitulo-10-funcoes-essenciais-a-justica-11-pgs": [
+   "Direito Constitucional",
+   "10",
+   "Funções essenciais à Justiça"
+  ],
+  "dco-controle-de-constitucionalidade-17-pgs": [
+   "Direito Constitucional",
+   "11",
+   "Controle de constitucionalidade"
+  ],
+  "dco-teoria-da-constituicao-9-pgs": [
+   "Direito Constitucional",
+   "12",
+   "Teoria da Constituição"
+  ],
+  "dpc-capitulo-01-normas-fundamentais-jurisdicao-limites-da-jurisdicao-competencia-19-pgs": [
+   "Direito Processual Civil",
+   "01",
+   "Normas fundamentais + jurisdição + limites da jurisdição + competência"
+  ],
+  "dpc-capitulo-02-sujeitos-do-processo-42-pgs": [
+   "Direito Processual Civil",
+   "02",
+   "Sujeitos do processo"
+  ],
+  "dpc-capitulo-03-atos-processuais-33-pgs": [
+   "Direito Processual Civil",
+   "03",
+   "Atos processuais"
+  ],
+  "dpc-capitulo-04-tutela-provisoria-formacao-suspensao-e-extincao-do-processo-10-pgs": [
+   "Direito Processual Civil",
+   "04",
+   "Tutela provisória + Formação, suspensão e extinção do processo"
+  ],
+  "dpc-capitulo-05-procedimento-comum-59-pgs": [
+   "Direito Processual Civil",
+   "05",
+   "Procedimento comum"
+  ],
+  "dpc-capitulo-06-liquidacao-de-sentenca-cumprimento-de-sentenca-16-pgs": [
+   "Direito Processual Civil",
+   "06",
+   "Liquidação de sentença + cumprimento de sentença"
+  ],
+  "dpc-capitulo-07-procedimentos-especiais-15-pgs": [
+   "Direito Processual Civil",
+   "07",
+   "Procedimentos especiais"
+  ],
+  "dpc-capitulo-08-execucao-46-pgs": [
+   "Direito Processual Civil",
+   "08",
+   "Execução"
+  ],
+  "dpc-capitulo-09-procedimentos-nos-tribunais-33-pgs": [
+   "Direito Processual Civil",
+   "09",
+   "Procedimentos nos Tribunais"
+  ],
+  "dpc-direito-processual-civil-teoria-geral-do-processo-11-pgs": [
+   "Direito Processual Civil",
+   "10",
+   "Teoria geral do processo"
+  ],
+  "dpc-lei-9099-juizados-especiais-civeis-13-pgs": [
+   "Direito Processual Civil",
+   "11",
+   "Juizados Especiais Cíveis - Lei nº 9.099/1995"
+  ],
+  "dpc-lei-acp-7347-85-6-pgs": [
+   "Direito Processual Civil",
+   "12",
+   "Ação Civil Pública - Lei nº 7.347/1985"
+  ],
+  "dpc-mandado-de-seguranca-10-pgs": [
+   "Direito Processual Civil",
+   "13",
+   "Mandado de Segurança - Lei nº 12.016/2009"
+  ],
+  "dpc-comparativo-de-prazos-para-sanar-vicios-cpc-e-tst-4-pgs": [
+   "Direito Processual Civil",
+   "",
+   "Comparativo de prazos para sanar vícios - CPC e TST"
+  ],
+  "dpt-capitulo-01-direito-processual-do-trabalho-integracao-e-principios-do-direito-processu": [
+   "Direito Processual do Trabalho",
+   "01",
+   "Integração e princípios do direito processual do trabalho"
+  ],
+  "dpt-capitulo-02-direito-processual-do-trabalho-organizacao-e-competencia-da-justica-do-tra": [
+   "Direito Processual do Trabalho",
+   "02",
+   "Organização e competência da Justiça do Trabalho"
+  ],
+  "dpt-capitulo-03-direito-processual-do-trabalho-sujeitos-da-relacao-processual-13-pgs": [
+   "Direito Processual do Trabalho",
+   "03",
+   "Sujeitos da relação processual"
+  ],
+  "dpt-capitulo-04-direito-processual-do-trabalho-atos-processuais-12-pgs": [
+   "Direito Processual do Trabalho",
+   "04",
+   "Atos processuais"
+  ],
+  "dpt-capitulo-05-direito-processual-do-trabalho-reclamacao-trabalhista-39-pgs": [
+   "Direito Processual do Trabalho",
+   "05",
+   "Reclamação trabalhista"
+  ],
+  "dpt-capitulo-06-direito-processual-do-trabalho-procedimentos-trabalhistas-22-pgs": [
+   "Direito Processual do Trabalho",
+   "06",
+   "Procedimentos trabalhistas"
+  ],
+  "dpt-capitulo-07-direito-processual-do-trabalho-liquidacao-execucao-trabalhista-20-pgs": [
+   "Direito Processual do Trabalho",
+   "07",
+   "Liquidação + Execução trabalhista"
+  ],
+  "dpt-capitulo-08-direito-processual-do-trabalho-recursos-46-pgs": [
+   "Direito Processual do Trabalho",
+   "08",
+   "Recursos"
+  ],
+  "dpt-in-38-extra-10-pgs": [
+   "Direito Processual do Trabalho",
+   "09",
+   "Instrução Normativa nº 38"
+  ],
+  "dpt-in-39-extra-20-pgs": [
+   "Direito Processual do Trabalho",
+   "10",
+   "Instrução Normativa nº 39"
+  ],
+  "dpt-in-40-extra-5-pgs": [
+   "Direito Processual do Trabalho",
+   "11",
+   "Instrução Normativa nº 40"
+  ],
+  "dpt-in-41-extra-11-pgs": [
+   "Direito Processual do Trabalho",
+   "12",
+   "Instrução Normativa nº 41"
+  ],
+  "dpt-in-41-a-extra-4-pgs": [
+   "Direito Processual do Trabalho",
+   "13",
+   "Instrução Normativa nº 41-A"
+  ],
+  "dpt-lc-75-extra-4-pgs": [
+   "Direito Processual do Trabalho",
+   "14",
+   "Lei Orgânica do MPU - Lei Complementar nº 75/1993"
+  ],
+  "dpt-processo-eletronico-lei-11-419-extra-7-pgs": [
+   "Direito Processual do Trabalho",
+   "15",
+   "Processo eletrônico - Lei nº 11.419/2006"
+  ],
+  "dpt-seguro-garantia-judicial-extra-3-pgs": [
+   "Direito Processual do Trabalho",
+   "16",
+   "Seguro garantia judicial"
+  ],
+  "dpt-capitulo-extra-direito-processual-do-trabalho-legislacao-aplicada-clt-37-pgs": [
+   "Direito Processual do Trabalho",
+   "",
+   "Legislação aplicada - CLT"
+  ],
+  "dt-capitulo-01-direito-do-trabalho-fontes-principios-sujeitos-responsabilidade-e-poderes-2": [
+   "Direito do Trabalho",
+   "01",
+   "Fontes, princípios, sujeitos, responsabilidade e poderes"
+  ],
+  "dt-capitulo-02-direito-do-trabalho-contrato-individual-de-trabalho-43-pgs": [
+   "Direito do Trabalho",
+   "02",
+   "Contrato individual de trabalho"
+  ],
+  "dt-capitulo-03-direito-do-trabalho-remuneracao-36-pgs": [
+   "Direito do Trabalho",
+   "03",
+   "Remuneração"
+  ],
+  "dt-capitulo-04-direito-do-trabalho-adicionais-16-pgs": [
+   "Direito do Trabalho",
+   "04",
+   "Adicionais"
+  ],
+  "dt-capitulo-05-direito-do-trabalho-ferias-17-pgs": [
+   "Direito do Trabalho",
+   "05",
+   "Férias"
+  ],
+  "dt-capitulo-06-direito-do-trabalho-dano-moral-10-pgs": [
+   "Direito do Trabalho",
+   "06",
+   "Dano moral"
+  ],
+  "dt-capitulo-07-direito-do-trabalho-duracao-do-trabalho-32-pgs": [
+   "Direito do Trabalho",
+   "07",
+   "Duração do trabalho"
+  ],
+  "dt-capitulo-08-direito-do-trabalho-teletrabalho-2-pgs": [
+   "Direito do Trabalho",
+   "08",
+   "Teletrabalho"
+  ],
+  "dt-capitulo-09-direito-do-trabalho-normas-especiais-e-outros-contratos-35-pgs": [
+   "Direito do Trabalho",
+   "09",
+   "Normas especiais e outros contratos"
+  ],
+  "dt-capitulo-10-direito-do-trabalho-comissao-de-representacao-dos-empregados-seguranca-e-me": [
+   "Direito do Trabalho",
+   "10",
+   "Comissão de representação dos empregados, Segurança e Medicina do trabalho e Prescrição"
+  ],
+  "dt-capitulo-11-extra-direito-do-trabalho-estabilidade-ccp-16-pgs": [
+   "Direito do Trabalho",
+   "11",
+   "Estabilidade + CCP"
+  ],
+  "dt-capitulo-12-extra-direito-do-trabalho-comissao-de-conciliacao-previa-2-pgs": [
+   "Direito do Trabalho",
+   "12",
+   "Comissão de Conciliação Prévia"
+  ],
+  "dt-capitulo-13-extra-direito-do-trabalho-arts-611-a-e-611-b-da-clt-13-pgs": [
+   "Direito do Trabalho",
+   "13",
+   "Arts. 611-A e 611-B da CLT"
+  ],
+  "dt-capitulo-14-extra-direito-do-trabalho-terceirizacao-de-servicos-e-empregado-temporario-": [
+   "Direito do Trabalho",
+   "14",
+   "Terceirização de serviços e empregado temporário"
+  ],
+  "dt-capitulo-15-extra-direito-do-trabalho-lei-do-fgts-7-pgs": [
+   "Direito do Trabalho",
+   "15.1",
+   "FGTS - Lei nº 8.036/1990"
+  ],
+  "dt-lei-8-036-1990-fgts-texto-vigente-do-planalto": [
+   "Direito do Trabalho",
+   "15.2",
+   "FGTS - Lei nº 8.036/1990 - texto vigente do Planalto"
+  ],
+  "convencao-n-87-da-oit-8-pgs": [
+   "Direito do Trabalho",
+   "16",
+   "Convenção nº 87 da OIT"
+  ],
+  "lei-do-trabalho-avulso-lei-n-12-023-7-pgs": [
+   "Direito do Trabalho",
+   "17",
+   "Trabalho avulso - Lei nº 12.023/2009"
+  ],
+  "dt-capitulo-extra-direito-do-trabalho-legislacao-aplicada-clt-60-pgs": [
+   "Direito do Trabalho",
+   "",
+   "Legislação aplicada - CLT"
+  ],
+  "capitulo-01-direitos-humanos-natureza-geracoes-e-caracteristicas-dos-direitos-humanos-6-pg": [
+   "Direitos Humanos",
+   "01",
+   "Natureza, gerações e características dos direitos humanos"
+  ],
+  "capitulo-02-direitos-humanos-controle-de-convencionalidade-4-pgs-docx-documentos-google": [
+   "Direitos Humanos",
+   "02",
+   "Controle de convencionalidade"
+  ],
+  "capitulo-03-direitos-humanos-declaracao-universal-dos-direitos-humanos-pidcp-e-pidesc-20-p": [
+   "Direitos Humanos",
+   "03",
+   "Declaração Universal dos Direitos Humanos + PIDCP e PIDESC"
+  ],
+  "tribunal-penal-internacional-7-paginas": [
+   "Direitos Humanos",
+   "04",
+   "Tribunal Penal Internacional"
+  ],
+  "carta-das-nacoes-unidas-8-paginas": [
+   "Noções de Legislação",
+   "01",
+   "Carta das Nações Unidas"
+  ],
+  "codigo-de-etica-trt8-11-pgs": [
+   "Noções de Legislação",
+   "02",
+   "Código de Ética do TRT8"
+  ],
+  "ri-trt8-51-pgs": [
+   "Noções de Legislação",
+   "03.1",
+   "Regimento Interno do TRT8 - completo"
+  ],
+  "ri-trt8-maior-incidencia-33-pgs": [
+   "Noções de Legislação",
+   "03.2",
+   "Regimento Interno do TRT8 - maior incidência"
+  ],
+  "ri-trt8-reduzido-20-pgs": [
+   "Noções de Legislação",
+   "03.3",
+   "Regimento Interno do TRT8 - reduzido"
+  ],
+  "questoes-ri-trt8-fcc-e-cebraspe-com-resposta": [
+   "Noções de Legislação",
+   "03.4",
+   "Regimento Interno do TRT8 - questões com resposta"
+  ],
+  "questoes-ri-trt8-fcc-e-cebraspe-sem-resposta": [
+   "Noções de Legislação",
+   "03.5",
+   "Regimento Interno do TRT8 - questões sem resposta"
+  ],
+  "resolucao-n-368-do-csjt-11-paginas": [
+   "Noções de Legislação",
+   "04",
+   "Resolução nº 368 do CSJT"
+  ],
+  "resolucao-n-400-do-cnj-alterada-pela-resolucao-n-550": [
+   "Noções de Legislação",
+   "05",
+   "Resolução nº 400 do CNJ - alterada pela Resolução nº 550"
+  ],
+  "resolucao-n-492-do-cnj-4-paginas": [
+   "Noções de Legislação",
+   "06",
+   "Resolução nº 492 do CNJ"
+  ],
+  "resolucao-n-65-2025-do-trt8-16-pgs": [
+   "Noções de Legislação",
+   "07",
+   "Resolução nº 65/2025 do TRT8"
+  ],
+  "estatuto-da-pessoa-com-deficiencia-lei-n-13-146-31-paginas": [
+   "Pessoas com Deficiência (PCD)",
+   "01",
+   "Estatuto da Pessoa com Deficiência - Lei nº 13.146/2015"
+  ],
+  "legislacao-extravagante-de-pcd-35-paginas": [
+   "Pessoas com Deficiência (PCD)",
+   "02",
+   "Legislação extravagante"
+  ],
+  "capitulo-01-internet-parte-i-conceitos-navegadores-18-pags": [
+   "Informática",
+   "01.1",
+   "Internet - Parte I - Conceitos e navegadores"
+  ],
+  "capitulo-01-internet-parte-ii-correios-eletronicos-7-pags": [
+   "Informática",
+   "01.2",
+   "Internet - Parte II - Correios eletrônicos"
+  ],
+  "capitulo-01-internet-parte-iii-nuvem-e-busca-8-pags": [
+   "Informática",
+   "01.3",
+   "Internet - Parte III - Nuvem e busca"
+  ],
+  "capitulo-01-internet-parte-iv-google-workspace-14-pags": [
+   "Informática",
+   "01.4",
+   "Internet - Parte IV - Google Workspace"
+  ],
+  "capitulo-02-seguranca-da-informacao-12-pags": [
+   "Informática",
+   "02",
+   "Segurança da Informação"
+  ],
+  "capitulo-03-redes-de-computadores-9-pags": [
+   "Informática",
+   "03",
+   "Redes de Computadores"
+  ],
+  "capitulo-04-sistemas-operacionais-14-pags": [
+   "Informática",
+   "04",
+   "Sistemas Operacionais"
+  ],
+  "portugues-completo-2026-trteiros-71-paginas": [
+   "Português",
+   "00",
+   "Português completo 2026"
+  ],
+  "portugues-pt-1-ortografia-crase-e-pontuacao-7-paginas": [
+   "Português",
+   "01",
+   "Ortografia, Crase e Pontuação"
+  ],
+  "portugues-pt-2-morfologia-verbos-e-conjuncoes-31-paginas": [
+   "Português",
+   "02",
+   "Morfologia - Verbos e Conjunções"
+  ],
+  "portugues-pt-3-sintaxe-12-paginas": [
+   "Português",
+   "03",
+   "Sintaxe"
+  ],
+  "portugues-pt-4-reescritura-de-texto-5-paginas": [
+   "Português",
+   "04",
+   "Reescritura de texto"
+  ],
+  "portugues-pt-5-figuras-de-linguagem-12-paginas": [
+   "Português",
+   "05",
+   "Figuras de Linguagem"
+  ],
+  "portugues-pt-6-discurso-7-paginas": [
+   "Português",
+   "06",
+   "Discurso"
+  ],
+  "portugues-pt-7-compreensao-e-interpretacao-textual-6-paginas": [
+   "Português",
+   "07",
+   "Compreensão e Interpretação Textual"
+  ],
+  "raciocinio-logico-matematico-rlm-por-assunto-110-pgs": [
+   "RLM",
+   "01",
+   "Raciocínio Lógico-Matemático por assunto"
+  ],
+  "tudao-da": [
+   "Tudões",
+   "01",
+   "Tudão de Direito Administrativo"
+  ],
+  "tudao-dco": [
+   "Tudões",
+   "02",
+   "Tudão de Direito Constitucional"
+  ],
+  "tudao-dci": [
+   "Tudões",
+   "03",
+   "Tudão de Direito Civil"
+  ],
+  "tudao-dpt": [
+   "Tudões",
+   "04",
+   "Tudão de Direito Processual do Trabalho"
+  ],
+  "tudao-dpc": [
+   "Tudões",
+   "05",
+   "Tudão de Direito Processual Civil"
+  ],
+  "tudao-dt": [
+   "Tudões",
+   "06",
+   "Tudão de Direito do Trabalho"
+  ],
+  "tudao-port": [
+   "Tudões",
+   "07",
+   "Tudão de Português"
+  ],
+  "tudao-dh": [
+   "Tudões",
+   "08",
+   "Tudão de Direitos Humanos"
+  ],
+  "tudao-leg": [
+   "Tudões",
+   "09",
+   "Tudão de Legislação"
+  ],
+  "tudao-pcd": [
+   "Tudões",
+   "10",
+   "Tudão de Pessoas com Deficiência (PCD)"
+  ],
+  "tudao-inf": [
+   "Tudões",
+   "11",
+   "Tudão de Informática"
+  ],
+  "tudao-rlm": [
+   "Tudões",
+   "12",
+   "Tudão de Raciocínio Lógico-Matemático (RLM)"
+  ],
+  "tudao-dct": [
+   "Tudões",
+   "13",
+   "Tudão de Direito Coletivo do Trabalho"
+  ]
+ },
+ "compilados": {
+  "DA Agentes Públicos (Lei 8.112)": [
+   "13",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990"
+  ],
+  "DA Poderes Administrativos": [
+   "05",
+   "Poderes administrativos"
+  ],
+  "DPC Liquidação e Cumprimento de Sentença": [
+   "06",
+   "Liquidação de sentença + cumprimento de sentença"
+  ],
+  "DA Responsabilidade Civil do Estado": [
+   "06",
+   "Responsabilidade extracontratual do Estado"
+  ],
+  "DCO Funções Essenciais à Justiça": [
+   "10",
+   "Funções essenciais à Justiça"
+  ],
+  "DCI Prescrição e Decadência": [
+   "04",
+   "Prescrição e decadência"
+  ],
+  "DCO Princípios e Direitos Individuais": [
+   "01",
+   "Princípios e Direitos Individuais"
+  ],
+  "DT Estabilidade": [
+   "11",
+   "Estabilidade + CCP"
+  ],
+  "DA Administração Pública": [
+   "02",
+   "Administração Pública e Terceiro setor"
+  ],
+  "DA Atos Administrativos": [
+   "04",
+   "Atos administrativos"
+  ],
+  "DA Introdução e Princípios": [
+   "01",
+   "Introdução e princípios"
+  ],
+  "DT Fontes e Princípios": [
+   "01",
+   "Fontes e princípios"
+  ],
+  "SIM11-DCO-Judiciario": [
+   "08",
+   "Poder Judiciário - introdução"
+  ],
+  "SIM11-DA-Agentes": [
+   "03",
+   "Agentes públicos"
+  ],
+  "SIM11-DT-Adicionais": [
+   "04",
+   "Adicionais"
+  ],
+  "DT Teletrabalho": [
+   "08",
+   "Teletrabalho"
+  ],
+  "DT Terceirização": [
+   "14.2",
+   "Terceirização de serviços"
+  ],
+  "DT Trabalho Temporário": [
+   "14.1",
+   "Trabalho temporário"
+  ],
+  "DT Grupo Econômico, Sucessão e IDPJ": [
+   "01.1",
+   "Grupo econômico, sucessão e IDPJ"
+  ],
+  "DT Contrato Individual de Trabalho": [
+   "02",
+   "Contrato individual de trabalho"
+  ],
+  "SIM11-DT-Contrato": [
+   "02",
+   "Contrato individual de trabalho"
+  ],
+  "SIM11-DT-Estabilidade": [
+   "11",
+   "Estabilidade + CCP"
+  ],
+  "DPT Reclamação Trabalhista": [
+   "05",
+   "Reclamação trabalhista"
+  ],
+  "DPT Sujeitos da Relação Processual": [
+   "03",
+   "Sujeitos da relação processual"
+  ],
+  "DPT Procedimentos Trabalhistas": [
+   "06",
+   "Procedimentos trabalhistas"
+  ],
+  "SIM11-DPT-Atos": [
+   "04",
+   "Atos processuais"
+  ],
+  "SIM11-DPT-Partes": [
+   "03",
+   "Sujeitos da relação processual"
+  ],
+  "SIM11-DPC-Procedimentos": [
+   "07",
+   "Procedimentos especiais"
+  ],
+  "SIM11-DH-Interamericano": [
+   "05",
+   "Sistema Interamericano"
+  ],
+  "SIM11-DCO-Controle": [
+   "11",
+   "Controle de constitucionalidade"
+  ],
+  "SIM11-DCO-Organizacao": [
+   "03",
+   "Organização do Estado"
+  ],
+  "SIM11-DA-Terceiro-Setor": [
+   "02",
+   "Administração Pública e Terceiro setor"
+  ],
+  "SIM11-DPT-Competencia": [
+   "02",
+   "Organização e competência da Justiça do Trabalho"
+  ],
+  "SIM11-DT-Prescricao": [
+   "10",
+   "Prescrição"
+  ],
+  "SIM11-DCI-Pessoas": [
+   "01",
+   "Pessoas e domicílio"
+  ],
+  "SIM11-DCI-Direitos-Reais": [
+   "08",
+   "Direitos reais + garantias"
+  ],
+  "DA Processo Administrativo (Lei 9.784)": [
+   "19",
+   "Processo administrativo federal - Lei nº 9.784/1999"
+  ],
+  "DPC Normas, Jurisdição e Competência": [
+   "01",
+   "Normas fundamentais + jurisdição + limites da jurisdição + competência"
+  ],
+  "DPC Tutela Provisória e Formação": [
+   "04",
+   "Tutela provisória + Formação, suspensão e extinção do processo"
+  ],
+  "DPC Teoria Geral do Processo": [
+   "10",
+   "Teoria geral do processo"
+  ],
+  "DCO Teoria da Constituição": [
+   "12",
+   "Teoria da Constituição"
+  ],
+  "DPT Organização e Competência": [
+   "02",
+   "Organização e competência da Justiça do Trabalho"
+  ],
+  "DCO Poder Legislativo": [
+   "06",
+   "Poder Legislativo - processo legislativo + Tribunal de Contas"
+  ],
+  "DT Adicionais": [
+   "04",
+   "Adicionais"
+  ],
+  "DCO Controle de Constitucionalidade": [
+   "11",
+   "Controle de constitucionalidade"
+  ],
+  "DCO Administração Pública": [
+   "04",
+   "Administração pública"
+  ],
+  "DT Remuneração": [
+   "03",
+   "Remuneração"
+  ],
+  "DT Dano Moral": [
+   "06",
+   "Dano moral"
+  ],
+  "DT Duração do Trabalho": [
+   "07",
+   "Duração do trabalho"
+  ],
+  "DCO Poder Judiciário": [
+   "08",
+   "Poder Judiciário - introdução e tribunais"
+  ],
+  "DA Serviços Públicos": [
+   "10",
+   "Serviços públicos + Lei de usuários"
+  ],
+  "DPT Liquidação e Execução": [
+   "07",
+   "Liquidação + Execução trabalhista"
+  ],
+  "DPC Procedimento Comum": [
+   "05",
+   "Procedimento comum"
+  ],
+  "DCI Pessoas, Domicílios e Bens": [
+   "01",
+   "Pessoas e domicílio"
+  ],
+  "DCI Fatos Jurídicos e Atos": [
+   "03",
+   "Fatos jurídicos + atos jurídicos lícitos e ilícitos"
+  ],
+  "DPC Execução": [
+   "08",
+   "Execução"
+  ],
+  "DT Representação, Medicina e Segurança": [
+   "10",
+   "Comissão de representação dos empregados, Segurança e Medicina do trabalho e Prescrição"
+  ],
+  "DA Contratos Licitatórios": [
+   "11",
+   "Contratos licitatórios - Lei nº 14.133/2021"
+  ],
+  "DPC Execução (1ª versão)": [
+   "08",
+   "Execução - CPC/2015"
+  ],
+  "DA Processo Administrativo (Lei 9.784) (1ª versão)": [
+   "19",
+   "Processo administrativo federal - Lei nº 9.784/1999"
+  ],
+  "DA Serviços Públicos (1ª versão)": [
+   "10",
+   "Serviços públicos, concessões, PPP e consórcios"
+  ],
+  "DPC Procedimentos nos Tribunais": [
+   "09",
+   "Procedimentos nos Tribunais - recursos, ação rescisória, IRDR e reclamação"
+  ],
+  "INF Internet I-III": [
+   "01.1",
+   "Internet I a III - navegadores, e-mail e busca"
+  ],
+  "INF Internet IV Workspace": [
+   "01.4",
+   "Internet IV - Google Workspace"
+  ],
+  "INF Redes de Computadores": [
+   "03",
+   "Redes de Computadores"
+  ],
+  "INF Seguranca da Informacao": [
+   "02",
+   "Segurança da Informação"
+  ],
+  "INF Sistemas Operacionais": [
+   "04",
+   "Sistemas Operacionais"
+  ],
+  "PORT Verbos e Conjunções": [
+   "02",
+   "Morfologia - Verbos e Conjunções"
+  ],
+  "PORT Sintaxe": [
+   "03",
+   "Sintaxe"
+  ],
+  "PORT Reescritura de Texto": [
+   "04",
+   "Reescritura de texto"
+  ],
+  "PORT Discurso": [
+   "06",
+   "Discurso"
+  ],
+  "DPT IN 39": [
+   "10",
+   "Instrução Normativa nº 39/2016 do TST"
+  ],
+  "DPT LC 75 MPT": [
+   "14",
+   "Lei Orgânica do MPU - Lei Complementar nº 75/1993"
+  ],
+  "DPT Seguro Garantia Judicial": [
+   "16",
+   "Seguro garantia judicial - Ato Conjunto TST.CSJT.CGJT nº 1/2019"
+  ],
+  "DT Lei do FGTS": [
+   "15",
+   "FGTS - Lei nº 8.036/1990"
+  ],
+  "DT Rescisao por acordo 484-A": [
+   "02",
+   "Rescisão por acordo - art. 484-A da CLT"
+  ],
+  "DCI Bem de Família Lei 8.009": [
+   "14",
+   "Bem de família - Lei nº 8.009/1990 e Código Civil"
+  ],
+  "DT 611-A e 611-B": [
+   "13",
+   "Arts. 611-A e 611-B da CLT - negociado sobre o legislado"
+  ],
+  "DCT Lei de Greve": [
+   "02",
+   "Greve - Lei nº 7.783/1989",
+   "Direito Coletivo do Trabalho"
+  ],
+  "CIV Nome Empresarial": [
+   "12",
+   "Nome empresarial - sociedade limitada"
+  ],
+  "LEG Res 492 CNJ": [
+   "06",
+   "Resolução nº 492/2023 do CNJ - Perspectiva de Gênero"
+  ],
+  "DT OIT 87": [
+   "16",
+   "Convenção nº 87 da OIT - liberdade sindical"
+  ],
+  "LEG Res 368 CSJT": [
+   "04",
+   "Resolução nº 368/2023 do CSJT - Equidade de Raça, Gênero e Diversidade"
+  ],
+  "LEG TPI": [
+   "04",
+   "Tribunal Penal Internacional - Estatuto de Roma",
+   "Direitos Humanos"
+  ],
+  "DA LAI": [
+   "16",
+   "Acesso à Informação - Lei nº 12.527/2011"
+  ],
+  "DPC Lei 9.099 JEC": [
+   "11",
+   "Juizados Especiais Cíveis - Lei nº 9.099/1995"
+  ],
+  "DPC Mandado de Seguranca": [
+   "13",
+   "Mandado de Segurança - Lei nº 12.016/2009"
+  ],
+  "DH Direitos Humanos": [
+   "01",
+   "Direitos Humanos - Caps. 01 a 03"
+  ],
+  "DA LGPD": [
+   "14",
+   "Proteção de Dados (LGPD) - Lei nº 13.709/2018"
+  ],
+  "DA Abuso de Autoridade 13869": [
+   "15",
+   "Abuso de Autoridade - Lei nº 13.869/2019"
+  ],
+  "CIV Direito de Familia": [
+   "09",
+   "Direito de família - CC, arts. 1.511 e seguintes"
+  ],
+  "CIV Direito das Sucessoes": [
+   "10",
+   "Direito das sucessões - CC, arts. 1.784 e seguintes"
+  ],
+  "LEG Res 400 CNJ": [
+   "05",
+   "Resolução nº 400/2021 do CNJ - Sustentabilidade"
+  ],
+  "DT Emprega Mais Mulheres 14457": [
+   "09.1",
+   "Emprega + Mulheres - Lei nº 14.457/2022"
+  ],
+  "DT Igualdade salarial Lei 14.611 (sem PDF)": [
+   "03",
+   "Igualdade salarial - Lei nº 14.611/2023"
+  ],
+  "DT Meio ambiente do trabalho (sem PDF)": [
+   "04",
+   "Meio ambiente do trabalho - insalubridade e periculosidade"
+  ],
+  "Leg RI TRT8 Regimento Interno": [
+   "03",
+   "Regimento Interno do TRT8"
+  ],
+  "Assédio TRT8 (Res 65-2025)": [
+   "07",
+   "Resolução nº 65/2025 do TRT8 - questões de normas equivalentes"
+  ],
+  "DA Terceiro Setor OSC 13019": [
+   "02",
+   "Terceiro setor e OSCs - Lei nº 13.019/2014"
+  ],
+  "DT Trabalho Avulso 12023": [
+   "17",
+   "Trabalho avulso - Lei nº 12.023/2009"
+  ],
+  "DT Trabalho escravo contemporaneo (sem PDF)": [
+   "09.2",
+   "Trabalho escravo contemporâneo - caderno sem PDF"
+  ],
+  "Adm Pública TJAA (sem PDF)": [
+   "20",
+   "Administração Pública - TJAA",
+   "Direito Administrativo"
+  ],
+  "DCI Direito de Empresa (sem PDF)": [
+   "11",
+   "Direito de Empresa - CC, arts. 966 e seguintes"
+  ],
+  "Leg PCD Pessoa com Deficiencia": [
+   "01",
+   "Estatuto da Pessoa com Deficiência e legislação extravagante"
+  ],
+  "Leg CE TRT8 Codigo de Etica": [
+   "02",
+   "Código de Ética do TRT8"
+  ],
+  "DCO Direitos Sociais e Políticos": [
+   "02",
+   "Direitos sociais + nacionalidade + direitos políticos + partidos políticos"
+  ],
+  "PORT Ortografia, Crase e Pontuação": [
+   "01",
+   "Ortografia, Crase e Pontuação"
+  ],
+  "DCI LINDB": [
+   "13",
+   "LINDB - Decreto-Lei nº 4.657/1942"
+  ],
+  "DA Intervenção na Propriedade Privada": [
+   "09",
+   "Intervenção do Estado na propriedade"
+  ],
+  "DPC Procedimentos Especiais": [
+   "07",
+   "Procedimentos especiais"
+  ],
+  "DA Bens Públicos": [
+   "08",
+   "Bens públicos"
+  ],
+  "DPC Sujeitos do Processo": [
+   "02",
+   "Sujeitos do processo"
+  ],
+  "DA Lei de Improbidade Administrativa": [
+   "12",
+   "Improbidade administrativa - Lei nº 8.429/1992"
+  ],
+  "DCI Direitos Reais e Garantias": [
+   "08",
+   "Direitos reais + garantias"
+  ]
+ },
+ "grupos": {
+  "uni:da-l8112": {
+   "materia": "Direito Administrativo",
+   "num": "13",
+   "nome": "Estatuto dos servidores públicos federais - Lei nº 8.112/1990",
+   "codigo": "DA",
+   "partes": [
+    "da-l8112-01-estatuto-dos-servidores-publicos-federais-titulos-i-e-ii-15-pgs",
+    "da-l8112-02-estatuto-dos-servidores-publicos-federais-titulo-iii-27-pgs",
+    "da-l8112-03-estatuto-dos-servidores-publicos-federais-titulo-iv-13-pgs",
+    "da-l8112-04-estatuto-dos-servidores-publicos-federais-titulo-v-14-pgs",
+    "da-l8112-05-estatuto-dos-servidores-publicos-federais-titulo-vi-8-pgs"
+   ],
+   "arquivo": "C:\\Users\\Administrador\\Desktop\\TRT\\Direito Administrativo\\Letra de Lei\\Lei nº 8.112-1990 - Estatuto dos Servidores Públicos Federais da União\\DA.L8112 - Estatuto dos servidores públicos federais (completo).pdf"
+  }
+ }
+}
