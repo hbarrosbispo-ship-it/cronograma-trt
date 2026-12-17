@@ -1251,6 +1251,10 @@
   "DPC Atos Processuais": [
    "03",
    "Atos processuais"
+  ],
+  "DPT Recursos": [
+   "08",
+   "Recursos"
   ]
  },
  "grupos": {
