@@ -161,6 +161,20 @@
      "soma": 1
     }
    ]
+  },
+  {
+   "id": "2026-12-17-DPC Acao Civil Publica",
+   "titulo": "DPC Ação Civil Pública: competência, objeto, legitimidade e instrução da inicial (Lei 7.347/1985)",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Juizados Especiais Civeis"
+     },
+     "html": "<h2>Ação Civil Pública (Lei 7.347/1985)</h2><h3 data-inc=\"1\">Competência e objeto da ação civil pública (Lei 7.347/1985, Arts. 2º e 3º)</h3><ul><li>A ACP é proposta no <b>foro do local onde ocorrer o dano</b>, e esse juízo tem <b>competência funcional</b> para processar e julgar a causa.</li><li>Na Justiça do Trabalho (OJ 130 da SDI-2 do TST): a competência se fixa pela <b>extensão do dano</b>; dano regional: qualquer das varas das localidades atingidas; dano suprarregional ou nacional: varas das <b>sedes dos TRTs</b>, concorrentemente; prevento o juízo da primeira ação distribuída.</li><li>Objeto: <b>condenação em dinheiro</b> ou <b>cumprimento de obrigação de fazer ou não fazer</b>.</li></ul><h3 data-inc=\"3\">Legitimidade ativa e provocação do Ministério Público (Lei 7.347/1985, Arts. 5º e 6º)</h3><ul><li><b>Legitimados</b>: Ministério Público, Defensoria Pública, União, Estados, DF e Municípios, autarquia, empresa pública, fundação, sociedade de economia mista e associação.</li><li><b>Associação</b>: dois requisitos <b>concomitantes</b>: constituída há <b>pelo menos 1 ano</b> nos termos da lei civil e com a proteção do bem tutelado <b>entre suas finalidades institucionais</b> (patrimônio público e social, meio ambiente, consumidor, ordem econômica, livre concorrência, grupos raciais, étnicos ou religiosos, patrimônio artístico, estético, histórico, turístico e paisagístico).</li><li>O juiz pode <b>dispensar o requisito de 1 ano</b> quando houver manifesto interesse social (dimensão ou característica do dano, ou relevância do bem jurídico). Para o STJ, a associação que completa 1 ano no curso do processo tem a legitimidade reconhecida.</li><li>Legitimidade <b>concorrente e disjuntiva</b>: sem ordem de preferência, e cada legitimado age sem depender dos demais. A associação não depende da inércia do MP.</li><li>O MP, se não for parte, atua <b>obrigatoriamente como fiscal da lei</b>.</li><li>Qualquer pessoa <b>poderá</b> e o servidor público <b>deverá</b> provocar a iniciativa do MP; nenhum dos dois propõe a ACP. A ação popular, essa sim, é do cidadão.</li></ul><h3 data-inc=\"1\">Instrução da petição inicial (Lei 7.347/1985, Art. 8º)</h3><ul><li>O interessado pode requerer às autoridades certidões e informações, fornecidas em <b>15 dias</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>Tempo de constituição como único requisito da associação (falta a finalidade institucional).</li><li>Exigir 2 anos de constituição.</li><li>MP que não é parte deixando de atuar no processo.</li><li>Incluir qualquer do povo ou servidor público entre os legitimados.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dci": [

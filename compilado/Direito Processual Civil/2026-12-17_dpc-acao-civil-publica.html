@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compilado Direito Processual Civil: 12 - Ação Civil Pública - Lei nº 7.347/1985</title><style>:root{--blue:#305496;--blue-dark:#1F4E78;--yellow:#FFF2CC;--gray:#666;--light:#F5F7FA;--border:#D9D9D9;--green:#2E7D32;--red:#C0392B;
+--f1:#7ED957;--f2:#5271FF;--f3:#FFD966;--f4:#FF9F43;--f5:#FF3131}
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--light);color:#222;margin:0;padding:0 0 60px;font-size:16px}
+header{background:var(--blue);color:#fff;padding:22px 20px 18px}
+header h1{margin:0 0 4px;font-size:23px}header p{margin:0;font-size:14px;color:#dbe4f5}
+header a{color:#dbe4f5}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+.progress-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-top:-14px;padding:16px 18px}
+.summary-stats{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:var(--gray)}
+.summary-stats b{color:var(--blue-dark);font-size:16px}
+.legenda{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--gray);align-items:center}
+.legenda strong{color:var(--blue-dark)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:5px;background:var(--f1)}
+.dot.f1{background:var(--f1)}.dot.f2{background:var(--f2)}.dot.f3{background:var(--f3)}.dot.f4{background:var(--f4)}.dot.f5{background:var(--f5)}
+.tab-bar{display:flex;gap:8px;margin-top:14px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.tab-btn{background:none;border:none;padding:10px 16px;font-size:14px;font-weight:bold;color:var(--gray);cursor:pointer;border-bottom:3px solid transparent;font-family:inherit}
+.tab-btn.active{color:var(--blue-dark);border-bottom-color:var(--blue)}.tab-btn:hover{color:var(--blue-dark)}
+.panel{display:none}.panel.active{display:block}
+.subtab-bar{display:flex;gap:8px;margin:14px 0 4px;flex-wrap:wrap;align-items:center}
+.subtab-btn{background:#fff;border:1px solid var(--border);color:var(--gray);padding:7px 14px;border-radius:8px;font-size:13.5px;font-weight:bold;cursor:pointer;font-family:inherit}
+.subtab-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}.subtab-btn:hover{border-color:var(--blue)}
+.subtab-bar input[type=search]{flex:1;min-width:180px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:13.5px}
+.small{font-size:12.5px;color:var(--gray)}.note{font-size:13px;color:var(--gray);margin:10px 0 4px;font-style:italic}
+.norma-h{background:#eef1f7;border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin:22px 0 0;font-weight:bold;color:var(--blue-dark);font-size:15px}
+.titulo-h{margin:18px 0 0;font-weight:bold;color:var(--blue-dark);font-size:14px;text-transform:uppercase;letter-spacing:.3px;padding-left:2px}
+.day-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:10px 0;overflow:hidden}
+.day-head{background:var(--blue-dark);color:#fff;padding:11px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.day-head .d-date{font-size:15.5px;font-weight:bold}.day-head .d-badge{background:rgba(255,255,255,.18);padding:3px 10px;border-radius:12px;font-size:13px}
+.secao-h{background:#eef1f7;color:var(--blue-dark);font-size:12.5px;font-weight:bold;padding:6px 16px;border-top:1px solid var(--border);text-transform:uppercase;letter-spacing:.3px}
+td.secao-h{border-top:1px solid var(--border)}
+details.art{border-top:1px solid var(--border)}
+.day-head+details.art{border-top:none}
+details.art>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:9px 16px;font-size:14px;flex-wrap:wrap}
+details.art>summary::-webkit-details-marker{display:none}
+details.art>summary::before{content:"▸";font-size:11px;color:var(--blue-dark);width:10px}
+details.art[open]>summary::before{content:"▾"}
+details.art>summary:hover{background:#f7f9fc}
+.ref{font-weight:bold;color:var(--blue-dark);white-space:nowrap}
+.inc{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:bold;border-radius:12px;padding:2px 9px 2px 7px;white-space:nowrap;color:#222;background:#f0f0f0}
+.inc .dot{margin:0}
+.inc.f1{background:#E3F6DA}.inc.f2{background:#DDE3FF}.inc.f3{background:#FFF3CC}.inc.f4{background:#FFE6CC}.inc.f5{background:#FFD9D9}
+.tit{flex:1;min-width:200px}.ctx{font-size:12px;color:var(--gray);font-style:italic}
+.dm{margin-left:auto;font-size:12.5px;color:var(--gray);white-space:nowrap}
+details.art.dom{opacity:.5}
+.body{padding:2px 18px 14px 36px;font-size:14px;line-height:1.5}
+.body h4{margin:12px 0 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--gray)}
+.body ul{margin:2px 0 2px 18px;padding:0}.body li{margin:3px 0}
+.body ul.armadilha li::marker{content:"⚠ "}
+.body p{margin:4px 0}
+.cmp{overflow-x:auto}.cmp table{font-size:13px}
+.lei-txt{border-left:3px solid var(--blue);background:#f7f9fc;padding:6px 14px;border-radius:0 8px 8px 0}
+.lei-txt p{margin:7px 0}.lei-txt .d1{margin-left:22px}.lei-txt .d2{margin-left:44px}.lei-txt .d3{margin-left:66px}
+.qs a,.links a{display:inline-block;margin:0 4px 4px 0;padding:1px 8px;border:1px solid var(--border);border-radius:6px;text-decoration:none;font-size:13px;color:var(--blue-dark);background:#fff}
+.qs a.erro{background:#FADBD8;color:var(--red);border-color:#f0b3ad}.qs a.duvida{background:var(--yellow);color:#B9770E;border-color:#ecd9a0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+thead th{background:#eef1f7;color:var(--blue-dark);text-align:left;padding:7px 8px;font-size:11.5px;text-transform:uppercase;letter-spacing:.3px;border-bottom:1px solid var(--border);white-space:nowrap}
+tbody td{padding:7px 8px;border-bottom:1px solid var(--border);vertical-align:middle}
+tbody tr:last-child td{border-bottom:none}
+.tbl-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:14px 0;overflow:hidden}
+.b{display:inline-block;border-radius:5px;padding:1px 7px;font-size:12px;font-weight:bold;margin-right:3px}
+.b.e{background:#FADBD8;color:var(--red)}.b.d{background:var(--yellow);color:#B9770E}
+.lac{background:#FFF9E6;border:1px dashed #d9b95b;border-radius:10px;padding:10px 18px;margin-top:16px}
+a{color:var(--blue-dark)}
+@media(max-width:640px){.dm{margin-left:0}.body{padding-left:18px}}
+@media print{.tab-bar,.subtab-bar{display:none}.panel{display:block!important}details.art:not([open])>*:not(summary){display:block}}
+/* ---- edição (ocultar, editar, anotações) ---- */
+.ed-b{display:none;margin-left:6px;white-space:nowrap}
+body.edicao .ed-b{display:inline}
+.ed-b button{border:0;background:#eef1f7;border-radius:4px;cursor:pointer;font-size:13px;margin-left:3px;padding:0 6px;color:var(--blue-dark);font-family:inherit}
+.ed-b button:hover{background:#dbe4f5}
+.oculto{display:none!important}
+body.ver-ocultos .oculto{display:list-item!important;opacity:.45;text-decoration:line-through}
+body.ver-ocultos p.it.oculto{display:block!important}
+.ed-t[contenteditable=true]{outline:2px solid var(--blue);padding:1px 4px;background:#fff;border-radius:4px}
+.edit-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.edit-bar .msg{font-size:12.5px;color:var(--green)}
+body.edicao .edit-bar .subtab-btn#btn-edicao{background:var(--blue);color:#fff;border-color:var(--blue)}
+body.ver-ocultos .edit-bar .subtab-btn#btn-ocultos{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+/* ---- estrutura da lei: título, capítulo, botões de expandir ---- */
+.tit-wrap{margin-top:6px}
+.titulo-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.mini{border:1px solid var(--border);background:#fff;color:var(--blue-dark);border-radius:6px;font-size:12.5px;padding:2px 9px;cursor:pointer;font-family:inherit;text-transform:none;letter-spacing:0;font-weight:bold}
+.mini:hover{border-color:var(--blue)}
+.day-head .mini{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.4)}
+.day-head .d-act{display:flex;gap:8px;align-items:center}
+select.sel,select.cap-sel{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:13.5px;background:#fff;color:#444;max-width:100%}
+
+/* ---- transcrição ---- */
+.lei-txt .extra{display:none;color:#8a8a8a}
+.lei-txt.completo .extra{display:block}
+.lei-txt .nota-extra{margin:6px 0 2px;font-size:12.5px}
+.lei-txt .nota-extra button{border:0;background:none;color:var(--blue-dark);cursor:pointer;font-weight:bold;font-family:inherit;font-size:12.5px;padding:0;text-decoration:underline}
+.resumo li{margin:4px 0}
+
+/* ---- possíveis omissões ---- */
+.omissao{background:#FFF9E6;border:1px dashed #d9b95b;border-radius:8px;padding:6px 14px;margin:4px 0}
+.omissao p{margin:6px 0}
+
+/* ---- barra do site (modo site) ---- */
+.sitenav{background:#1F4E78;display:flex;gap:4px;align-items:center;padding:0 16px;height:40px;font-family:Arial,Helvetica,sans-serif}
+.sitenav a{color:#dbe4f5;text-decoration:none;font-size:13.5px;font-weight:bold;padding:9px 14px;border-radius:6px}
+.sitenav a:hover{background:rgba(255,255,255,.12)}
+.sitenav a.on{background:rgba(255,255,255,.2);color:#fff}
+.sitenav .logo{color:#fff;margin-right:10px;letter-spacing:.4px}
+
+/* ---- cartões de resumo (página de Erros) ---- */
+.week-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:12px 16px;flex:1;min-width:220px}
+.w-title{font-size:12px;color:var(--gray);font-weight:bold;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px}
+.w-time{font-size:21px;font-weight:bold;color:var(--blue-dark)}.w-sub{font-size:12.5px;color:var(--gray);margin-top:2px}
+
+details.lei-det{margin:12px 0 4px}details.lei-det>summary{cursor:pointer;list-style:none;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--gray);font-weight:bold;padding:2px 0}details.lei-det>summary::-webkit-details-marker{display:none}details.lei-det>summary::before{content:"▸ ";color:var(--blue-dark)}details.lei-det[open]>summary::before{content:"▾ "}details.lei-det>summary:hover{color:var(--blue-dark)}
+
+.parte{display:inline-block;font:700 11px Arial,sans-serif;background:#e8eefb;color:#305496;border:1px solid #c9d6f0;border-radius:9px;padding:0 8px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+body.edicao li[data-ek] > .ed-t[contenteditable=true]{outline:1px dashed #9fb3da;border-radius:3px;padding:1px 3px;background:#fffef7;cursor:text;display:inline}
+body.edicao li[data-ek] > .ed-t[contenteditable=true]:focus{outline:2px solid var(--blue);background:#fff}
+#cx-menu{position:fixed;z-index:1000;display:none;background:#fff;border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.28);padding:6px;min-width:250px;font:14px Arial,sans-serif}
+#cx-menu button{display:flex;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:6px;cursor:pointer;font:inherit;color:#1f2937;gap:12px}
+#cx-menu button:hover{background:#eef1f7}
+#cx-menu small{margin-left:auto;color:#6b7280}
+#cx-menu hr{border:0;border-top:1px solid #e3e7ee;margin:4px 0}
+/* ============ Tema 2026-11-19 (v2): mesmo estilo do cronograma (azul #305496, cartões brancos, Arial), com seções coloridas ============ */
+.wrap{max-width:1080px}
+
+/* botões "mostrar só": igual aos botões do cronograma */
+.sec-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 4px}
+.sec-lbl{font-size:12px;font-weight:bold;color:var(--gray);text-transform:uppercase;letter-spacing:.4px;margin-right:2px}
+.sec-btn,.mini{background:#fff;border:1px solid var(--border);color:var(--gray);padding:6px 12px;border-radius:8px;font-size:13px;font-weight:bold;cursor:pointer;font-family:inherit}
+.sec-btn:hover,.mini:hover{border-color:var(--blue)}
+.sec-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.sec-btn[data-sec=armadilhas].active{background:var(--red);border-color:var(--red)}
+body[data-ver]:not([data-ver="*"]) .body .sec:not([data-sec="__x"]){display:none}
+body[data-ver=essencial] .sec-essencial,body[data-ver=observacoes] .sec-observacoes,body[data-ver=excecoes] .sec-excecoes,
+body[data-ver=armadilhas] .sec-armadilhas,body[data-ver=comparativo] .sec-comparativo,body[data-ver=texto] .sec-texto,body[data-ver=onde] .sec-onde{display:block!important}
+body[data-ver]:not([data-ver="*"]) .body>p.small{display:none}
+
+/* cartão de dispositivo */
+details.art[open]>summary{background:#f7f9fc}
+.body{padding:4px 18px 16px 18px}
+
+/* seções do dispositivo: faixa lateral colorida e título em destaque (sóbrio) */
+.sec{--sc:#305496;--sb:#f7f9fc;border-radius:8px;background:var(--sb);border:1px solid var(--border);border-left:5px solid var(--sc);padding:2px 14px 8px;margin:12px 0}
+.sec>h4{margin:8px 0 4px;font-size:12.5px;letter-spacing:.5px;text-transform:uppercase;font-weight:bold;color:var(--sc)}
+.sec ul{margin:4px 0 2px 20px}.sec li{margin:5px 0}
+.sec-essencial{--sc:#305496;--sb:#f3f6fb}
+.sec-observacoes{--sc:#0b7285;--sb:#f1fafc}
+.sec-excecoes{--sc:#6741d9;--sb:#f7f4ff}
+.sec-armadilhas{--sc:#C0392B;--sb:#fff5f3}
+.sec-armadilhas>h4::before{content:"⚠ "}
+.body ul.armadilha li::marker{content:"⚠ ";color:#C0392B}
+.sec-comparativo{--sc:#2E7D32;--sb:#f2faf3}
+.sec-omissao{--sc:#B9770E;--sb:#fffaf0}
+.sec-hist{--sc:#C0392B;--sb:#fff7f6}
+.sec-texto{--sc:#667085;--sb:#f8f9fb;padding-bottom:4px}
+.sec-texto details.lei-det{margin:6px 0}
+.sec-texto summary{font-size:12.5px;color:var(--gray);font-weight:bold;letter-spacing:.4px}
+.sec-onde{--sc:#667085;--sb:#f8f9fb}
+.sec .omissao{background:transparent;border:0;padding:0}
+.sec .tbl-card{box-shadow:none}
+
+/* questões: código clicável */
+.qc{font-weight:bold;color:var(--blue-dark);text-decoration:none}
+a.qc:hover{text-decoration:underline}
+span.qc.sem{color:var(--gray);font-weight:normal}
+.qchip{display:inline-flex;align-items:center;gap:6px;margin:0 6px 6px 0;padding:2px 4px 2px 8px;border:1px solid var(--border);border-radius:6px;background:#fff;font-size:13px}
+.qchip .ix{margin:0;border:0;padding:0 6px;background:#eef1f7;color:var(--gray);font-size:11.5px;border-radius:4px;text-decoration:none}
+.qchip.erro{background:#FADBD8;border-color:#f0b3ad}.qchip.erro .qc{color:var(--red)}
+.qchip.duvida{background:var(--yellow);border-color:#ecd9a0}.qchip.duvida .qc{color:#B9770E}
+.qchip.acerto{background:#E3F6DA;border-color:#bfe3ae}.qchip.acerto .qc{color:var(--green)}
+
+/* aviso de edição salva */
+#ed-msg{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--blue-dark);color:#fff;padding:9px 18px;border-radius:8px;font-size:13.5px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2000;pointer-events:none}
+#ed-msg:empty{display:none}
+body.edicao::before{content:"Modo edição";position:fixed;top:10px;right:14px;background:var(--red);color:#fff;font-size:12px;font-weight:bold;text-transform:uppercase;padding:4px 12px;border-radius:8px;z-index:1500}
+
+/* cartões recolhíveis (leis e capítulos, onde mais erro): cabeçalho azul-escuro como os dias do cronograma */
+details.colapsa>summary.day-head{list-style:none;cursor:pointer;justify-content:flex-start}
+details.colapsa>summary.day-head::-webkit-details-marker{display:none}
+details.colapsa>summary.day-head::before{content:"▸";margin-right:8px;color:#c9d7ec}
+details.colapsa[open]>summary.day-head::before{content:"▾"}
+details.colapsa>summary.day-head .d-badge{margin-left:auto}
+
+/* ============ Compilados por matéria (grupos recolhíveis) ============ */
+details.mat{--mc:#305496;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:12px 0;overflow:hidden;border-left:6px solid var(--mc)}
+details.mat>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:11px 16px;background:var(--blue-dark);color:#fff}
+details.mat>summary::-webkit-details-marker{display:none}
+.mat-nome{font-size:15.5px;font-weight:bold;color:#fff;display:flex;align-items:center;gap:8px}
+.mat-nome::before{content:"▸";color:#c9d7ec}
+details.mat[open] .mat-nome::before{content:"▾"}
+.mat-acoes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mat-meta{font-size:12.5px;color:#fff;background:rgba(255,255,255,.18);border-radius:12px;padding:3px 10px}
+.fil-list{display:flex;flex-direction:column}
+.fil-row{display:flex;justify-content:space-between;align-items:center;gap:8px 14px;flex-wrap:wrap;padding:9px 16px;border-top:1px solid var(--border);text-decoration:none;color:#222}
+.fil-row:first-child{border-top:none}
+.fil-row:hover{background:#f7f9fc}
+.fil-t{font-weight:bold;color:var(--blue-dark);font-size:14.5px;flex:1;min-width:220px}
+.fil-m{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;color:var(--gray);background:#eef1f7;border-radius:12px;padding:2px 9px;white-space:nowrap}
+.chip.er{background:#FADBD8;color:var(--red);font-weight:bold}
+.chip.ok{background:#E3F6DA;color:var(--green)}
+</style></head>
+<body><nav class="sitenav"><span class="logo" style="color:#fff;font-weight:bold;margin-right:10px">Cronograma TRT</span><a href="../../index.html#cronograma">Cronograma</a><a href="../../leitor.html">Biblioteca</a><a href="../../index.html#desempenho">Desempenho e Estatísticas</a><a href="../../index.html#edital">Edital</a><a href="../index.html" class=on>Compilado de Revisão</a></nav><header><div class="wrap"><h1>Compilado de Revisão: 12 - Ação Civil Pública - Lei nº 7.347/1985</h1><p><a href="../index.html">Biblioteca</a> › Direito Processual Civil · resolvido em 2026-12-17 · tentativa 1 · <a href="https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15251572" target="_blank" rel="noopener">abrir o caderno no qconcursos</a> · ver por lei: <a href="../leis/lei-7347-1985.html">Lei 7.347/1985</a></p></div></header>
+<div class="wrap"><div class="progress-card"><div class="summary-stats"><span><b>3</b> Questões</span><span><b>5</b> Dispositivos cobrados</span><span><b>0</b> Erros</span><span><b>1</b> Acertos com dúvida</span></div><div class="legenda"><strong>Legenda (vezes cobrado):</strong><span><i class="dot f1"></i>1 vez</span><span><i class="dot f2"></i>2 vezes</span><span><i class="dot f3"></i>3 vezes</span><span><i class="dot f4"></i>4 vezes</span><span><i class="dot f5"></i>5 ou mais vezes</span></div></div><div class="tab-bar"><button class="tab-btn active" data-tab="lei">Na ordem da lei</button><button class="tab-btn" data-tab="inc">Por incidência</button><button class="tab-btn" data-tab="err">Meus erros e dúvidas (1)</button><button class="tab-btn" data-tab="idx">Índice de questões</button></div><div class="subtab-bar"><input id="busca" type="search" placeholder="Buscar artigo, tema, palavra (funciona sem acento)"><button class="subtab-btn active" data-fx="*">Todas</button><button class="subtab-btn" data-fx="1"><i class="dot f1"></i>1×</button><button class="subtab-btn" data-fx="3"><i class="dot f3"></i>3×</button></div><div class="sec-bar"><span class="sec-lbl">Mostrar só:</span><button class="sec-btn active" data-sec="*" type="button">Tudo</button><button class="sec-btn" data-sec="essencial" type="button">O que precisa saber</button><button class="sec-btn" data-sec="observacoes" type="button">Observações</button><button class="sec-btn" data-sec="excecoes" type="button">Exceções</button><button class="sec-btn" data-sec="armadilhas" type="button">Armadilhas de banca</button><button class="sec-btn" data-sec="comparativo" type="button">Comparativos</button><button class="sec-btn" data-sec="texto" type="button">Texto da lei</button><button class="sec-btn" data-sec="onde" type="button">Onde caiu</button></div><span class="msg" id="ed-msg"></span><section class="panel active" id="lei"><p class="note">Organizado como a própria lei: Título › Capítulo › Seção, artigos em ordem crescente. O número ao lado de cada artigo é quantas questões deste caderno o cobraram.</p><div class="norma-h">Lei nº 7.347/1985 — Lei da Ação Civil Pública</div><div class="day-card" id="cap-artigos-a-lei-não-é-dividida-em-capítulos"><div class="day-head"><span class="d-date">Artigos (a lei não é dividida em capítulos)</span><span class="d-act"><span class="d-badge">5 dispositivos · 3 questões</span><button type="button" class="mini" data-expand="cap">expandir artigos</button></span></div><details class="art" id="a-lei-7347-1985-2" data-f="1"><summary><span class="ref">Art. 2</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="lei-7347-1985:2|titulo|3c14874a" data-raw="Competência: foro do local do dano, com competência funcional"><span class="ed-t">Competência: foro do local do dano, com competência funcional</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="lei-7347-1985:2|essencial|c4fea4f7" data-raw="A ACP é proposta no **foro do local onde ocorrer o dano**."><span class="ed-t">A ACP é proposta no <b>foro do local onde ocorrer o dano</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:2|essencial|6d75d230" data-raw="O juízo desse local tem **competência funcional** (absoluta) para processar e julgar a causa."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">O juízo desse local tem <b>competência funcional</b> (absoluta) para processar e julgar a causa.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="lei-7347-1985:2|lei|25fd51d0" data-raw="Art. 2. As ações previstas nesta Lei serão propostas no foro do local onde ocorrer o dano, cujo juízo terá competência funcional para processar e julgar a causa."><span class="ed-t">Art. 2. As ações previstas nesta Lei serão propostas no foro do local onde ocorrer o dano, cujo juízo terá competência funcional para processar e julgar a causa.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="lei-7347-1985:2|lei|494a229b" data-raw="I – A competência para a Ação Civil Pública fixa-se pela extensão do dano."><span class="ed-t">I – A competência para a Ação Civil Pública fixa-se pela extensão do dano.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="lei-7347-1985:2|lei|34951c86" data-raw="II – Em caso de dano de abrangência regional, que atinja cidades sujeitas à jurisdição de mais de uma Vara do Trabalho, a competência será de qualquer das varas das localidades atingidas, ainda que vinculadas a Tribunais Regionais do Trabalho distintos."><span class="ed-t">II – Em caso de dano de abrangência regional, que atinja cidades sujeitas à jurisdição de mais de uma Vara do Trabalho, a competência será de qualquer das varas das localidades atingidas, ainda que vinculadas a Tribunais Regionais do Trabalho distintos.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="lei-7347-1985:2|lei|e5aa7148" data-raw="III – Em caso de dano de abrangência suprarregional ou nacional, há competência concorrente para a Ação Civil Pública das varas do trabalho das sedes dos Tribunais Regionais do Trabalho."><span class="ed-t">III – Em caso de dano de abrangência suprarregional ou nacional, há competência concorrente para a Ação Civil Pública das varas do trabalho das sedes dos Tribunais Regionais do Trabalho.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1 extra" data-ek="lei-7347-1985:2|lei|47c6433a" data-raw="IV – Estará prevento o juízo a que a primeira ação houver sido distribuída."><span class="ed-t">IV – Estará prevento o juízo a que a primeira ação houver sido distribuída.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:2|lei|a9ee156a" data-raw="Parágrafo único. A propositura da ação prevenirá a jurisdição do juízo para todas as ações posteriormente intentadas que possuam a mesma causa de pedir ou o mesmo objeto."><span class="ed-t">Parágrafo único. A propositura da ação prevenirá a jurisdição do juízo para todas as ações posteriormente intentadas que possuam a mesma causa de pedir ou o mesmo objeto.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="nota-extra"><button type="button" class="ver-completo">ver o artigo completo</button></p></div></details></div><div class="sec sec-observacoes" data-sec="observacoes"><h4>Observações do material e dos comentários</h4><ul class=""><li class="" data-ek="lei-7347-1985:2|observacoes|20be3e28" data-raw="Na Justiça do Trabalho (OJ 130 da SDI-2 do TST, anotada no material junto ao art. 2º): a competência se fixa pela **extensão do dano**; dano regional atinge qualquer das varas das localidades atingidas; dano suprarregional ou nacional dá competência concorrente às varas das sedes dos TRTs; fica prevento o juízo da primeira ação distribuída."><span class="ed-t">Na Justiça do Trabalho (OJ 130 da SDI-2 do TST, anotada no material junto ao art. 2º): a competência se fixa pela <b>extensão do dano</b>; dano regional atinge qualquer das varas das localidades atingidas; dano suprarregional ou nacional dá competência concorrente às varas das sedes dos TRTs; fica prevento o juízo da primeira ação distribuída.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="lei-7347-1985:2|armadilhas|646f2119" data-raw="Trocar a competência funcional por territorial relativa."><span class="ed-t">Trocar a competência funcional por territorial relativa.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">12 - Ação Civil Pública - Lei nº 7.347/1985:</span> <span class="qchip duvida" title="dúvida"><span class="qc sem" title="Link ainda não capturado">Q2098417</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/lei-7347-1985.html#a-lei-7347-1985-2">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-lei-7347-1985-3" data-f="1"><summary><span class="ref">Art. 3</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="lei-7347-1985:3|titulo|6fdc9070" data-raw="Objeto da ACP: condenação em dinheiro ou obrigação de fazer ou não fazer"><span class="ed-t">Objeto da ACP: condenação em dinheiro ou obrigação de fazer ou não fazer</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="lei-7347-1985:3|essencial|7c9fd77a" data-raw="A ACP pode ter por objeto a **condenação em dinheiro** ou o **cumprimento de obrigação de fazer ou não fazer**."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">A ACP pode ter por objeto a <b>condenação em dinheiro</b> ou o <b>cumprimento de obrigação de fazer ou não fazer</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="lei-7347-1985:3|lei|d74b2f8a" data-raw="Art. 3. A ação civil poderá ter por objeto a condenação em dinheiro ou o cumprimento de obrigação de fazer ou não fazer."><span class="ed-t">Art. 3. A ação civil poderá ter por objeto a condenação em dinheiro ou o cumprimento de obrigação de fazer ou não fazer.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">12 - Ação Civil Pública - Lei nº 7.347/1985:</span> <span class="qchip duvida" title="dúvida"><span class="qc sem" title="Link ainda não capturado">Q2098417</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/lei-7347-1985.html#a-lei-7347-1985-3">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-lei-7347-1985-5" data-f="3"><summary><span class="ref">Art. 5</span><span class="inc f3"><i class="dot f3"></i>3×</span><span class="tit" data-ek="lei-7347-1985:5|titulo|6b1a5222" data-raw="Legitimidade ativa: rol do art. 5º, requisitos da associação e MP como fiscal da lei"><span class="ed-t">Legitimidade ativa: rol do art. 5º, requisitos da associação e MP como fiscal da lei</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="lei-7347-1985:5|essencial|4a67ce6a" data-raw="Legitimados: **Ministério Público**, **Defensoria Pública**, **União, Estados, DF e Municípios**, **autarquia, empresa pública, fundação ou sociedade de economia mista** e **associação**."><span class="parte" title="Parte do artigo a que este item se refere">inciso IV</span><span class="ed-t">Legitimados: <b>Ministério Público</b>, <b>Defensoria Pública</b>, <b>União, Estados, DF e Municípios</b>, <b>autarquia, empresa pública, fundação ou sociedade de economia mista</b> e <b>associação</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|essencial|7581083d" data-raw="A associação precisa cumprir, **concomitantemente**, dois requisitos: estar **constituída há pelo menos 1 ano** nos termos da lei civil e incluir, **entre suas finalidades institucionais**, a proteção de um dos bens tutelados (patrimônio público e social, meio ambiente, consumidor, ordem econômica, livre concorrência, direitos de grupos raciais, étnicos ou religiosos, patrimônio artístico, estético, histórico, turístico e paisagístico)."><span class="parte" title="Parte do artigo a que este item se refere">V, b</span><span class="ed-t">A associação precisa cumprir, <b>concomitantemente</b>, dois requisitos: estar <b>constituída há pelo menos 1 ano</b> nos termos da lei civil e incluir, <b>entre suas finalidades institucionais</b>, a proteção de um dos bens tutelados (patrimônio público e social, meio ambiente, consumidor, ordem econômica, livre concorrência, direitos de grupos raciais, étnicos ou religiosos, patrimônio artístico, estético, histórico, turístico e paisagístico).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|essencial|f876462a" data-raw="O requisito da **pré-constituição (1 ano) pode ser dispensado pelo juiz** quando houver manifesto interesse social evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico."><span class="parte" title="Parte do artigo a que este item se refere">§ 4º</span><span class="ed-t">O requisito da <b>pré-constituição (1 ano) pode ser dispensado pelo juiz</b> quando houver manifesto interesse social evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|essencial|faee0c43" data-raw="O MP, se não intervier como parte, atua **obrigatoriamente como fiscal da lei**."><span class="parte" title="Parte do artigo a que este item se refere">§ 1º</span><span class="ed-t">O MP, se não intervier como parte, atua <b>obrigatoriamente como fiscal da lei</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|essencial|2921dc8a" data-raw="Legitimidade **concorrente e disjuntiva**: vários legitimados, sem ordem de preferência, e cada um age sem depender da autorização dos demais."><span class="ed-t">Legitimidade <b>concorrente e disjuntiva</b>: vários legitimados, sem ordem de preferência, e cada um age sem depender da autorização dos demais.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="lei-7347-1985:5|lei|2bfb2e5c" data-raw="Art. 5. Têm legitimidade para propor a ação principal e a ação cautelar:"><span class="ed-t">Art. 5. Têm legitimidade para propor a ação principal e a ação cautelar:</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="lei-7347-1985:5|lei|d086d117" data-raw="I – o Ministério Público;"><span class="ed-t">I – o Ministério Público;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="lei-7347-1985:5|lei|91c3307f" data-raw="II – a Defensoria Pública;"><span class="ed-t">II – a Defensoria Pública;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="lei-7347-1985:5|lei|68bfccd9" data-raw="III – a União, os Estados, o Distrito Federal e os Municípios;"><span class="ed-t">III – a União, os Estados, o Distrito Federal e os Municípios;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="lei-7347-1985:5|lei|2bb2cd92" data-raw="IV – a autarquia, empresa pública, fundação ou sociedade de economia mista;"><span class="ed-t">IV – a autarquia, empresa pública, fundação ou sociedade de economia mista;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d1" data-ek="lei-7347-1985:5|lei|bccf4c7f" data-raw="V – a associação que, concomitantemente:"><span class="ed-t">V – a associação que, concomitantemente:</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d2" data-ek="lei-7347-1985:5|lei|76f837b1" data-raw="a) esteja constituída há pelo menos 1 ano nos termos da lei civil;"><span class="ed-t">a) esteja constituída há pelo menos 1 ano nos termos da lei civil;</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d2" data-ek="lei-7347-1985:5|lei|a0119cef" data-raw="b) inclua, entre suas finalidades institucionais, a proteção ao patrimônio público e social, ao meio ambiente, ao consumidor, à ordem econômica, à livre concorrência, aos direitos de grupos raciais, étnicos ou religiosos ou ao patrimônio artístico, estético, histórico, turístico e paisagístico."><span class="ed-t">b) inclua, entre suas finalidades institucionais, a proteção ao patrimônio público e social, ao meio ambiente, ao consumidor, à ordem econômica, à livre concorrência, aos direitos de grupos raciais, étnicos ou religiosos ou ao patrimônio artístico, estético, histórico, turístico e paisagístico.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0" data-ek="lei-7347-1985:5|lei|d0056c3e" data-raw="§ 1º O Ministério Público, se não intervier no processo como parte, atuará obrigatoriamente como fiscal da lei."><span class="ed-t">§ 1º O Ministério Público, se não intervier no processo como parte, atuará obrigatoriamente como fiscal da lei.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:5|lei|dbd366bd" data-raw="§ 2º Fica facultado ao Poder Público e a outras associações legitimadas nos termos deste artigo habilitar-se como litisconsortes de qualquer das partes."><span class="ed-t">§ 2º Fica facultado ao Poder Público e a outras associações legitimadas nos termos deste artigo habilitar-se como litisconsortes de qualquer das partes.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:5|lei|4980c1e2" data-raw="§ 3º Em caso de desistência infundada ou abandono da ação por associação legitimada, o Ministério Público ou outro legitimado assumirá a titularidade ativa."><span class="ed-t">§ 3º Em caso de desistência infundada ou abandono da ação por associação legitimada, o Ministério Público ou outro legitimado assumirá a titularidade ativa.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0" data-ek="lei-7347-1985:5|lei|e3ff86e9" data-raw="§ 4º O requisito da pré-constituição poderá ser dispensado pelo juiz, quando haja manifesto interesse social evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico a ser protegido."><span class="ed-t">§ 4º O requisito da pré-constituição poderá ser dispensado pelo juiz, quando haja manifesto interesse social evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico a ser protegido.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:5|lei|8bccb201" data-raw="§ 5º Admitir-se-á o litisconsórcio facultativo entre os Ministérios Públicos da União, do Distrito Federal e dos Estados na defesa dos interesses e direitos de que cuida esta lei."><span class="ed-t">§ 5º Admitir-se-á o litisconsórcio facultativo entre os Ministérios Públicos da União, do Distrito Federal e dos Estados na defesa dos interesses e direitos de que cuida esta lei.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:5|lei|6f7fe6c3" data-raw="§ 6º Os órgãos públicos legitimados poderão tomar dos interessados compromisso de ajustamento de sua conduta às exigências legais, mediante cominações, que terá eficácia de título executivo extrajudicial."><span class="ed-t">§ 6º Os órgãos públicos legitimados poderão tomar dos interessados compromisso de ajustamento de sua conduta às exigências legais, mediante cominações, que terá eficácia de título executivo extrajudicial.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="nota-extra"><button type="button" class="ver-completo">ver o artigo completo</button></p></div></details></div><div class="sec sec-observacoes" data-sec="observacoes"><h4>Observações do material e dos comentários</h4><ul class=""><li class="" data-ek="lei-7347-1985:5|observacoes|3685e271" data-raw="Comentário de aluno (STJ, REsp 705.469/MS): a associação que completa 1 ano de constituição no curso do processo tem a legitimidade reconhecida, por economia processual."><span class="ed-t">Comentário de aluno (STJ, REsp 705.469/MS): a associação que completa 1 ano de constituição no curso do processo tem a legitimidade reconhecida, por economia processual.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|observacoes|f3c03014" data-raw="Comentário de aluno (STJ, REsp 1.600.172/GO, Info 591): dispensado o requisito temporal na ACP sobre informação ao consumidor da presença de glúten em alimentos."><span class="ed-t">Comentário de aluno (STJ, REsp 1.600.172/GO, Info 591): dispensado o requisito temporal na ACP sobre informação ao consumidor da presença de glúten em alimentos.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|observacoes|27ec4463" data-raw="Comentário de aluno: a ação popular é exclusiva do cidadão; associação, pessoa jurídica, não a propõe, mas pode propor ACP para proteger patrimônio público, histórico ou paisagístico."><span class="ed-t">Comentário de aluno: a ação popular é exclusiva do cidadão; associação, pessoa jurídica, não a propõe, mas pode propor ACP para proteger patrimônio público, histórico ou paisagístico.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|observacoes|88dfb6b7" data-raw="Comentário de aluno: o STJ reconheceu a legitimidade da OAB para ACP em defesa do consumidor."><span class="ed-t">Comentário de aluno: o STJ reconheceu a legitimidade da OAB para ACP em defesa do consumidor.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-excecoes" data-sec="excecoes"><h4>Exceções e distinções</h4><ul class=""><li class="" data-ek="lei-7347-1985:5|excecoes|e816b285" data-raw="Dispensa judicial do requisito de 1 ano (§ 4º)."><span class="ed-t">Dispensa judicial do requisito de 1 ano (§ 4º).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="lei-7347-1985:5|armadilhas|47cda3bd" data-raw="Dizer que o único requisito da associação é o tempo de constituição: a pertinência temática (finalidade institucional) também é exigida."><span class="ed-t">Dizer que o único requisito da associação é o tempo de constituição: a pertinência temática (finalidade institucional) também é exigida.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|armadilhas|0f5741d5" data-raw="Trocar o prazo de 1 ano por 2 anos."><span class="ed-t">Trocar o prazo de 1 ano por 2 anos.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|armadilhas|882bbb17" data-raw="Dizer que a iniciativa da associação é subsidiária à inércia do MP."><span class="ed-t">Dizer que a iniciativa da associação é subsidiária à inércia do MP.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|armadilhas|51e37f67" data-raw="Dizer que o MP, quando não é parte, não atua no processo."><span class="ed-t">Dizer que o MP, quando não é parte, não atua no processo.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:5|armadilhas|9d95d2d4" data-raw="Incluir qualquer do povo, funcionário público ou grupo despersonalizado entre os legitimados."><span class="ed-t">Incluir qualquer do povo, funcionário público ou grupo despersonalizado entre os legitimados.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">12 - Ação Civil Pública - Lei nº 7.347/1985:</span> <span class="qchip duvida" title="dúvida"><span class="qc sem" title="Link ainda não capturado">Q2098417</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span><span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q1956925</span><a class="ix" href="#q2" title="Ver no índice de questões do caderno">#2</a></span><span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q784329</span><a class="ix" href="#q3" title="Ver no índice de questões do caderno">#3</a></span></div><p class="small"><a href="../leis/lei-7347-1985.html#a-lei-7347-1985-5">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-lei-7347-1985-6" data-f="1"><summary><span class="ref">Art. 6</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="lei-7347-1985:6|titulo|478adedd" data-raw="Provocação do Ministério Público por qualquer pessoa e pelo servidor público"><span class="ed-t">Provocação do Ministério Público por qualquer pessoa e pelo servidor público</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="lei-7347-1985:6|essencial|af18089c" data-raw="Qualquer pessoa **poderá** e o servidor público **deverá** provocar a iniciativa do MP, dando-lhe informações e elementos de convicção."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">Qualquer pessoa <b>poderá</b> e o servidor público <b>deverá</b> provocar a iniciativa do MP, dando-lhe informações e elementos de convicção.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:6|essencial|8c53869c" data-raw="Nenhum dos dois propõe a ACP: apenas provocam o MP."><span class="ed-t">Nenhum dos dois propõe a ACP: apenas provocam o MP.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="lei-7347-1985:6|lei|e63e5fde" data-raw="Art. 6. Qualquer pessoa poderá e o servidor público deverá provocar a iniciativa do Ministério Público, ministrando-lhe informações sobre fatos que constituam objeto da ação civil e indicando-lhe os elementos de convicção."><span class="ed-t">Art. 6. Qualquer pessoa poderá e o servidor público deverá provocar a iniciativa do Ministério Público, ministrando-lhe informações sobre fatos que constituam objeto da ação civil e indicando-lhe os elementos de convicção.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p></div></details></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="lei-7347-1985:6|armadilhas|263ef64f" data-raw="Inverter poderá e deverá (pessoa x servidor)."><span class="ed-t">Inverter poderá e deverá (pessoa x servidor).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li><li class="" data-ek="lei-7347-1985:6|armadilhas|7cf15c24" data-raw="Tratar a pessoa do povo ou o servidor como legitimados para a ACP."><span class="ed-t">Tratar a pessoa do povo ou o servidor como legitimados para a ACP.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">12 - Ação Civil Pública - Lei nº 7.347/1985:</span> <span class="qchip acerto" title="acerto sem dúvida"><span class="qc sem" title="Link ainda não capturado">Q784329</span><a class="ix" href="#q3" title="Ver no índice de questões do caderno">#3</a></span></div><p class="small"><a href="../leis/lei-7347-1985.html#a-lei-7347-1985-6">ver na página da lei (todos os cadernos)</a></p></div></div></details><details class="art" id="a-lei-7347-1985-8" data-f="1"><summary><span class="ref">Art. 8</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit" data-ek="lei-7347-1985:8|titulo|8b508edf" data-raw="Instrução da inicial: certidões e informações em 15 dias"><span class="ed-t">Instrução da inicial: certidões e informações em 15 dias</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></span></summary><div class="body"><div class="sec sec-essencial" data-sec="essencial"><h4>O que precisa saber</h4><ul class="resumo"><li class="" data-ek="lei-7347-1985:8|essencial|4bd81a35" data-raw="Para instruir a inicial, o interessado pode requerer às autoridades certidões e informações, a serem fornecidas em **15 dias**."><span class="parte" title="Parte do artigo a que este item se refere">caput</span><span class="ed-t">Para instruir a inicial, o interessado pode requerer às autoridades certidões e informações, a serem fornecidas em <b>15 dias</b>.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-texto" data-sec="texto"><details class="lei-det"><summary>Texto da lei (texto integral dos trechos cobrados)</summary><div class="lei-txt"><p class="it d0" data-ek="lei-7347-1985:8|lei|aa0db255" data-raw="Art. 8. Para instruir a inicial, o interessado poderá requerer às autoridades competentes as certidões e informações que julgar necessárias, a serem fornecidas no prazo de 15 dias."><span class="ed-t">Art. 8. Para instruir a inicial, o interessado poderá requerer às autoridades competentes as certidões e informações que julgar necessárias, a serem fornecidas no prazo de 15 dias.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:8|lei|ab9c5219" data-raw="§ 1º O Ministério Público poderá instaurar, sob sua presidência, inquérito civil, ou requisitar, de qualquer organismo público ou particular, certidões, informações, exames ou perícias, no prazo que assinalar, o qual não poderá ser inferior a 10 dias úteis."><span class="ed-t">§ 1º O Ministério Público poderá instaurar, sob sua presidência, inquérito civil, ou requisitar, de qualquer organismo público ou particular, certidões, informações, exames ou perícias, no prazo que assinalar, o qual não poderá ser inferior a 10 dias úteis.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="it d0 extra" data-ek="lei-7347-1985:8|lei|008b8ad5" data-raw="§ 2º Somente nos casos em que a lei impuser sigilo, poderá ser negada certidão ou informação, hipótese em que a ação poderá ser proposta desacompanhada daqueles documentos, cabendo ao juiz requisitá-los."><span class="ed-t">§ 2º Somente nos casos em que a lei impuser sigilo, poderá ser negada certidão ou informação, hipótese em que a ação poderá ser proposta desacompanhada daqueles documentos, cabendo ao juiz requisitá-los.</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></p><p class="nota-extra"><button type="button" class="ver-completo">ver o artigo completo</button></p></div></details></div><div class="sec sec-armadilhas" data-sec="armadilhas"><h4>Armadilhas de banca</h4><ul class="armadilha"><li class="" data-ek="lei-7347-1985:8|armadilhas|509557f5" data-raw="Trocar o prazo de 15 dias para o interessado pelo prazo mínimo de 10 dias úteis das requisições do MP (§ 1º)."><span class="ed-t">Trocar o prazo de 15 dias para o interessado pelo prazo mínimo de 10 dias úteis das requisições do MP (§ 1º).</span><span class="ed-b"><button class="ed-del" title="Ocultar ou restaurar">✕</button></span></li></ul></div><div class="sec sec-onde" data-sec="onde"><h4>Onde caiu</h4><div class="qs"><span class="small">12 - Ação Civil Pública - Lei nº 7.347/1985:</span> <span class="qchip duvida" title="dúvida"><span class="qc sem" title="Link ainda não capturado">Q2098417</span><a class="ix" href="#q1" title="Ver no índice de questões do caderno">#1</a></span></div><p class="small"><a href="../leis/lei-7347-1985.html#a-lei-7347-1985-8">ver na página da lei (todos os cadernos)</a></p></div></div></details></div></section><section class="panel" id="inc"><div class="day-card"><div class="day-head"><span class="d-date"><i class="dot f3"></i>Cobrados 3 vezes</span><span class="d-badge">1 dispositivo(s)</span></div><details class="art" data-f="3" data-src="a-lei-7347-1985-5"><summary><span class="ref">Art. 5</span><span class="inc f3"><i class="dot f3"></i>3×</span><span class="tit">Legitimidade ativa: rol do art. 5º, requisitos da associação e MP como fiscal da lei <span class="ctx">· Artigos (a lei não é dividida em capítulos)</span></span></summary><div class="body"></div></details></div><div class="day-card"><div class="day-head"><span class="d-date"><i class="dot f1"></i>Cobrados 1 vez</span><span class="d-badge">4 dispositivo(s)</span></div><details class="art" data-f="1" data-src="a-lei-7347-1985-2"><summary><span class="ref">Art. 2</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Competência: foro do local do dano, com competência funcional <span class="ctx">· Artigos (a lei não é dividida em capítulos)</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-lei-7347-1985-3"><summary><span class="ref">Art. 3</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Objeto da ACP: condenação em dinheiro ou obrigação de fazer ou não fazer <span class="ctx">· Artigos (a lei não é dividida em capítulos)</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-lei-7347-1985-6"><summary><span class="ref">Art. 6</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Provocação do Ministério Público por qualquer pessoa e pelo servidor público <span class="ctx">· Artigos (a lei não é dividida em capítulos)</span></span></summary><div class="body"></div></details><details class="art" data-f="1" data-src="a-lei-7347-1985-8"><summary><span class="ref">Art. 8</span><span class="inc f1"><i class="dot f1"></i>1×</span><span class="tit">Instrução da inicial: certidões e informações em 15 dias <span class="ctx">· Artigos (a lei não é dividida em capítulos)</span></span></summary><div class="body"></div></details></div></section><section class="panel" id="err"><p class="note">Caderno já resolvido em 05/11/2026 (sem compilado); vale esta tentativa.</p><p class="note">Dispositivos ligados às questões que você errou ou acertou com dúvida. Clique para abrir o conteúdo na aba <b>Na ordem da lei</b>.</p><div class="tbl-card"><table><thead><tr><th>Dispositivo</th><th>Incidência</th><th>Tópico</th><th>Onde</th><th>Histórico no cronograma</th></tr></thead><tbody><tr><td><a href="#a-lei-7347-1985-5"><b>Art. 5</b></a></td><td><span class="inc f3"><i class="dot f3"></i>3×</span></td><td>Legitimidade ativa: rol do art. 5º, requisitos da associação e MP como fiscal da lei</td><td><span class="b d">dúvida Q1 (12 - Ação Civil Pública - Lei nº 7.347/1985)</span></td><td class="small"></td></tr><tr><td><a href="#a-lei-7347-1985-2"><b>Art. 2</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Competência: foro do local do dano, com competência funcional</td><td><span class="b d">dúvida Q1 (12 - Ação Civil Pública - Lei nº 7.347/1985)</span></td><td class="small"></td></tr><tr><td><a href="#a-lei-7347-1985-3"><b>Art. 3</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Objeto da ACP: condenação em dinheiro ou obrigação de fazer ou não fazer</td><td><span class="b d">dúvida Q1 (12 - Ação Civil Pública - Lei nº 7.347/1985)</span></td><td class="small"></td></tr><tr><td><a href="#a-lei-7347-1985-8"><b>Art. 8</b></a></td><td><span class="inc f1"><i class="dot f1"></i>1×</span></td><td>Instrução da inicial: certidões e informações em 15 dias</td><td><span class="b d">dúvida Q1 (12 - Ação Civil Pública - Lei nº 7.347/1985)</span></td><td class="small"></td></tr></tbody></table></div></section><section class="panel" id="idx"><div class="tbl-card"><table><thead><tr><th>Nº</th><th>Questão</th><th>Banca</th><th>Resultado</th><th>Dispositivos exigidos</th></tr></thead><tbody><tr id="q1"><td><b>1</b></td><td><span class="qc sem" title="Link ainda não capturado">Q2098417</span></td><td>FCC 2023</td><td>duvida</td><td class="links"><a href="#a-lei-7347-1985-2">Art. 2</a> <a href="#a-lei-7347-1985-3">Art. 3</a> <a href="#a-lei-7347-1985-5">Art. 5</a> <a href="#a-lei-7347-1985-8">Art. 8</a></td></tr><tr id="q2"><td><b>2</b></td><td><span class="qc sem" title="Link ainda não capturado">Q1956925</span></td><td>FCC 2022</td><td>certeza</td><td class="links"><a href="#a-lei-7347-1985-5">Art. 5</a></td></tr><tr id="q3"><td><b>3</b></td><td><span class="qc sem" title="Link ainda não capturado">Q784329</span></td><td>FCC 2017</td><td>certeza</td><td class="links"><a href="#a-lei-7347-1985-5">Art. 5</a> <a href="#a-lei-7347-1985-6">Art. 6</a></td></tr></tbody></table></div></section></div><script>window.__ED={"ocultar": [], "editar": {}, "notas": {}};</script><script>(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var N = function (x) { return (x || '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase(); };
+  var st = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+  var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  var rich = function (t) { return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); };
+
+  /* ---------- abas ---------- */
+  function tab(id) {
+    $$('.tab-btn').forEach(function (t) { t.classList.toggle('active', t.dataset.tab === id); });
+    $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === id); });
+    try { history.replaceState(null, '', '#' + id); } catch (e) {}
+  }
+  $$('.tab-btn').forEach(function (t) { t.onclick = function () { tab(t.dataset.tab); }; });
+
+  /* ---------- cartões ---------- */
+  var law = $$('#lei details.art'), lite = $$('#inc details.art');
+  lite.forEach(function (l) {
+    l.addEventListener('toggle', function () {
+      var b = $('.body', l);
+      if (l.open && b && !b.innerHTML.trim()) { var s = document.getElementById(l.dataset.src); if (s) b.innerHTML = $('.body', s).innerHTML; }
+    });
+  });
+
+  /* ---------- filtros e busca (sem acento) ---------- */
+  var f = { fx: '*', q: '', ocultar: false, sec: '*' };
+  function apply() {
+    var qs = N(f.q);
+    law.concat(lite).forEach(function (c) {
+      var t = c.dataset.src ? document.getElementById(c.dataset.src).textContent : c.textContent;
+      var src = c.dataset.src ? document.getElementById(c.dataset.src) : c;
+      var tem = f.sec === '*' || !!(src && $('.sec[data-sec="' + f.sec + '"]', src));
+      var ok = (f.fx === '*' || c.dataset.f === f.fx) && (!qs || N(t).indexOf(qs) > -1) && tem;
+      c.style.display = ok ? '' : 'none';
+      if (ok && f.sec !== '*' && !c.dataset.src) c.open = true;
+    });
+    $$('.day-card').forEach(function (c) {
+      if (!$('details.art', c)) return;
+      c.style.display = $$('details.art', c).some(function (d) { return d.style.display !== 'none'; }) ? '' : 'none';
+    });
+    $$('.tit-wrap').forEach(function (w) {
+      w.style.display = $$('.day-card', w).some(function (d) { return d.style.display !== 'none'; }) ? '' : 'none';
+    });
+    $$('div.secao-h').forEach(function (h) {
+      var n = h.nextElementSibling, any = false;
+      while (n && !n.classList.contains('secao-h')) { if (n.matches('details.art') && n.style.display !== 'none') any = true; n = n.nextElementSibling; }
+      h.style.display = any ? '' : 'none';
+    });
+  }
+  $$('[data-fx]').forEach(function (b) {
+    b.onclick = function () { f.fx = b.dataset.fx; $$('[data-fx]').forEach(function (x) { x.classList.toggle('active', x.dataset.fx === f.fx); }); apply(); };
+  });
+  var s = $('#busca'); if (s) s.oninput = function () { f.q = s.value; apply(); };
+  $$('.sec-btn').forEach(function (b) {
+    b.onclick = function () {
+      f.sec = b.dataset.sec; document.body.setAttribute('data-ver', f.sec);
+      $$('.sec-btn').forEach(function (x) { x.classList.toggle('active', x === b); });
+      apply();
+    };
+  });
+
+  /* ---------- expandir / recolher partes da lei (botão de cada título e de cada capítulo) ---------- */
+  function setOpen(list, open) { list.forEach(function (d) { d.open = open; }); }
+  $$('[data-expand]').forEach(function (b) {
+    b.onclick = function (e) {
+      e.stopPropagation();
+      var box = b.closest(b.dataset.expand === 'tit' ? '.tit-wrap' : '.day-card');
+      var ds = $$('details.art', box);
+      var open = !ds.every(function (d) { return d.open; });
+      setOpen(ds, open);
+      b.textContent = open ? 'recolher' : 'expandir artigos';
+    };
+  });
+
+  /* ---------- edição: botão direito liga o modo edição; com ele ligado todo item é editável direto ---------- */
+  var BASE = window.__ED || { ocultar: [], editar: {}, notas: {} };
+  var LOC = { ocultar: {}, editar: {} };
+  try { var raw = JSON.parse(st('cr:ed:v1') || 'null'); if (raw) LOC = raw; } catch (e) {}
+  LOC.ocultar = LOC.ocultar || {}; LOC.editar = LOC.editar || {};
+  function persist() { st('cr:ed:v1', JSON.stringify(LOC)); }
+  function setText(el, raw) { el.dataset.raw = raw; var t = $('.ed-t', el); if (t) t.innerHTML = rich(raw); }
+  $$('[data-ek]').forEach(function (el) {
+    var k = el.dataset.ek;
+    if (k in LOC.ocultar) el.classList.toggle('oculto', !!LOC.ocultar[k]);
+    if (k in LOC.editar) setText(el, LOC.editar[k]);
+  });
+
+  function msg(t) { var m = $('#ed-msg'); if (m) { m.textContent = t; setTimeout(function () { m.textContent = ''; }, 6000); } }
+  function toggleOculto(el) {
+    var k = el.dataset.ek, now = el.classList.contains('oculto');
+    LOC.ocultar[k] = !now; el.classList.toggle('oculto', !now); persist();
+    msg(now ? 'Item restaurado.' : 'Item ocultado (use "Mostrar ocultos" para restaurar).');
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.classList && t.classList.contains('ed-del')) { e.preventDefault(); e.stopPropagation(); toggleOculto(t.closest('[data-ek]')); }
+  }, true);
+
+  // itens de lista (li) ficam editáveis no modo edição: mostra o texto cru (com **negrito**) e salva a cada digitação
+  function campos() { return $$('li[data-ek] > .ed-t'); }
+  function editMode(on) {
+    document.body.classList.toggle('edicao', on);
+    campos().forEach(function (sp) {
+      var li = sp.parentNode;
+      if (on) { sp.textContent = li.dataset.raw; sp.contentEditable = 'true'; sp.spellcheck = true; }
+      else { sp.contentEditable = 'false'; setText(li, li.dataset.raw); }
+    });
+    if (on) msg('Modo edição ligado: clique em qualquer item para editar. Botão direito para sair.');
+    else { persist(); msg('Edições salvas.'); }
+  }
+  document.addEventListener('input', function (e) {
+    var sp = e.target.closest && e.target.closest('li[data-ek] > .ed-t');
+    if (!sp || !document.body.classList.contains('edicao')) return;
+    var li = sp.parentNode, novo = (sp.innerText || sp.textContent).replace(/\s+/g, ' ').trim();
+    if (novo) { LOC.editar[li.dataset.ek] = novo; li.dataset.raw = novo; persist(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    var sp = e.target.closest && e.target.closest('li[data-ek] > .ed-t');
+    if (sp && e.key === 'Enter') { e.preventDefault(); sp.blur(); }
+  });
+  var be = $('#btn-edicao'); if (be) be.onclick = function () { editMode(!document.body.classList.contains('edicao')); };
+  var bo = $('#btn-ocultos'); if (bo) bo.onclick = function () { document.body.classList.toggle('ver-ocultos'); };
+  function merged() {
+    var o = BASE.ocultar.filter(function (k) { return !(k in LOC.ocultar) || LOC.ocultar[k]; });
+    Object.keys(LOC.ocultar).forEach(function (k) { if (LOC.ocultar[k] && o.indexOf(k) < 0) o.push(k); });
+    return { ocultar: o, editar: Object.assign({}, BASE.editar, LOC.editar), notas: BASE.notas || {} };
+  }
+  function baixar(txt) {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'application/json' }));
+    a.download = 'compilado-edicoes.json'; document.body.appendChild(a); a.click(); a.remove();
+    msg('Arquivo "compilado-edicoes.json" baixado. Ele é importado sozinho na próxima geração do compilado.');
+  }
+  function salvar() {
+    var txt = JSON.stringify(merged(), null, 1);
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: 'edicoes.json', types: [{ description: 'JSON', accept: { 'application/json': ['.json'] } }] })
+        .then(function (h) { return h.createWritable().then(function (w) { return w.write(txt).then(function () { return w.close(); }); }); })
+        .then(function () { msg('Edições salvas no arquivo escolhido.'); })
+        .catch(function (e) { if (!e || e.name !== 'AbortError') baixar(txt); });
+    } else baixar(txt);
+  }
+  var bs = $('#btn-salvar'); if (bs) bs.onclick = salvar;
+
+  /* menu do botão direito */
+  var cx = document.createElement('div'); cx.id = 'cx-menu'; document.body.appendChild(cx);
+  var cxAlvo = null;
+  function fechaCx() { cx.style.display = 'none'; }
+  function item(txt, fn, extra) {
+    var b = document.createElement('button'); b.type = 'button'; b.innerHTML = txt + (extra ? '<small>' + extra + '</small>' : '');
+    b.onmousedown = function (e) { e.preventDefault(); };
+    b.onclick = function () { fechaCx(); fn(); }; cx.appendChild(b);
+  }
+  function hr() { cx.appendChild(document.createElement('hr')); }
+  document.addEventListener('contextmenu', function (e) {
+    if (e.shiftKey) return;                       // Shift + botão direito: menu normal do navegador
+    e.preventDefault(); cx.innerHTML = '';
+    var on = document.body.classList.contains('edicao'), el = e.target.closest ? e.target.closest('[data-ek]') : null;
+    item(on ? '✓ Sair do modo edição' : '✎ Ativar modo edição (editar tudo direto)', function () { editMode(!on); });
+    if (el) { var oc = el.classList.contains('oculto'); item(oc ? 'Restaurar este item' : 'Ocultar este item', function () { toggleOculto(el); }); }
+    item(document.body.classList.contains('ver-ocultos') ? 'Esconder itens ocultos' : 'Mostrar itens ocultos', function () { document.body.classList.toggle('ver-ocultos'); });
+    hr();
+    item('Copiar', function () { document.execCommand('copy'); }, 'Ctrl+C');
+    if (on) {
+      item('Recortar', function () { document.execCommand('cut'); }, 'Ctrl+X');
+      item('Colar', function () { if (navigator.clipboard && navigator.clipboard.readText) navigator.clipboard.readText().then(function (t) { document.execCommand('insertText', false, t); }); }, 'Ctrl+V');
+    }
+    hr(); item('Exportar edições (arquivo de backup)', salvar);
+    cx.style.display = 'block';
+    cx.style.left = Math.max(6, Math.min(innerWidth - cx.offsetWidth - 6, e.clientX)) + 'px';
+    cx.style.top = Math.max(6, Math.min(innerHeight - cx.offsetHeight - 6, e.clientY)) + 'px';
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('#cx-menu')) fechaCx(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechaCx(); });
+  window.addEventListener('scroll', fechaCx, true);
+
+  /* ---------- links entre abas/páginas ---------- */
+  $$('a[href^="#a-"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); tab('lei');
+      var c = document.getElementById(a.getAttribute('href').slice(1));
+      if (c) { c.style.display = ''; c.open = true; setTimeout(function () { c.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); }
+    });
+  });
+  $$('a[href^="#q"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); tab('idx');
+      var c = document.getElementById(a.getAttribute('href').slice(1));
+      if (c) setTimeout(function () { c.scrollIntoView({ block: 'center' }); }, 30);
+    });
+  });
+  $$('.lei-txt').forEach(function (b) {
+    var btn = $('.ver-completo', b);
+    if (btn) btn.onclick = function () { b.classList.toggle('completo'); btn.textContent = b.classList.contains('completo') ? 'mostrar só os trechos cobrados' : 'ver o artigo completo'; };
+  });
+
+  var h = (location.hash || '').slice(1);
+  if (h && $('#' + h + '.panel')) tab(h);
+  if (h.indexOf('a-') === 0) { var c0 = document.getElementById(h); if (c0) { tab('lei'); c0.open = true; setTimeout(function () { c0.scrollIntoView(); }, 50); } }
+  if (/^q\d+$/.test(h)) { tab('idx'); var q0 = document.getElementById(h); if (q0) setTimeout(function () { q0.scrollIntoView({ block: 'center' }); }, 50); }
+  apply();
+})();
+</script></body></html>
