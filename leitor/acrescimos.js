@@ -3,7 +3,8 @@
 // uma vez só sobre o texto salvo neste navegador, guardando antes uma cópia, sem apagar nada do que já existe.
 // Tudo ou nada: se alguma âncora não for achada (ou for achada duas vezes), o pacote não entra e aparece um aviso.
 // Operações: antes (insere html antes do título), fim_secao (no fim da seção do título), inicio_lista (itens no
-// começo da primeira lista da seção), inc (soma ao data-inc do título).
+// começo da primeira lista da seção), inc (soma ao data-inc do título), trocar_secao (substitui o conteúdo da seção,
+// só se o texto atual dela ainda for o conferido em op.confere; se o usuário editou o trecho, o pacote não entra).
 (function () {
   const URL_BACKEND = 'https://script.google.com/macros/s/AKfycbwrbaghAE1EsQzcvOCsTLn-B6lYzT29bXtrA_hPVM5A0qMlxBl_dfJ4P-zFi6VjdXuVqA/exec';
   const BASE = location.pathname.replace(/[^/]*$/, ''); // pasta do site (leitor.html e index.html ficam na raiz)
@@ -20,6 +21,9 @@
     while (n && !(/^H[2-4]$/.test(n.tagName) && nivel(n) <= nivel(h))) { ult = n; n = n.nextElementSibling; }
     return ult;
   }
+  // Conteúdo de uma seção (sem o título) e a impressão digital do texto dela
+  function nosDaSecao(h) { const u = fimDaSecao(h), l = []; let n = h; while (n !== u) { n = n.nextSibling; if (!n) break; l.push(n); } return l; }
+  function marcaSecao(h) { const t = semAc(nosDaSecao(h).map(n => n.textContent).join('')).replace(/ /g, ''); return t.length + ':' + hash(t); }
   // Aplica um pacote a um HTML; devolve {html} ou {erro}. Não grava nada.
   function aplicarPacote(html, p) {
     const tmp = document.createElement('div'); tmp.innerHTML = html;
@@ -28,6 +32,11 @@
       if (!h || h === 'várias') return { erro: (h ? 'mais de um título começa com' : 'não achei o título') + ' "' + (op.ancora || {}).texto + '"' };
       if (op.tipo === 'inc') { h.dataset.inc = String((parseInt(h.dataset.inc, 10) || 0) + (op.soma || 0)); continue; }
       const t = document.createElement('template'); t.innerHTML = op.html || '';
+      if (op.tipo === 'trocar_secao') {
+        if (!op.confere || !op.html || marcaSecao(h) !== op.confere) return { erro: 'o trecho "' + op.ancora.texto + '" foi editado depois da minha leitura, então não mexi nele' };
+        if (nosDaSecao(h).some(n => n.nodeType === 1 && (n.matches('mark,[style]') || n.querySelector('mark,[style],u,s,font')))) return { erro: 'o trecho "' + op.ancora.texto + '" tem grifos seus, então não mexi nele' };
+        nosDaSecao(h).forEach(n => n.remove()); h.after(t.content); continue;
+      }
       if (op.tipo === 'antes') h.before(t.content);
       else if (op.tipo === 'fim_secao') fimDaSecao(h).after(t.content);
       else if (op.tipo === 'inicio_lista') {
@@ -149,5 +158,5 @@
     if (!falhas.length) setTimeout(() => a.remove(), 15000);
   }
 
-  window.TudaoAcrescimos = { pacotes, aplicarPacote, aplicarPendentes, enviarCopia, sincronizarTudo, aviso };
+  window.TudaoAcrescimos = { pacotes, aplicarPacote, acharTitulo, marcaSecao, aplicarPendentes, enviarCopia, sincronizarTudo, aviso };
 })();

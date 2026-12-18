@@ -601,6 +601,21 @@
      "soma": 1
     }
    ]
+  },
+  {
+   "id": "2026-12-18-DT Equiparação esquematizada",
+   "titulo": "DT: equiparação salarial esquematizada (teste do formato novo)",
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Equiparação salarial (CLT, Art. 461"
+     },
+     "confere": "1853:1ozlajo",
+     "html": "<p><b>Quem é quem</b></p><table class=\"esq\"><tbody><tr><td>Nome</td><td>Quem é</td></tr><tr><td>Paragonado (equiparando)</td><td>Quem <b>pede</b> o salário igual</td></tr><tr><td>Paradigma</td><td>O colega que <b>ganha mais</b></td></tr></tbody></table><p><b>Ponto-chave: saber quem é o paradigma</b></p><ul><li>Não basta comparar as informações globalmente.</li><li>A diferença de tempo na função que impede a equiparação é a do <b>paradigma a mais</b> que o paragonado.</li><li>A lógica é justificar salário maior para quem está há mais tempo na função.</li></ul><table class=\"esq\"><tbody><tr><td>Tempo do paradigma na função</td><td>Efeito no pedido</td></tr><tr><td>Mais de 2 anos <b>a mais</b> que o paragonado</td><td><b>Impede</b> a equiparação</td></tr><tr><td><b>Menos</b> tempo que o paragonado</td><td>Esse requisito <b>não barra</b> o pedido</td></tr></tbody></table><p><b>Requisitos</b></p><ul><li><b>Função</b> idêntica</li><li>Trabalho de igual <b>valor</b></li><li>Mesmo <b>empregador</b></li><li>Mesmo <b>estabelecimento</b> empresarial</li><li>Sem distinção de sexo, etnia, nacionalidade ou idade</li></ul><p><b>O que é trabalho de igual valor</b></p><ul><li>Mesma <b>produtividade</b></li><li>Mesma <b>perfeição técnica</b></li><li>Diferença de tempo dentro dos limites abaixo</li></ul><table class=\"esq\"><tbody><tr><td>Diferença de tempo</td><td>Não superior a</td><td>Macete</td></tr><tr><td>De serviço para o empregador</td><td><b>4 anos</b></td><td>em · pre · ga · dor<br>4 sílabas</td></tr><tr><td>Na função</td><td><b>2 anos</b></td><td>fun · ção<br>2 sílabas</td></tr></tbody></table><p><b>Quadro de carreira ou plano de cargos e salários</b></p><ul><li>Havendo um deles, <b>não se aplica</b> a equiparação.</li><li>Pode vir de norma interna ou de negociação coletiva.</li><li><b>Dispensa</b> homologação ou registro.</li><li>Afasta só a equiparação. Ainda cabe reclamação por <b>preterição, enquadramento ou reclassificação</b> (Súmula 127).</li></ul><p><b>Quem pode ser paradigma</b></p><table class=\"esq\"><tbody><tr><td>Colega</td><td>Serve de paradigma?</td></tr><tr><td>Contemporâneo</td><td><b>Sim</b></td></tr><tr><td>Remoto</td><td><b>Não</b>, ainda que o contemporâneo tenha obtido a vantagem em ação própria</td></tr><tr><td>Readaptado por deficiência atestada pela Previdência</td><td><b>Não</b></td></tr></tbody></table><p><b>Situações especiais</b></p><table class=\"esq\"><tbody><tr><td>Situação</td><td>Cabe equiparação?</td></tr><tr><td>Cargos com nomes diferentes</td><td>Importa a identidade de <b>tarefas</b>, não o nome do cargo (Súmula 6, III)</td></tr><tr><td>Cessão a órgão governamental</td><td><b>Sim</b>, se a cedente paga os salários de ambos (Súmula 6, V)</td></tr><tr><td>Sociedade de economia mista</td><td><b>Sim</b>, entre celetistas (Súmula 455)</td></tr><tr><td>Administração direta, autárquica e fundacional</td><td><b>Não</b>, há vedação</td></tr><tr><td>Cargo vago em definitivo</td><td><b>Não</b> há direito ao salário do antecessor (Súmula 159, II)</td></tr></tbody></table><p><b>Discriminação por sexo, raça, etnia, origem ou idade</b></p><ul><li>Receber as diferenças salariais <b>não afasta</b> a indenização por danos morais.</li></ul><div><p><b>Trocas que a banca faz</b></p><table class=\"esq\"><tbody><tr><td>A banca diz</td><td>O certo</td></tr><tr><td>Estabelecimentos diferentes na mesma região metropolitana ou no mesmo bairro</td><td><b>Não há</b> equiparação</td></tr><tr><td>2 anos de serviço e 4 na função</td><td><b>4</b> de serviço e <b>2</b> na função</td></tr><tr><td>Quadro de carreira homologado pelo Ministério do Trabalho</td><td>A homologação foi <b>dispensada</b></td></tr><tr><td>Empresas distintas do mesmo grupo econômico</td><td>Precisa ser o <b>mesmo empregador</b></td></tr><tr><td>Diferença salarial tolerada de 30% ou 40% na estatal</td><td>Essa tolerância <b>não existe</b></td></tr></tbody></table></div>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
