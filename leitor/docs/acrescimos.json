@@ -59,6 +59,140 @@
      "soma": 1
     }
    ]
+  },
+  {
+   "id": "2026-12-18-DPT Atos Processuais e Processo Eletrônico",
+   "titulo": "DPT Atos Processuais e Processo Eletrônico: leitura das datas pela FCC, contagem de prazos, custas e honorários periciais",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contagem dos prazos e notificação recebida no sábado"
+     },
+     "html": "<ul><li>Ciência na <b>sexta</b>: conta da <b>segunda</b> (Súmula 1). Ciência no <b>sábado</b>: conta da <b>terça</b> (Súmula 262).</li><li><b>Prorrogação</b> pelo tempo estritamente necessário: quando o <b>juízo entender necessário</b> ou por <b>força maior comprovada</b>.</li><li>Quem dilata prazos e altera a <b>ordem das provas</b> é o <b>juízo</b>, não o acordo entre as partes.</li></ul><p><b>Roteiro para a conta</b></p><ul><li>Achar o dia da <b>ciência</b> (não se conta) e começar no <b>dia útil seguinte</b>.</li><li>Pular sábado, domingo, feriado e o período de <b>20/12 a 20/01</b>.</li><li>Montar o calendário a partir do dia da semana dado no enunciado (dezembro tem <b>31 dias</b>).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>Dias corridos, ou incluir o começo e excluir o vencimento.</li><li>Prorrogação por simples acordo das partes.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contagem dos prazos e notificação recebida no sábado"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Nulidades (CLT, Arts. 794 a 798)"
+     },
+     "html": "<h3 data-inc=\"4\">Processo eletrônico: disponibilização, publicação e como a FCC escreve (Lei 11.419/2006, Art. 4º, §§ 3º e 4º, e Súmula 1 do TST)</h3><ul><li><b>Quando a FCC diz que foi \"disponibilizada em tal dia, mas com data de\" outro, a data que vem depois do \"com data de\" é a da DISPONIBILIZAÇÃO, e o \"tal dia\" é o da PUBLICAÇÃO.</b> Ex.: \"disponibilizado em 11/11 (sexta), mas com data de 10/11 (quinta)\": disponibilização em 10/11, publicação em 11/11, 1º dia do prazo em 14/11 (segunda).</li><li><b>\"Disponibilizada A PUBLICAÇÃO no dia W\": W já é a data da publicação.</b> É a redação em que a FCC foi mais feliz.</li></ul><p><b>Regra da lei, em 3 passos</b></p><ul><li><b>Disponibilizou</b> no Diário da Justiça eletrônico.</li><li><b>Publicou</b>: primeiro dia útil <b>seguinte</b> ao da disponibilização.</li><li><b>Começou a contar</b>: primeiro dia útil <b>seguinte</b> ao da publicação.</li></ul><ul><li>Se o enunciado só disser que foi <b>disponibilizada</b> em certo dia, sem outra data, valem os 3 passos normais.</li><li>Ciência na <b>sexta</b>: a <b>segunda já é o 1º dia</b> do prazo, se houver expediente (<b>Súmula 1</b>).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>Tratar a data da disponibilização como a da publicação.</li><li>Contar um dia a mais quando o enunciado já informa a data da publicação.</li></ul></div>"
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Nulidades (CLT, Arts. 794 a 798)"
+     },
+     "html": "<li>O simples <b>descumprimento da forma</b> não anula o ato.</li><li>A arguição pode ser <b>oral, em audiência</b>; não precisa de petição.</li><li>A nulidade só atinge os atos <b>posteriores dependentes</b>; os anteriores ficam.</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Nulidades (CLT, Arts. 794 a 798)"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Atos em domingo ou feriado e suspensão"
+     },
+     "html": "<li>Atos processuais são <b>públicos</b>, salvo se o <b>interesse social</b> determinar o contrário.</li><li>Horário dos <b>atos</b>: 6 às 20h. Horário das <b>audiências</b>: 8 às 18h (Art. 813).</li><li><b>Recesso forense</b> (20/12 a 06/01) não é a <b>suspensão dos prazos</b> (20/12 a 20/01): para contar prazo, vale 20 de janeiro.</li><li>Na <b>suspensão</b>, o prazo continua pelos dias que faltavam; na <b>interrupção</b>, recomeça do zero.</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Atos em domingo ou feriado e suspensão"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Atos processuais"
+     },
+     "html": "<h3 data-inc=\"2\">Custas processuais: quem é isento (CLT, Art. 790-A)</h3><ul><li>Isentos: <b>beneficiários da justiça gratuita</b>, <b>MPT</b>, <b>União, Estados, DF, Municípios</b> e suas <b>autarquias e fundações públicas que NÃO explorem atividade econômica</b>.</li><li><b>Não são isentos</b>: entidades <b>fiscalizadoras do exercício profissional</b> (OAB e conselhos, na cobrança da banca), <b>empresa pública</b> e <b>sociedade de economia mista</b>.</li><li>O ente público isento ainda <b>reembolsa as despesas judiciais</b> da parte vencedora.</li><li>Isenção de custas e isenção de <b>depósito recursal</b> são coisas diferentes: ver o preparo, em Recursos trabalhistas.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>\"Que <b>explorem ou não</b> atividade econômica\".</li><li>\"<b>Apenas</b> os beneficiários da justiça gratuita\".</li><li>Empregador doméstico ou empresa de pequeno porte isentos de custas (eles só têm o <b>depósito</b> pela metade).</li></ul></div>"
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos e termo inicial com aviso prévio"
+     },
+     "html": "<li>Os 2 anos contam-se <b>de data a data</b> a partir do fim do aviso projetado: expiram no <b>dia de igual número</b>.</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos e termo inicial com aviso prévio"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ausência à audiência"
+     },
+     "html": "<li>Custas do reclamante ausente: <b>2% do valor da causa</b>, mesmo com justiça gratuita, salvo motivo justificável comprovado em <b>15 dias</b>; o pagamento é <b>condição para nova ação</b> (Art. 844, §§ 2º e 3º).</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ausência à audiência"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Tutela provisória e mandado de segurança"
+     },
+     "html": "<h3 data-inc=\"1\">Honorários do perito e do assistente técnico (CLT, Art. 790-B, e Súmulas 341 e 457 do TST)</h3><ul><li><b>Perito do juízo</b>: paga quem <b>perde no objeto da perícia</b>, mesmo que tenha vencido em outros pedidos.</li><li><b>Assistente técnico</b>: indicar é faculdade, e <b>paga quem indicou</b>, <b>ainda que vença</b> na perícia (Súmula 341).</li><li>Beneficiário da <b>justiça gratuita</b> que perde na perícia: paga a <b>União</b> (Súmula 457; ADI 5766).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>Dividir os honorários do perito pela sucumbência parcial na ação.</li><li>Fazer a parte vencida pagar o assistente da vencedora.</li><li>Proibir assistente técnico em nome da celeridade.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Exceção de incompetência territorial"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regras gerais: rol, interlocutórias"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Preparo: custas, depósito"
+     },
+     "soma": 2
+    }
+   ]
   }
  ],
  "tudao-dpc": [
