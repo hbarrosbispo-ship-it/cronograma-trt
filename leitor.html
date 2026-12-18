@@ -246,6 +246,14 @@ body.tud #folha>div:not(.band)+h3[data-num]{margin-top:.8em}
 body.tud #folha>div:not(.band)+h4[data-num]{margin-top:.7em}
 body.tud #folha li{margin-bottom:.45em}
 body.tud #folha li:last-child{margin-bottom:0}
+/* quadro: nada sobrando depois da última linha */
+body.tud #folha>div:not(.band):not(.ecq)>:last-child{margin-bottom:0}
+body.tud #folha>div:not(.band):not(.ecq){padding-bottom:8px}
+/* observação, exemplo ou comentário: recuado, menor e sem marcador, para não se misturar com a regra */
+body.tud #folha p.obs{margin:.15em 0 .9em 78px;padding:.15em 0 .15em 12px;border-left:3px solid #E0A526;color:#4a5568;font-size:.92em;text-align:left}
+body.tud #folha p.obs+p.obs{margin-top:-.4em}
+body.tud #folha p.obs b{color:#4a5568}body.tud #folha p.obs b:first-child{color:#8a5a00}
+@media(max-width:700px){body.tud #folha p.obs{margin-left:36px}}
 /* Tudões: tabela de esquema (1ª linha = cabeçalho, 1ª coluna = pista) */
 body.tud #folha table.esq{margin:.3em 0 1em;text-align:left}
 body.tud #folha table.esq td{padding:6px 10px;background:#fff}
@@ -396,7 +404,7 @@ body.tud #folha [data-lbt]{padding-right:130px}
   <button data-a="restaurar">Restaurar o texto original</button>
 </div>
 
-<script src="leitor/acrescimos.js?v=2"></script>
+<script src="leitor/acrescimos.js?v=3"></script>
 <script>
 const $=s=>document.querySelector(s);
 const semAcento=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
