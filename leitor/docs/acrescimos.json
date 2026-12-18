@@ -421,6 +421,52 @@
      "soma": 1
     }
    ]
+  },
+  {
+   "id": "2026-12-18-DT Férias",
+   "titulo": "DT Férias: novo título Férias, tempo parcial e intermitente",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Dano moral ou extrapatrimonial"
+     },
+     "html": "<h2>Férias (CLT, Arts. 129 a 145)</h2><h3 data-inc=\"8\">Concessão, fracionamento, aviso e época das férias (CLT, Arts. 134 a 136; Lei 14.437/2022)</h3><p><b>ESQUEMA DE ACORDO COM A REFORMA TRABALHISTA:</b></p><ul><li><b>FÉRIAS NORMAIS (Art. 134):</b> regra geral de 30 dias corridos, concedidas por ato do empregador em <b>1 só período</b>, dentro do período concessivo.</li><li><b>COM CONCORDÂNCIA DO EMPREGADO (§ 1º):</b> não é mais só em casos excepcionais; divisão em até <b>3 PERÍODOS</b>, um deles não inferior a <b>14 dias corridos</b> e os demais não inferiores a <b>5 dias corridos</b>.</li><li><b>FÉRIAS COLETIVAS (Art. 139, § 1º):</b> podem ser em <b>2 períodos</b> anuais, desde que nenhum seja inferior a <b>10 dias</b> corridos.</li><li><b>EMPREGADO DOMÉSTICO (LC 150/2015, Art. 17, § 2º):</b> parcelamento <b>a critério do empregador</b> em até <b>2 períodos</b>, um deles de no mínimo <b>14 dias</b> corridos.</li><li><b>SERVIDOR FEDERAL (Lei 8.112/1990, Art. 77, § 3º):</b> parcelamento em até <b>3 etapas</b>, se requerido pelo servidor e no interesse da administração.</li><li><b>É VEDADO O INÍCIO DAS FÉRIAS NOS 2 DIAS QUE ANTECEDEM FERIADO OU DIA DE REPOUSO SEMANAL REMUNERADO (Art. 134, § 3º).</b></li><li><b>AVISO DE FÉRIAS (participação, Art. 135):</b> por escrito, com <b>30 dias</b> de antecedência. Nas <b>COLETIVAS</b> o prazo é diferente: <b>15 dias</b> (Art. 139, § 2º).</li><li><b>MEMBROS DA MESMA FAMÍLIA (Art. 136, § 1º):</b> gozo no mesmo período, se quiserem e se não trouxer prejuízo ao serviço.</li><li><b>MENOR DE 18 ANOS ESTUDANTE (Art. 136, § 2º):</b> pode fazer o gozo coincidir com as férias escolares.</li><li><b>CALAMIDADE PÚBLICA (Lei 14.437/2022, Art. 6º):</b> a antecedência do aviso cai para <b>48 horas</b> (por escrito ou meio eletrônico); o empregador pode <b>antecipar</b> as férias mesmo sem completar o período aquisitivo (12 meses), e cada período não pode ser inferior a <b>5 dias corridos</b>.</li><li><b>MACETE:</b> \"férias coletivas\" tem 15 letras: comunicar 15 dias antes.</li></ul><ul><li>A época das férias é a que melhor consulte os <b>interesses do empregador</b> (Art. 136). Mesmo com o fracionamento aceito, é o empregador quem define as datas e a duração de cada período.</li><li>O antigo § 2º do Art. 134, que proibia fracionar as férias dos <b>menores de 18 e maiores de 50 anos</b>, foi <b>revogado</b>: hoje eles também podem fracionar.</li><li>O direito de coincidir com as férias escolares não é de todo estudante: só do <b>menor de 18</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>14 trocado por 15 ou 20 dias; 5 por 7 ou 10; 3 dias antes do feriado em vez de 2.</li><li>Fracionamento sem concordância do empregado (isso só no doméstico).</li><li>Aviso verbal, ou de 15 dias nas férias individuais.</li><li>Prazo entre um período e outro (ex.: 90 dias): não existe.</li></ul></div><h3 data-inc=\"1\">Férias fora do período concessivo: pagamento em dobro (CLT, Art. 137; Súmulas 7 e 81 do TST)</h3><ul><li><b>TODOS OS PERÍODOS DEVEM SER GOZADOS DENTRO DO PERÍODO CONCESSIVO; OS DIAS GOZADOS DEPOIS DELE SÃO PAGOS EM DOBRO (Súmula 81 do TST).</b></li><li>Férias concedidas após o período concessivo: remuneração <b>em dobro</b> (Art. 137). Desde a inconstitucionalidade da Súmula 450 do TST, o <b>atraso no pagamento</b> não gera mais dobra.</li><li>Na rescisão: períodos com o concessivo já vencido são pagos <b>em dobro</b>; o período ainda dentro do concessivo, de forma <b>simples</b>.</li><li>A indenização das férias não concedidas a tempo usa a remuneração da <b>época da reclamação</b> ou da <b>extinção do contrato</b> (Súmula 7).</li></ul><h3 data-inc=\"1\">Duração das férias, faltas e perda do direito (CLT, Arts. 130 e 133)</h3><ul><li>Faltas injustificadas: 30 dias (até 5 faltas), 24 (6 a 14), 18 (15 a 23), 12 (24 a 32); com <b>mais de 32</b> perde as férias. Não se descontam faltas direto dos dias de férias.</li></ul><p><b>Perde o direito às férias quem, no período aquisitivo:</b></p><ul><li>sai e não é readmitido em <b>60 dias</b>;</li><li>fica em licença <b>remunerada</b> por <b>mais de 30 dias</b>;</li><li>fica parado, com salário, por <b>mais de 30 dias</b> por paralisação da empresa;</li><li>recebe benefício <b>acidentário ou auxílio-doença</b> por <b>mais de 6 meses, embora descontínuos</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>Licença remunerada por 90 dias (o limite é mais de 30).</li><li>Só acidente de trabalho, ou exigir afastamento contínuo.</li><li>30 faltas injustificadas tirando as férias (dão 12 dias).</li></ul></div><h3 data-inc=\"2\">Férias coletivas (CLT, Arts. 139 e 140)</h3><ul><li>Para <b>todos</b> os empregados ou para <b>estabelecimentos ou setores</b>.</li><li>Até <b>2 períodos anuais</b>, nenhum inferior a <b>10 dias corridos</b>.</li><li>Comunicar o <b>órgão local do Ministério do Trabalho</b> com antecedência mínima de <b>15 dias</b> (corridos); no mesmo prazo, cópia ao <b>sindicato</b> e <b>aviso afixado</b> nos locais de trabalho.</li><li>Quem tem <b>menos de 12 meses</b> goza férias <b>proporcionais</b> e começa <b>novo período aquisitivo</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>\"15 dias úteis\": a lei fala só em 15 dias.</li><li>3 períodos de 14/5/5 nas coletivas.</li><li>Saldo de dias somado ao próximo período aquisitivo.</li></ul></div><h3 data-inc=\"5\">Remuneração, abono pecuniário e prazo de pagamento (CLT, Arts. 142 a 145; Súmula 328 e OJ 181 da SDI-1 do TST)</h3><ul><li><b>ABONO PECUNIÁRIO (Art. 143, § 1º):</b> requerido até <b>15 dias antes do fim do período aquisitivo</b>. <b>MACETE:</b> \"abono pecuniário\" tem 15 letras.</li><li><b>DOMÉSTICO (LC 150/2015, Art. 17, § 4º):</b> o prazo é o <b>dobro</b>: requerer até <b>30 dias</b> antes do fim do período aquisitivo.</li></ul><ul><li>Abono: <b>faculdade do empregado</b> de converter <b>1/3</b> das férias, no valor da remuneração dos dias correspondentes.</li><li>Férias <b>coletivas</b>: o abono depende de <b>acordo coletivo</b> com o sindicato e <b>independe de requerimento individual</b> (Art. 143, § 2º).</li><li>Remuneração das férias e abono pagos <b>até 2 dias antes</b> do início do período (Art. 145).</li><li>Remuneração devida na <b>data da concessão</b>; a parte paga em <b>utilidades</b> entra no cálculo, conforme a CTPS (Art. 142, § 4º).</li><li>Férias <b>integrais ou proporcionais, gozadas ou não</b>: sempre com <b>1/3</b> (Súmula 328; CF, Art. 7º, XVII).</li><li>Comissões: <b>corrigidas monetariamente</b> antes de tirar a média para férias, 13º e rescisórias (OJ 181).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul><li>Prazo do abono contado do início das férias ou do início do aquisitivo.</li><li>Conversão de metade ou 2/3.</li><li>Abono pago no dia do aviso de férias.</li></ul></div><h3 data-inc=\"1\">Indisponibilidade: outro emprego nas férias e redução por norma coletiva (CLT, Arts. 138 e 611-B, XI)</h3><ul><li>Nas férias o empregado <b>não pode</b> trabalhar para outro empregador, <b>salvo</b> contrato de trabalho já mantido com ele.</li><li>Norma coletiva <b>não pode</b> reduzir o <b>número de dias de férias</b> (objeto ilícito).</li></ul>"
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime de tempo parcial"
+     },
+     "html": "<li>Pode converter <b>1/3</b> das férias em abono pecuniário por faculdade própria, <b>sem depender de concordância</b> do empregador (§ 6º).</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime de tempo parcial"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inicio_lista",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Trabalho intermitente"
+     },
+     "html": "<li>Férias: a cada 12 meses, <b>um mês</b> de férias nos 12 meses seguintes, sem poder ser convocado pelo mesmo empregador (Art. 452-A, § 9º). Não confundir com os <b>30 dias</b> do empregado comum.</li>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Trabalho intermitente"
+     },
+     "soma": 1
+    }
+   ]
   }
  ],
  "tudao-dh": [
