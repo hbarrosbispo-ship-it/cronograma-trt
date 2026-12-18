@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folha da véspera: instruções</title>
+<style>
+body{margin:0;background:#EEF2F8;color:#1a1a1a;font:17px/1.55 Arial,Helvetica,sans-serif}
+main{max-width:760px;margin:24px auto;background:#fff;border-radius:12px;padding:26px 30px;box-shadow:0 1px 8px rgba(0,0,0,.12)}
+h1{font-size:24px;color:#1F3864;margin:0 0 10px;line-height:1.25}h2{font-size:19px;color:#305496;margin:26px 0 8px}
+li{margin-bottom:8px}p{margin:8px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F4F7FC;border:1px solid #cfd9ea;border-radius:8px;padding:16px;font:16px/1.55 Arial,Helvetica,sans-serif}
+button{font:bold 16px Arial;background:#305496;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}button:hover{background:#24427a}
+@media(max-width:800px){main{margin:0;border-radius:0;padding:18px}}
+</style></head><body><main>
+<h1>Lembrete de 13/01 (quarta): montar a folha da véspera</h1>
+<p>Fazer depois de terminar a leitura de todos os Tudões. A folha é para ler no sábado, 16/01, véspera da prova.</p>
+<h2>Durante a leitura dos Tudões (05 a 13/01)</h2>
+<ol>
+<li>Nos tópicos mais cobrados, tente lembrar antes de ler. Nos demais, leia normal.</li>
+<li>No que você não lembrou ou errou, digite [NL] no começo do item, dentro do próprio Tudão.</li>
+<li>Marque só o que falhou de verdade. Lista longa não cabe no sábado.</li>
+</ol>
+<h2>Na quarta, 13/01</h2>
+<ol>
+<li>No mesmo navegador em que você marcou, abra cada Tudão e espere uns 30 segundos, para a cópia chegar ao sistema.</li>
+<li>Copie e cole o texto abaixo para o Claude.</li>
+</ol>
+<button id="cp" type="button">Copiar o texto</button>
+<pre id="txt">Terminei de ler todos os Tudões. Monta a folha da véspera. Regras:
+1. Lê a versão mais recente de cada Tudão, a cópia que está no sistema com as minhas edições. Se faltar a cópia de algum ou ela estiver antiga, me avisa antes de montar.
+2. Faz uma página só, para ler na tela, com todas as matérias: DT, DCT, DPT, DPC, DA, DCO, DCI, Português, Direitos Humanos, Legislação, PCD, Informática e RLM. Põe um índice no topo para pular de uma matéria para outra.
+3. Não precisa caber em uma folha, porque não vou imprimir. Tem que ser sucinta, mas completa: uma linha por informação, sem deixar de fora prazo, número, percentual, quórum, competência ou exceção que já tenha sido cobrado.
+4. Em cada matéria, nesta ordem: o que eu não lembrei, prazos e números, macetes, trocas que a banca faz (a banca diz / o certo). Pula o bloco que não fizer sentido na matéria.
+5. &quot;O que eu não lembrei&quot; são os itens que marquei com [NL] nos Tudões, mais o que eu colar aqui. Escreve em pergunta e resposta, com a resposta escondida até eu clicar.
+6. Dentro de cada bloco, o mais cobrado vem primeiro.
+7. Usa só o conteúdo dos Tudões, sem acrescentar nada de fora. Confere cada número com o Tudão antes de entregar.
+8. Tabelas de duas colunas, negrito só na palavra ou no número decisivo, sem travessão. O modelo é a folha de DT que aprovei como ponto de partida: Downloads\ranking\proposta_revisao\folha-da-vespera-DT.html.
+9. Publica no site do cronograma e põe o link no sábado, 16/01. Não mexe nas outras tarefas.
+10. No fim, me diz quantos itens tem cada matéria, quantos minutos leva a leitura e o que ficou de fora.</pre>
+<h2>No sábado, 16/01</h2>
+<p>Comece pelo que você não lembrou, tentando responder antes de clicar. Depois leia o resto da folha.</p>
+<p>Combinado em 18/12/2026.</p>
+</main><script>
+const b=document.getElementById('cp'),t=document.getElementById('txt');
+b.onclick=async()=>{try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copiado'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado, use Ctrl+C'}setTimeout(()=>b.textContent='Copiar o texto',2500)};
+</script></body></html>

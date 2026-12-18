@@ -1505,7 +1505,8 @@ const PLANO_REVISAO = [
 {"rid":"x021","de":null,"date":"01/01/2027","mins":35,"subj":"-","type":"Leitura","desc":"Leitura do tudão (trechos): Português Pt.2 Morfologia, Pt.3 Sintaxe e Pt.4 Reescritura","amount":null,"unit":"","bib":"tudao-port"},
 {"rid":"x022","de":"u094","date":"01/01/2027","mins":103,"amount":25},
 {"rid":"x023","de":"u113","date":"01/01/2027","mins":67,"amount":21},
-{"rid":"x024","de":"u074","date":"01/01/2027","mins":58,"amount":19}
+{"rid":"x024","de":"u074","date":"01/01/2027","mins":58,"amount":19},
+{"rid":"x025","de":null,"date":"13/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou de ler todos os tudões? Pedir ao Claude a folha da véspera, para ler no sábado 16/01","amount":null,"unit":"","inst":"instrucoes/folha-da-vespera.html"}
 ];
 PLANO_REVISAO.forEach(n=>{
   const molde = n.de ? BUILTIN_TASKS.find(t=>t.id===n.de) : null;
@@ -1586,6 +1587,7 @@ function duplicateTask(id, copyPages, copyDate){
   if(t.off) copy.off = t.off;
   if(t.file) copy.file = t.file;
   if(t.bib) copy.bib = t.bib;
+  if(t.inst) copy.inst = t.inst;
   const tp = effectiveTopics(t);
   if(tp) copy.topics = tp;
   let originalNew = null;
@@ -2588,6 +2590,7 @@ function rowHtml(t, firstCol, draggableRow){
   const rowClass = (timerTaskId===t.id) ? 'timing' : '';
   const linkHtml = t.link ? ` <a href="${t.link}" target="_blank" rel="noopener" class="qc-link" title="Abrir o caderno no QConcursos">QConcursos ↗</a>` : '';
   const offHtml = t.off ? ` <a href="${t.off}" target="_blank" rel="noopener" class="qc-link" title="Abrir o simulado offline (com gabarito comentado)">Offline ↗</a>` : '';
+  const instHtml = t.inst ? ` <a href="${t.inst}" target="_blank" rel="noopener" class="qc-link" title="Abrir as instruções desta tarefa">Instruções ↗</a>` : '';
   const bibSlug = t.bib || (t.file && window.LEITOR_MAPA ? window.LEITOR_MAPA[t.file.split(String.fromCharCode(92)).pop().toLowerCase()] : null);
   const bibHtml = !bibSlug ? '' : bibSlug.split(',').map((sl,_i,a)=>` <a href="leitor.html?doc=${sl}" target="_blank" rel="noopener" class="file-link-lib" title="Abrir na Biblioteca (editor com marcador, volta de onde você parou)">Biblioteca${a.length>1&&/^tudao-/.test(sl)?' · '+sl.slice(6).toUpperCase():''} ↗</a>`).join('');
   const fileHtml0 = !t.file ? bibHtml : bibHtml + ` <a href="${fileUriChrome(t.file)}" class="file-link-chrome" title="Abrir o PDF no Google Chrome (só funciona neste computador)">Chrome ↗</a>`;
@@ -2595,7 +2598,7 @@ function rowHtml(t, firstCol, draggableRow){
   const leiHtml = leiP.map(([nome,url])=>` <a href="${url}" target="_blank" rel="noopener" class="lei-link" title="Abrir ${nome} (legislação principal da matéria)">${nome} ↗</a>`).join('');
   const fileHtml = fileHtml0;
   const topicsHtml = '';
-  const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito: mais opções)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${fileHtml}${topicsHtml}`;
+  const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito: mais opções)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${instHtml}${fileHtml}${topicsHtml}`;
   const amt = effectiveAmount(t);
   const qtdHtml = isQ
     ? `<input type="number" min="1" class="qtdedit" data-id="${t.id}" value="${amt}" title="Ajuste conforme a quantidade real de questões no filtro"> ${t.unit}`
