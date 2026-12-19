@@ -258,6 +258,9 @@ body.tud #folha p.obs b{color:#4a5568}body.tud #folha p.obs b:first-child{color:
 body.tud #folha table.esq{margin:.3em 0 1em;text-align:left}
 body.tud #folha table.esq td{padding:6px 10px;background:#fff}
 body.tud #folha table.esq tr:first-child td{background:#E4EAF5;font-weight:bold}
+/* Trocas da banca em lista: o que ela diz em vermelho, o certo ao lado */
+body.tud #folha .err{color:#9b2c2c}
+body.tud #folha b.ok{color:#1b7f3b}
 /* Tudões: modo lembrar (cobre as respostas; um clique abre cada uma) */
 #lembra{position:absolute;left:0;top:0;width:100%;height:0;z-index:4}
 #lembra button{position:absolute;right:59px;border:1px solid #305496;background:#fff;color:#305496;border-radius:999px;font:700 9pt Arial,sans-serif;padding:3px 11px;cursor:pointer;white-space:nowrap}
@@ -270,6 +273,7 @@ body.tud #folha [data-lbt]{padding-right:130px}
  #folha [data-lb]{color:transparent!important;background:#DCE3EF!important;border-radius:4px;cursor:pointer;user-select:none}
  #folha li[data-lb]::marker{color:#111}
  #folha [data-lb] *{color:transparent!important;background:transparent!important;text-decoration-color:transparent!important}
+ #folha li[data-lb]>b.pista:first-child{color:#111!important}
  #folha [data-lb]:hover{background:#C9D4E8!important}
 }
 #folha nav.tud-sum{display:block;border:1px solid #8a9ab5;border-radius:6px;background:#fff;color:#111;padding:10px 14px;margin:0 0 1.6em;text-align:left;user-select:none;font-size:10.5pt}
@@ -396,7 +400,7 @@ body.tud #folha [data-lbt]{padding-right:130px}
 <div class="menu" id="mTab">
   <button data-a="nova">Inserir tabela…</button><hr>
   <button data-a="addlin">Adicionar linha abaixo</button><button data-a="addcol">Adicionar coluna à direita</button>
-  <button data-a="dellin">Apagar linha</button><button data-a="delcol">Apagar coluna</button>
+  <button data-a="dellin">Excluir linha</button><button data-a="delcol">Excluir coluna</button><button data-a="tablista">Transformar em lista</button>
 </div>
 <div class="menu" id="mMais">
   <button data-a="pdf">Baixar como PDF</button>
@@ -760,7 +764,7 @@ $('#mCtx').innerHTML=`<div class="mini">
   <button data-x="limpa" title="Limpar o grifo e o sublinhado do trecho"><span class="aa-hl">Aa</span>⌫</button>
   <span class="split"><button data-x="cor" class="main" title="Cor da letra"><b>A</b><i class="bar" id="cxBarTxt"></i></button><button data-x="corArr" class="arr" title="Escolher a cor da letra">▾</button></span>
   <button data-x="ul" title="Lista com marcadores">•≡</button><button data-x="ol" title="Lista numerada">1≡</button></div></div><hr>`
- +itensCtx()+'<hr><button data-x="quadro" title="Transforma o parágrafo em quadro de destaque (ou desfaz)"><span class="sw">▭</span>Quadro</button><button data-x="novidade" title="Põe o selo roxo de Alteração recente ao lado do parágrafo clicado"><span class="sw" style="background:#F3E8FF;border:1px solid #6b21a8"></span>Inserir selo de novidade</button><button data-x="trmenu" title="Põe a linha colorida de incidência ao lado do parágrafo clicado"><span class="sw" style="background:linear-gradient(#7ED957,#5271FF,#FFD966,#FF9F43,#FF3131)"></span>Barra de incidência ▸</button><hr id="cxTabHr" hidden><button data-x="deltab" id="cxDelTab" hidden title="Apaga a tabela inteira clicada"><span class="sw">🗑</span>Excluir tabela</button><hr><button data-x="off"><span class="sw">✕</span>Desligar ferramenta<small>Esc</small></button><hr><button data-x="copy"><span class="sw">⧉</span>Copiar<small>Ctrl+C</small></button><button data-x="cut"><span class="sw">✂</span>Recortar<small>Ctrl+X</small></button><button data-x="paste"><span class="sw">📋</span>Colar<small>Ctrl+V</small></button>';
+ +itensCtx()+'<hr><button data-x="quadro" title="Transforma o parágrafo em quadro de destaque (ou desfaz)"><span class="sw">▭</span>Quadro</button><button data-x="novidade" title="Põe o selo roxo de Alteração recente ao lado do parágrafo clicado"><span class="sw" style="background:#F3E8FF;border:1px solid #6b21a8"></span>Inserir selo de novidade</button><button data-x="trmenu" title="Põe a linha colorida de incidência ao lado do parágrafo clicado"><span class="sw" style="background:linear-gradient(#7ED957,#5271FF,#FFD966,#FF9F43,#FF3131)"></span>Barra de incidência ▸</button><hr id="cxTabHr" hidden><button data-x="dellin" class="cxTab" hidden title="Apaga a linha clicada (ou todas as linhas selecionadas)"><span class="sw">▤</span>Excluir linha</button><button data-x="delcol" class="cxTab" hidden title="Apaga a coluna clicada (ou todas as colunas selecionadas)"><span class="sw">▥</span>Excluir coluna</button><button data-x="tablista" class="cxTab" hidden title="Troca a tabela por uma lista: a 1ª coluna vira o começo de cada item"><span class="sw">•≡</span>Transformar em lista</button><button data-x="deltab" id="cxDelTab" hidden title="Apaga a tabela inteira clicada"><span class="sw">🗑</span>Excluir tabela</button><hr><button data-x="off"><span class="sw">✕</span>Desligar ferramenta<small>Esc</small></button><hr><button data-x="copy"><span class="sw">⧉</span>Copiar<small>Ctrl+C</small></button><button data-x="cut"><span class="sw">✂</span>Recortar<small>Ctrl+X</small></button><button data-x="paste"><span class="sw">📋</span>Colar<small>Ctrl+V</small></button>';
 $('#mCtx').insertAdjacentHTML('afterend',`<div class="menu" id="mFonte">${FONTES.map(f=>`<button data-f="${f}" style="font-family:'${f}'">${f}</button>`).join('')}</div><div class="menu" id="mTam">${[8,9,10,11,12,14,16,18,20,24,28,32,36,48].map(n=>`<button data-n="${n}">${n}</button>`).join('')}</div><div class="menu" id="mHl3">${[ATALHO['1'],ATALHO['2'],ATALHO['5']].map(t=>itemFerr(t,t.n,'')).join('')}</div>`);
 ['mFonte','mTam','mHl3'].forEach(id=>$('#'+id).onmousedown=e=>e.preventDefault());
 ligaBotoes($('#mHl3'));
@@ -826,10 +830,11 @@ async function colar(alvo){
   document.execCommand('insertText',false,t);return true;
 }
 $('#mCtx').querySelector('[data-x=paste]').onclick=async()=>{fechaMenus();if(await colar(folha))marcar()};
-folha.addEventListener('contextmenu',e=>{e.preventDefault();guardaSel();ctxBloco=blocoDe(e.target);ctxTab=(e.target.closest&&e.target.closest('table'))||null;if(ctxTab&&!folha.contains(ctxTab))ctxTab=null;$('#cxDelTab').hidden=$('#cxTabHr').hidden=!ctxTab;$('#cxTam').textContent=tamanhoAtual()+' ▾';$('#cxBarTxt').style.background=corTx;menuEm('mCtx',e.clientX,e.clientY)});
+folha.addEventListener('contextmenu',e=>{e.preventDefault();guardaSel();ctxBloco=blocoDe(e.target);ctxTab=(e.target.closest&&e.target.closest('table'))||null;if(ctxTab&&!folha.contains(ctxTab))ctxTab=null;ctxCel=ctxTab&&e.target.closest('td,th');$('#cxDelTab').hidden=$('#cxTabHr').hidden=!ctxTab;$('#mCtx').querySelectorAll('.cxTab').forEach(b=>b.hidden=!ctxCel);$('#cxTam').textContent=tamanhoAtual()+' ▾';$('#cxBarTxt').style.background=corTx;menuEm('mCtx',e.clientX,e.clientY)});
 // ---- linha de incidência posta à mão (conta como incidência do compilado) (ao lado esquerdo do artigo) ----
-let ctxBloco=null;let ctxTab=null;
-$('#cxDelTab').onclick=()=>{const t=ctxTab;ctxTab=null;fechaMenus();if(!t)return;t.remove();marcar()};
+let ctxBloco=null;let ctxTab=null,ctxCel=null;
+$('#cxDelTab').onclick=()=>{const t=ctxTab;ctxTab=null;fechaMenus();if(t)tabMuda(t,x=>x.remove())};
+$('#mCtx').querySelectorAll('.cxTab').forEach(b=>b.onclick=()=>{const c=ctxCel;ctxCel=null;fechaMenus();if(c&&folha.contains(c))TAB[b.dataset.x](c)});
 const blocoDe=n=>{while(n&&n.parentNode!==folha)n=n.parentNode;return n&&n.parentNode===folha?n:null};
 function alvosTR(base,ignSel){
   const sel=getSelection();let a=base,b=base;
@@ -1028,14 +1033,52 @@ $('#caixa').onclick=()=>{
   const eQuadro=b.tagName==='DIV'&&!b.classList.contains('band');
   if(!eQuadro&&b.tagName!=='P')return;
   exec('formatBlock',eQuadro?'p':'div')};   // pelo histórico do navegador: Ctrl+Z desfaz e Ctrl+Y refaz
-function celula(){let n=getSelection().anchorNode;if(n&&n.nodeType===3)n=n.parentNode;return n&&n.closest?n.closest('td'):null}
+function celula(){let n=getSelection().anchorNode;if(n&&n.nodeType===3)n=n.parentNode;return n&&n.closest?n.closest('td,th'):null}
+// Mudança em tabela que Ctrl+Z desfaz: troca o bloco inteiro por uma cópia já alterada. fn recebe a tabela da cópia
+function tabMuda(t,fn){
+  const b=blocoDe(t);if(!b)return;
+  const i=b===t?-1:[...b.querySelectorAll('table')].indexOf(t),cx=document.createElement('div');cx.append(b.cloneNode(true));
+  fn(i<0?cx.firstChild:cx.firstChild.querySelectorAll('table')[i]);
+  const depois=[...cx.childNodes],antes=[b];
+  if(!depois.length){const v=b.nextElementSibling||b.previousElementSibling;if(!v){b.remove();marcar();return}   // a tabela era o bloco todo: o vizinho marca o lugar para desfazer
+    depois.push(v.cloneNode(true));v===b.nextElementSibling?antes.push(v):antes.unshift(v)}
+  antes[0].before(...depois);antes.forEach(x=>x.remove());QD_UNDO.push({antes,depois});QD_REDO.length=0;qdRecente=true;getSelection().removeAllRanges();marcar();atualizarIncidencia()}
+// Posição de cada célula na grade, contando células mescladas: [{c,l,k,nl,nk}]
+function gradeTab(t){const oc=[],r=[];[...t.rows].forEach((tr,l)=>{let k=0;[...tr.cells].forEach(c=>{while(oc[l]&&oc[l][k])k++;
+  const nl=Math.min(c.rowSpan||1,t.rows.length-l),nk=c.colSpan||1;for(let y=l;y<l+nl;y++)for(let x=k;x<k+nk;x++)(oc[y]=oc[y]||[])[x]=1;r.push({c,l,k,nl,nk});k+=nk})});return r}
+// Linhas ou colunas a apagar: as da seleção, se ela pega mais de uma célula desta tabela; senão, a da célula clicada
+function faixaTab(td,eixo){const t=td.closest('table'),g=gradeTab(t),s=getSelection();let cs=[];
+  if(s.rangeCount&&!s.isCollapsed){const ra=s.getRangeAt(0),pega=n=>{n=n.nodeType===3?n.parentNode:n;return n.closest&&n.closest('td,th')};
+    const a=pega(ra.startContainer),b=pega(ra.endContainer);if(a&&b&&a!==b&&a.closest('table')===t&&b.closest('table')===t){cs=g.filter(x=>x.c===a||x.c===b);if(!g.filter(x=>ra.intersectsNode(x.c)).some(x=>x.c===td))cs=[]}}
+  if(!cs.length)cs=g.filter(x=>x.c===td);
+  const n=eixo==='l'?'nl':'nk';return [Math.min(...cs.map(x=>x[eixo])),Math.max(...cs.map(x=>x[eixo]+x[n]-1))]}
+function apagaFaixa(t,eixo,de,ate){
+  const g=gradeTab(t),n=eixo==='l'?'nl':'nk',sp=eixo==='l'?'rowSpan':'colSpan';
+  g.forEach(x=>{const ini=x[eixo],fim=ini+x[n]-1,corta=Math.min(fim,ate)-Math.max(ini,de)+1;if(corta<1)return;
+    if(corta>=x[n]){x.c.remove();return}
+    x.c[sp]=x[n]-corta;
+    if(eixo==='l'&&ini>=de&&ini<=ate){const tr=t.rows[ate+1],seg=g.find(y=>y.l===ate+1&&y.k>x.k);seg?seg.c.before(x.c):tr.append(x.c)}});   // a célula mesclada que começava na linha apagada desce
+  if(eixo==='l')[...t.rows].slice(de,ate+1).forEach(tr=>tr.remove());
+  if(![...t.rows].some(tr=>tr.cells.length))t.remove()}
+// Tabela em lista: 1ª coluna em negrito e o resto depois; nas Trocas da banca, o errado e o certo
+function tabLista(t){
+  const ls=[...t.rows].map(tr=>[...tr.cells]),tx=c=>c.textContent.replace(/\s+/g,' ').trim(),ht=c=>c.innerHTML.replace(/(<br\s*\/?>|\s|&nbsp;)+$/,'');
+  const cab=ls.length>1&&(t.classList.contains('esq')||ls[0].every(c=>c.tagName==='TH'))?ls.shift():null,banca=cab&&tx(cab[0])==='A banca diz';
+  const ul=document.createElement('ul');if(banca)ul.className='trocas';
+  ls.forEach(cs=>{const c=cs.filter(tx);if(!c.length)return;const li=document.createElement('li');
+    if(banca&&c.length>1)li.innerHTML='<span class="err">'+ht(c[0])+(/[.?!]$/.test(tx(c[0]))?'':'.')+'</span> <b class="ok">Certo:</b> '+c.slice(1).map(ht).join('. ');
+    else if(c.length>1){const p=document.createElement('b');p.className='pista';p.textContent=tx(c[0])+':';li.append(p);li.insertAdjacentHTML('beforeend',' '+c.slice(1).map(ht).join('. '))}
+    else li.innerHTML=ht(c[0]);
+    ul.append(li)});
+  t.replaceWith(ul)}
 const TAB={
   nova(){const v=prompt('Linhas x colunas (ex.: 3x2)','3x2');if(!v)return;const [r,c]=v.toLowerCase().split('x').map(Number);if(!r||!c)return;
     exec('insertHTML','<table>'+('<tr>'+'<td><br></td>'.repeat(c)+'</tr>').repeat(r)+'</table><p><br></p>')},
   addlin(td){const tr=td.parentNode,n=tr.cells.length,nova=tr.cloneNode(false);for(let i=0;i<n;i++){const c=document.createElement('td');c.innerHTML='<br>';nova.append(c)}tr.after(nova)},
   addcol(td){const i=td.cellIndex;td.closest('table').querySelectorAll('tr').forEach(tr=>{const c=document.createElement('td');c.innerHTML='<br>';tr.cells[i]?tr.cells[i].after(c):tr.append(c)})},
-  dellin(td){const t=td.closest('table'),tr=td.parentNode;tr.remove();if(!t.rows.length)t.remove()},
-  delcol(td){const t=td.closest('table'),i=td.cellIndex;t.querySelectorAll('tr').forEach(tr=>tr.cells[i]&&tr.cells[i].remove());if(!t.rows[0]||!t.rows[0].cells.length)t.remove()}
+  dellin(td){const f=faixaTab(td,'l');tabMuda(td.closest('table'),t=>apagaFaixa(t,'l',...f))},
+  delcol(td){const f=faixaTab(td,'k');tabMuda(td.closest('table'),t=>apagaFaixa(t,'k',...f))},
+  tablista(td){tabMuda(td.closest('table'),tabLista)}
 };
 $('#mTab').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{
   fechaMenus();const a=b.dataset.a;
