@@ -2598,7 +2598,7 @@ function rowHtml(t, firstCol, draggableRow){
   const leiHtml = leiP.map(([nome,url])=>` <a href="${url}" target="_blank" rel="noopener" class="lei-link" title="Abrir ${nome} (legislação principal da matéria)">${nome} ↗</a>`).join('');
   const fileHtml = fileHtml0;
   const topicsHtml = '';
-  const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito: mais opções)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${instHtml}${fileHtml}${topicsHtml}`;
+  const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito na tarefa: duplicar, PDF, leis, Tudão)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${instHtml}${fileHtml}${topicsHtml}`;
   const amt = effectiveAmount(t);
   const qtdHtml = isQ
     ? `<input type="number" min="1" class="qtdedit" data-id="${t.id}" value="${amt}" title="Ajuste conforme a quantidade real de questões no filtro"> ${t.unit}`
@@ -4076,7 +4076,7 @@ function pdfsDaTarefa(t){
   });
   return out;
 }
-// ---------- Botão direito numa tarefa: duplicar (e editar o nome, se for no nome) ----------
+// ---------- Botão direito numa tarefa (editar o nome é só no duplo clique) ----------
 (function(){
   const menu = document.createElement('div');
   menu.id = 'taskCtxMenu';
@@ -4119,8 +4119,6 @@ function pdfsDaTarefa(t){
     if(t.type!=='Flashcards' && !/tud[aã]o/i.test(t.desc) && t.subj && t.subj!=='-') item('Abrir Tudão de '+t.subj+' ↗', ()=>abrir('leitor.html?doc=tudao-'+t.subj.toLowerCase()));
     const comp = compiladoDaTarefa(t);
     if(comp) item('Abrir compilado ↗', ()=>abrir('compilado/'+comp.href));
-    const desc = e.target.closest('span.descedit');
-    if(desc) item('Editar nome', ()=>{ desc.dispatchEvent(new MouseEvent('dblclick',{bubbles:true})); });
     if(!menu.children.length) return;
     menu.style.display='block';
     const w = menu.offsetWidth, h = menu.offsetHeight;
