@@ -7,6 +7,7 @@
 // só se o texto atual dela ainda for o conferido em op.confere; se o usuário editou o trecho, o pacote não entra),
 // trocar_no (substitui um único bloco da seção, quadro, lista ou parágrafo, achado pelo texto em op.confere) e
 // trocar_item (tira um item de uma lista da seção, achado por op.confere, e põe op.html logo depois da lista; sem html, só tira).
+// limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Pacote com "parcial": true: o trecho que o usuário editou ou grifou fica de fora e os demais entram.
 (function () {
   const URL_BACKEND = 'https://script.google.com/macros/s/AKfycbwrbaghAE1EsQzcvOCsTLn-B6lYzT29bXtrA_hPVM5A0qMlxBl_dfJ4P-zFi6VjdXuVqA/exec';
@@ -41,6 +42,10 @@
     return { html: tmp.innerHTML, pulados };
   }
   function aplicarOp(tmp, op) {
+    if (op.tipo === 'limpar_fim') { // tira parágrafos e quebras de página vazios do fim do documento
+      let n; while ((n = tmp.lastChild) && (n.nodeType !== 1 ? !n.textContent.trim() : /^(P|HR|BR)$/.test(n.tagName) && !n.textContent.trim() && !n.querySelector('img,svg'))) n.remove();
+      return;
+    }
     const h = acharTitulo(tmp, op.ancora || {}), nome = '"' + (op.ancora || {}).texto + '"';
     if (!h || h === 'várias') return (h ? 'mais de um título começa com ' : 'não achei o título ') + nome;
     if (op.tipo === 'inc') { h.dataset.inc = String((parseInt(h.dataset.inc, 10) || 0) + (op.soma || 0)); return; }

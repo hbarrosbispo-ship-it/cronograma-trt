@@ -11845,6 +11845,15 @@
      "html": "<ul><li><b class=\"pista\">Razões:</b> de legalidade e de mérito.</li><li><b class=\"pista\">A quem se dirige:</b> a <b>quem decidiu</b>, que pode reconsiderar em <b>5 dias</b> antes de encaminhar ao superior.</li></ul><p><b>Quem pode recorrer</b></p><ul><li><b>Titulares de direitos</b> que forem parte.</li><li>Os <b>indiretamente afetados</b>.</li><li><b>Organizações e associações representativas</b> (coletivos).</li><li><b>Cidadãos ou associações</b> (difusos).</li></ul><p><b>Não é conhecido</b></p><ul><li><b>Fora do prazo</b>.</li><li>Perante <b>órgão incompetente</b>.</li><li>Por quem <b>não seja legitimado</b>.</li><li>Após <b>exaurida a esfera administrativa</b>.</li></ul><p class=\"obs\"><b>Mesmo assim.</b> A Administração pode <b>rever de ofício o ato ilegal</b>, desde que não ocorrida a preclusão administrativa.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-19-DA Sem páginas em branco no fim",
+   "titulo": "DA: páginas em branco do fim apagadas",
+   "ops": [
+    {
+     "tipo": "limpar_fim"
+    }
+   ]
   }
  ],
  "tudao-dco": [
