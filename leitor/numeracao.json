@@ -1271,6 +1271,7 @@
   ]
  },
  "grupos": {
+  "uni:da-l14133": {"materia": "Direito Administrativo", "num": "18", "nome": "Nova Lei de Licitações - Lei nº 14.133/2021", "codigo": "DA", "partes": ["da-nll-01-licitacoes-disposicoes-preliminares-15-pgs", "da-nll-02-licitacoes-processo-licitatorio-30-pgs", "da-nll-03-licitacoes-contratacao-direta-8-pgs", "da-nll-04-licitacoes-alienacao-procedimentos-auxiliares-9-pgs"]},
   "uni:da-l8112": {
    "materia": "Direito Administrativo",
    "num": "13",

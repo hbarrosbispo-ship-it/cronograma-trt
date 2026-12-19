@@ -2565,7 +2565,7 @@ const LEI_POR_DESC = [
   [/usu[aá]rios dos servi/i,['L13460']],
   [/Terceiro setor|13\.019/i,['L13019']],
   [/Improbidade/i,['L8429']],
-  [/Estatuto dos servidores/i,['L8112']],
+  [/Estatuto dos servidores|8\.112/i,['L8112']],
   [/Licita|Contratos Administrativos/i,['L14133']],
   [/Processo Administrativo/i,['L9784']],
   [/Conven[cç][aã]o 87|Instru[cç][aã]o Normativa|^IN \d|Seguro Garantia/i,[]]
@@ -4099,9 +4099,8 @@ function pdfsDaTarefa(t){
     if(!t) return;
     e.preventDefault();
     menu.innerHTML = '';
-    pdfsDaTarefa(t).forEach(([slug,nome])=>item('Abrir PDF: '+(nome.length>60?nome.slice(0,58)+'…':nome)+' ↗', ()=>{ window.open(new URL('leitor.html?doc='+slug, location.href).href,'_blank','noopener'); }));
-    const desc = e.target.closest('span.descedit');
-    if(desc) item('Editar nome', ()=>{ desc.dispatchEvent(new MouseEvent('dblclick',{bubbles:true})); });
+    // Ordem pedida pelo usuário: duplicar, cronômetro, PDF, lei geral, lei específica, Tudão; o resto no fim.
+    const abrir = url=>window.open(new URL(url, location.href).href,'_blank','noopener');
     if(t.type!=='Flashcards') item('Duplicar tarefa', ()=>{
       openDupForm();
       document.getElementById('dupList').value = id;
@@ -4115,13 +4114,13 @@ function pdfsDaTarefa(t){
       updateSwDisplay();
       renderAll();
     });
-    if(t.type==='Questões' && t.subj && t.subj!=='-'){
-      const sl = 'tudao-'+t.subj.toLowerCase();
-      item('Abrir Tudão de '+t.subj+' ↗', ()=>{ window.open(new URL('leitor.html?doc='+sl, location.href).href,'_blank','noopener'); });
-    }
+    pdfsDaTarefa(t).forEach(([slug,nome])=>item('Abrir PDF: '+(nome.length>60?nome.slice(0,58)+'…':nome)+' ↗', ()=>abrir('leitor.html?doc='+slug)));
+    leisDaTarefa(t).forEach(([nome,url])=>item('Abrir '+nome+' ↗', ()=>abrir(url)));   // já vem a geral antes da específica
+    if(t.type!=='Flashcards' && !/tud[aã]o/i.test(t.desc) && t.subj && t.subj!=='-') item('Abrir Tudão de '+t.subj+' ↗', ()=>abrir('leitor.html?doc=tudao-'+t.subj.toLowerCase()));
     const comp = compiladoDaTarefa(t);
-    if(comp) item('Abrir compilado ↗', ()=>{ window.open(new URL('compilado/'+comp.href, location.href).href,'_blank','noopener'); });
-    leisDaTarefa(t).forEach(([nome,url])=>item('Abrir '+nome+' ↗', ()=>{ window.open(url,'_blank','noopener'); }));
+    if(comp) item('Abrir compilado ↗', ()=>abrir('compilado/'+comp.href));
+    const desc = e.target.closest('span.descedit');
+    if(desc) item('Editar nome', ()=>{ desc.dispatchEvent(new MouseEvent('dblclick',{bubbles:true})); });
     if(!menu.children.length) return;
     menu.style.display='block';
     const w = menu.offsetWidth, h = menu.offsetHeight;
