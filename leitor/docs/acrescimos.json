@@ -5919,6 +5919,68 @@
      "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A norma coletiva pode reduzir o adicional de insalubridade.</span> <b class=\"ok\">Certo:</b> negocia-se o <b>enquadramento do grau</b>, não o adicional.</li><li><span class=\"err\">É ilícito qualquer ajuste sobre o 13º.</span> <b class=\"ok\">Certo:</b> ilícito é suprimir ou reduzir o <b>valor nominal</b>.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-19-DT Normas Especiais",
+   "titulo": "DT Normas Especiais: proteção da mulher e do menor, tempo parcial e licença-maternidade",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Prescrição"
+     },
+     "html": "<h2>Proteção do trabalho da mulher (CLT, Arts. 372 a 400; Lei 14.457/2022)</h2><h3 data-inc=\"3\">Discriminação, revista íntima e matrimônio (CLT, Arts. 373-A, 390-B e 391)</h3><ul><li>É vedada a <b>revista íntima</b> nas empregadas.</li><li>Casar ou engravidar <b>não é justo motivo</b> para a rescisão.</li><li>As vagas dos cursos de formação de mão de obra são oferecidas a <b>ambos os sexos</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> A revista em bolsas, armários e gavetas é admitida, desde que sem contato físico.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É vedada a revista de qualquer natureza nos pertences, armários e gavetas das empregadas.</span> <b class=\"ok\">Certo:</b> só a revista <b>íntima</b> é vedada.</li><li><span class=\"err\">A gravidez é justo motivo quando o empregador não tinha ciência dela.</span> <b class=\"ok\">Certo:</b> <b>nunca</b> é justo motivo, e o desconhecimento não afasta a indenização (Súmula 244, I, do TST).</li><li><span class=\"err\">A mulher tem 50% das vagas exclusivas nos cursos de formação.</span> <b class=\"ok\">Certo:</b> não há percentual, as vagas são de <b>ambos os sexos</b>.</li></ul></div><h3 data-inc=\"2\">Limite de força muscular (CLT, Art. 390)</h3><ul><li><b class=\"pista\">Trabalho contínuo:</b> até <b>20 quilos</b>.</li><li><b class=\"pista\">Trabalho ocasional:</b> até <b>25 quilos</b>.</li><li><b class=\"pista\">Vagonetes sobre trilhos, carros de mão e aparelhos mecânicos:</b> o limite <b>não se aplica</b>.</li></ul><p class=\"obs\"><b>Comparação.</b> O mesmo limite vale para o menor (Art. 405, § 5º). Para os demais empregados, o máximo é 60 quilos (Art. 198).</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O limite é de 25 quilos no trabalho contínuo e 30 no ocasional.</span> <b class=\"ok\">Certo:</b> são <b>20</b> e <b>25</b> quilos.</li><li><span class=\"err\">O limite vale ainda que se usem equipamentos mecânicos, trilhos ou rodas.</span> <b class=\"ok\">Certo:</b> nesses casos ele <b>não se aplica</b>.</li></ul></div><h3 data-inc=\"4\">Vestiários e local para guarda dos filhos (CLT, Arts. 389 e 400; Lei 14.457/2022, Art. 5º)</h3><p><b>Vestiário com armário individual privativo</b></p><ul><li><b class=\"pista\">Regra:</b> toda empresa instala.</li><li><b class=\"pista\">Exceção:</b> comércio, escritórios, bancos e afins em que <b>não se exija troca de roupa</b>. Bastam gavetas ou escaninhos.</li></ul><p><b>Local para guarda dos filhos na amamentação</b></p><ul><li><b class=\"pista\">Quem deve ter:</b> estabelecimento com pelo menos <b>30 mulheres</b> com mais de <b>16 anos</b>.</li><li><b class=\"pista\">Estrutura mínima:</b> berçário, saleta de amamentação, cozinha dietética e instalação sanitária.</li><li><b class=\"pista\">Quem fica desobrigado:</b> quem paga reembolso-creche a <b>todos</b> os empregados e empregadas com filhos de até 5 anos e 11 meses.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O local é exigido com pelo menos 20 mulheres com mais de 18 anos.</span> <b class=\"ok\">Certo:</b> são <b>30 mulheres</b> com mais de <b>16 anos</b>.</li><li><span class=\"err\">Qualquer tipo de estabelecimento é obrigado a instalar vestiário com armários individuais.</span> <b class=\"ok\">Certo:</b> ficam fora os que <b>não exigem troca de roupa</b>, como comércio, escritórios e bancos.</li></ul></div><h3 data-inc=\"2\">Descansos para amamentação (CLT, Art. 396)</h3><ul><li><b>2 descansos de meia hora</b> cada, durante a jornada.</li><li>Até o filho completar <b>6 meses</b>, inclusive se adotado.</li><li>Horários definidos em <b>acordo individual</b> com o empregador.</li><li>Os 6 meses podem ser dilatados se a saúde do filho exigir, a critério da autoridade competente.</li></ul><p class=\"obs\"><b>Macete.</b> 2 x 30 = 60 minutos, 6 meses.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A mulher tem direito a um descanso especial de meia hora para amamentar.</span> <b class=\"ok\">Certo:</b> são <b>dois</b> descansos de meia hora.</li></ul></div><h3 data-inc=\"1\">Gestante e lactante em atividade insalubre (CLT, Art. 394-A; STF, ADI 5938)</h3><ul><li>Afastamento em <b>qualquer grau</b> de insalubridade, na gestação e na lactação.</li><li>O <b>adicional é mantido</b>. A empresa paga e compensa nas contribuições sobre a folha.</li><li><b>Não depende de atestado</b> médico (ADI 5938).</li><li>Sem local salubre na empresa, é tratada como gravidez de risco, com <b>salário-maternidade</b>.</li></ul><p class=\"obs\"><b>Exceção ao salário-condição.</b> Em regra o adicional cessa com o fim da exposição. Aqui ele continua.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A lactante só é afastada quando o grau é médio ou máximo.</span> <b class=\"ok\">Certo:</b> é afastada em <b>qualquer grau</b>, inclusive mínimo.</li><li><span class=\"err\">Durante o afastamento a empregada recebe metade do adicional ou nada.</span> <b class=\"ok\">Certo:</b> recebe o adicional <b>inteiro</b>.</li></ul></div><h3 data-inc=\"2\">Aborto não criminoso (CLT, Art. 395)</h3><ul><li>Repouso remunerado de <b>2 semanas</b>, com atestado médico oficial.</li><li>Direito de <b>voltar à função</b> que ocupava.</li></ul><p class=\"obs\"><b>Cuidado.</b> Não gera a estabilidade de 5 meses. A perda após a 23ª semana é tratada como natimorto, com licença e estabilidade.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">No aborto não criminoso, o repouso é de uma semana ou de quatro semanas.</span> <b class=\"ok\">Certo:</b> são <b>2 semanas</b>.</li></ul></div><h3 data-inc=\"1\">Programa Emprega + Mulheres (Lei 14.457/2022, Arts. 3º, 15, 23 e 27)</h3><ul><li><b class=\"pista\">Reembolso-creche:</b> por acordo <b>individual</b>, acordo coletivo ou convenção.</li><li><b class=\"pista\">Suspensão do contrato para qualificação:</b> exige <b>requisição formal da empregada</b>. Formaliza-se por acordo individual, acordo coletivo ou convenção.</li><li><b class=\"pista\">Assédio:</b> empresas com Cipa <b>devem</b> adotar as medidas de prevenção.</li><li><b class=\"pista\">Selo Emprega + Mulher:</b> uso só pela empresa <b>detentora</b>.</li></ul><p class=\"obs\"><b>Comparação.</b> Na CLT (Art. 476-A), a suspensão para qualificação exige norma coletiva e só cabe uma vez a cada 16 meses.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O grupo econômico pode usar o selo que uma de suas empresas detém.</span> <b class=\"ok\">Certo:</b> é <b>vedada</b> a extensão ao grupo econômico.</li><li><span class=\"err\">A suspensão para qualificação independe de requisição da empregada.</span> <b class=\"ok\">Certo:</b> <b>depende</b> de requisição formal dela.</li><li><span class=\"err\">As empresas poderão adotar, no âmbito da Cipa, medidas contra o assédio.</span> <b class=\"ok\">Certo:</b> <b>deverão</b> adotar.</li></ul></div><h2>Proteção do trabalho do menor (CLT, Arts. 402 a 441)</h2><h3 data-inc=\"1\">Idade mínima para o trabalho (CLT, Art. 403; CF, Art. 7º, XXXIII)</h3><ul><li><b class=\"pista\">Menor de 16 anos:</b> qualquer trabalho é proibido, salvo como aprendiz.</li><li><b class=\"pista\">Aprendiz:</b> a partir dos <b>14 anos</b>.</li><li><b class=\"pista\">Trabalho noturno, perigoso ou insalubre:</b> só a partir dos <b>18 anos</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É proibido o trabalho a menores de 14 anos, salvo como aprendiz a partir dos 12.</span> <b class=\"ok\">Certo:</b> <b>16</b> anos, e aprendiz a partir dos <b>14</b>.</li></ul></div><h3 data-inc=\"1\">Menor empregado em mais de um estabelecimento (CLT, Art. 414)</h3><ul><li>As horas de cada estabelecimento são <b>totalizadas</b>.</li><li>A soma das jornadas é que respeita o limite legal.</li></ul><h3 data-inc=\"2\">Recibo de salário e quitação da rescisão (CLT, Art. 439)</h3><ul><li><b class=\"pista\">Recibo de salário:</b> o menor <b>assina sozinho</b>.</li><li><b class=\"pista\">Quitação na rescisão:</b> só com <b>assistência dos responsáveis legais</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Entre 16 e 18 anos, o menor pode dar quitação da rescisão sem assistência.</span> <b class=\"ok\">Certo:</b> até os 18 anos a assistência é <b>obrigatória</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime de tempo parcial"
+     },
+     "html": "<p><b>Salário, opção e adicional</b></p><ul><li>Salário <b>proporcional à jornada</b>, comparado ao de quem exerce as mesmas funções em tempo integral (§ 1º).</li><li>A opção perante a empresa, na forma da negociação coletiva, é só para os <b>atuais empregados</b> (§ 2º).</li><li>Horas suplementares com <b>50%</b> (§ 3º).</li><li>Contrato com menos de 26 horas também tem limite de <b>6 suplementares</b> por semana (§ 4º).</li><li>As férias seguem a <b>regra geral</b> do Art. 130 e não encolhem com a jornada (§ 7º).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As férias do tempo parcial são proporcionais à jornada ou limitadas a 20 dias.</span> <b class=\"ok\">Certo:</b> seguem o Art. 130, com <b>30 dias</b> para quem faltou até 5 vezes.</li><li><span class=\"err\">São admitidas até 8 horas suplementares semanais.</span> <b class=\"ok\">Certo:</b> até <b>6</b>.</li><li><span class=\"err\">O contratado em tempo parcial deve assinar opção expressa e enviá-la ao sindicato em 48 horas.</span> <b class=\"ok\">Certo:</b> a opção é só dos <b>atuais empregados</b>, perante a empresa.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime de tempo parcial"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Licença-maternidade da gestante e"
+     },
+     "html": "<p><b>Início, parto e gravidez</b></p><ul><li><b class=\"pista\">Início do afastamento:</b> entre o <b>28º dia antes do parto</b> e a ocorrência deste, com atestado médico.</li><li><b class=\"pista\">Parto antecipado:</b> os mesmos <b>120 dias</b>.</li><li><b class=\"pista\">Durante a gravidez:</b> dispensa do horário para, no mínimo, <b>6 consultas</b> e exames complementares.</li><li><b class=\"pista\">Adoção:</b> o prazo <b>não varia</b> com a idade da criança (Tema 782 do STF).</li></ul><p class=\"obs\"><b>Redação atual.</b> O Art. 392-A trata também da licença-paternidade. Na adoção conjunta, um adotante fica com a licença-maternidade e o outro com a licença-paternidade, nunca duas do mesmo tipo.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O afastamento pode começar a partir do 30º dia antes do parto.</span> <b class=\"ok\">Certo:</b> a partir do <b>28º dia</b>.</li><li><span class=\"err\">No parto antecipado, a licença é de 60 dias.</span> <b class=\"ok\">Certo:</b> <b>120 dias</b>.</li><li><span class=\"err\">A licença do adotante varia conforme a idade da criança.</span> <b class=\"ok\">Certo:</b> <b>não varia</b>.</li><li><span class=\"err\">São garantidas no mínimo quatro consultas.</span> <b class=\"ok\">Certo:</b> no mínimo <b>seis</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Licença-maternidade da gestante e"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Garantia de emprego da gestante"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos, termo inicial e prescrição"
+     },
+     "soma": 1
+    }
+   ]
   }
  ],
  "tudao-dh": [
