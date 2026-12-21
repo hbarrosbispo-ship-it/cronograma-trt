@@ -372,7 +372,6 @@
   .ac-fil{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;margin:12px 0 4px;font-size:13px;color:var(--gray);}
   .ac-fil label{display:flex;gap:6px;align-items:center;}
   .ac-fil select{padding:6px 10px;border-radius:8px;border:1px solid var(--border);font-family:inherit;}
-  .ac-fil .ed-tools{margin:0;}
   .ac-cad .des-bar{margin:4px 0 0;width:160px;background:#e9edf3;}
   .ac-cad td{vertical-align:middle;white-space:nowrap;} .ac-cad td:first-child{white-space:normal;min-width:220px;}
   .ac-cad small{color:var(--gray);}
@@ -586,7 +585,7 @@ body > .wrap > .tab-bar{display:none}
   <div id="view-desempenho" style="display:none;">
     <div class="subtab-bar">
       <button class="subtab-btn" id="desSubEstatisticas">Estatísticas</button>
-      <button class="subtab-btn" id="desSubAcertos">Acertos e erros</button>
+      <button class="subtab-btn" id="desSubAcertos">Desempenho</button>
       <button class="subtab-btn" id="desSubHistorico">Histórico dos cadernos</button>
     </div>
     <div id="historico-content" style="display:none;">
@@ -604,7 +603,6 @@ body > .wrap > .tab-bar{display:none}
     <h3 class="des-tit">Desempenho por matéria</h3>
     <p class="note">Percentual de acerto nas questões respondidas até agora. <span class="des-leg"><i style="background:#2E9E5B"></i>certeza <i style="background:#F0B429"></i>dúvida <i style="background:#D64545"></i>erro</span></p>
     <div class="des-grid" id="chartsGrid"></div>
-    <div id="ritmoBox"></div>
     </div>
   </div>
 
@@ -614,7 +612,7 @@ body > .wrap > .tab-bar{display:none}
       <button class="subtab-btn" id="edSubItens">Itens do edital</button>
       <button class="subtab-btn" id="edSubCal">Calendário</button>
     </div>
-    <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div></div>
+    <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="ritmoBox"></div></div>
     <div id="edital-cal-content" style="display:none;"><div id="calBox"></div></div>
     <div id="edital-itens-content" style="display:none;">
       <p class="note">Conteúdo programático do edital (cargo 01, Analista Judiciário, Área Judiciária) item por item. Os itens se atualizam sozinhos: cada um é casado com as leituras do cronograma e com os títulos e sumários dos capítulos da biblioteca (📖 abre o trecho). Conta como estudado quando todas as leituras que o cobrem estão concluídas ou quando você já fez questões sobre o tema (filtro ou caderno concluído); só o que foi feito de fato entra na conta. Clique em um item ou em uma matéria para guardar anotações.</p>
@@ -3173,7 +3171,6 @@ function statsAddCard(grid, id, title, sub){
   grid.appendChild(card);
 }
 function renderEstatisticas(){
-  try{ const rb = document.getElementById('ritmoBox'); if(rb) rb.innerHTML = ritmosHtml(); }catch(e){}
   renderDesempenho();
   const cardsBox = document.getElementById('statsSummaryCards');
   const grid = document.getElementById('statsChartsGrid');
@@ -3346,6 +3343,7 @@ function renderGeral(){
     <div class="geral-sec"><h3>Estudo de Caso: curso de dissertativas Rezende</h3>
       <table class="ed-tab"><thead><tr><th>Simulado</th><th>Liberado em</th><th>Escrever (sábado)</th><th>Enviar até</th><th>Correção (prevista)</th><th>Situação</th></tr></thead><tbody>${rezHtml}</tbody></table>
       <div style="font-size:12px;color:var(--gray);margin-top:8px">Nos demais sábados e às quartas: Estudos de Caso de provas anteriores da FCC (enunciados na Biblioteca, em Estudo de Caso) ou refazer um antigo: ${refazFeitos} de ${refaz.length} concluídos.</div></div>`;
+  try{ const rb = document.getElementById('ritmoBox'); if(rb) rb.innerHTML = ritmosHtml(); }catch(e){}
 }
 function isSimulado(t){ return t.type==='Simulado' || (t.type==='Questões' && /^Simulado/.test(t.desc||'')); }
 // ---------- Calendário (Edital > Calendário): todas as tarefas por dia, mês a mês ----------
@@ -3395,7 +3393,7 @@ function ritmoOrdenar(tp){
   lsSet('ritmoOrdem', novo);
   try{ const rb = document.getElementById('ritmoBox'); if(rb) rb.innerHTML = ritmosHtml(); }catch(e){}
 }
-// Ritmo real por matéria: medido nas tarefas concluídas com tempo registrado (fica em Desempenho > Estatísticas).
+// Ritmo real por matéria: medido nas tarefas concluídas com tempo registrado (fica no fim de Edital > Visão geral).
 function ritmosHtml(){
   const real = {};
   tasks.forEach(t=>{
@@ -3422,15 +3420,13 @@ function ritmosHtml(){
     <div style="font-size:12px;color:var(--gray);margin-top:8px">Média das tarefas concluídas com tempo registrado, só o que você realmente fez.</div></div>`;
 }
 
-// ---------- Acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
+// ---------- Desempenho: acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
 let acModo = lsGet('acModo','erro'), acCharts = {}, acSel = lsGet('acSel','*'), acErrosCache = null, acErrosLoading = false;
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
 const AC_TIPOS = ['Lei seca','Jurisprudência','Doutrina'];
-// unidade dos gráficos: 'pct' (% das questões) ou 'n' (quantidade); filtros da tabela de cadernos
-let acUn = lsGet('acUn','pct'), acCad = { ord:lsGet('acCadOrd','ed'), min:lsGet('acCadMin','0'), vez:lsGet('acCadVez','ult'), tam:lsGet('acCadTam','5'), todos:false };
+// filtros da tabela de cadernos: o que contar, ordem do %, tamanho mínimo e se mostra as resoluções repetidas
+let acCad = { todos:false };
 function acPct(n, t){ return t ? +(n/t*100).toFixed(1) : 0; }
-function acEixo(pct, extra){ return pct ? { stacked:true, min:0, max:100, ticks:{callback:v=>v+'%'}, ...extra } : { stacked:true, ticks:{precision:0}, ...extra }; }
-function acDica(pct){ return pct ? { callbacks:{ label:c=>' '+c.dataset.label+': '+String(c.raw).replace('.',',')+'%'+(c.dataset.qtd ? ' ('+c.dataset.qtd[c.dataIndex]+')' : '') } } : {}; }
 const AC_TIPO_COR = { 'Lei seca':'#305496', 'Doutrina':'#E67E22', 'Jurisprudência':'#2A9D8F' };
 const AC_SEM_TIPO = /portugu|inform[aá]tica|racioc[ií]nio|matem[aá]tica|\brlm\b/i;   // nessas matérias o tipo não se aplica
 function acTipoNorm(t){ t = (t||'').trim().toLowerCase(); return AC_TIPOS.find(x=>x.toLowerCase()===t) || ''; }
@@ -3483,30 +3479,27 @@ function renderAcertos(){
   const tot = serie.reduce((a,x)=>({c:a.c+x.c,d:a.d+x.d,e:a.e+x.e}),{c:0,d:0,e:0});
   const feitas = tot.c+tot.d+tot.e;
   const pct = feitas ? (tot.c+tot.d)/feitas*100 : 0;
-  const pc = acUn==='pct', pq = n=>(feitas?(n/feitas*100).toFixed(0):0)+'%';
-  const cartao = (rot, n, cor)=>`<div class="week-card"><div class="w-title">${rot}</div><div class="w-time" style="color:${cor}">${pc?pq(n):n}</div><div class="w-sub">${pc ? n+' de '+feitas+' questões' : pq(n)+' das questões'}</div></div>`;
-  box.insertAdjacentHTML('beforeend', `<div class="ac-fil"><label>Matéria: <select id="acSelect"><option value="*">Todas as matérias</option>${subs.map(sj=>`<option value="${sj}" ${sj===acSel?'selected':''}>${sj} · ${SUBJECT_NAMES[sj]}</option>`).join('')}</select></label>
-    <span class="ed-tools">Ver em: <button type="button" data-un="pct" class="${pc?'on':''}">% das questões</button><button type="button" data-un="n" class="${pc?'':'on'}">Quantidade</button></span></div>
+  const pq = n=>(feitas?(n/feitas*100).toFixed(0):0)+'%';
+  const cartao = (rot, n, cor)=>`<div class="week-card"><div class="w-title">${rot}</div><div class="w-time" style="color:${cor}">${n}</div><div class="w-sub">${pq(n)} das questões</div></div>`;
+  box.insertAdjacentHTML('beforeend', `<div class="ac-fil"><label>Matéria: <select id="acSelect"><option value="*">Todas as matérias</option>${subs.map(sj=>`<option value="${sj}" ${sj===acSel?'selected':''}>${sj} · ${SUBJECT_NAMES[sj]}</option>`).join('')}</select></label></div>
     <div class="week-summary">
     <div class="week-card"><div class="w-title">Questões feitas</div><div class="w-time">${feitas}</div><div class="w-sub">${acSel==='*'?'todas as matérias':SUBJECT_NAMES[acSel]} · acerto total ${pct.toFixed(0)}%</div></div>
     ${cartao('Com certeza',tot.c,AC_COR.certeza)}${cartao('Com dúvida',tot.d,'#B7860B')}${cartao('Erros',tot.e,AC_COR.erro)}</div>`);
   document.getElementById('acSelect').addEventListener('change', e=>{ acSel = e.target.value; lsSet('acSel', acSel); renderAcertos(); });
-  box.querySelectorAll('[data-un]').forEach(b=>b.addEventListener('click', ()=>{ acUn = b.dataset.un; lsSet('acUn', acUn); const y = scrollY; renderAcertos(); scrollTo(0, y); }));
   const cadBox = document.createElement('div'); box.appendChild(cadBox); renderAcCadernos(cadBox);
   const rot = semanas.map(w=>w.replace(/^Semana\s*/,'Sem. '));
-  acCard(box, 'ac-sem', 'Questões por semana', 'Cada barra é uma semana: verde = acertou com certeza, amarelo = acertou com dúvida, vermelho = errou.'+(pc ? ' Em % das questões feitas na semana.' : ' A linha é o % de acerto total.'), 320);
+  acCard(box, 'ac-sem', 'Questões por semana', 'Cada barra é uma semana: verde = acertou com certeza, amarelo = acertou com dúvida, vermelho = errou. A linha é o % de acerto total.', 320);
   const nS = serie.map(x=>x.c+x.d+x.e);
-  const dsS = [['Certeza','c',AC_COR.certeza],['Dúvida','d',AC_COR.duvida],['Erro','e',AC_COR.erro]].map(([label,k,cor])=>({ type:'bar', label, backgroundColor:cor, stack:'q', yAxisID:'y', qtd:serie.map((x,i)=>x[k]+' de '+nS[i]), data:serie.map((x,i)=>pc?acPct(x[k],nS[i]):x[k]) }));
-  if(!pc) dsS.push({ type:'line', label:'% de acerto', data: serie.map((x,i)=>nS[i] ? acPct(x.c+x.d,nS[i]) : null), borderColor:'#305496', backgroundColor:'#305496', yAxisID:'y2', tension:.25, pointRadius:3 });
-  const escS = { x:{stacked:true}, y:acEixo(pc, {title:{display:true,text:pc?'% das questões':'questões'}}) };
-  if(!pc) escS.y2 = {position:'right', min:0, max:100, grid:{drawOnChartArea:false}, ticks:{callback:v=>v+'%'}};
-  acMake('ac-sem', { data:{ labels: rot, datasets:dsS }, options:{ responsive:true, maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, scales:escS, plugins:{ legend:{position:'bottom'}, tooltip:acDica(pc) } } });
+  const dsS = [['Certeza','c',AC_COR.certeza],['Dúvida','d',AC_COR.duvida],['Erro','e',AC_COR.erro]].map(([label,k,cor])=>({ type:'bar', label, backgroundColor:cor, stack:'q', yAxisID:'y', data:serie.map(x=>x[k]) }));
+  dsS.push({ type:'line', label:'% de acerto', data: serie.map((x,i)=>nS[i] ? acPct(x.c+x.d,nS[i]) : null), borderColor:'#305496', backgroundColor:'#305496', yAxisID:'y2', tension:.25, pointRadius:3 });
+  const escS = { x:{stacked:true}, y:{stacked:true, ticks:{precision:0}, title:{display:true,text:'questões'}},
+    y2:{position:'right', min:0, max:100, grid:{drawOnChartArea:false}, ticks:{callback:v=>v+'%'}} };
+  acMake('ac-sem', { data:{ labels: rot, datasets:dsS }, options:{ responsive:true, maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, scales:escS, plugins:{ legend:{position:'bottom'} } } });
   // tabela semana x matéria
   const cab = subs.map(sj=>`<th>${sj}</th>`).join('');
   const linhas = semanas.map((w,i)=>{
     const cel = subs.map(sj=>{ const x = dados[w][sj]; if(!x) return '<td style="color:#A0AEC0">-</td>'; const n = x.c+x.d+x.e;
-      const v = k=>pc ? Math.round(x[k]/(n||1)*100)+'%' : x[k];
-      return `<td title="${n} questões: ${x.c} com certeza, ${x.d} com dúvida, ${x.e} erros"><b>${n}</b> <span style="font-size:11px;color:var(--gray);white-space:nowrap"><span style="color:${AC_COR.certeza}">${v('c')}</span>·<span style="color:#B7860B">${v('d')}</span>·<span style="color:${AC_COR.erro}">${v('e')}</span></span></td>`; }).join('');
+      return `<td title="${n} questões: ${x.c} com certeza, ${x.d} com dúvida, ${x.e} erros"><b>${n}</b> <span style="font-size:11px;color:var(--gray);white-space:nowrap"><span style="color:${AC_COR.certeza}">${x.c}</span>·<span style="color:#B7860B">${x.d}</span>·<span style="color:${AC_COR.erro}">${x.e}</span></span></td>`; }).join('');
     const t = soma(w, ()=>true);
     return `<tr><td><b>${rot[i]}</b></td>${cel}<td><b>${t.c+t.d+t.e}</b> <span style="font-size:11px;color:var(--gray)">${(t.c+t.d+t.e)?((t.c+t.d)/(t.c+t.d+t.e)*100).toFixed(0):0}%</span></td></tr>`; }).join('');
   box.insertAdjacentHTML('beforeend', `<div class="chart-card" style="margin-top:14px;overflow-x:auto"><h3>Questões por semana e matéria</h3><div class="chart-sub">Total de questões; ao lado, <span style="color:${AC_COR.certeza}">certeza</span>·<span style="color:#B7860B">dúvida</span>·<span style="color:${AC_COR.erro}">erro</span></div>
@@ -3517,35 +3510,39 @@ function renderAcertos(){
 }
 // Cadernos ordenados pelo peso dos erros e das dúvidas em relação ao nº de questões do próprio caderno
 function renderAcCadernos(box){
+  // lido a cada desenho: ao carregar a página os dados salvos ainda não chegaram
+  Object.assign(acCad, { ord:lsGet('acCadOrd','ed'), dir:lsGet('acCadDir','desc'), rep:lsGet('acCadRep','')==='1', tam:lsGet('acCadTam','5') });
   const data = filterAttemptsBySubject(), lst = [];
   SUBJECTS.forEach(sj=>{ if(!data[sj] || (acSel!=='*' && acSel!==sj)) return;
     Object.values(data[sj]).forEach(f=>{
+      if(/\(simulado offline\)/i.test(f.nome)) return; // o simulado offline do RI não entra nesta lista
       const resp = f.attempts.map((a,i)=>({...a, vez:i+1})).filter(a=>a.total!==null && a.amt); if(!resp.length) return;
-      const a = acCad.vez==='pri' ? resp[0] : resp[resp.length-1], e = Math.max(0, a.amt-a.c-a.d);
-      lst.push({ sj, nome:f.nome, n:a.amt, d:a.d, e, vez:a.vez, date:a.date });
+      // sem repetidos: só a resolução mais recente de cada caderno
+      (acCad.rep ? resp : resp.slice(-1)).forEach(a=>lst.push({ sj, nome:f.nome, n:a.amt, d:a.d, e:Math.max(0, a.amt-a.c-a.d), vez:a.vez, date:a.date }));
     }); });
-  const val = x=>acCad.ord==='e' ? x.e : acCad.ord==='d' ? x.d : x.e+x.d, p = x=>val(x)/x.n*100, pc = acUn==='pct';
-  const vis = lst.filter(x=>val(x)>0 && x.n>=Number(acCad.tam) && p(x)>=Number(acCad.min)).sort((a,b)=>pc ? p(b)-p(a) || val(b)-val(a) : val(b)-val(a) || p(b)-p(a));
+  const val = x=>acCad.ord==='e' ? x.e : acCad.ord==='d' ? x.d : x.e+x.d, p = x=>val(x)/x.n*100, sg = acCad.dir==='asc' ? 1 : -1;
+  const vis = lst.filter(x=>val(x)>0 && x.n>=Number(acCad.tam)).sort((a,b)=>sg*(p(a)-p(b)) || sg*(val(a)-val(b)));
   const mostra = acCad.todos ? vis : vis.slice(0,10);
   const op = (v, ls)=>ls.map(o=>`<option value="${o[0]}" ${v===o[0]?'selected':''}>${o[1]}</option>`).join('');
-  const cel = (n, x, on)=>`<td>${on?'<b>':''}${pc ? Math.round(n/x.n*100)+'%' : n}${on?'</b>':''} <small>${pc ? n+' de '+x.n : Math.round(n/x.n*100)+'%'}</small></td>`;
+  const cel = (n, x, on)=>`<td>${on?'<b>':''}${Math.round(n/x.n*100)}%${on?'</b>':''} <small>${n} de ${x.n}</small></td>`;
   box.innerHTML = `<div class="chart-card" style="margin-top:14px;overflow-x:auto"><h3>Cadernos com mais erros e dúvidas</h3>
-    <div class="chart-sub">Proporção sobre o número de questões do próprio caderno: 6 dúvidas em 10 questões (60%) aparecem antes de 10 dúvidas em 100 (10%).${pc?'':' No modo Quantidade, a ordem é pelo número absoluto.'}</div>
+    <div class="chart-sub">Proporção sobre o número de questões do próprio caderno: 6 dúvidas em 10 questões (60%) pesam mais que 10 dúvidas em 100 (10%).</div>
     <div class="ac-fil" style="margin-top:0"><label>Contar: <select data-c="ord">${op(acCad.ord,[['ed','Erros + dúvidas'],['e','Só erros'],['d','Só dúvidas']])}</select></label>
-      <label>A partir de: <select data-c="min">${op(acCad.min,[['0','qualquer %'],['10','10%'],['20','20%'],['30','30%'],['40','40%'],['50','50%']])}</select></label>
-      <label>Tentativa: <select data-c="vez">${op(acCad.vez,[['ult','a mais recente'],['pri','a primeira']])}</select></label>
-      <label>Tamanho: <select data-c="tam">${op(acCad.tam,[['1','todos os cadernos'],['5','5 questões ou mais'],['10','10 questões ou mais'],['20','20 questões ou mais']])}</select></label></div>
+      <label>Ordem: <select data-c="dir">${op(acCad.dir,[['desc','% da maior para a menor'],['asc','% da menor para a maior']])}</select></label>
+      <label>Tamanho: <select data-c="tam">${op(acCad.tam,[['1','todos os cadernos'],['5','5 questões ou mais'],['10','10 questões ou mais'],['20','20 questões ou mais']])}</select></label>
+      <label class="hist-chk" title="Desmarcado: só a resolução mais recente de cada caderno"><input type="checkbox" data-rep ${acCad.rep?'checked':''}> Mostrar cadernos repetidos</label></div>
     ${mostra.length ? `<table class="ed-tab ac-cad"><thead><tr><th>Caderno</th><th>Tentativa</th><th>Questões</th><th>Erros</th><th>Dúvidas</th><th>Erros + dúvidas</th></tr></thead><tbody>${mostra.map(x=>`<tr><td><span aria-hidden="true">${SUBJ_ICONE[x.sj]||''}</span> ${escapeHtml(x.nome)}</td><td>${x.vez}ª · ${x.date.slice(0,5)}</td><td>${x.n}</td>${cel(x.e,x,acCad.ord==='e')}${cel(x.d,x,acCad.ord==='d')}
-      <td>${acCad.ord==='ed'?'<b>':''}${pc ? Math.round((x.e+x.d)/x.n*100)+'%' : x.e+x.d}${acCad.ord==='ed'?'</b>':''} <small>${pc ? (x.e+x.d)+' de '+x.n : Math.round((x.e+x.d)/x.n*100)+'%'}</small><div class="des-bar" title="${x.e} erros e ${x.d} dúvidas em ${x.n} questões">${x.e?`<i style="width:${x.e/x.n*100}%;background:${AC_COR.erro}"></i>`:''}${x.d?`<i style="width:${x.d/x.n*100}%;background:${AC_COR.duvida}"></i>`:''}</div></td></tr>`).join('')}</tbody></table>
+      <td>${acCad.ord==='ed'?'<b>':''}${Math.round((x.e+x.d)/x.n*100)}%${acCad.ord==='ed'?'</b>':''} <small>${x.e+x.d} de ${x.n}</small><div class="des-bar" title="${x.e} erros e ${x.d} dúvidas em ${x.n} questões">${x.e?`<i style="width:${x.e/x.n*100}%;background:${AC_COR.erro}"></i>`:''}${x.d?`<i style="width:${x.d/x.n*100}%;background:${AC_COR.duvida}"></i>`:''}</div></td></tr>`).join('')}</tbody></table>
     ${vis.length>10 ? `<button type="button" class="subtab-btn" data-todos style="margin-top:10px">${acCad.todos ? 'Mostrar só os 10 primeiros' : 'Ver todos os '+vis.length+' cadernos'}</button>` : ''}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>`;
-  box.querySelectorAll('[data-c]').forEach(el=>el.addEventListener('change', ()=>{ const k = el.dataset.c; acCad[k] = el.value; lsSet({ord:'acCadOrd',min:'acCadMin',vez:'acCadVez',tam:'acCadTam'}[k], el.value); renderAcCadernos(box); }));
+  box.querySelectorAll('[data-c]').forEach(el=>el.addEventListener('change', ()=>{ const k = el.dataset.c; acCad[k] = el.value; lsSet({ord:'acCadOrd',dir:'acCadDir',tam:'acCadTam'}[k], el.value); renderAcCadernos(box); }));
+  box.querySelector('[data-rep]').addEventListener('change', ev=>{ acCad.rep = ev.target.checked; lsSet('acCadRep', acCad.rep?'1':''); renderAcCadernos(box); });
   const bt = box.querySelector('[data-todos]'); if(bt) bt.addEventListener('click', ()=>{ acCad.todos = !acCad.todos; renderAcCadernos(box); });
 }
 function acAlt(n){ return Math.max(90, n*26+56); }   // altura do gráfico de barras deitadas, sem sobra embaixo
 function renderAcErros(box){
   if(acErrosCache===null){ box.innerHTML = '<div class="chart-empty">Carregando os erros dos compilados...</div>'; return; }
   if(!acErrosCache.length){ box.innerHTML = '<div class="chart-empty">Ainda não há erros nos compilados.</div>'; return; }
-  const ambos = acModo==='ambos', pc = acUn==='pct';
+  const ambos = acModo==='ambos';
   const todos = acErrosCache.filter(e=>e.r==='erro' || (ambos && e.r==='duvida'));
   const nE = todos.filter(e=>e.r==='erro').length, nD = todos.length - nE;
   box.insertAdjacentHTML('beforeend', `<div class="ed-tools" style="margin:6px 0 0"><button data-acm="erro" class="${ambos?'':'on'}">Só erros</button><button data-acm="ambos" class="${ambos?'on':''}">Erros + acertos com dúvida</button></div>`);
@@ -3556,15 +3553,6 @@ function renderAcErros(box){
   box.insertAdjacentHTML('beforeend', `<div class="week-summary">
     <div class="week-card"><div class="w-title">Erros nos compilados</div><div class="w-time" style="color:${AC_COR.erro}">${nE}</div></div>
     ${ambos?`<div class="week-card"><div class="w-title">Acertos com dúvida</div><div class="w-time" style="color:#B7860B">${nD}</div></div>`:''}</div>`);
-  if(pc){
-    // em %: erros e dúvidas sobre todas as questões respondidas da matéria (acertos registrados nos cadernos)
-    const ms = SUBJECTS.map(sj=>{ const st = subjectStats(sj); return { nome:SUBJECT_NAMES[sj], n:st.answered, e:st.answered-st.totA, d:st.duvida }; }).filter(x=>x.n).sort((a,b)=>(b.e+(ambos?b.d:0))/b.n-(a.e+(ambos?a.d:0))/a.n);
-    acCard(box, 'ac-mat', ambos ? 'Erros e dúvidas por matéria (%)' : 'Erros por matéria (%)', 'Sobre o total de questões respondidas em cada matéria, nos acertos registrados nos cadernos', acAlt(ms.length)+(ambos?24:0));
-    const ds = [{ label:'Erros', backgroundColor:AC_COR.erro, data:ms.map(x=>acPct(x.e,x.n)), qtd:ms.map(x=>x.e+' de '+x.n) }];
-    if(ambos) ds.push({ label:'Dúvidas', backgroundColor:AC_COR.duvida, data:ms.map(x=>acPct(x.d,x.n)), qtd:ms.map(x=>x.d+' de '+x.n) });
-    acMake('ac-mat', { type:'bar', data:{ labels:ms.map(x=>x.nome), datasets:ds },
-      options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:acEixo(true,{max:undefined}), y:{stacked:true} }, plugins:{ legend:{display:ambos, position:'bottom'}, tooltip:acDica(true) } } });
-  } else {
   const mats = [...new Set(todos.map(e=>e.m))].sort((a,b)=>conta(todos,e=>e.m===b)-conta(todos,e=>e.m===a));
   acCard(box, 'ac-mat', ambos ? 'Erros e dúvidas por matéria' : 'Erros por matéria', ambos ? 'Quantos erros e acertos com dúvida em cada matéria' : 'Quantos erros em cada matéria', acAlt(mats.length));
   const dsM = [{ label:'Erros', backgroundColor:AC_COR.erro, data: mats.map(x=>conta(todos,e=>e.m===x && e.r==='erro')) }];
@@ -3572,29 +3560,27 @@ function renderAcErros(box){
   acMake('ac-mat', { type:'bar', data:{ labels:mats, datasets:dsM },
     options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{display:ambos, position:'bottom'} } } });
   }
-  }
   // tipo de conteúdo: lei seca, doutrina ou jurisprudência (sem tipo registrado ficam fora)
   const comTipo = todos.filter(e=>e.tp);
   if(comTipo.length){
     const nT = AC_TIPOS.map(t=>comTipo.filter(e=>e.tp===t).length);
     const matsT = [...new Set(comTipo.map(e=>e.m))].sort((a,b)=>comTipo.filter(e=>e.m===b).length-comTipo.filter(e=>e.m===a).length);
-    const cT = acCard(box, 'ac-tipo', 'Motivo do erro', `Lei seca, jurisprudência ou doutrina: ${comTipo.length} ${rot} com tipo registrado (não se aplica a Português, Informática e Raciocínio Lógico).${pc?' As barras mostram a divisão dentro de cada matéria.':''}`, acAlt(matsT.length)+24);
-    cT.querySelector('.chart-sub').insertAdjacentHTML('afterend', `<div class="ac-tipos">${AC_TIPOS.map((t,i)=>`<div style="--tc:${AC_TIPO_COR[t]}">${t}<b>${pc ? (nT[i]/comTipo.length*100).toFixed(0)+'%' : nT[i]}</b>${pc ? nT[i]+' de '+comTipo.length : (nT[i]/comTipo.length*100).toFixed(0)+'% de '+comTipo.length} ${rot}</div>`).join('')}</div>`);
-    const nMT = matsT.map(x=>conta(comTipo,e=>e.m===x));
-    acMake('ac-tipo', { type:'bar', data:{ labels:matsT, datasets: AC_TIPOS.map(t=>{ const q = matsT.map(x=>conta(comTipo,e=>e.m===x && e.tp===t)); return { label:t, backgroundColor:AC_TIPO_COR[t], qtd:q.map((v,i)=>v+' de '+nMT[i]), data: pc ? q.map((v,i)=>acPct(v,nMT[i])) : q }; }) },
-      options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:acEixo(pc), y:{stacked:true} }, plugins:{ legend:{position:'bottom'}, tooltip:acDica(pc) } } });
+    const cT = acCard(box, 'ac-tipo', 'Motivo do erro', `Lei seca, jurisprudência ou doutrina: ${comTipo.length} ${rot} com tipo registrado (não se aplica a Português, Informática e Raciocínio Lógico).`, acAlt(matsT.length)+24);
+    cT.querySelector('.chart-sub').insertAdjacentHTML('afterend', `<div class="ac-tipos">${AC_TIPOS.map((t,i)=>`<div style="--tc:${AC_TIPO_COR[t]}">${t}<b>${nT[i]}</b>${(nT[i]/comTipo.length*100).toFixed(0)}% de ${comTipo.length} ${rot}</div>`).join('')}</div>`);
+    acMake('ac-tipo', { type:'bar', data:{ labels:matsT, datasets: AC_TIPOS.map(t=>({ label:t, backgroundColor:AC_TIPO_COR[t], data: matsT.map(x=>conta(comTipo,e=>e.m===x && e.tp===t)) })) },
+      options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{position:'bottom'} } } });
   }
   // temas (lei › capítulo)
   const cont = {};
   todos.forEach(e=>{ (e.tm.length?e.tm:['Sem dispositivo (conceitual)']).forEach(t=>{ const c = cont[t] = cont[t] || {e:0,d:0}; if(e.r==='erro') c.e++; else c.d++; }); });
   const top = Object.entries(cont).sort((a,b)=>(b[1].e*2+b[1].d)-(a[1].e*2+a[1].d)).slice(0,14);
   if(!top.length) return;
-  acCard(box, 'ac-tema', 'Onde mais erra: lei e capítulo', `Os ${top.length} trechos (lei › capítulo) com mais ${rot}${pc?`, em % dos ${todos.length} ${rot} dos compilados`:''}`, acAlt(top.length)+(ambos?24:0));
-  const dT = k=>({ data: top.map(x=>pc ? acPct(x[1][k],todos.length) : x[1][k]), qtd: top.map(x=>x[1][k]+' de '+todos.length) });
+  acCard(box, 'ac-tema', 'Onde mais erra: lei e capítulo', `Os ${top.length} trechos (lei › capítulo) com mais ${rot}`, acAlt(top.length)+(ambos?24:0));
+  const dT = k=>({ data: top.map(x=>x[1][k]) });
   const dsT = [{ label:'Erros', backgroundColor:AC_COR.erro, ...dT('e') }];
   if(ambos) dsT.push({ label:'Dúvidas', backgroundColor:AC_COR.duvida, ...dT('d') });
   acMake('ac-tema', { type:'bar', data:{ labels: top.map(x=>x[0].length>58 ? x[0].slice(0,56)+'…' : x[0]), datasets:dsT },
-    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:acEixo(pc,{max:undefined}), y:{stacked:true} }, plugins:{ legend:{display:ambos, position:'bottom'}, tooltip:acDica(pc) } } });
+    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{display:ambos, position:'bottom'} } } });
 }
 
 // ---------- Histórico dos filtros ----------
