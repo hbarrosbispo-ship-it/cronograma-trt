@@ -1556,6 +1556,28 @@
      "html": "<ul><li><b>ENAMAT</b> (escola de formação dos magistrados do trabalho).</li><li><b class=\"pista\">CSJT:</b> supervisão <b>administrativa, orçamentária, financeira e patrimonial</b> da Justiça do Trabalho de 1º e 2º graus.</li></ul>"
     }
    ]
+  },
+  {
+   "id": "2026-12-21-DPT Seguro Garantia Judicial",
+   "titulo": "DPT Seguro Garantia Judicial: requisitos da apólice, apólice irregular e quem substitui o depósito",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos à execução e impugnação à sentença"
+     },
+     "html": "<h3 data-inc=\"1\">Seguro garantia judicial e fiança bancária: requisitos da apólice e apólice irregular (CLT, Arts. 882 e 899, § 11, e Ato Conjunto TST.CSJT.CGJT 1/2019)</h3><p><b>Para que serve</b></p><ul><li>Garantir a <b>execução</b> trabalhista.</li><li>Substituir o <b>depósito recursal</b>, como pressuposto de admissibilidade do recurso.</li><li>As mesmas regras valem para a <b>fiança bancária</b>.</li></ul><p><b>Valor segurado</b></p><ul><li><b class=\"pista\">Na execução:</b> débito executado, com encargos e honorários, mais no mínimo <b>30%</b>.</li><li><b class=\"pista\">No depósito recursal:</b> montante da condenação, mais no mínimo <b>30%</b>.</li></ul><p><b>Requisitos da apólice</b></p><ul><li>Seguradora idônea e <b>autorizada a funcionar no Brasil</b>.</li><li>Vigência mínima de <b>3 anos</b>, com renovação automática.</li><li>Seguro vigente mesmo que o prêmio não seja pago.</li><li>Proibida cláusula de <b>desobrigação</b> por ato exclusivo do tomador ou da seguradora.</li><li>Proibida cláusula de <b>rescisão</b>, ainda que bilateral.</li></ul><p><b>Apresentação e conferência</b></p><ul><li><b class=\"pista\">Documentos:</b> apólice, registro na SUSEP e certidão de regularidade da seguradora.</li><li><b class=\"pista\">Conferência:</b> o <b>juízo</b> compara a apólice com o registro no site da <b>SUSEP</b>.</li><li><b class=\"pista\">Prazo:</b> o mesmo do ato que a apólice garante.</li></ul><p><b>Apólice irregular</b></p><ul><li><b class=\"pista\">Na execução:</b> embargos não conhecidos e penhora livre de bens.</li><li><b class=\"pista\">No recurso:</b> <b>deserção</b>.</li><li><b class=\"pista\">Mesma apólice em mais de um processo, falsa ou adulterada:</b> também multa por <b>litigância de má-fé</b>.</li></ul><p><b>Quem substitui o depósito recursal</b></p><ul><li><b class=\"pista\">Pode substituir:</b> quem tem depósito a fazer, inteiro ou pela metade (doméstico, sem fins lucrativos, MEI, ME e EPP).</li><li><b class=\"pista\">Não tem o que substituir:</b> o <b>isento</b> (justiça gratuita, filantrópica e recuperação judicial).</li></ul><p class=\"obs\"><b>Na banca.</b> A expressão \"depósito legalmente exigível\" avisa que os isentos ficam de fora.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O valor do seguro na execução é o do pedido reclamado, acrescido de no mínimo 35%.</span> <b class=\"ok\">Certo:</b> é o do <b>débito executado</b>, acrescido de no mínimo <b>30%</b>.</li><li><span class=\"err\">A apólice com cláusula de desobrigação ou de rescisão só pode ser usada para substituir depósito recursal.</span> <b class=\"ok\">Certo:</b> essas cláusulas são <b>proibidas nos dois casos</b>.</li><li><span class=\"err\">A mesma apólice garante mais de um processo, desde que a parte indique os números e as varas.</span> <b class=\"ok\">Certo:</b> <b>não pode</b>, e gera multa por litigância de má-fé.</li><li><span class=\"err\">A apólice perde a validade a partir do pedido de renovação da empresa tomadora.</span> <b class=\"ok\">Certo:</b> ela <b>continua válida</b> enquanto houver o risco ou até ser substituída por outra garantia aceita.</li><li><span class=\"err\">A entidade filantrópica e a empresa em recuperação judicial substituem o depósito por seguro.</span> <b class=\"ok\">Certo:</b> são <b>isentas</b> do depósito.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Preparo: custas, depósito recursal"
+     },
+     "soma": 1
+    }
+   ]
   }
  ],
  "tudao-dpc": [
