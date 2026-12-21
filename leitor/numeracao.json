@@ -1283,6 +1283,155 @@
   "DA Controle da Administração": [
    "07",
    "Controle da Administração Pública"
+  ],
+  "SIM15-DPC-Competencia": [
+   "01",
+   "Normas fundamentais, jurisdição e competência"
+  ],
+  "SIM15-DPC-Suspensao": [
+   "04",
+   "Tutela provisória, formação, suspensão e extinção do processo"
+  ],
+  "SIM15-DPC-Execucao": [
+   "08",
+   "Execução"
+  ],
+  "SIM15-DPC-Tribunais": [
+   "09",
+   "Procedimentos nos Tribunais"
+  ],
+  "SIM15-DCI-Obrigacoes": [
+   "05",
+   "Obrigações"
+  ],
+  "SIM15-DCI-Direitos-Reais": [
+   "08",
+   "Direitos reais + garantias"
+  ],
+  "SIM15-DCI-Sucessoes": [
+   "10",
+   "Direito das sucessões"
+  ],
+  "SIM15-DPT-Competencia": [
+   "02",
+   "Organização e competência da Justiça do Trabalho"
+  ],
+  "SIM15-DPT-IN40": [
+   "11",
+   "Instrução Normativa nº 40"
+  ],
+  "SIM15-DPT-Recursos": [
+   "08",
+   "Recursos"
+  ],
+  "SIM15-DPT-Processo-Eletronico": [
+   "15",
+   "Processo eletrônico - Lei nº 11.419/2006"
+  ],
+  "SIM15-DPT-Procedimentos": [
+   "06",
+   "Procedimentos trabalhistas"
+  ],
+  "SIM15-DPT-Reclamacao": [
+   "05",
+   "Reclamação trabalhista"
+  ],
+  "SIM15-DPT-MPT": [
+   "14",
+   "Lei Orgânica do MPU - Lei Complementar nº 75/1993"
+  ],
+  "SIM15-DT-Remuneracao": [
+   "03",
+   "Remuneração"
+  ],
+  "SIM15-DT-Terceirizacao": [
+   "14",
+   "Terceirização de serviços e empregado temporário"
+  ],
+  "SIM15-DT-Normas-Especiais": [
+   "09",
+   "Normas especiais e outros contratos"
+  ],
+  "SIM15-DCT-Greve": [
+   "02",
+   "Greve - Lei nº 7.783/1989",
+   "Direito Coletivo do Trabalho"
+  ],
+  "SIM15-DT-Jornada": [
+   "07",
+   "Duração do trabalho"
+  ],
+  "SIM15-DT-Contrato": [
+   "02",
+   "Contrato individual de trabalho"
+  ],
+  "SIM15-DT-Avulso": [
+   "17",
+   "Trabalho avulso - Lei nº 12.023/2009"
+  ],
+  "SIM15-DA-Responsabilidade": [
+   "06",
+   "Responsabilidade extracontratual do Estado"
+  ],
+  "SIM15-DA-8112": [
+   "13",
+   "Estatuto dos servidores públicos federais - Lei nº 8.112/1990"
+  ],
+  "SIM15-DA-Agentes": [
+   "03",
+   "Agentes públicos"
+  ],
+  "SIM15-DA-Poderes": [
+   "05",
+   "Poderes administrativos"
+  ],
+  "SIM15-DA-Licitacoes": [
+   "18",
+   "Nova Lei de Licitações - Lei nº 14.133/2021"
+  ],
+  "SIM15-DCO-Judiciario": [
+   "09",
+   "Poder Judiciário - tribunais"
+  ],
+  "SIM15-DCO-Direitos": [
+   "02",
+   "Direitos sociais + nacionalidade + direitos políticos + partidos"
+  ],
+  "SIM15-PREV-Seguridade": [
+   "01",
+   "Seguridade e previdência"
+  ],
+  "SIM15-PCD-Reservas": [
+   "02",
+   "Legislação extravagante"
+  ],
+  "SIM15-INF-Navegadores": [
+   "01.1",
+   "Internet - Conceitos e navegadores"
+  ],
+  "SIM15-INF-Seguranca": [
+   "02",
+   "Segurança da Informação"
+  ],
+  "SIM15-INF-Redes": [
+   "03",
+   "Redes de Computadores"
+  ],
+  "SIM15-PORT-Pontuacao": [
+   "01",
+   "Ortografia, Crase e Pontuação"
+  ],
+  "SIM15-PORT-Sintaxe": [
+   "03",
+   "Sintaxe"
+  ],
+  "SIM15-PORT-Reescritura": [
+   "04",
+   "Reescritura de texto"
+  ],
+  "SIM15-PORT-Figuras": [
+   "05",
+   "Figuras de Linguagem"
   ]
  },
  "grupos": {
