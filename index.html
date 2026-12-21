@@ -364,7 +364,7 @@
   .hist-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;flex:1 1 560px;}
   .hist-tools input[type=search]{padding:8px 14px;border:1px solid var(--border);border-radius:8px;flex:1 1 200px;min-width:0;font-family:inherit;font-size:13px;}
   @media (max-width:760px){ .hist-resumo{flex:1 1 100%;justify-content:space-between;} .hist-resumo>div{padding:0 10px;white-space:normal;} .hist-tools{flex-basis:100%;} .hist-tools input[type=search]{flex-basis:100%;} }
-  .mt-hd,.mt-row summary{display:grid;grid-template-columns:26px minmax(150px,1.3fr) minmax(90px,1fr) repeat(3,54px) 62px 64px 112px;gap:4px 12px;align-items:center;}
+  .mt-hd,.mt-row summary{display:grid;grid-template-columns:26px minmax(140px,1.3fr) minmax(70px,1fr) repeat(5,48px) 58px 62px 58px 104px;gap:4px 10px;align-items:center;}
   .mt-hd{font-size:11px;font-weight:bold;color:var(--gray);padding:12px 10px 6px;border-bottom:2px solid var(--border);} .mt-hd span:nth-child(n+4){text-align:right;}
   .mt-row{border-bottom:1px solid #EDF0F4;} .mt-row summary{cursor:pointer;list-style:none;padding:9px 10px;} .mt-row summary::-webkit-details-marker{display:none;}
   .mt-row summary:hover,.mt-row[open] summary{background:#F3F6FB;} .mt-ic{font-size:18px;}
@@ -379,10 +379,11 @@
   .cd-hd,.cd-row{display:grid;grid-template-columns:minmax(170px,1.1fr) minmax(0,1.7fr) 190px 84px;gap:8px 16px;align-items:center;}
   .cd-hd{font-size:11px;font-weight:bold;color:var(--gray);padding:12px 12px 6px;border-bottom:2px solid var(--border);}
   .cd-row{padding:10px 12px;border-bottom:1px solid #EDF0F4;border-left:4px solid var(--hc);} .cd-row:hover{background:#f7f9fc;}
+  .cd-mat{display:flex;gap:4px 20px;flex-wrap:wrap;align-items:baseline;background:#F3F6FB;padding:12px;font-size:12.5px;color:#444;} .cd-mat>b{font-size:14px;color:var(--blue-dark);}
   .cd-n b{display:block;font-size:13.5px;color:#222;} .cd-n small,.cd-ed small{font-size:11.5px;color:var(--gray);}
   .cd-ed b{font-size:15px;color:var(--blue-dark);} .cd-ed .des-bar{background:#e9edf3;margin:4px 0 0;} .cd-ev{text-align:right;}
   .mt-card .subtab-btn,.chart-card>.subtab-btn{margin-top:10px;}
-  @media (max-width:760px){ .cd-hd{display:none;} .cd-row{grid-template-columns:1fr;} .cd-ev{text-align:left;} .mt-hd{display:none;} .mt-row summary{grid-template-columns:26px repeat(3,minmax(0,1fr));} .mt-n{grid-column:2/-1;} .mt-row .des-bar{grid-column:1/-1;} .mt-c{text-align:left;} .mt-c:nth-child(4){grid-column:2;} .mt-c::after{display:block;font-size:10px;color:var(--gray);font-weight:400;} .mt-c:nth-child(4)::after{content:"acerto";} .mt-c:nth-child(5)::after{content:"dúvida";} .mt-c:nth-child(6)::after{content:"erro";} .mt-c:nth-child(7){grid-column:2;} .mt-c:nth-child(7)::after{content:"horas";} .mt-c:nth-child(8)::after{content:"ritmo";} .mt-c:nth-child(9)::after{content:"1ª vez → refeito";} .mt-det{padding-left:14px;} .mt-tr{grid-template-columns:1fr;gap:3px;} }
+  @media (max-width:760px){ .cd-hd{display:none;} .cd-row{grid-template-columns:1fr;} .cd-ev{text-align:left;} .mt-hd{display:none;} .mt-row summary{grid-template-columns:26px repeat(3,minmax(0,1fr));} .mt-n{grid-column:2/-1;} .mt-row .des-bar{grid-column:1/-1;} .mt-c{text-align:left;} .mt-c::after{display:block;font-size:10px;color:var(--gray);font-weight:400;} .mt-c:nth-child(4)::after{content:"acerto";} .mt-c:nth-child(5)::after{content:"certeza";} .mt-c:nth-child(6)::after{content:"dúvida";} .mt-c:nth-child(7)::after{content:"erro";} .mt-c:nth-child(8)::after{content:"erro + dúvida";} .mt-c:nth-child(9)::after{content:"horas";} .mt-c:nth-child(10)::after{content:"questões";} .mt-c:nth-child(11)::after{content:"leitura";} .mt-c:nth-child(12)::after{content:"1ª vez → refeito";} .mt-c:nth-child(3n+4){grid-column:2;} .mt-det{padding-left:14px;} .mt-tr{grid-template-columns:1fr;gap:3px;} }
   .des-bar{display:flex;gap:2px;height:10px;margin:7px 0 5px;border-radius:4px;overflow:hidden;}
   .des-bar i{display:block;min-width:2px;}
   .des-l3{display:flex;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;font-size:11.5px;color:var(--gray);}
@@ -617,7 +618,7 @@ body > .wrap > .tab-bar{display:none}
       <button class="subtab-btn" id="edSubGeral">Visão geral</button>
       <button class="subtab-btn" id="edSubItens">Itens do edital</button>
     </div>
-    <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div></div>
+    <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="ritmoBox"></div></div>
     <div id="edital-itens-content" style="display:none;">
       <p class="note">Conteúdo programático do edital (cargo 01, Analista Judiciário, Área Judiciária) item por item. Os itens se atualizam sozinhos: cada um é casado com as leituras do cronograma e com os títulos e sumários dos capítulos da biblioteca (📖 abre o trecho). Conta como estudado quando todas as leituras que o cobrem estão concluídas ou quando você já fez questões sobre o tema (filtro ou caderno concluído); só o que foi feito de fato entra na conta. Clique em um item ou em uma matéria para guardar anotações.</p>
     <div id="editalResumo"></div>
@@ -3185,9 +3186,11 @@ function renderGeral(){
   const refazFeitos = refaz.filter(t=>lsGet('status_'+t.id,'Pendente')==='Concluído').length;
   box.innerHTML = top + `
     <div class="geral-sec"><h3>Fases do cronograma</h3>${faseRows}</div>
+    ${simuladosHtml()}
     <div class="geral-sec"><h3>Estudo de Caso: curso de dissertativas Rezende</h3>
       <table class="ed-tab"><thead><tr><th>Simulado</th><th>Liberado em</th><th>Escrever (sábado)</th><th>Enviar até</th><th>Correção (prevista)</th><th>Situação</th></tr></thead><tbody>${rezHtml}</tbody></table>
       <div style="font-size:12px;color:var(--gray);margin-top:8px">Nos demais sábados e às quartas: Estudos de Caso de provas anteriores da FCC (enunciados na Biblioteca, em Estudo de Caso) ou refazer um antigo: ${refazFeitos} de ${refaz.length} concluídos.</div></div>`;
+  document.getElementById('ritmoBox').innerHTML = ritmosHtml();
 }
 function simuladosHtml(){
   const hoje = new Date(), h0 = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
@@ -3201,7 +3204,7 @@ function simuladosHtml(){
     const dw = ['dom','seg','ter','qua','qui','sex','sáb'][parseBR(d).getDay()];
     return `<tr class="${t===proxSim?'rez-prox':''}"><td><b>${escapeHtml(effectiveDesc(t).replace(/^Simulado:\s*/,''))}</b></td><td>${d.slice(0,5)} · ${dw}</td><td>${amt||'-'} questões · ${fmtMin(effectiveEffort(t))}</td><td>${pct}</td><td>${sit}</td></tr>`;
   }).join('');
-  return sims.length ? `<div class="geral-sec" style="margin-top:14px"><h3>Simulados de questões (provas FCC de TRT)</h3>
+  return sims.length ? `<div class="geral-sec"><h3>Simulados de questões (provas FCC de TRT)</h3>
       <table class="ed-tab"><thead><tr><th>Prova</th><th>Data</th><th>Tamanho</th><th>Acerto</th><th>Situação</th></tr></thead><tbody>${simRows}</tbody></table>
       <div style="font-size:12px;color:var(--gray);margin-top:8px">Os simulados contam nas estatísticas de questões como as demais tarefas.</div></div>` : '';
 }
@@ -3275,8 +3278,41 @@ function renderCalendarioInto(panel){
     <div class="c2-grid"><div class="c2-sh">Segunda</div><div class="c2-sh">Terça</div><div class="c2-sh">Quarta</div><div class="c2-sh">Quinta</div><div class="c2-sh">Sexta</div><div class="c2-sh">Sábado</div><div class="c2-sh">Domingo</div>${cel}</div>
     <div class="c2-leg">O <b>✓ OK</b> aparece quando todas as tarefas do dia estão concluídas. Os flashcards diários entram só no tempo do dia. Clique em um tipo para ver só ele.</div></div>`;
 }
+function ritmoOrdenar(tp){
+  const ord = (lsGet('ritmoOrdem','')||'').split('|');
+  const novo = !tp ? '' : (ord[0]===tp ? tp+'|'+(ord[1]==='desc'?'asc':'desc') : tp+'|asc');
+  lsSet('ritmoOrdem', novo);
+  try{ const rb = document.getElementById('ritmoBox'); if(rb) rb.innerHTML = ritmosHtml(); }catch(e){}
+}
+// Ritmo real por matéria: medido nas tarefas concluídas com tempo registrado (fica no fim de Edital > Visão geral).
+function ritmosHtml(){
+  const real = {};
+  tasks.forEach(t=>{
+    if(t.type!=='Leitura' && t.type!=='Questões') return;
+    if(lsGet('status_'+t.id,'Pendente')!=='Concluído') return;
+    const m = Number(lsGet('min_'+t.id,'')) || 0, a = effectiveAmount(t);
+    if(!m || !a) return;
+    const k = t.subj+'|'+t.type; const r = real[k] = real[k] || {min:0, amt:0, n:0};
+    r.min += m; r.amt += a; r.n++;
+  });
+  const cel = (sj, tp)=>{ const r = real[sj+'|'+tp]; return `<td>${r ? `<b>${fmtRitmo(r.min/r.amt)}</b> <span style="color:var(--gray)">(${r.n} tarefa${r.n>1?'s':''})</span>` : '<span style="color:#A0AEC0">-</span>'}</td>`; };
+  const subs = SUBJECTS.filter(sj=>real[sj+'|Leitura'] || real[sj+'|Questões']);
+  if(!subs.length) return '<div class="geral-sec"><h3>Ritmo real de estudo por matéria</h3><div class="chart-empty">Ainda não há tarefas concluídas com tempo registrado.</div></div>';
+  const ord = (lsGet('ritmoOrdem','')||'').split('|'); // [tipo, 'asc'|'desc']
+  if(ord[0]==='Leitura' || ord[0]==='Questões'){
+    const v = sj=>{ const r = real[sj+'|'+ord[0]]; return r ? r.min/r.amt : null; };
+    subs.sort((x,y)=>{ const a=v(x), b=v(y); if(a==null && b==null) return 0; if(a==null) return 1; if(b==null) return -1; return ord[1]==='desc' ? b-a : a-b; });
+  }
+  const seta = tp => ord[0]===tp ? (ord[1]==='desc' ? ' ▼ mais lento primeiro' : ' ▲ mais rápido primeiro') : ' ⇅';
+  const th = (tp, rot) => `<th style="cursor:pointer;user-select:none" title="Clique para ordenar (mais rápido / mais lento)" onclick="ritmoOrdenar('${tp}')">${rot}<span style="font-weight:400;font-size:11px;color:var(--gray)">${seta(tp)}</span></th>`;
+  const rows = subs.map(sj=>`<tr><td><b>${sj}</b> · ${SUBJECT_NAMES[sj]}</td>${cel(sj,'Leitura')}${cel(sj,'Questões')}</tr>`).join('');
+  return `<div class="geral-sec"><h3>Ritmo real de estudo por matéria</h3>
+    <table class="ed-tab"><thead><tr><th style="cursor:pointer" title="Ordem padrão" onclick="ritmoOrdenar('')">Matéria</th>${th('Leitura','Leitura (min/pág)')}${th('Questões','Questões (min/questão)')}</tr></thead><tbody>${rows}</tbody></table>
+    <div style="font-size:12px;color:var(--gray);margin-top:8px">Média das tarefas concluídas com tempo registrado, só o que você realmente fez.</div></div>`;
+}
+
 // ---------- Desempenho: acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
-let acErrosCache = null, acErrosLoading = false;
+let acBase = {}, acErrosCache = null, acErrosLoading = false;
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
 const AC_TIPOS = ['Lei seca','Jurisprudência','Doutrina'];
 function acPct(n, t){ return t ? +(n/t*100).toFixed(1) : 0; }
@@ -3291,7 +3327,10 @@ function acCarregarErros(){
     (j && j.capturas || []).forEach(c=>{ if(!c.codigo) return; if(c.tipo) tipos[c.codigo] = c.tipo; });
   }).catch(()=>{});
   const pDados = fetch('compilado/dados-erros.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-  Promise.all([pDados, pCap]).then(([lista])=>{
+  // total de questões de cada caderno (e de cada lei › capítulo nele): base das porcentagens
+  const pBase = fetch('compilado/dados-questoes.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
+  Promise.all([pDados, pCap, pBase]).then(([lista, , cadernos])=>{
+    acBase = {}; cadernos.forEach(c=>{ acBase[c.m+'|'+c.f] = c; });
     acErrosCache = lista.map(e=>({ ...e, tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
     acErrosLoading = false;
     try{ refreshEstatisticasIfVisible(); }catch(e){}
@@ -3407,6 +3446,8 @@ function renderDesGeral(box, F){
   const pq = v=>tot.n ? Math.round(v/tot.n*100)+'%' : '-';
   const card = (tit, val, sub, cor)=>`<div class="week-card"><div class="w-title">${tit}</div><div class="w-time"${cor?` style="color:${cor}"`:''}>${val}</div><div class="w-sub">${sub}</div></div>`;
   const semanas = weekNamesInOrder().filter(w=>q.some(x=>x.week===w) || hs.some(x=>x.week===w));
+  const hSoma = {}; hs.forEach(x=>{ const k = dsChave(x.t); hSoma[k] = (hSoma[k]||0)+x.min; });
+  const hKeys = Object.keys(hSoma).sort((a,b)=>hSoma[b]-hSoma[a]);
   box.innerHTML = `<div class="week-summary">
       ${card('Questões feitas', tot.n, tot.n ? 'acerto total de '+pq(tot.c+tot.d) : 'nenhuma registrada')}
       ${card('Com certeza', pq(tot.c), tot.c+' questões', AC_COR.certeza)}${card('Com dúvida', pq(tot.d), tot.d+' questões', '#B7860B')}${card('Erros', pq(tot.e), tot.e+' questões', AC_COR.erro)}</div>
@@ -3414,9 +3455,10 @@ function renderDesGeral(box, F){
     ${semanas.length ? `<div class="chart-card"><div class="ds-ct"><h3>Semana a semana</h3><span class="ed-tools" style="margin:0"><button type="button" data-sm="q" class="${dsSemModo==='q'?'on':''}">Questões</button><button type="button" data-sm="h" class="${dsSemModo==='h'?'on':''}">Horas</button></span></div>
       <div class="chart-sub">${dsSemModo==='q' ? 'Verde = acertou com certeza, amarelo = acertou com dúvida, vermelho = errou. A linha é o % de acerto.' : 'Horas registradas em cada semana'+(F.mat==='*' ? ', por matéria (Flashcards e Estudo de Caso à parte).' : '.')}</div>
       <div style="position:relative;height:330px"><canvas id="ds-sem"></canvas></div></div>
-    <div class="chart-card" style="margin-top:14px"><h3>Horas por dia da semana</h3><div class="chart-sub">Soma das horas que caíram em cada dia da semana.</div><div style="position:relative;height:250px"><canvas id="ds-dia"></canvas></div></div>`
-    : '<div class="chart-empty">Nada registrado nesse período.</div>'}
-    ${F.mat==='*' ? simuladosHtml() : ''}`;
+    <div class="chart-card" style="margin-top:14px"><h3>Horas por dia da semana</h3><div class="chart-sub">Soma das horas que caíram em cada dia da semana.</div><div style="position:relative;height:250px"><canvas id="ds-dia"></canvas></div></div>
+    ${F.mat==='*' ? `<div class="chart-card" style="margin-top:14px"><h3>Horas por matéria</h3><div class="chart-sub">Da que mais para a que menos teve horas, com Flashcards e Estudo de Caso à parte.</div><div style="position:relative;height:${Math.max(120, hKeys.length*26+50)}px"><canvas id="ds-hmat" style="max-height:none"></canvas></div></div>` : ''}
+    ${dsTabelaSemanas(q)}`
+    : '<div class="chart-empty">Nada registrado nesse período.</div>'}`;
   box.querySelectorAll('[data-sm]').forEach(b=>b.addEventListener('click', ()=>{ dsSemModo = b.dataset.sm; renderDes(); }));
   if(!semanas.length) return;
   const rot = semanas.map(w=>w.replace(/^Semana\s*/,'Sem. '));
@@ -3431,13 +3473,26 @@ function renderDesGeral(box, F){
     dsMake('ds-sem', { type:'bar', data:{ labels:rot, datasets: keys.map(k=>({ label:k, backgroundColor:SUBJ_COLORS[k], stack:'h', data: semanas.map(w=>+(hs.filter(x=>x.week===w && dsChave(x.t)===k).reduce((s,x)=>s+x.min,0)/60).toFixed(2)) })) },
       options:{ responsive:true, maintainAspectRatio:false, interaction:{mode:'index', intersect:false}, scales:{ x:{stacked:true}, y:{stacked:true, title:{display:true, text:'horas'}} }, plugins:{ legend:{position:'bottom', display:keys.length>1} } } });
   }
+  dsMake('ds-hmat', { type:'bar', data:{ labels:hKeys, datasets:[{ label:'Horas', data:hKeys.map(k=>+(hSoma[k]/60).toFixed(2)), backgroundColor:hKeys.map(k=>SUBJ_COLORS[k]) }] },
+    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} }, scales:{ x:{ title:{display:true, text:'horas'} } } } });
   dsMake('ds-dia', { type:'bar', data:{ labels: WEEKDAY_ORDER.map(w=>w.replace('-feira','')), datasets:[{ label:'Horas', backgroundColor:'#6C63FF', data: WEEKDAY_ORDER.map(w=>+(hs.filter(x=>x.day===w).reduce((s,x)=>s+x.min,0)/60).toFixed(2)) }] },
     options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} } } });
 }
 
+// Questões de cada semana em cada matéria: total e, ao lado, certeza · dúvida · erro
+function dsTabelaSemanas(q){
+  const semanas = weekNamesInOrder().filter(w=>q.some(x=>x.week===w)), subs = SUBJECTS.filter(sj=>q.some(x=>x.sj===sj));
+  if(!semanas.length || !subs.length) return '';
+  const soma = l=>l.reduce((a,x)=>({n:a.n+x.n, c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {n:0,c:0,d:0,e:0});
+  const linhas = semanas.map(w=>{
+    const ls = q.filter(x=>x.week===w), t = soma(ls);
+    return `<tr><td><b>${w.replace(/^Semana\s*/,'Sem. ')}</b></td>${subs.map(sj=>{ const x = soma(ls.filter(y=>y.sj===sj)); return x.n ? `<td title="${x.n} questões: ${x.c} com certeza, ${x.d} com dúvida, ${x.e} erros"><b>${x.n}</b> <span style="font-size:11px;white-space:nowrap"><span style="color:${AC_COR.certeza}">${x.c}</span>·<span style="color:#B7860B">${x.d}</span>·<span style="color:${AC_COR.erro}">${x.e}</span></span></td>` : '<td style="color:#A0AEC0">-</td>'; }).join('')}<td><b>${t.n}</b> <span style="font-size:11px;color:var(--gray)">${Math.round((t.c+t.d)/t.n*100)}%</span></td></tr>`; }).join('');
+  return `<div class="chart-card" style="margin-top:14px;overflow-x:auto"><h3>Questões por semana e matéria</h3><div class="chart-sub">Total de questões; ao lado, <span style="color:${AC_COR.certeza}">certeza</span>·<span style="color:#B7860B">dúvida</span>·<span style="color:${AC_COR.erro}">erro</span>. Na coluna Total, o % de acerto da semana.</div>
+    <table class="ed-tab" style="margin-top:8px"><thead><tr><th>Semana</th>${subs.map(k=>`<th>${k}</th>`).join('')}<th>Total</th></tr></thead><tbody>${linhas}</tbody></table></div>`;
+}
+
 // ---- Matérias: uma linha por matéria (acerto, horas, ritmo, evolução ao refazer); aberta, mostra onde erra e os piores cadernos ----
-const MT_ORD = [['edital','Ordem padrão'],['acerto','Mais acertos (%)'],['duv','Mais dúvidas (%)'],['erro','Mais erros (%)'],['ed','Mais erros + dúvidas (%)'],['n','Mais questões feitas'],['horas','Mais horas'],['ritmo','Mais lento nas questões'],['evol','Mais melhorou ao refazer']];
-const MT_MIN = 10;   // com menos questões que isso a matéria não entra nos destaques
+const MT_ORD = [['edital','Ordem padrão'],['acerto','Mais acertos (%)'],['cert','Mais acertos com certeza (%)'],['duv','Mais dúvidas (%)'],['erro','Mais erros (%)'],['ed','Mais erros + dúvidas (%)'],['n','Mais questões feitas'],['horas','Mais horas'],['ritmo','Mais lento nas questões'],['rapido','Mais rápido nas questões'],['lento_l','Mais lento na leitura'],['rapido_l','Mais rápido na leitura'],['evol','Mais melhorou ao refazer']];
 const mtAbertas = new Set(); let mtTodos = false;
 function mtSigla(m){ return m==='Noções de Legislação' ? 'LEG' : (SUBJECTS.find(k=>SUBJECT_NAMES[k]===m) || ''); }
 function dsEvolucao(data){
@@ -3454,7 +3509,7 @@ function dsEvolucao(data){
   return r;
 }
 function renderDesMaterias(box, F){
-  const O = { ord:lsGet('mtOrd','ed'), conta:lsGet('mtConta','ed'), tipo:lsGet('mtTipo','*') };
+  const O = { ord:lsGet('mtOrd','ed'), conta:lsGet('mtConta','ed'), tipo:lsGet('mtTipo','*'), trOrd:lsGet('mtTrOrd','p') };
   if(!MT_ORD.some(o=>o[0]===O.ord)) O.ord = 'ed';
   const q = dsQuest(F), hs = dsHoras(F), evo = dsEvolucao(filterAttemptsBySubject()), cads = dsListaCadernos(F);
   const rit = {};
@@ -3467,10 +3522,11 @@ function renderDesMaterias(box, F){
   const base = SUBJECTS.filter(F.sj).map(sj=>{
     const r = { sj, n:0, c:0, d:0, e:0 }; q.forEach(x=>{ if(x.sj===sj){ r.n += x.n; r.c += x.c; r.d += x.d; r.e += x.e; } });
     r.h = hs.filter(x=>x.sj===sj).reduce((s,x)=>s+x.min,0); r.rq = rv(sj,'Questões'); r.rl = rv(sj,'Leitura'); r.ev = evo[sj] || {};
+    r.tot = tasks.reduce((s,t)=>t.type==='Questões' && t.subj===sj ? s+(effectiveAmount(t)||0) : s, 0);
     return r;
   });
-  const val = { acerto:x=>x.n ? (x.c+x.d)/x.n : null, duv:x=>x.n ? x.d/x.n : null, erro:x=>x.n ? x.e/x.n : null, ed:x=>x.n ? (x.e+x.d)/x.n : null, n:x=>x.n||null, horas:x=>x.h||null, ritmo:x=>x.rq, evol:x=>x.ev.pr1!=null && x.ev.pr2!=null ? x.ev.pr2-x.ev.pr1 : null };
-  const lst = base.filter(x=>x.n || x.h || F.mat!=='*');
+  const val = { rapido:x=>x.rq==null ? null : -x.rq, lento_l:x=>x.rl, rapido_l:x=>x.rl==null ? null : -x.rl, cert:x=>x.n ? x.c/x.n : null, acerto:x=>x.n ? (x.c+x.d)/x.n : null, duv:x=>x.n ? x.d/x.n : null, erro:x=>x.n ? x.e/x.n : null, ed:x=>x.n ? (x.e+x.d)/x.n : null, n:x=>x.n||null, horas:x=>x.h||null, ritmo:x=>x.rq, evol:x=>x.ev.pr1!=null && x.ev.pr2!=null ? x.ev.pr2-x.ev.pr1 : null };
+  const lst = base.filter(x=>x.n || x.h || F.mat!=='*' || (!F.corte && x.tot));
   if(O.ord!=='edital') lst.sort((a,b)=>dsPrimeiro(val[O.ord](a), val[O.ord](b)));
   const pc = v=>Math.round(v*100)+'%';
   // erros e dúvidas dos compilados de revisão, com os filtros
@@ -3478,41 +3534,48 @@ function renderDesMaterias(box, F){
   const noPeriodo = (acErrosCache||[]).map(e=>({...e, sj:mtSigla(e.m)})).filter(e=>e.sj && F.sj(e.sj) && (!F.corte || F.ok(new Date(e.d+'T00:00'))));
   const erros = noPeriodo.filter(e=>(O.conta==='ed' || (O.conta==='e' ? e.r==='erro' : e.r==='duvida')) && (O.tipo==='*' || e.tp===O.tipo));
   const rot = { ed:'erros e dúvidas', e:'erros', d:'dúvidas' }[O.conta];
-  const trechos = itens=>{ const m = {}; itens.forEach(e=>(e.tm.length ? e.tm : ['Sem dispositivo (conceitual)']).forEach(t=>{ const k = e.sj+'|'+t, c = m[k] = m[k] || { sj:e.sj, nome:t.replace(/^Tópicos: /,''), e:0, d:0 }; if(e.r==='erro') c.e++; else c.d++; }));
-    return Object.values(m).sort((a,b)=>(b.e+b.d)-(a.e+a.d) || b.e-a.e); };
-  const barras = (ls, tot, comSigla)=>{ const mx = Math.max(1, ...ls.map(x=>x.e+x.d)); return ls.map(x=>`<div class="mt-tr"><span class="mt-tn">${comSigla?`<b>${x.sj}</b> `:''}${escapeHtml(x.nome)}</span><span class="mt-tb"><i style="width:${x.e/mx*100}%;background:${AC_COR.erro}"></i><i style="width:${x.d/mx*100}%;background:${AC_COR.duvida}"></i></span><span class="mt-tv">${[x.e ? x.e+(x.e>1?' erros':' erro') : '', x.d ? x.d+(x.d>1?' dúvidas':' dúvida') : ''].filter(Boolean).join(' · ')}${tot?` <small>${pc((x.e+x.d)/tot)} dos registros</small>`:''}</span></div>`).join(''); };
+  // % = registros do trecho ÷ total de questões dos cadernos em que eles aconteceram
+  const trechos = itens=>{
+    const m = {};
+    itens.forEach(e=>(e.tm.length ? e.tm : ['Sem dispositivo (conceitual)']).forEach(t=>{ const k = e.sj+'|'+t, c = m[k] = m[k] || { sj:e.sj, nome:t.replace(/^Tópicos: /,''), t, e:0, d:0, cad:new Set() }; if(e.r==='erro') c.e++; else c.d++; c.cad.add(e.m+'|'+e.f); }));
+    const ls = Object.values(m);
+    ls.forEach(c=>{ const cs = [...c.cad].map(k=>acBase[k]).filter(Boolean); c.cs = cs; c.base = cs.length===c.cad.size ? cs.reduce((s,x)=>s+x.n,0) : 0; c.cap = cs.reduce((s,x)=>s+(x.tm[c.t]||0),0); c.p = c.base ? (c.e+c.d)/c.base : null; });
+    return O.trOrd==='n' ? ls.sort((a,b)=>(b.e+b.d)-(a.e+a.d) || dsPrimeiro(a.p,b.p)) : ls.sort((a,b)=>((b.base>=5)-(a.base>=5)) || dsPrimeiro(a.p,b.p) || (b.e+b.d)-(a.e+a.d));
+  };
+  const barras = (ls, comSigla)=>{ const mx = Math.max(.01, ...ls.map(x=>x.p||0)); return ls.map(x=>{ const b = x.base || 1;
+    return `<div class="mt-tr" title="${escapeHtml(x.cs.map(c=>c.f+': '+c.n+' questões').join(' | ')+(x.cap ? ' | '+x.cap+' dessas questões são deste capítulo' : ''))}"><span class="mt-tn">${comSigla?`<b>${x.sj}</b> `:''}${escapeHtml(x.nome)}</span><span class="mt-tb"><i style="width:${x.e/b/mx*100}%;background:${AC_COR.erro}"></i><i style="width:${x.d/b/mx*100}%;background:${AC_COR.duvida}"></i></span><span class="mt-tv">${x.p==null ? '' : `<b>${(x.p*100).toFixed(x.p<.1?1:0).replace('.',',')}%</b> ${x.cs.length>1 ? 'de '+x.cs.length+' cadernos' : 'do caderno'}`}<small>${[x.e ? x.e+(x.e>1?' erros':' erro') : '', x.d ? x.d+(x.d>1?' dúvidas':' dúvida') : ''].filter(Boolean).join(' · ')}${x.base ? ' em '+x.base+' questões' : ''}</small></span></div>`; }).join(''); };
+  const tipos = l=>{ const c = l.filter(e=>e.tp); return c.length ? `<div class="mt-tp">${AC_TIPOS.map(t=>{ const n = c.filter(e=>e.tp===t).length; return `<span style="--tc:${AC_TIPO_COR[t]}">${t} <b>${n}</b> (${Math.round(n/c.length*100)}%)</span>`; }).join('')}<small>de ${c.length} com tipo registrado</small></div>` : ''; };
+  const nR = r=>noPeriodo.filter(e=>e.r===r).length;
   const nT = t=>noPeriodo.filter(e=>e.tp===t).length, temTipo = noPeriodo.some(e=>e.tp) || O.tipo!=='*';
-  const bons = base.filter(x=>x.n>=MT_MIN), melhor = f=>bons.slice().sort((a,b)=>val[f](b)-val[f](a))[0];
-  const dest = (f, tit, cor, sub)=>{ const x = melhor(f); return x ? `<div class="week-card"><div class="w-title">${tit}</div><div class="w-time" style="color:${cor}">${pc(val[f](x))}</div><div class="w-sub"><b>${SUBJECT_NAMES[x.sj]}</b><br>${sub(x)} de ${x.n} questões</div></div>` : ''; };
-  const em = k=>k===O.ord || (O.ord==='ed' && (k==='duv' || k==='erro'));
+  const em = k=>k===O.ord || (k==='ritmo' && O.ord==='rapido') || (k==='rl' && /_l$/.test(O.ord));
   const col = (k, txt, sub)=>`<span class="mt-c ${em(k)?'on':''}">${txt}<small>${sub}</small></span>`;
   const linhas = lst.map(x=>{
     const ev = x.ev, temEv = ev.pr1!=null && ev.pr2!=null, dEv = temEv ? difPp(ev.pr1, ev.pr2) : null;
     const seg = (n, cor, r)=>n ? `<i style="flex:${n};background:${cor}" title="${r}: ${n} de ${x.n}"></i>` : '';
-    const meus = erros.filter(e=>e.sj===x.sj), tr = trechos(meus), comTp = meus.filter(e=>e.tp);
+    const meus = erros.filter(e=>e.sj===x.sj), tr = trechos(meus);
     const piores = cads.filter(c=>c.sj===x.sj && c.resp.length && c.e+c.d>0).sort((a,b)=>(b.e+b.d)/b.n-(a.e+a.d)/a.n).slice(0,3);
-    return `<details class="mt-row" data-sj="${x.sj}" ${mtAbertas.has(x.sj) || F.mat!=='*' ? 'open' : ''}><summary><span class="mt-ic" aria-hidden="true">${SUBJ_ICONE[x.sj]||'📘'}</span><span class="mt-n"><b>${SUBJECT_NAMES[x.sj]}</b><small>${x.n} questões feitas</small></span>
+    return `<details class="mt-row" data-sj="${x.sj}" ${mtAbertas.has(x.sj) || F.mat!=='*' ? 'open' : ''}><summary><span class="mt-ic" aria-hidden="true">${SUBJ_ICONE[x.sj]||'📘'}</span><span class="mt-n"><b>${SUBJECT_NAMES[x.sj]}</b><small>${F.corte ? x.n+' questões feitas' : x.n+' de '+x.tot+' questões'}</small></span>
       <span class="des-bar">${seg(x.c,AC_COR.certeza,'Com certeza')}${seg(x.d,AC_COR.duvida,'Com dúvida')}${seg(x.e,AC_COR.erro,'Erros')}</span>
-      ${col('acerto', x.n ? pc((x.c+x.d)/x.n) : '-', x.n ? (x.c+x.d) : 'sem questões')}${col('duv', x.n ? pc(x.d/x.n) : '-', x.d)}${col('erro', x.n ? pc(x.e/x.n) : '-', x.e)}
-      ${col('horas', x.h ? fmtHours(x.h) : '-', x.h ? 'estudadas' : 'sem tempo')}${col('ritmo', x.rq!=null ? fmtRitmo(x.rq) : '-', 'min/questão')}
+      ${col('acerto', x.n ? pc((x.c+x.d)/x.n) : '-', x.n ? (x.c+x.d) : 'sem questões')}${col('cert', x.n ? pc(x.c/x.n) : '-', x.c)}${col('duv', x.n ? pc(x.d/x.n) : '-', x.d)}${col('erro', x.n ? pc(x.e/x.n) : '-', x.e)}${col('ed', x.n ? pc((x.e+x.d)/x.n) : '-', x.e+x.d)}
+      ${col('horas', x.h ? fmtHours(x.h) : '-', x.h ? 'estudadas' : 'sem tempo')}${col('ritmo', x.rq!=null ? fmtRitmo(x.rq) : '-', 'min/questão')}${col('rl', x.rl!=null ? fmtRitmo(x.rl) : '-', 'min/página')}
       ${col('evol', temEv ? `${fmtPct(ev.pr1)} → ${fmtPct(ev.pr2)}` : '-', temEv ? `<span class="${dEv>=0?'up':'down'}">${dEv>=0?'+':''}${dEv} pp</span> · ${ev.nR} refeito${ev.nR>1?'s':''}` : 'nenhum refeito')}</summary>
       <div class="mt-det"><div class="mt-info">Acerto na 1ª vez: <b>${fmtPct(ev.p1==null ? null : ev.p1)}</b> · ${ev.nResp||0} de ${ev.nTot||0} cadernos resolvidos${x.rl!=null ? ` · leitura: <b>${fmtRitmo(x.rl)}</b> min/página` : ''}</div>
       ${carregando ? '<p>Carregando os erros dos compilados...</p>' : !meus.length ? `<p>Nenhum registro de ${rot} nos compilados desta matéria com esse filtro.</p>` : `<div class="mt-dt">Onde mais erra: lei e capítulo <small>${meus.length} ${rot} nos compilados</small></div>
-        ${comTp.length ? `<div class="mt-tp">${AC_TIPOS.map(t=>`<span style="--tc:${AC_TIPO_COR[t]}">${t} <b>${comTp.filter(e=>e.tp===t).length}</b></span>`).join('')}<small>de ${comTp.length} com tipo registrado</small></div>` : ''}
-        ${barras(F.mat==='*' ? tr.slice(0,8) : tr, meus.length)}${F.mat==='*' && tr.length>8 ? `<button type="button" class="subtab-btn" data-mat="${x.sj}">Ver os ${tr.length} trechos</button>` : ''}`}
+        ${tipos(meus)}
+        ${barras(F.mat==='*' ? tr.slice(0,8) : tr)}${F.mat==='*' && tr.length>8 ? `<button type="button" class="subtab-btn" data-mat="${x.sj}">Ver os ${tr.length} trechos</button>` : ''}`}
       ${piores.length ? `<div class="mt-dt" style="margin-top:14px">Cadernos com mais erros e dúvidas <small>na última vez que resolveu</small></div>${piores.map(c=>`<div class="mt-tr"><span class="mt-tn">${escapeHtml(c.nome)}</span><span class="mt-tb mt-tb-p"><i style="width:${c.e/c.n*100}%;background:${AC_COR.erro}"></i><i style="width:${c.d/c.n*100}%;background:${AC_COR.duvida}"></i></span><span class="mt-tv">${pc((c.e+c.d)/c.n)} <small>${c.e} erros e ${c.d} dúvidas em ${c.n}</small></span></div>`).join('')}` : ''}
       <button type="button" class="subtab-btn" data-cad="${x.sj}">Ver todos os cadernos de ${SUBJECT_NAMES[x.sj]}</button></div></details>`;
   }).join('');
   const tr = trechos(erros);
   box.innerHTML = `<p class="note">Cada matéria em proporção às questões feitas nela. Clique em uma matéria para ver onde mais erra e os cadernos que mais pesam. <span class="des-leg"><i style="background:#2E9E5B"></i>certeza <i style="background:#F0B429"></i>dúvida <i style="background:#D64545"></i>erro</span></p>
-    ${F.mat==='*' ? `<div class="week-summary">${dest('acerto','Onde mais acerta',AC_COR.certeza,x=>(x.c+x.d)+' acertos')}${dest('erro','Mais erros em proporção',AC_COR.erro,x=>x.e+' erros')}${dest('duv','Mais dúvidas em proporção','#8A6508',x=>x.d+' dúvidas')}</div>` : ''}
     <div class="chart-card mt-card"><div class="ac-fil" style="margin-top:0">
       <label>Ordenar por: <select data-mt="mtOrd">${dsOp(O.ord,MT_ORD)}</select></label>
       <label>Na lei e capítulo, contar: <select data-mt="mtConta">${dsOp(O.conta,[['ed','erros + dúvidas'],['e','só erros'],['d','só dúvidas']])}</select></label>
+      <label>e ordenar por: <select data-mt="mtTrOrd">${dsOp(O.trOrd,[['p','% do caderno'],['n','quantidade']])}</select></label>
       ${temTipo ? `<label>Tipo: <select data-mt="mtTipo">${dsOp(O.tipo,[['*','todos']].concat(AC_TIPOS.map(t=>[t,t+' ('+nT(t)+')'])))}</select></label>` : ''}</div>
-      ${lst.length ? `<div class="mt-hd"><span></span><span>Matéria</span><span></span><span>Acerto</span><span>Dúvida</span><span>Erro</span><span>Horas</span><span>Ritmo</span><span>1ª vez → refeito</span></div>${linhas}` : '<div class="chart-empty">Nada registrado nesse período.</div>'}
-      <div class="chart-sub" style="margin:10px 0 0">Ritmo: média das tarefas concluídas com tempo registrado. 1ª vez → refeito: só os cadernos já refeitos, sem o filtro de período.</div></div>
-    ${F.mat==='*' && tr.length ? `<div class="chart-card" style="margin-top:14px"><h3>Onde mais erra: lei e capítulo</h3><div class="chart-sub">Os trechos com mais ${rot}, em todas as matérias. Vem dos compilados de revisão, por isso a soma pode ser menor que a dos cadernos.</div>${barras(mtTodos ? tr : tr.slice(0,12), 0, true)}${tr.length>12 ? `<button type="button" class="subtab-btn" data-tr>${mtTodos ? 'Mostrar só os 12 primeiros' : 'Ver todos os '+tr.length+' trechos'}</button>` : ''}</div>` : ''}`;
+      ${lst.length ? `<div class="mt-hd"><span></span><span>Matéria</span><span></span><span>Acerto</span><span>Certeza</span><span>Dúvida</span><span>Erro</span><span>Erro + dúvida</span><span>Horas</span><span>Questões</span><span>Leitura</span><span>1ª vez → refeito</span></div>${linhas}` : '<div class="chart-empty">Nada registrado nesse período.</div>'}
+      <div class="chart-sub" style="margin:10px 0 0">Questões e Leitura: minutos por questão e por página, na média das tarefas concluídas com tempo registrado. 1ª vez → refeito: só os cadernos já refeitos, sem o filtro de período.</div></div>
+    ${F.mat==='*' && tr.length ? `<div class="chart-card" style="margin-top:14px"><h3>Onde mais erra: lei e capítulo</h3><div class="chart-sub">Quanto os ${rot} de cada trecho pesam no total de questões do caderno. ${nR('erro')} erros e ${nR('duvida')} dúvidas nos compilados de revisão. Cadernos com menos de 5 questões ficam no fim da ordem por %.</div>${tipos(erros)}${barras(mtTodos ? tr : tr.slice(0,12), true)}${tr.length>12 ? `<button type="button" class="subtab-btn" data-tr>${mtTodos ? 'Mostrar só os 12 primeiros' : 'Ver todos os '+tr.length+' trechos'}</button>` : ''}</div>` : ''}`;
   box.querySelectorAll('[data-mt]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.mt, el.value); renderDes(); }));
   box.querySelectorAll('[data-mat]').forEach(b=>b.addEventListener('click', ()=>{ lsSet('mtMat', b.dataset.mat); renderDes(); }));
   box.querySelectorAll('[data-cad]').forEach(b=>b.addEventListener('click', ()=>{ lsSet('mtMat', b.dataset.cad); activateDesempenhoSub('cadernos'); }));
@@ -3535,7 +3598,7 @@ function dsListaCadernos(F){
     }); });
   return out;
 }
-const CAD_ORD = [['ed','Mais erros + dúvidas (%)'],['e','Mais erros (%)'],['d','Mais dúvidas (%)'],['pior','Menor acerto'],['melhor','Maior acerto'],['evol','Mais melhorou ao refazer'],['piorou','Mais caiu ao refazer'],['recente','Resolvidos mais recentemente'],['padrao','Ordem da matéria']];
+const CAD_ORD = [['ed','Mais erros + dúvidas (%)'],['ed_','Menos erros + dúvidas (%)'],['e','Mais erros (%)'],['d','Mais dúvidas (%)'],['pior','Menor acerto'],['melhor','Maior acerto'],['evol','Mais melhorou ao refazer'],['piorou','Mais caiu ao refazer'],['recente','Resolvidos mais recentemente'],['padrao','Ordem da matéria']];
 function renderDesCadernos(box, F){
   const O = { ord:lsGet('cdOrd','ed'), sit:lsGet('cdSit','resolvidos'), tam:lsGet('acCadTam','5'), pct:lsGet('histPct','') };
   const todos = dsListaCadernos(F), resolv = todos.filter(x=>x.resp.length), refeitos = todos.filter(x=>x.resp.length>=2);
@@ -3544,15 +3607,18 @@ function renderDesCadernos(box, F){
   const busca = dupNorm(dsBuscaTxt).trim();
   const vis = todos.filter(x=>(O.sit==='todos' || (O.sit==='resolvidos' && x.resp.length) || (O.sit==='refeitos' && x.resp.length>=2) || (O.sit==='pendentes' && !x.resp.length))
     && (!x.resp.length || x.n>=Number(O.tam)) && (O.sit==='pendentes' || pctOk(x.p)) && (!busca || dupNorm(x.sj+' '+x.nome).includes(busca)));
-  const v = { ed:x=>x.resp.length ? (x.e+x.d)/x.n : null, e:x=>x.resp.length ? x.e/x.n : null, d:x=>x.resp.length ? x.d/x.n : null, pior:x=>x.p==null ? null : -x.p, melhor:x=>x.p, evol:x=>x.evo, piorou:x=>x.evo==null ? null : -x.evo, recente:x=>x.ult||null };
+  const v = { ed_:x=>x.resp.length ? -(x.e+x.d)/x.n : null, ed:x=>x.resp.length ? (x.e+x.d)/x.n : null, e:x=>x.resp.length ? x.e/x.n : null, d:x=>x.resp.length ? x.d/x.n : null, pior:x=>x.p==null ? null : -x.p, melhor:x=>x.p, evol:x=>x.evo, piorou:x=>x.evo==null ? null : -x.evo, recente:x=>x.ult||null };
   if(O.ord==='padrao' || !v[O.ord]) vis.sort((a,b)=>a.si-b.si || cmpCaderno(a.f,b.f));
   else vis.sort((a,b)=>dsPrimeiro(v[O.ord](a), v[O.ord](b)));
   const linha = x=>{
-    const chips = x.f.attempts.map((a,i)=>{ const p = pctOf(a); return `${i?'<span class="seta">›</span>':''}<span class="tent ${histPctCls(p)}" title="${i+1}ª vez"><small>${i+1}ª · ${a.date.slice(0,5)}</small>${p===null ? '<b>pendente</b>' : `<b>${fmtPct(p)}</b><em>${a.total}/${a.amt}</em>`}</span>`; }).join('');
+    const chips = x.f.attempts.map((a,i)=>{ const p = pctOf(a); return `${i?'<span class="seta">›</span>':''}<span class="tent ${histPctCls(p)}" title="${i+1}ª vez"><small>${i+1}ª · ${a.date.slice(0,5)}</small>${p===null ? '<b>pendente</b>' : `<b>${fmtPct(p)}</b><em>${a.total}/${a.amt}</em>`}${a.min ? `<em title="Tempo registrado${a.amt ? ': '+fmtRitmo(a.min/a.amt)+' min por questão' : ''}">⏱ ${fmtMin(a.min)}</em>` : ''}</span>`; }).join('');
     const ed = x.resp.length ? `<span class="cd-ed"><b>${Math.round((x.e+x.d)/x.n*100)}%</b> <small>${x.e} erro${x.e!==1?'s':''} · ${x.d} dúvida${x.d!==1?'s':''} em ${x.n}</small><span class="des-bar">${x.e?`<i style="width:${x.e/x.n*100}%;background:${AC_COR.erro}"></i>`:''}${x.d?`<i style="width:${x.d/x.n*100}%;background:${AC_COR.duvida}"></i>`:''}</span></span>` : '<span class="cd-ed"><small>ainda não resolvido</small></span>';
     return `<div class="cd-row" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}"><span class="cd-n"><b><span aria-hidden="true">${SUBJ_ICONE[x.sj]||''}</span> ${escapeHtml(x.nome)}</b><small>${x.sj} · ${x.n} questões${x.min ? ' · ⏱ '+fmtMin(x.min) : ''}</small></span><span class="hr-a">${chips}</span>${ed}<span class="cd-ev">${x.evo==null ? '' : `<span class="dl ${x.evo>=0?'up':'down'}">${x.evo>=0?'▲ +':'▼ '}${x.evo} pp</span>`}</span></div>`;
   };
   const mostra = dsCadTodos ? vis : vis.slice(0,30);
+  // na ordem da matéria, cada matéria abre com o resumo dela
+  const evo = O.ord==='padrao' ? dsEvolucao(filterAttemptsBySubject()) : null;
+  const cab = sj=>{ const e = evo[sj], d = e.pr1!=null ? difPp(e.pr1,e.pr2) : null; return `<div class="cd-mat"><b>${SUBJ_ICONE[sj]||''} ${SUBJECT_NAMES[sj]}</b><span>${e.nResp} de ${e.nTot} cadernos resolvidos</span><span>acerto na 1ª vez: <b>${fmtPct(e.p1)}</b></span><span>${e.nR ? `${e.nR} refeito${e.nR>1?'s':''}: ${fmtPct(e.pr1)} → ${fmtPct(e.pr2)} (${d>=0?'+':''}${d} pp)` : 'nenhum refeito ainda'}</span></div>`; };
   box.innerHTML = `<div class="hist-top"><div class="hist-resumo"><div><b>${fmtPct(q1 ? a1/q1*100 : null)}</b><span>acerto na 1ª vez</span></div><div><b>${resolv.length}<small>/${todos.length}</small></b><span>cadernos resolvidos</span></div><div><b>${refeitos.length}</b><span>refeitos</span></div></div>
       <div class="hist-tools"><input type="search" id="dsBusca" placeholder="Buscar caderno ou assunto" value="${escapeHtml(dsBuscaTxt)}"></div></div>
     <div class="chart-card"><div class="ac-fil" style="margin-top:0">
@@ -3561,7 +3627,7 @@ function renderDesCadernos(box, F){
       <label>Tamanho: <select data-cd="acCadTam">${dsOp(O.tam,[['1','qualquer'],['5','5 questões ou mais'],['10','10 ou mais'],['20','20 ou mais']])}</select></label>
       <label>Acerto na última vez: <select data-cd="histPct">${dsOp(O.pct,[['','qualquer'],['100','100%'],['90','acima de 90%'],['80','acima de 80%'],['70','acima de 70%'],['60','acima de 60%'],['lt60','abaixo de 60%']])}</select></label></div>
       <div class="chart-sub">Erros e dúvidas contam sobre as questões do próprio caderno, na resolução mais recente: 6 dúvidas em 10 questões (60%) pesam mais que 10 em 100 (10%).</div>
-      ${mostra.length ? `<div class="cd-hd"><span>Caderno</span><span>Cada vez que resolveu</span><span>Erros + dúvidas (última vez)</span><span>Evolução</span></div>${mostra.map(linha).join('')}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}
+      ${mostra.length ? `<div class="cd-hd"><span>Caderno</span><span>Cada vez que resolveu</span><span>Erros + dúvidas (última vez)</span><span>Evolução</span></div>${mostra.map((x,i)=>(evo && (!i || mostra[i-1].sj!==x.sj) ? cab(x.sj) : '')+linha(x)).join('')}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}
       ${vis.length>30 ? `<button type="button" class="subtab-btn" data-cdtodos style="margin-top:10px">${dsCadTodos ? 'Mostrar só os 30 primeiros' : 'Ver todos os '+vis.length+' cadernos'}</button>` : ''}</div>`;
   box.querySelectorAll('[data-cd]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.cd, el.value); renderDes(); }));
   const bt = box.querySelector('[data-cdtodos]'); if(bt) bt.addEventListener('click', ()=>{ dsCadTodos = !dsCadTodos; renderDes(); });
