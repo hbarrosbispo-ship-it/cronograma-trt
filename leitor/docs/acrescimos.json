@@ -8876,6 +8876,44 @@
      "html": "<h2>Trabalho em condições análogas à de escravo</h2><h3 data-inc=\"1\">Tutela coletiva: interesse difuso x individual homogêneo e legitimados (Lei 7.347/1985, Art. 5º; CF, Arts. 8º, III, e 129, III)</h3><p><b>O pedido da ação define o interesse</b></p><ul><li><b class=\"pista\">Difuso:</b> prevenir e fazer cessar a conduta (obrigação de fazer ou não fazer) e reparar o dano moral <b>coletivo</b>.</li><li><b class=\"pista\">Individual homogêneo:</b> reparar o dano de <b>cada trabalhador</b>, com verbas sonegadas e dano moral individual.</li></ul><p><b>Como distinguir os interesses transindividuais</b></p><table class=\"esq\"><tbody><tr><td>Interesse</td><td>Titulares</td><td>O que os une</td><td>Natureza</td></tr><tr><td>Difuso</td><td><b>Indeterminados</b></td><td>Circunstância de fato</td><td>Indivisível</td></tr><tr><td>Coletivo</td><td>Grupo determinável</td><td><b>Relação jurídica básica</b></td><td>Indivisível</td></tr><tr><td>Individual homogêneo</td><td>Grupo determinável</td><td><b>Origem comum</b></td><td><b>Divisível</b></td></tr></tbody></table><p><b>Quem pode propor a ação coletiva</b></p><ul><li><b class=\"pista\">MPT:</b> legitimado, mas <b>não é o único</b>.</li><li><b class=\"pista\">Sindicato:</b> defende direitos coletivos <b>ou individuais</b> da categoria, em questões judiciais ou administrativas.</li><li><b class=\"pista\">Outros do Art. 5º:</b> Defensoria Pública, entes públicos e associações que cumpram os requisitos legais.</li></ul><p class=\"obs\"><b>Na banca.</b> A FCC já tratou o trabalho em condições degradantes, sem especificar o pedido, como interesse individual homogêneo.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O trabalho escravo gera tutela de interesse metaindividual, cujo único legitimado à defesa é o Ministério Público do Trabalho.</span> <b class=\"ok\">Certo:</b> o MPT atua <b>dentre outros legitimados</b>.</li><li><span class=\"err\">O trabalho escravo gera interesse individual, cuja proteção não pode ser realizada pelo Ministério Público do Trabalho.</span> <b class=\"ok\">Certo:</b> o MPT <b>pode</b> defender interesses individuais homogêneos.</li><li><span class=\"err\">O interesse difuso tem como titular o grupo determinado dos trabalhadores resgatados.</span> <b class=\"ok\">Certo:</b> os titulares do difuso são <b>indeterminados</b>, ligados por circunstâncias de fato.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-21-DT Emprega Mais Mulheres",
+   "titulo": "DT Emprega + Mulheres: quando o local de amamentação é obrigatório, teletrabalho, jornada flexível e suspensão do contrato do pai",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Vestiários e local para guarda dos filhos"
+     },
+     "html": "<p><b>Como saber se a empresa é obrigada</b></p><ul><li><b class=\"pista\">Menos de 30 mulheres maiores de 16 anos:</b> <b>não é obrigada</b>, mesmo sem reembolso-creche.</li><li><b class=\"pista\">30 ou mais, sem reembolso-creche:</b> é obrigada.</li><li><b class=\"pista\">30 ou mais, com reembolso-creche completo:</b> fica desobrigada.</li><li><b class=\"pista\">30 ou mais, com reembolso-creche restrito:</b> <b>continua obrigada</b>. É o caso do benefício pago só às empregadas ou só até idade menor que 5 anos e 11 meses.</li></ul><p class=\"obs\"><b>Na banca.</b> A FCC descreve várias empresas e pergunta quais são obrigadas. Confira primeiro o número de mulheres e depois se o reembolso cobre homens e mulheres até 5 anos e 11 meses.</p>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Vestiários e local para guarda dos filhos"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Programa Emprega + Mulheres"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Proteção do trabalho do menor"
+     },
+     "html": "<h3 data-inc=\"2\">Teletrabalho, jornada flexível e suspensão do contrato do pai (Lei 14.457/2022, Arts. 2º, 7º, 8º e 17)</h3><p><b>Quem tem prioridade no teletrabalho e na flexibilização da jornada</b></p><ul><li>Empregados <b>e</b> empregadas, não só as mães.</li><li>Com filho, enteado ou pessoa sob guarda de até <b>6 anos</b>.</li><li>Com deficiência, <b>sem limite de idade</b>.</li></ul><p><b>O que a lei prevê</b></p><ul><li><b class=\"pista\">Teletrabalho:</b> <b>prioridade</b> na alocação das vagas, sem garantia de vaga.</li><li><b class=\"pista\">Flexibilização da jornada:</b> inclui banco de horas e horários flexíveis de entrada e saída. Considera a <b>vontade expressa</b> do empregado.</li><li><b class=\"pista\">Reembolso-creche:</b> filhos de até <b>5 anos e 11 meses</b>.</li></ul><p><b>Suspensão do contrato do pai</b></p><ul><li>Depende de <b>requisição formal</b> do empregado.</li><li>Cabe depois de encerrada a <b>licença-maternidade</b> da mãe.</li><li>Serve para cuidar dos filhos, acompanhar o desenvolvimento deles e apoiar o retorno da mãe ao trabalho.</li></ul><p class=\"obs\"><b>Comparação.</b> Na CLT (Art. 75-F), a prioridade no teletrabalho vai até 4 anos.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A prioridade no teletrabalho é só das empregadas com filhos pequenos.</span> <b class=\"ok\">Certo:</b> é de empregados <b>e</b> empregadas.</li><li><span class=\"err\">Pela Lei 14.457/2022, a prioridade vale para filhos de até 4 anos.</span> <b class=\"ok\">Certo:</b> até <b>6 anos</b>.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
