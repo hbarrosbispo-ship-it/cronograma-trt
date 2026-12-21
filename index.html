@@ -308,24 +308,33 @@
   .ed-tools button{background:#fff;border:1px solid var(--border);padding:5px 11px;border-radius:7px;font-size:12px;font-weight:bold;cursor:pointer;color:var(--gray);}
   .ed-tools button.on{background:var(--blue);color:#fff;border-color:var(--blue);}
   table.ed-tab{width:100%;border-collapse:collapse;font-size:13px;}
-  .cal-nav{display:flex;align-items:center;gap:10px;margin:6px 0 10px;flex-wrap:wrap}
-  .cal-nav button{border:1px solid var(--border,#d0d7e2);background:#fff;border-radius:6px;padding:5px 12px;cursor:pointer;font:inherit;color:#1F4E78}
-  .cal-nav .cal-mes{font-size:17px;font-weight:700;color:#1F4E78;min-width:170px;text-align:center}
-  .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-  .cal-hd{font-size:11px;font-weight:700;color:var(--gray,#6b7280);text-align:center;padding:2px 0;text-transform:uppercase}
-  .cal-dia{border:1px solid #dde3ec;border-radius:7px;background:#fff;min-height:92px;padding:4px 5px;display:flex;flex-direction:column;gap:3px;min-width:0}
-  .cal-dia.fora{background:#f6f8fb;opacity:.55}
-  .cal-dia.hoje{border:2px solid #305496}
-  .cal-dia.prova{background:#fdecec;border-color:#D64545}
-  .cal-num{font-size:12px;font-weight:700;color:#1F4E78;display:flex;justify-content:space-between;gap:4px}
-  .cal-num span{font-weight:400;color:var(--gray,#6b7280);font-size:10.5px}
-  .cal-t{font-size:11px;line-height:1.25;border-radius:4px;padding:2px 4px;border-left:3px solid #305496;background:#f1f5fb;color:#1f2937;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .cal-t.feito{opacity:.45;text-decoration:line-through}
-  .cal-t.simulado{background:#eef0f4;border-left-color:#6b7a90}
-  .cal-t.estudocaso{background:#e8f6ee;border-left-color:#27AE60}
-  .cal-t.leitura{background:#fdf3e4;border-left-color:#D68910}
-  .cal-leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--gray,#6b7280);margin-top:8px}
-  @media (max-width:700px){ .cal-dia{min-height:60px} .cal-t{font-size:9.5px;padding:1px 2px} }
+  .c2{width:min(100vw - 40px,1560px);margin-left:calc(50% - min(50vw - 20px,780px));}
+  .c2-topo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 10px;}
+  .c2-topo h2{margin:0;font-size:26px;color:var(--blue-dark);min-width:220px;text-align:center;} .c2-topo h2 span{font-weight:400;color:var(--gray);}
+  .c2-topo button{border:0;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);border-radius:20px;height:36px;min-width:36px;font:inherit;font-size:20px;line-height:1;color:var(--blue-dark);cursor:pointer;}
+  .c2-topo button:disabled{opacity:.35;cursor:default;} .c2-topo .c2-hj{font-size:13px;font-weight:bold;padding:0 16px;}
+  .c2-res{margin-left:auto;font-size:13px;color:var(--gray);}
+  .c2-fil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .c2-fil button{border:1px solid var(--c);background:var(--f);color:var(--c);border-radius:20px;padding:6px 13px;font:inherit;font-size:12.5px;cursor:pointer;} .c2-fil button.on{background:var(--c);color:#fff;}
+  .c2 .questoes{--c:#1F5F99;--f:#E8F1FA;} .c2 .leitura{--c:#96600A;--f:#FDF1DD;} .c2 .tudao{--c:#6B3FA0;--f:#F1EAFA;} .c2 .simulado{--c:#B03A2E;--f:#FCEBE9;} .c2 .estudo{--c:#1E7A45;--f:#E4F5EB;} .c2 .lembrete{--c:#56606E;--f:#EEF1F5;}
+  .c2-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:stretch;}
+  .c2-sh{font-size:12px;font-weight:bold;color:var(--gray);padding:0 4px;}
+  .c2-dia{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:10px;min-width:0;min-height:120px;}
+  .c2-dia.livre{background:transparent;box-shadow:none;border:1px dashed #D5DBE4;}
+  .c2-dia.hoje{outline:2px solid var(--blue);} .c2-dia.prova{background:#FCEBE9;}
+  .c2-h{display:flex;align-items:center;gap:6px;} .c2-h>b{font-size:20px;color:var(--blue-dark);line-height:1;} .c2-sem{font-size:11.5px;color:var(--gray);flex:1;}
+  .c2-ok{background:#2E9E5B;color:#fff;font-size:12px;font-weight:bold;border-radius:20px;padding:3px 9px;white-space:nowrap;}
+  .c2-par{background:#EEF1F5;color:#56606E;font-size:11px;border-radius:20px;padding:3px 8px;white-space:nowrap;}
+  .c2-tempo{font-size:11px;color:var(--gray);margin:4px 0 8px;} .c2-prova{font-weight:bold;color:#B03A2E;margin-top:10px;}
+  .c2-g{background:var(--f);border-radius:8px;padding:7px 8px;margin-top:6px;}
+  .c2-gt{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:bold;color:var(--c);margin-bottom:4px;} .c2-gt i{font-style:normal;margin-left:auto;}
+  .c2-t{display:flex;gap:6px;padding:4px 0;font-size:12.5px;line-height:1.35;color:#222;} .c2-t+.c2-t{border-top:1px solid rgba(0,0,0,.07);}
+  .c2-n{min-width:0;overflow-wrap:anywhere;} .c2-n small{display:block;font-size:11px;color:#5A6472;}
+  .c2-ck{flex:0 0 15px;height:15px;border:1.5px solid #A9B3C1;border-radius:50%;background:#fff;margin-top:1px;font-size:10px;line-height:12px;text-align:center;} .c2-ck.ok{background:#2E9E5B;border-color:#2E9E5B;color:#fff;font-weight:bold;}
+  .c2-leg{font-size:12px;color:var(--gray);margin-top:12px;}
+  body:has(#view-cronograma:not([style*="none"]) .c2) .stopwatch:not(:has(.running)){display:none;}
+  body:has(#view-cronograma:not([style*="none"]) .c2) .sync-top{position:absolute;}
+  @media (max-width:900px){ .c2-grid{grid-template-columns:1fr;} .c2-sh,.c2-nada,.c2-dia.livre{display:none;} .c2-dia{min-height:0;} .c2-res{margin-left:0;flex-basis:100%;} }
   table.ed-tab th{text-align:left;font-size:11px;color:var(--gray);text-transform:uppercase;padding:6px 8px;border-bottom:2px solid var(--border);}
   table.ed-tab td{padding:7px 8px;border-bottom:1px solid #EDF0F4;vertical-align:top;}
   .ed-badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;}
@@ -355,20 +364,22 @@
   .hist-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;flex:1 1 560px;}
   .hist-tools input[type=search]{padding:8px 14px;border:1px solid var(--border);border-radius:8px;flex:1 1 200px;min-width:0;font-family:inherit;font-size:13px;}
   @media (max-width:760px){ .hist-resumo{flex:1 1 100%;justify-content:space-between;} .hist-resumo>div{padding:0 10px;white-space:normal;} .hist-tools{flex-basis:100%;} .hist-tools input[type=search]{flex-basis:100%;} }
-  .des-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px;margin:8px 0 14px;}
-  .des-item{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:10px 14px;min-width:0;}
-  .des-l1{display:flex;align-items:center;gap:8px;font-size:13.5px;color:#222;}
-  .des-l1 b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-  .des-ic{font-size:18px;line-height:1;}
-  .des-pc{font-size:18px;font-weight:800;color:var(--blue-dark);}
+  .mt-hd,.mt-row summary{display:grid;grid-template-columns:26px minmax(150px,1.3fr) minmax(120px,1fr) repeat(5,62px);gap:4px 12px;align-items:center;}
+  .mt-hd{font-size:11px;font-weight:bold;color:var(--gray);padding:12px 10px 6px;border-bottom:2px solid var(--border);} .mt-hd span:nth-child(n+4){text-align:right;}
+  .mt-row{border-bottom:1px solid #EDF0F4;} .mt-row summary{cursor:pointer;list-style:none;padding:9px 10px;} .mt-row summary::-webkit-details-marker{display:none;}
+  .mt-row summary:hover,.mt-row[open] summary{background:#F3F6FB;} .mt-ic{font-size:18px;}
+  .mt-n b{font-size:13.5px;} .mt-n b::before{content:"▸ ";color:var(--gray);} .mt-row[open] .mt-n b::before{content:"▾ ";} .mt-n small,.mt-c small{display:block;font-size:11px;color:var(--gray);font-weight:400;}
+  .mt-c{text-align:right;font-size:14px;color:#444;} .mt-c.on{font-weight:800;color:var(--blue-dark);}
+  .mt-det{padding:12px 14px 16px 48px;font-size:12.5px;color:var(--gray);} .mt-dt{font-weight:bold;color:var(--blue-dark);font-size:13px;margin-bottom:8px;} .mt-dt small{font-weight:400;color:var(--gray);margin-left:6px;}
+  .mt-tr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(80px,1fr) 190px;gap:12px;align-items:center;padding:4px 0;font-size:12.5px;color:#222;} .mt-tb{display:flex;gap:2px;height:10px;} .mt-tb i{border-radius:3px;} .mt-tv{font-size:12px;} .mt-tv small{color:var(--gray);display:block;}
+  .mt-tp{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px;} .mt-tp span{border-left:3px solid var(--tc);background:#f6f8fb;border-radius:5px;padding:4px 10px;color:#222;}
+  .mt-card .subtab-btn,.chart-card>.subtab-btn{margin-top:10px;}
+  @media (max-width:760px){ .mt-hd{display:none;} .mt-row summary{grid-template-columns:26px repeat(5,minmax(0,1fr));} .mt-n{grid-column:2/-1;} .mt-row .des-bar{grid-column:1/-1;} .mt-c{text-align:left;grid-row:3;} .mt-c::after{display:block;font-size:10px;color:var(--gray);font-weight:400;} .mt-c:nth-child(4){grid-column:1/3;} .mt-c:nth-child(4)::after{content:"acerto";} .mt-c:nth-child(5)::after{content:"certeza";} .mt-c:nth-child(6)::after{content:"dúvida";} .mt-c:nth-child(7)::after{content:"erro";} .mt-c:nth-child(8)::after{content:"erro+dúv.";} .mt-det{padding-left:14px;} .mt-tr{grid-template-columns:1fr;gap:3px;} }
   .des-bar{display:flex;gap:2px;height:10px;margin:7px 0 5px;border-radius:4px;overflow:hidden;}
   .des-bar i{display:block;min-width:2px;}
   .des-l3{display:flex;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;font-size:11.5px;color:var(--gray);}
   .des-leg{font-style:normal;margin-left:8px;} .des-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px;}
   .chart-card .ac-cv canvas{max-height:none;}
-  .ac-tipos{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 12px;}
-  .ac-tipos>div{flex:1 1 180px;background:#f6f8fb;border-radius:8px;border-left:4px solid var(--tc);padding:8px 14px;font-size:12px;color:var(--gray);}
-  .ac-tipos b{display:block;font-size:20px;color:#222;line-height:1.2;}
   .ac-fil{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;margin:12px 0 4px;font-size:13px;color:var(--gray);}
   .ac-fil label{display:flex;gap:6px;align-items:center;}
   .ac-fil select{padding:6px 10px;border-radius:8px;border:1px solid var(--border);font-family:inherit;}
@@ -505,6 +516,7 @@ body > .wrap > .tab-bar{display:none}
     <div class="subtab-bar">
       <button class="subtab-btn" id="subtabDiaria">Visão diária</button>
       <button class="subtab-btn" id="subtabMateria">Visão por matéria</button>
+      <button class="subtab-btn" id="subtabCal">Calendário</button>
     </div>
 
     <span class="add-wrap">
@@ -593,7 +605,7 @@ body > .wrap > .tab-bar{display:none}
       <div id="historicoBox"></div>
     </div>
     <div id="acertos-content" style="display:none;">
-      <p class="note">Com certeza, com dúvida e erradas: por caderno, por semana e por matéria; no fim, onde e por que você mais erra. Os números vêm dos acertos registrados em cada caderno.</p>
+      <p class="note">Com certeza, com dúvida e erradas: por caderno, por semana e por matéria. Onde você mais erra (lei e capítulo) agora fica em Estatísticas › Desempenho por matéria. Os números vêm dos acertos registrados em cada caderno.</p>
       <div id="acertosBox"></div>
     </div>
     <div id="estatisticas-content" style="display:none;">
@@ -601,8 +613,8 @@ body > .wrap > .tab-bar{display:none}
     <div class="week-summary" id="statsSummaryCards"></div>
     <div class="charts-grid" id="statsChartsGrid"></div>
     <h3 class="des-tit">Desempenho por matéria</h3>
-    <p class="note">Percentual de acerto nas questões respondidas até agora. <span class="des-leg"><i style="background:#2E9E5B"></i>certeza <i style="background:#F0B429"></i>dúvida <i style="background:#D64545"></i>erro</span></p>
-    <div class="des-grid" id="chartsGrid"></div>
+    <p class="note">Quanto você acerta, erra e deixa em dúvida em cada matéria, em proporção às questões feitas nela. Clique em uma matéria para ver a lei e o capítulo em que mais erra. <span class="des-leg"><i style="background:#2E9E5B"></i>certeza <i style="background:#F0B429"></i>dúvida <i style="background:#D64545"></i>erro</span></p>
+    <div id="materiasBox"></div>
     </div>
   </div>
 
@@ -610,10 +622,8 @@ body > .wrap > .tab-bar{display:none}
     <div class="subtab-bar">
       <button class="subtab-btn" id="edSubGeral">Visão geral</button>
       <button class="subtab-btn" id="edSubItens">Itens do edital</button>
-      <button class="subtab-btn" id="edSubCal">Calendário</button>
     </div>
     <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="ritmoBox"></div></div>
-    <div id="edital-cal-content" style="display:none;"><div id="calBox"></div></div>
     <div id="edital-itens-content" style="display:none;">
       <p class="note">Conteúdo programático do edital (cargo 01, Analista Judiciário, Área Judiciária) item por item. Os itens se atualizam sozinhos: cada um é casado com as leituras do cronograma e com os títulos e sumários dos capítulos da biblioteca (📖 abre o trecho). Conta como estudado quando todas as leituras que o cobrem estão concluídas ou quando você já fez questões sobre o tema (filtro ou caderno concluído); só o que foi feito de fato entra na conta. Clique em um item ou em uma matéria para guardar anotações.</p>
     <div id="editalResumo"></div>
@@ -2389,7 +2399,11 @@ function renderActiveSubview(){
   if(btnDiaria) btnDiaria.classList.toggle('active', subview==='diaria');
   if(btnMateria) btnMateria.classList.toggle('active', subview==='materia');
 
-  if(subview==='materia'){
+  document.getElementById('subtabCal').classList.toggle('active', subview==='cal');
+
+  if(subview==='cal'){
+    renderCalendarioInto(panel);
+  } else if(subview==='materia'){
     renderMateriaInto(panel);
   } else {
     renderDiariaInto(panel);
@@ -3058,42 +3072,74 @@ document.getElementById('swApply').addEventListener('click', ()=>{
 const SUBJECTS = ['DCO','DA','DT','DPT','DCI','DPC','DCT','INF','PORT','RLM','DH','LEG','PCD'];
 const SUBJECT_NAMES = {DA:'Direito Administrativo', DCO:'Direito Constitucional', DCI:'Direito Civil', DPC:'Direito Processual Civil', DPT:'Direito Processual do Trabalho', DT:'Direito do Trabalho', DCT:'Direito Coletivo do Trabalho', INF:'Informática', PORT:'Português', RLM:'Raciocínio Lógico', DH:'Direitos Humanos', LEG:'Legislação (TRT-8, CNJ, CSJT)', PCD:'Pessoas com Deficiência'};
 
-function subjectStats(subj){
-  let totQ=0, totA=0, answered=0, seguros=0, duvida=0;
-  tasks.filter(t=>t.type==='Questões' && t.subj===subj).forEach(t=>{
-    const amt = effectiveAmount(t);
-    totQ += amt;
-    const v = acertosTotalStr(t);
-    if(v!==''){
-      totA += Math.min(Number(v), amt); answered += amt;
-      const segN = Math.min(Number(acertosSeguros(t)||0), amt);
-      seguros += segN;
-      duvida += Math.min(Number(acertosDuvida(t)||0), amt-segN);
-    }
-  });
-  return { totQ, totA, answered, seguros, duvida, pct: answered ? (totA/answered*100) : null };
-}
-
+// Filtros do Desempenho por matéria. "ord" ordena sempre pela proporção sobre as questões da própria matéria.
+const MT_ORD = [['edital','Ordem padrão'],['acerto','Mais acertos (%)'],['cert','Mais acertos com certeza (%)'],['erro','Mais erros (%)'],['duv','Mais dúvidas (%)'],['ed','Mais erros + dúvidas (%)'],['n','Mais questões feitas']];
+const MT_MIN = 10;   // com menos questões que isso a matéria não entra nos destaques
+const mtAbertas = new Set(); let mtTodos = false;
+function mtSigla(m){ return m==='Noções de Legislação' ? 'LEG' : (SUBJECTS.find(k=>SUBJECT_NAMES[k]===m) || ''); }
 function renderDesempenho(){
-  const grid = document.getElementById('chartsGrid');
-  const lst = SUBJECTS.map(sj=>({ sj, st:subjectStats(sj) }));
-  if(!lst.some(x=>x.st.answered)){
-    grid.innerHTML = '<div class="chart-empty">Ainda não há acertos registrados. Preencha os acertos nas atividades de questões do cronograma para ver o desempenho aqui.</div>';
-    return;
-  }
-  const seg = (n, tot, cor, rot)=> n ? `<i style="flex:${n};background:${cor}" title="${rot}: ${n} de ${tot} (${(n/tot*100).toFixed(1).replace('.',',')}%)"></i>` : '';
-  grid.innerHTML = lst.map(({sj,st})=>{
-    const e = st.answered - st.totA, n = st.answered;
-    return `<div class="des-item"><div class="des-l1"><span class="des-ic" aria-hidden="true">${SUBJ_ICONE[sj]||'📘'}</span><b>${SUBJECT_NAMES[sj]}</b><span class="des-pc">${n ? st.pct.toFixed(0)+'%' : '-'}</span></div>
-      ${n ? `<div class="des-bar">${seg(st.seguros,n,AC_COR.certeza,'Com certeza')}${seg(st.duvida,n,AC_COR.duvida,'Com dúvida')}${seg(e,n,AC_COR.erro,'Erros')}</div>
-      <div class="des-l3"><span>${st.seguros} com certeza · ${st.duvida} com dúvida · ${e} erros</span><span>${n} de ${st.totQ} questões</span></div>` : `<div class="des-l3"><span>Sem acertos registrados ainda</span><span>${st.totQ} questões</span></div>`}</div>`;
+  const box = document.getElementById('materiasBox'); if(!box) return;
+  acCarregarErros();
+  const F = { mat:lsGet('mtMat','*'), ord:lsGet('mtOrd','ed'), per:lsGet('mtPer','0'), conta:lsGet('mtConta','ed'), tipo:lsGet('mtTipo','*') };
+  const h = new Date(), corte = Number(F.per) ? new Date(h.getFullYear(), h.getMonth(), h.getDate()-Number(F.per)) : null;
+  const dentro = dt=>!corte || dt>=corte;
+  const base = SUBJECTS.map(sj=>{
+    const r = { sj, n:0, c:0, d:0, e:0 };
+    tasks.forEach(t=>{
+      if(t.type!=='Questões' || t.subj!==sj || acertosTotalStr(t)==='' || !dentro(parseBR(effectiveDate(t)))) return;
+      const amt = effectiveAmount(t)||0, c = Math.min(Number(acertosSeguros(t)||0), amt), d = Math.min(Number(acertosDuvida(t)||0), amt-c);
+      r.n += amt; r.c += c; r.d += d; r.e += amt-c-d;
+    });
+    return r;
+  });
+  const val = { acerto:x=>(x.c+x.d)/x.n, cert:x=>x.c/x.n, erro:x=>x.e/x.n, duv:x=>x.d/x.n, ed:x=>(x.e+x.d)/x.n, n:x=>x.n };
+  const pc = v=>Math.round(v*100)+'%';
+  const lst = base.filter(x=>F.mat==='*' || x.sj===F.mat);
+  if(val[F.ord]) lst.sort((a,b)=>(a.n?0:1)-(b.n?0:1) || (a.n && b.n ? val[F.ord](b)-val[F.ord](a) : 0));
+  // erros e dúvidas dos compilados, já com os filtros
+  const carregando = acErrosCache===null;
+  const noPeriodo = (acErrosCache||[]).map(e=>({...e, sj:mtSigla(e.m)})).filter(e=>e.sj && (!corte || dentro(new Date(e.d+'T00:00'))));
+  const erros = noPeriodo.filter(e=>(F.conta==='ed' || (F.conta==='e' ? e.r==='erro' : e.r==='duvida')) && (F.tipo==='*' || e.tp===F.tipo));
+  const rot = { ed:'erros e dúvidas', e:'erros', d:'dúvidas' }[F.conta];
+  const trechos = itens=>{ const m = {}; itens.forEach(e=>(e.tm.length?e.tm:['Sem dispositivo (conceitual)']).forEach(t=>{ const k = e.sj+'|'+t, c = m[k] = m[k] || { sj:e.sj, nome:t.replace(/^Tópicos: /,''), e:0, d:0 }; if(e.r==='erro') c.e++; else c.d++; }));
+    return Object.values(m).sort((a,b)=>(b.e+b.d)-(a.e+a.d) || b.e-a.e); };
+  const barras = (ls, tot, comSigla)=>{ const mx = Math.max(1, ...ls.map(x=>x.e+x.d)); return ls.map(x=>`<div class="mt-tr"><span class="mt-tn">${comSigla?`<b>${x.sj}</b> `:''}${escapeHtml(x.nome)}</span><span class="mt-tb"><i style="width:${x.e/mx*100}%;background:${AC_COR.erro}"></i><i style="width:${x.d/mx*100}%;background:${AC_COR.duvida}"></i></span><span class="mt-tv">${[x.e?x.e+(x.e>1?' erros':' erro'):'', x.d?x.d+(x.d>1?' dúvidas':' dúvida'):''].filter(Boolean).join(' · ')}${tot?` <small>${pc((x.e+x.d)/tot)} dos registros</small>`:''}</span></div>`).join(''); };
+  const op = (v, ls)=>ls.map(o=>`<option value="${o[0]}" ${v===o[0]?'selected':''}>${o[1]}</option>`).join('');
+  const nT = t=>noPeriodo.filter(e=>e.tp===t).length, temTipo = noPeriodo.some(e=>e.tp) || F.tipo!=='*';
+  // destaques: respondem direto onde acerta mais, erra mais e tem mais dúvida
+  const bons = base.filter(x=>x.n>=MT_MIN), melhor = f=>bons.slice().sort((a,b)=>val[f](b)-val[f](a))[0];
+  const dest = (f, tit, cor, sub)=>{ const x = melhor(f); return x ? `<div class="week-card"><div class="w-title">${tit}</div><div class="w-time" style="color:${cor}">${pc(val[f](x))}</div><div class="w-sub"><b>${SUBJECT_NAMES[x.sj]}</b><br>${sub(x)} de ${x.n} questões</div></div>` : ''; };
+  const col = (k, v, n)=>`<span class="mt-c ${k===F.ord?'on':''}">${pc(v)}<small>${n}</small></span>`;
+  const linhas = lst.map(x=>{
+    const nome = `<span class="mt-ic" aria-hidden="true">${SUBJ_ICONE[x.sj]||'📘'}</span><span class="mt-n"><b>${SUBJECT_NAMES[x.sj]}</b><small>${x.n} questões feitas</small></span>`;
+    if(!x.n) return F.mat==='*' ? '' : `<div class="chart-empty">Nenhuma questão registrada em ${SUBJECT_NAMES[x.sj]} com esse filtro.</div>`;
+    const meus = erros.filter(e=>e.sj===x.sj), tr = trechos(meus), comTp = meus.filter(e=>e.tp);
+    const seg = (n, cor, r)=>n ? `<i style="flex:${n};background:${cor}" title="${r}: ${n} de ${x.n}"></i>` : '';
+    return `<details class="mt-row" data-sj="${x.sj}" ${mtAbertas.has(x.sj) || F.mat!=='*' ? 'open' : ''}><summary>${nome}<span class="des-bar">${seg(x.c,AC_COR.certeza,'Com certeza')}${seg(x.d,AC_COR.duvida,'Com dúvida')}${seg(x.e,AC_COR.erro,'Erros')}</span>
+      ${col('acerto',(x.c+x.d)/x.n,x.c+x.d)}${col('cert',x.c/x.n,x.c)}${col('duv',x.d/x.n,x.d)}${col('erro',x.e/x.n,x.e)}${col('ed',(x.e+x.d)/x.n,x.e+x.d)}</summary>
+      <div class="mt-det">${carregando ? 'Carregando os erros dos compilados...' : !meus.length ? `Nenhum registro de ${rot} nos compilados desta matéria com esse filtro.` : `<div class="mt-dt">Onde mais erra: lei e capítulo <small>${meus.length} ${rot} nos compilados</small></div>
+        ${comTp.length ? `<div class="mt-tp">${AC_TIPOS.map(t=>`<span style="--tc:${AC_TIPO_COR[t]}">${t} <b>${comTp.filter(e=>e.tp===t).length}</b></span>`).join('')}<small>de ${comTp.length} com tipo registrado</small></div>` : ''}${barras(F.mat==='*' ? tr.slice(0,8) : tr, meus.length)}${F.mat==='*' && tr.length>8 ? `<button type="button" class="subtab-btn" data-mat="${x.sj}">Ver os ${tr.length} trechos</button>` : ''}`}</div></details>`;
   }).join('');
+  const tr = trechos(erros);
+  box.innerHTML = `<div class="week-summary">${dest('acerto','Onde mais acerta',AC_COR.certeza,x=>(x.c+x.d)+' acertos')}${dest('erro','Mais erros em proporção',AC_COR.erro,x=>x.e+' erros')}${dest('duv','Mais dúvidas em proporção','#8A6508',x=>x.d+' dúvidas')}</div>
+    <div class="chart-card mt-card"><div class="ac-fil" style="margin-top:0">
+      <label>Matéria: <select data-mt="mtMat">${op(F.mat,[['*','Todas']].concat(SUBJECTS.map(k=>[k,SUBJECT_NAMES[k]])))}</select></label>
+      <label>Ordenar por: <select data-mt="mtOrd">${op(F.ord,MT_ORD)}</select></label>
+      <label>Período: <select data-mt="mtPer">${op(F.per,[['0','todo o cronograma'],['7','últimos 7 dias'],['15','últimos 15 dias'],['30','últimos 30 dias'],['60','últimos 60 dias']])}</select></label>
+      <label>Na lei e capítulo, contar: <select data-mt="mtConta">${op(F.conta,[['ed','erros + dúvidas'],['e','só erros'],['d','só dúvidas']])}</select></label>
+      ${temTipo ? `<label>Tipo: <select data-mt="mtTipo">${op(F.tipo,[['*','todos']].concat(AC_TIPOS.map(t=>[t,t+' ('+nT(t)+')'])))}</select></label>` : ''}</div>
+      ${base.some(x=>x.n) ? `<div class="mt-hd"><span></span><span>Matéria</span><span></span><span>Acerto</span><span>Certeza</span><span>Dúvida</span><span>Erro</span><span>Erro + dúvida</span></div>${linhas}` : '<div class="chart-empty">Nenhum acerto registrado nesse período.</div>'}</div>
+    ${F.mat==='*' && tr.length ? `<div class="chart-card" style="margin-top:14px"><h3>Onde mais erra: lei e capítulo</h3><div class="chart-sub">Os trechos com mais ${rot}, em todas as matérias. Vem dos compilados de revisão, por isso a soma pode ser menor que a dos cadernos.</div>${barras(mtTodos ? tr : tr.slice(0,12), 0, true)}${tr.length>12 ? `<button type="button" class="subtab-btn" data-tr>${mtTodos ? 'Mostrar só os 12 primeiros' : 'Ver todos os '+tr.length+' trechos'}</button>` : ''}</div>` : ''}`;
+  box.querySelectorAll('[data-mt]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.mt, el.value); renderDesempenho(); }));
+  box.querySelectorAll('[data-mat]').forEach(b=>b.addEventListener('click', ()=>{ lsSet('mtMat', b.dataset.mat); renderDesempenho(); }));
+  if(F.mat==='*') box.querySelectorAll('details.mt-row').forEach(d=>d.addEventListener('toggle', ()=>{ if(d.open) mtAbertas.add(d.dataset.sj); else mtAbertas.delete(d.dataset.sj); }));
+  const bt = box.querySelector('[data-tr]'); if(bt) bt.addEventListener('click', ()=>{ mtTodos = !mtTodos; renderDesempenho(); });
 }
 
 function refreshEditalIfVisible(){ const el=document.getElementById('view-edital'); if(!el || el.style.display==='none') return;
-  // Visão geral, Itens e Calendário acompanham o cronograma: qualquer mudança nas tarefas redesenha a subaba aberta.
+  // Visão geral e Itens acompanham o cronograma: qualquer mudança nas tarefas redesenha a subaba aberta.
   const sub = lsGet('editalSub','geral');
-  if(sub==='cal') renderCalendario(); else if(sub==='itens') renderEdital(); else renderGeral();
+  if(sub==='itens') renderEdital(); else renderGeral();
 }
 function refreshDesempenhoIfVisible(){
   if(document.getElementById('view-desempenho').style.display !== 'none'){
@@ -3346,46 +3392,74 @@ function renderGeral(){
   try{ const rb = document.getElementById('ritmoBox'); if(rb) rb.innerHTML = ritmosHtml(); }catch(e){}
 }
 function isSimulado(t){ return t.type==='Simulado' || (t.type==='Questões' && /^Simulado/.test(t.desc||'')); }
-// ---------- Calendário (Edital > Calendário): todas as tarefas por dia, mês a mês ----------
-function renderCalendario(){
-  const box = document.getElementById('calBox'); if(!box) return;
-  const hoje = new Date(); const h0 = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
-  let ym = lsGet('calMes','');
-  if(!/^\d{4}-\d{2}$/.test(ym)) ym = h0.getFullYear()+'-'+String(h0.getMonth()+1).padStart(2,'0');
-  const [Y,M] = ym.split('-').map(Number);
-  const porDia = {}, temFlash = {};
-  tasks.forEach(t=>{ const d = effectiveDate(t); if(t.type==='Flashcards'){ temFlash[d]=(temFlash[d]||0)+effectiveEffort(t); return; } (porDia[d]=porDia[d]||[]).push(t); });
-  const ini = new Date(Y, M-1, 1); const off = (ini.getDay()+6)%7; // segunda primeiro
-  const start = new Date(Y, M-1, 1-off);
-  const nomes = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
-  let cells = ['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'].map(d=>`<div class="cal-hd">${d}</div>`).join('');
-  const prova = parseBR(DATA_PROVA);
-  for(let i=0;i<42;i++){
-    const dt = new Date(start.getFullYear(), start.getMonth(), start.getDate()+i);
-    if(i>=35 && dt.getMonth()!==M-1) break;
-    const d = fmtBR(dt);
-    const lst = (porDia[d]||[]).slice().sort((a,b)=>taskSortKey(a)-taskSortKey(b)); // mesma ordem da visão diária
-    const tot = lst.reduce((s,t)=>s+effectiveEffort(t),0) + (temFlash[d]||0);
-    const cls = ['cal-dia', dt.getMonth()!==M-1?'fora':'', +dt===+h0?'hoje':'', +dt===+prova?'prova':''].join(' ');
-    const itens = lst.map(t=>{
-      const tc = t.type==='Leitura' ? 'leitura' : (isSimulado(t) ? 'simulado' : (t.type==='Estudo de Caso' ? 'estudocaso' : ''));
-      const feito = lsGet('status_'+t.id,'Pendente')==='Concluído';
-      const cor = (t.subj && t.subj!=='-' && SUBJ_COLORS[t.subj]) ? `border-left-color:${SUBJ_COLORS[t.subj]}` : '';
-      const nome = effectiveDesc(t);
-      const rot = (t.subj && t.subj!=='-' ? '<b>'+t.subj+'</b> ' : '') + escapeHtml(String(nome).replace(/^Refazer (Filtro |Caderno - )/,'').replace(/^Estudo de Caso: /,'EC: '));
-      return `<div class="cal-t ${tc} ${feito?'feito':''}" style="${cor}" title="${escapeHtml((t.subj&&t.subj!=='-'?t.subj+' · ':'')+nome+' · ~'+fmtMin(effectiveEffort(t)))}">${rot}</div>`;
-    }).join('');
-    cells += `<div class="${cls}"><div class="cal-num">${dt.getDate()}${+dt===+prova?' · PROVA':''}${lst.length?`<span>~${fmtMin(tot)}</span>`:''}</div>${itens}</div>`;
-  }
-  box.innerHTML = `<div class="cal-nav"><button type="button" onclick="calMudar(-1)">◀</button><span class="cal-mes">${nomes[M-1]} ${Y}</span><button type="button" onclick="calMudar(1)">▶</button><button type="button" onclick="calMudar(0)">Hoje</button></div>
-    <div class="cal-grid">${cells}</div>
-    <div class="cal-leg"><span>Borda colorida = matéria</span><span style="color:#D68910">■ leitura</span><span style="color:#6b7a90">■ simulado</span><span style="color:#27AE60">■ estudo de caso</span><span>Riscado = concluído · o tempo do dia inclui os flashcards</span></div>`;
+// ---------- Calendário (Cronograma > Calendário): só os dias do mês, com as tarefas de cada dia separadas por tipo ----------
+const CAL_TIPOS = [ // na ordem em que aparecem dentro do dia
+  ['tudao','Tudão','📚'], ['leitura','Leitura','📖'], ['questoes','Questões','✏️'], ['simulado','Simulado','⏱️'], ['estudo','Estudo de caso','🖊️'], ['lembrete','Lembrete','🔔']
+];
+let calYM = '', calSo = '';   // mês aberto (vazio = o atual) e tipo filtrado
+function calTipo(t){
+  const d = effectiveDesc(t);
+  if(isSimulado(t)) return 'simulado';
+  if(t.type==='Estudo de Caso') return 'estudo';
+  if(/^lembrete/i.test(d)) return 'lembrete';
+  if(t.type==='Questões') return 'questoes';
+  return /tud[ãa]o|tud[õo]es/i.test(d) ? 'tudao' : 'leitura';
+}
+function calNome(t){
+  let n = String(effectiveDesc(t)).replace(/^(Refazer|Fazer) Caderno - /i,'').replace(/^Simulado:\s*/,'').replace(/^Estudo de Caso( FCC)?( \([^)]*\))?:?\s*/,'').replace(/^LEMBRETE:\s*/i,'')
+    .replace(/^Leitura do tudão( \(trechos?\))?:\s*/i,'').replace(/^Revisão leve do tudão:\s*(.*)$/i,'$1, revisão leve').replace(/\s*\(montar em janeiro\)/i,'').trim() || effectiveDesc(t);
+  const sj = t.subj && t.subj!=='-' ? t.subj : '';
+  const m = sj ? new RegExp('^'+sj+'(?=[\\s,(]|$)','i').exec(n) : null;
+  if(m) n = n.slice(m[0].length).replace(/^[\s,]+/,'');
+  return (sj ? `<b style="color:${SUBJ_COLORS[sj]||'#305496'}">${sj}</b> ` : '') + escapeHtml(n);
 }
 function calMudar(n){
-  if(n===0){ lsSet('calMes',''); renderCalendario(); return; }
-  const hoje = new Date(); let ym = lsGet('calMes','') || (hoje.getFullYear()+'-'+String(hoje.getMonth()+1).padStart(2,'0'));
-  let [Y,M] = ym.split('-').map(Number); M += n; if(M<1){M=12;Y--;} if(M>12){M=1;Y++;}
-  lsSet('calMes', Y+'-'+String(M).padStart(2,'0')); renderCalendario();
+  if(n===0){ calYM = ''; renderActiveSubview(); return; }
+  const [Y,M] = calMesAberto().split('-').map(Number), d = new Date(Y, M-1+n, 1);
+  calYM = d.getFullYear()+'-'+pad(d.getMonth()+1); renderActiveSubview();
+}
+function calMesAberto(){ const h = new Date(); return calYM || h.getFullYear()+'-'+pad(h.getMonth()+1); }
+function calFiltrar(k){ calSo = calSo===k ? '' : k; renderActiveSubview(); }
+function renderCalendarioInto(panel){
+  const h = new Date(), h0 = new Date(h.getFullYear(), h.getMonth(), h.getDate()), prova = parseBR(DATA_PROVA);
+  const ym = calMesAberto(), [Y,M] = ym.split('-').map(Number);
+  const porDia = {}, flash = {}, cont = {}; let min = ym, max = ym, feitas = 0, total = 0;
+  tasks.forEach(t=>{
+    const d = effectiveDate(t), p = (d||'').split('/'); if(p.length!==3) return;
+    const k = p[2]+'-'+p[1]; if(k<min) min = k; if(k>max) max = k;
+    if(k!==ym) return;
+    if(t.type==='Flashcards'){ flash[d] = (flash[d]||0) + effectiveEffort(t); return; }
+    const x = { t, tp:calTipo(t), ok:lsGet('status_'+t.id,'Pendente')==='Concluído' };
+    (porDia[d] = porDia[d]||[]).push(x); cont[x.tp] = (cont[x.tp]||0)+1; total++; if(x.ok) feitas++;
+  });
+  if(calSo && !cont[calSo]) calSo = '';
+  const vazias = (new Date(Y, M-1, 1).getDay()+6)%7, ult = new Date(Y, M, 0).getDate(); // segunda primeiro
+  const sem = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+  let cel = '<div class="c2-nada"></div>'.repeat(vazias);
+  for(let i=1;i<=ult;i++){
+    const dt = new Date(Y, M-1, i), d = fmtBR(dt), ehProva = +dt===+prova;
+    const lst = (porDia[d]||[]).slice().sort((a,b)=>taskSortKey(a.t)-taskSortKey(b.t));
+    const ok = lst.filter(x=>x.ok).length, fim = lst.length>0 && ok===lst.length;
+    const tot = lst.reduce((s,x)=>s+effectiveEffort(x.t),0) + (flash[d]||0);
+    const grupos = CAL_TIPOS.filter(g=>!calSo || g[0]===calSo).map(([k,rot,ic])=>{
+      const g = lst.filter(x=>x.tp===k); if(!g.length) return '';
+      return `<div class="c2-g ${k}"><div class="c2-gt"><span aria-hidden="true">${ic}</span>${rot}${g.length>1?`<i>${g.length}</i>`:''}</div>${g.map(x=>{
+        const a = effectiveAmount(x.t), q = a ? a+' '+(x.t.type==='Leitura' ? 'pág.' : a===1 ? 'questão' : 'questões')+' · ' : '';
+        return `<div class="c2-t" title="${escapeHtml(effectiveDesc(x.t))}"><span class="c2-ck${x.ok?' ok':''}" title="${x.ok?'Concluído':'Pendente'}">${x.ok?'✓':''}</span><span class="c2-n">${calNome(x.t)}<small>${q}~${fmtMin(effectiveEffort(x.t))}</small></span></div>`; }).join('')}</div>`;
+    }).join('');
+    cel += `<div class="c2-dia${+dt===+h0?' hoje':''}${fim?' fim':''}${ehProva?' prova':''}${lst.length||ehProva?'':' livre'}"><div class="c2-h"><b>${i}</b><span class="c2-sem">${sem[dt.getDay()]}${+dt===+h0?' · hoje':''}</span>
+      ${fim ? '<span class="c2-ok" title="Todas as tarefas do dia concluídas">✓ OK</span>' : (ok ? `<span class="c2-par" title="${ok} de ${lst.length} tarefas concluídas">${ok} de ${lst.length}</span>` : '')}</div>
+      ${ehProva ? '<div class="c2-prova">🎯 PROVA</div>' : ''}${lst.length ? `<div class="c2-tempo">~${fmtMin(tot)} no dia</div>` : ''}${grupos}</div>`;
+  }
+  panel.innerHTML = `<div class="c2"><div class="c2-topo">
+      <button type="button" onclick="calMudar(-1)" ${ym<=min?'disabled':''} aria-label="Mês anterior">‹</button>
+      <h2>${MONTH_NAMES[pad(M)]} <span>${Y}</span></h2>
+      <button type="button" onclick="calMudar(1)" ${ym>=max?'disabled':''} aria-label="Próximo mês">›</button>
+      <button type="button" class="c2-hj" onclick="calMudar(0)">Hoje</button>
+      <span class="c2-res">${feitas} de ${total} tarefas concluídas no mês</span></div>
+    <div class="c2-fil">${CAL_TIPOS.filter(g=>cont[g[0]]).map(([k,rot,ic])=>`<button type="button" class="${k}${calSo===k?' on':''}" aria-pressed="${calSo===k}" onclick="calFiltrar('${k}')" title="${calSo===k?'Mostrar todos os tipos':'Mostrar só '+rot.toLowerCase()}">${ic} ${rot} <b>${cont[k]}</b></button>`).join('')}</div>
+    <div class="c2-grid"><div class="c2-sh">Segunda</div><div class="c2-sh">Terça</div><div class="c2-sh">Quarta</div><div class="c2-sh">Quinta</div><div class="c2-sh">Sexta</div><div class="c2-sh">Sábado</div><div class="c2-sh">Domingo</div>${cel}</div>
+    <div class="c2-leg">O <b>✓ OK</b> aparece quando todas as tarefas do dia estão concluídas. Os flashcards diários entram só no tempo do dia. Clique em um tipo para ver só ele.</div></div>`;
 }
 function ritmoOrdenar(tp){
   const ord = (lsGet('ritmoOrdem','')||'').split('|');
@@ -3421,7 +3495,7 @@ function ritmosHtml(){
 }
 
 // ---------- Desempenho: acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
-let acModo = lsGet('acModo','erro'), acCharts = {}, acSel = lsGet('acSel','*'), acErrosCache = null, acErrosLoading = false;
+let acCharts = {}, acSel = lsGet('acSel','*'), acErrosCache = null, acErrosLoading = false;
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
 const AC_TIPOS = ['Lei seca','Jurisprudência','Doutrina'];
 // filtros da tabela de cadernos: o que contar, ordem do %, tamanho mínimo e se mostra as resoluções repetidas
@@ -3461,14 +3535,13 @@ function acCarregarErros(){
   Promise.all([pDados, pCap]).then(([lista])=>{
     acErrosCache = lista.map(e=>({ ...e, tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
     acErrosLoading = false;
-    try{ renderAcertos(); }catch(e){}
+    try{ refreshEstatisticasIfVisible(); }catch(e){}
   });
 }
 function renderAcertos(){
   const box = document.getElementById('acertosBox'); if(!box) return;
   Object.values(acCharts).forEach(c=>c.destroy()); acCharts = {};
   box.innerHTML = '';
-  acCarregarErros();
   const dados = acertosPorSemana();
   const semanas = weekNamesInOrder().filter(w=>dados[w]);
   if(!semanas.length){ box.innerHTML = '<div class="chart-empty">Ainda não há acertos registrados nos cadernos.</div>'; return; }
@@ -3504,9 +3577,6 @@ function renderAcertos(){
     return `<tr><td><b>${rot[i]}</b></td>${cel}<td><b>${t.c+t.d+t.e}</b> <span style="font-size:11px;color:var(--gray)">${(t.c+t.d+t.e)?((t.c+t.d)/(t.c+t.d+t.e)*100).toFixed(0):0}%</span></td></tr>`; }).join('');
   box.insertAdjacentHTML('beforeend', `<div class="chart-card" style="margin-top:14px;overflow-x:auto"><h3>Questões por semana e matéria</h3><div class="chart-sub">Total de questões; ao lado, <span style="color:${AC_COR.certeza}">certeza</span>·<span style="color:#B7860B">dúvida</span>·<span style="color:${AC_COR.erro}">erro</span></div>
     <table class="ed-tab" style="margin-top:8px"><thead><tr><th>Semana</th>${cab}<th>Total</th></tr></thead><tbody>${linhas}</tbody></table></div>`);
-  // erros
-  box.insertAdjacentHTML('beforeend', '<h3 style="margin:26px 0 4px;color:var(--blue-dark)">Onde você erra</h3><div class="note" style="margin-top:0">Baseado nos erros e dúvidas dos compilados de revisão; o tipo (lei seca, doutrina ou jurisprudência) vem do que você marcou ao errar cada questão.</div><div id="acErrosBox"></div>');
-  renderAcErros(document.getElementById('acErrosBox'));
 }
 // Cadernos ordenados pelo peso dos erros e das dúvidas em relação ao nº de questões do próprio caderno
 function renderAcCadernos(box){
@@ -3516,9 +3586,9 @@ function renderAcCadernos(box){
   SUBJECTS.forEach(sj=>{ if(!data[sj] || (acSel!=='*' && acSel!==sj)) return;
     Object.values(data[sj]).forEach(f=>{
       if(/\(simulado offline\)/i.test(f.nome)) return; // o simulado offline do RI não entra nesta lista
-      const resp = f.attempts.map((a,i)=>({...a, vez:i+1})).filter(a=>a.total!==null && a.amt); if(!resp.length) return;
+      const resp = f.attempts.filter(a=>a.total!==null && a.amt); if(!resp.length) return;
       // sem repetidos: só a resolução mais recente de cada caderno
-      (acCad.rep ? resp : resp.slice(-1)).forEach(a=>lst.push({ sj, nome:f.nome, n:a.amt, d:a.d, e:Math.max(0, a.amt-a.c-a.d), vez:a.vez, date:a.date }));
+      (acCad.rep ? resp : resp.slice(-1)).forEach(a=>lst.push({ sj, nome:f.nome, n:a.amt, d:a.d, e:Math.max(0, a.amt-a.c-a.d) }));
     }); });
   const val = x=>acCad.ord==='e' ? x.e : acCad.ord==='d' ? x.d : x.e+x.d, p = x=>val(x)/x.n*100, sg = acCad.dir==='asc' ? 1 : -1;
   const vis = lst.filter(x=>val(x)>0 && x.n>=Number(acCad.tam)).sort((a,b)=>sg*(p(a)-p(b)) || sg*(val(a)-val(b)));
@@ -3531,58 +3601,13 @@ function renderAcCadernos(box){
       <label>Ordem: <select data-c="dir">${op(acCad.dir,[['desc','% da maior para a menor'],['asc','% da menor para a maior']])}</select></label>
       <label>Tamanho: <select data-c="tam">${op(acCad.tam,[['1','todos os cadernos'],['5','5 questões ou mais'],['10','10 questões ou mais'],['20','20 questões ou mais']])}</select></label>
       <label class="hist-chk" title="Desmarcado: só a resolução mais recente de cada caderno"><input type="checkbox" data-rep ${acCad.rep?'checked':''}> Mostrar cadernos repetidos</label></div>
-    ${mostra.length ? `<table class="ed-tab ac-cad"><thead><tr><th>Caderno</th><th>Tentativa</th><th>Questões</th><th>Erros</th><th>Dúvidas</th><th>Erros + dúvidas</th></tr></thead><tbody>${mostra.map(x=>`<tr><td><span aria-hidden="true">${SUBJ_ICONE[x.sj]||''}</span> ${escapeHtml(x.nome)}</td><td>${x.vez}ª · ${x.date.slice(0,5)}</td><td>${x.n}</td>${cel(x.e,x,acCad.ord==='e')}${cel(x.d,x,acCad.ord==='d')}
+    ${mostra.length ? `<table class="ed-tab ac-cad"><thead><tr><th>Caderno</th><th>Questões</th><th>Erros</th><th>Dúvidas</th><th>Erros + dúvidas</th></tr></thead><tbody>${mostra.map(x=>`<tr><td><span aria-hidden="true">${SUBJ_ICONE[x.sj]||''}</span> ${escapeHtml(x.nome)}</td><td>${x.n}</td>${cel(x.e,x,acCad.ord==='e')}${cel(x.d,x,acCad.ord==='d')}
       <td>${acCad.ord==='ed'?'<b>':''}${Math.round((x.e+x.d)/x.n*100)}%${acCad.ord==='ed'?'</b>':''} <small>${x.e+x.d} de ${x.n}</small><div class="des-bar" title="${x.e} erros e ${x.d} dúvidas em ${x.n} questões">${x.e?`<i style="width:${x.e/x.n*100}%;background:${AC_COR.erro}"></i>`:''}${x.d?`<i style="width:${x.d/x.n*100}%;background:${AC_COR.duvida}"></i>`:''}</div></td></tr>`).join('')}</tbody></table>
     ${vis.length>10 ? `<button type="button" class="subtab-btn" data-todos style="margin-top:10px">${acCad.todos ? 'Mostrar só os 10 primeiros' : 'Ver todos os '+vis.length+' cadernos'}</button>` : ''}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>`;
   box.querySelectorAll('[data-c]').forEach(el=>el.addEventListener('change', ()=>{ const k = el.dataset.c; acCad[k] = el.value; lsSet({ord:'acCadOrd',dir:'acCadDir',tam:'acCadTam'}[k], el.value); renderAcCadernos(box); }));
   box.querySelector('[data-rep]').addEventListener('change', ev=>{ acCad.rep = ev.target.checked; lsSet('acCadRep', acCad.rep?'1':''); renderAcCadernos(box); });
   const bt = box.querySelector('[data-todos]'); if(bt) bt.addEventListener('click', ()=>{ acCad.todos = !acCad.todos; renderAcCadernos(box); });
 }
-function acAlt(n){ return Math.max(90, n*26+56); }   // altura do gráfico de barras deitadas, sem sobra embaixo
-function renderAcErros(box){
-  if(acErrosCache===null){ box.innerHTML = '<div class="chart-empty">Carregando os erros dos compilados...</div>'; return; }
-  if(!acErrosCache.length){ box.innerHTML = '<div class="chart-empty">Ainda não há erros nos compilados.</div>'; return; }
-  const ambos = acModo==='ambos';
-  const todos = acErrosCache.filter(e=>e.r==='erro' || (ambos && e.r==='duvida'));
-  const nE = todos.filter(e=>e.r==='erro').length, nD = todos.length - nE;
-  box.insertAdjacentHTML('beforeend', `<div class="ed-tools" style="margin:6px 0 0"><button data-acm="erro" class="${ambos?'':'on'}">Só erros</button><button data-acm="ambos" class="${ambos?'on':''}">Erros + acertos com dúvida</button></div>`);
-  box.querySelectorAll('[data-acm]').forEach(b=>b.addEventListener('click', ()=>{ acModo = b.dataset.acm; lsSet('acModo', acModo); ['ac-mat','ac-tipo','ac-tema'].forEach(k=>{ if(acCharts[k]){ acCharts[k].destroy(); delete acCharts[k]; } }); box.innerHTML = ''; renderAcErros(box); }));
-  const rot = ambos ? 'erros e dúvidas' : 'erros';
-  const conta = (lst, f)=>lst.filter(f).length;
-  if(todos.length){
-  box.insertAdjacentHTML('beforeend', `<div class="week-summary">
-    <div class="week-card"><div class="w-title">Erros nos compilados</div><div class="w-time" style="color:${AC_COR.erro}">${nE}</div></div>
-    ${ambos?`<div class="week-card"><div class="w-title">Acertos com dúvida</div><div class="w-time" style="color:#B7860B">${nD}</div></div>`:''}</div>`);
-  const mats = [...new Set(todos.map(e=>e.m))].sort((a,b)=>conta(todos,e=>e.m===b)-conta(todos,e=>e.m===a));
-  acCard(box, 'ac-mat', ambos ? 'Erros e dúvidas por matéria' : 'Erros por matéria', ambos ? 'Quantos erros e acertos com dúvida em cada matéria' : 'Quantos erros em cada matéria', acAlt(mats.length));
-  const dsM = [{ label:'Erros', backgroundColor:AC_COR.erro, data: mats.map(x=>conta(todos,e=>e.m===x && e.r==='erro')) }];
-  if(ambos) dsM.push({ label:'Dúvidas', backgroundColor:AC_COR.duvida, data: mats.map(x=>conta(todos,e=>e.m===x && e.r==='duvida')) });
-  acMake('ac-mat', { type:'bar', data:{ labels:mats, datasets:dsM },
-    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{display:ambos, position:'bottom'} } } });
-  }
-  // tipo de conteúdo: lei seca, doutrina ou jurisprudência (sem tipo registrado ficam fora)
-  const comTipo = todos.filter(e=>e.tp);
-  if(comTipo.length){
-    const nT = AC_TIPOS.map(t=>comTipo.filter(e=>e.tp===t).length);
-    const matsT = [...new Set(comTipo.map(e=>e.m))].sort((a,b)=>comTipo.filter(e=>e.m===b).length-comTipo.filter(e=>e.m===a).length);
-    const cT = acCard(box, 'ac-tipo', 'Motivo do erro', `Lei seca, jurisprudência ou doutrina: ${comTipo.length} ${rot} com tipo registrado (não se aplica a Português, Informática e Raciocínio Lógico).`, acAlt(matsT.length)+24);
-    cT.querySelector('.chart-sub').insertAdjacentHTML('afterend', `<div class="ac-tipos">${AC_TIPOS.map((t,i)=>`<div style="--tc:${AC_TIPO_COR[t]}">${t}<b>${nT[i]}</b>${(nT[i]/comTipo.length*100).toFixed(0)}% de ${comTipo.length} ${rot}</div>`).join('')}</div>`);
-    acMake('ac-tipo', { type:'bar', data:{ labels:matsT, datasets: AC_TIPOS.map(t=>({ label:t, backgroundColor:AC_TIPO_COR[t], data: matsT.map(x=>conta(comTipo,e=>e.m===x && e.tp===t)) })) },
-      options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{position:'bottom'} } } });
-  }
-  // temas (lei › capítulo)
-  const cont = {};
-  todos.forEach(e=>{ (e.tm.length?e.tm:['Sem dispositivo (conceitual)']).forEach(t=>{ const c = cont[t] = cont[t] || {e:0,d:0}; if(e.r==='erro') c.e++; else c.d++; }); });
-  const top = Object.entries(cont).sort((a,b)=>(b[1].e*2+b[1].d)-(a[1].e*2+a[1].d)).slice(0,14);
-  if(!top.length) return;
-  acCard(box, 'ac-tema', 'Onde mais erra: lei e capítulo', `Os ${top.length} trechos (lei › capítulo) com mais ${rot}`, acAlt(top.length)+(ambos?24:0));
-  const dT = k=>({ data: top.map(x=>x[1][k]) });
-  const dsT = [{ label:'Erros', backgroundColor:AC_COR.erro, ...dT('e') }];
-  if(ambos) dsT.push({ label:'Dúvidas', backgroundColor:AC_COR.duvida, ...dT('d') });
-  acMake('ac-tema', { type:'bar', data:{ labels: top.map(x=>x[0].length>58 ? x[0].slice(0,56)+'…' : x[0]), datasets:dsT },
-    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{stacked:true, ticks:{precision:0}}, y:{stacked:true} }, plugins:{ legend:{display:ambos, position:'bottom'} } } });
-}
-
 // ---------- Histórico dos filtros ----------
 let histCharts = {};
 function dateKey(d){ const p=(d||'').split('/'); return p.length===3 ? p[2]+p[1]+p[0] : d; }
@@ -3932,15 +3957,13 @@ function activateDesempenhoSub(sub){
   if(sub==='acertos') renderAcertos();
 }
 function activateEditalSub(sub){
-  if(['geral','itens','cal'].indexOf(sub)<0) sub = 'geral';
+  if(['geral','itens'].indexOf(sub)<0) sub = 'geral';
   lsSet('editalSub', sub);
   document.getElementById('edital-geral-content').style.display = sub==='geral' ? '' : 'none';
   document.getElementById('edital-itens-content').style.display = sub==='itens' ? '' : 'none';
-  document.getElementById('edital-cal-content').style.display = sub==='cal' ? '' : 'none';
   document.getElementById('edSubGeral').classList.toggle('active', sub==='geral');
   document.getElementById('edSubItens').classList.toggle('active', sub==='itens');
-  document.getElementById('edSubCal').classList.toggle('active', sub==='cal');
-  if(sub==='geral') renderGeral(); else if(sub==='cal') renderCalendario(); else renderEdital();
+  if(sub==='geral') renderGeral(); else renderEdital();
 }
 function activateTab(name){
   let sub = null, edSub = null;
@@ -3965,11 +3988,14 @@ document.getElementById('subtabMateria').addEventListener('click', ()=>{
   lsSet('activeSubview','materia');
   renderActiveSubview();
 });
+document.getElementById('subtabCal').addEventListener('click', ()=>{
+  lsSet('activeSubview','cal');
+  renderActiveSubview();
+});
 document.getElementById('tabBtnDesempenho').addEventListener('click', ()=>activateTab('desempenho'));
 document.getElementById('tabBtnEdital').addEventListener('click', ()=>activateTab('edital'));
 document.getElementById('edSubGeral').addEventListener('click', ()=>activateEditalSub('geral'));
 document.getElementById('edSubItens').addEventListener('click', ()=>activateEditalSub('itens'));
-document.getElementById('edSubCal').addEventListener('click', ()=>activateEditalSub('cal'));
 document.getElementById('desSubHistorico').addEventListener('click', ()=>activateDesempenhoSub('historico'));
 document.getElementById('desSubEstatisticas').addEventListener('click', ()=>activateDesempenhoSub('estatisticas'));
 document.getElementById('desSubAcertos').addEventListener('click', ()=>activateDesempenhoSub('acertos'));
