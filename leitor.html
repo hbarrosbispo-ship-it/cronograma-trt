@@ -1421,7 +1421,7 @@ function itensDoArtigo(els){
   els.forEach((el,i)=>{
     const t=el.textContent.trim();let m,tr=null;
     if(i===0)tr='caput';
-    else if((m=/^§\s*(\d+)/.exec(t))){par='§'+m[1];inc='';tr=par}
+    else if((m=/^§\s*(\d+)\s*[ºo°]?(-[A-Z](?![A-Za-zÀ-ÿ]))?/.exec(t))){par='§'+m[1]+(m[2]||'');inc='';tr=par} // § 2º-A não é o § 2º
     else if(/^Par[aá]grafo\s+[uú]nico/i.test(t)){par='PU';inc='';tr=par}
     else if((m=/^([IVXLC]+)(?:\.[\s​]*[-–—]?|[\s​]*[-–—])/.exec(t))){inc=m[1];tr=(par?par+'.':'')+inc}
     else if(inc&&(m=/^([a-z])(?:\)|\.[\s​])/.exec(t)))tr=(par?par+'.':'')+inc+'.'+m[1];
@@ -1640,7 +1640,7 @@ async function atualizarIncidencia(){
         itensDoArtigo(g.els).forEach(x=>{
           const todos=x.trecho?[x.trecho,...(x.extra||[])]:[];
           const n=Math.max(0,...todos.map(t=>it[chaveArt+'|'+t]||0));
-          const fmt=t=>t.replace(/^PU/,'parágrafo único').replace(/§(\d+)/g,'§ $1º').replace(/\./g,', ');
+          const fmt=t=>t.replace(/^PU/,'parágrafo único').replace(/§(\d+)(-[A-Z])?/g,(_,n,l)=>'§ '+n+(+n<10?'º':'')+(l||'')).replace(/\./g,', ');
           const nome=(!x.trecho||x.trecho==='caput')?'':', '+(x.extra?todos.map(t=>t.split('.').pop()).join(' e '):fmt(x.trecho)).replace(/^(?=[a-z](?: e [a-z])*$)/,fmt(x.trecho.slice(0,-2))+', ');
           novo.push({els:[x.el],n,url:g.url,art:rotArt,lei:inc.slugs[g.base],
             rot:`${rotArt}${nome} · ${inc.slugs[g.base]}\nCobrado em ${n} ${n===1?'questão':'questões'} dos filtros (clique para abrir no compilado)`})});}
