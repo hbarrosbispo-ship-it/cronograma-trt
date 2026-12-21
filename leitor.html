@@ -477,7 +477,7 @@ function fundirAtualizacao(salvoHtml,novoHtml,rm){
   const pool=new Map();salvo.forEach(el=>{const k=chaveB(el);if(!pool.has(k))pool.set(k,[]);pool.get(k).push(el)});
   const out=[],usado=new Set(),lugar=new Map();
   novo.forEach(nb=>{
-    if(nb.dataset.u){if(nb.dataset.old)nb.title='Trecho alterado pelo TRTeiros. Antes: '+nb.dataset.old;else nb.title='Trecho novo do TRTeiros';out.push(nb);return}
+    if(nb.dataset.u&&!(pool.get(chaveB(nb))||[]).length){if(nb.dataset.old)nb.title='Trecho alterado pelo TRTeiros. Antes: '+nb.dataset.old;else nb.title='Trecho novo do TRTeiros';out.push(nb);return}
     const q=pool.get(chaveB(nb));
     if(q&&q.length){const e=q.shift();usado.add(e);lugar.set(e,out.length);if(nb.dataset.pg)e.dataset.pg=nb.dataset.pg;out.push(e)}else out.push(nb)});
   // o que o leitor escreveu à mão e não casa com nada fica no mesmo lugar
