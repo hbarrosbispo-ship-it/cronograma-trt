@@ -3429,7 +3429,7 @@ let acModo = lsGet('acModo','erro'), acCharts = {}, acSel = lsGet('acSel','*'), 
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
 const AC_TIPOS = ['Lei seca','Jurisprudência','Doutrina'];
 // unidade dos gráficos: 'pct' (% das questões) ou 'n' (quantidade); filtros da tabela de cadernos
-let acUn = lsGet('acUn','pct'), acCad = { ord:lsGet('acCadOrd','ed'), min:lsGet('acCadMin','0'), vez:lsGet('acCadVez','ult'), todos:false };
+let acUn = lsGet('acUn','pct'), acCad = { ord:lsGet('acCadOrd','ed'), min:lsGet('acCadMin','0'), vez:lsGet('acCadVez','ult'), tam:lsGet('acCadTam','5'), todos:false };
 function acPct(n, t){ return t ? +(n/t*100).toFixed(1) : 0; }
 function acEixo(pct, extra){ return pct ? { stacked:true, min:0, max:100, ticks:{callback:v=>v+'%'}, ...extra } : { stacked:true, ticks:{precision:0}, ...extra }; }
 function acDica(pct){ return pct ? { callbacks:{ label:c=>' '+c.dataset.label+': '+String(c.raw).replace('.',',')+'%'+(c.dataset.qtd ? ' ('+c.dataset.qtd[c.dataIndex]+')' : '') } } : {}; }
@@ -3527,7 +3527,7 @@ function renderAcCadernos(box){
       lst.push({ sj, nome:f.nome, n:a.amt, d:a.d, e, vez:a.vez, date:a.date });
     }); });
   const val = x=>acCad.ord==='e' ? x.e : acCad.ord==='d' ? x.d : x.e+x.d, p = x=>val(x)/x.n*100, pc = acUn==='pct';
-  const vis = lst.filter(x=>val(x)>0 && p(x)>=Number(acCad.min)).sort((a,b)=>pc ? p(b)-p(a) || val(b)-val(a) : val(b)-val(a) || p(b)-p(a));
+  const vis = lst.filter(x=>val(x)>0 && x.n>=Number(acCad.tam) && p(x)>=Number(acCad.min)).sort((a,b)=>pc ? p(b)-p(a) || val(b)-val(a) : val(b)-val(a) || p(b)-p(a));
   const mostra = acCad.todos ? vis : vis.slice(0,10);
   const op = (v, ls)=>ls.map(o=>`<option value="${o[0]}" ${v===o[0]?'selected':''}>${o[1]}</option>`).join('');
   const cel = (n, x, on)=>`<td>${on?'<b>':''}${pc ? Math.round(n/x.n*100)+'%' : n}${on?'</b>':''} <small>${pc ? n+' de '+x.n : Math.round(n/x.n*100)+'%'}</small></td>`;
@@ -3535,11 +3535,12 @@ function renderAcCadernos(box){
     <div class="chart-sub">Proporção sobre o número de questões do próprio caderno: 6 dúvidas em 10 questões (60%) aparecem antes de 10 dúvidas em 100 (10%).${pc?'':' No modo Quantidade, a ordem é pelo número absoluto.'}</div>
     <div class="ac-fil" style="margin-top:0"><label>Contar: <select data-c="ord">${op(acCad.ord,[['ed','Erros + dúvidas'],['e','Só erros'],['d','Só dúvidas']])}</select></label>
       <label>A partir de: <select data-c="min">${op(acCad.min,[['0','qualquer %'],['10','10%'],['20','20%'],['30','30%'],['40','40%'],['50','50%']])}</select></label>
-      <label>Tentativa: <select data-c="vez">${op(acCad.vez,[['ult','a mais recente'],['pri','a primeira']])}</select></label></div>
+      <label>Tentativa: <select data-c="vez">${op(acCad.vez,[['ult','a mais recente'],['pri','a primeira']])}</select></label>
+      <label>Tamanho: <select data-c="tam">${op(acCad.tam,[['1','todos os cadernos'],['5','5 questões ou mais'],['10','10 questões ou mais'],['20','20 questões ou mais']])}</select></label></div>
     ${mostra.length ? `<table class="ed-tab ac-cad"><thead><tr><th>Caderno</th><th>Tentativa</th><th>Questões</th><th>Erros</th><th>Dúvidas</th><th>Erros + dúvidas</th></tr></thead><tbody>${mostra.map(x=>`<tr><td><span aria-hidden="true">${SUBJ_ICONE[x.sj]||''}</span> ${escapeHtml(x.nome)}</td><td>${x.vez}ª · ${x.date.slice(0,5)}</td><td>${x.n}</td>${cel(x.e,x,acCad.ord==='e')}${cel(x.d,x,acCad.ord==='d')}
       <td>${acCad.ord==='ed'?'<b>':''}${pc ? Math.round((x.e+x.d)/x.n*100)+'%' : x.e+x.d}${acCad.ord==='ed'?'</b>':''} <small>${pc ? (x.e+x.d)+' de '+x.n : Math.round((x.e+x.d)/x.n*100)+'%'}</small><div class="des-bar" title="${x.e} erros e ${x.d} dúvidas em ${x.n} questões">${x.e?`<i style="width:${x.e/x.n*100}%;background:${AC_COR.erro}"></i>`:''}${x.d?`<i style="width:${x.d/x.n*100}%;background:${AC_COR.duvida}"></i>`:''}</div></td></tr>`).join('')}</tbody></table>
     ${vis.length>10 ? `<button type="button" class="subtab-btn" data-todos style="margin-top:10px">${acCad.todos ? 'Mostrar só os 10 primeiros' : 'Ver todos os '+vis.length+' cadernos'}</button>` : ''}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>`;
-  box.querySelectorAll('[data-c]').forEach(el=>el.addEventListener('change', ()=>{ const k = el.dataset.c; acCad[k] = el.value; lsSet({ord:'acCadOrd',min:'acCadMin',vez:'acCadVez'}[k], el.value); renderAcCadernos(box); }));
+  box.querySelectorAll('[data-c]').forEach(el=>el.addEventListener('change', ()=>{ const k = el.dataset.c; acCad[k] = el.value; lsSet({ord:'acCadOrd',min:'acCadMin',vez:'acCadVez',tam:'acCadTam'}[k], el.value); renderAcCadernos(box); }));
   const bt = box.querySelector('[data-todos]'); if(bt) bt.addEventListener('click', ()=>{ acCad.todos = !acCad.todos; renderAcCadernos(box); });
 }
 function acAlt(n){ return Math.max(90, n*26+56); }   // altura do gráfico de barras deitadas, sem sobra embaixo
