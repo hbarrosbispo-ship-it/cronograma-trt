@@ -8826,6 +8826,20 @@
      "html": "<p><b>Limites da CF com a EC 141/2026 (Art. 7º, XIII e XV)</b></p><ul><li><b class=\"pista\">Por dia:</b> <b>8 horas</b>.</li><li><b class=\"pista\">Por semana:</b> <b>42 horas</b> desde 16/12/2026 e <b>40 horas</b> a partir de 16/12/2027.</li><li><b class=\"pista\">Repouso semanal remunerado:</b> <b>2 dias</b> desde 16/12/2026, um preferencialmente aos domingos.</li><li><b class=\"pista\">Norma coletiva:</b> pode compensar o repouso, com média de 2 dias no mês e ao menos 1 por semana.</li><li><b class=\"pista\">Salário:</b> <b>sem redução</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> Questões antigas usam 44 horas semanais e 1 dia de repouso. As regras da CLT e da Lei 605 abaixo seguem o texto dessas leis.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-21-DT Meio ambiente do trabalho",
+   "titulo": "DT Meio ambiente do trabalho: teses repetitivas do TST sobre os adicionais",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Doméstico e adicionais"
+     },
+     "html": "<h3 data-inc=\"1\">Teses repetitivas do TST sobre os adicionais: frio, fone de ouvido, Raios X, radiação e cumulação (Temas 5, 10, 17, 80 e 248; CLT, Art. 253)</h3><p><b>Insalubridade</b></p><ul><li><b class=\"pista\">Câmara frigorífica ou ambiente artificialmente frio:</b> sem a pausa térmica, o adicional é devido <b>mesmo com EPI</b> (Tema 80).</li><li><b class=\"pista\">Pausa térmica:</b> <b>20 minutos</b> a cada <b>1h40</b> de trabalho contínuo (Art. 253).</li><li><b class=\"pista\">Fone de ouvido constante, como no teleatendimento:</b> <b>não gera</b> o adicional só por equiparação à telegrafia (Tema 5).</li></ul><p><b>Periculosidade</b></p><ul><li><b class=\"pista\">Radiação ionizante ou substância radioativa:</b> adicional de <b>periculosidade</b> (Tema 248).</li><li><b class=\"pista\">Raios X móvel:</b> quem fica na área de uso <b>sem operar</b> o aparelho não tem o adicional, ainda que a permanência seja habitual (Tema 10).</li></ul><p><b>Cumulação</b></p><ul><li>É vedada <b>mesmo com fatos geradores distintos</b> e autônomos (Tema 17).</li></ul><p class=\"obs\"><b>Exceção no tempo.</b> De 12/12/2002 a 6/4/2003, na vigência da Portaria 496, a radiação ionizante deu direito à insalubridade.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A exposição a radiações ionizantes sempre ensejou o adicional de insalubridade.</span> <b class=\"ok\">Certo:</b> o adicional é de <b>periculosidade</b>.</li><li><span class=\"err\">O uso constante de fones de ouvido gera automaticamente o adicional de insalubridade.</span> <b class=\"ok\">Certo:</b> <b>não gera</b> por mera equiparação.</li><li><span class=\"err\">É possível receber cumulativamente os adicionais de insalubridade e de periculosidade.</span> <b class=\"ok\">Certo:</b> a cumulação é <b>vedada</b>.</li><li><span class=\"err\">Quem permanece habitualmente em UTI com Raios X móvel tem periculosidade, mesmo sem operar o equipamento.</span> <b class=\"ok\">Certo:</b> sem operar, <b>não tem</b>.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
