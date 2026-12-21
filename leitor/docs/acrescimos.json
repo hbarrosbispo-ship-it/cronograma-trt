@@ -1540,6 +1540,22 @@
      "html": "<ul><li><b class=\"pista\">Efeito:</b> o termo de conciliação vale como <b>decisão irrecorrível</b>, salvo para a Previdência.</li><li><b class=\"pista\">Trânsito em julgado:</b> na <b>homologação</b>.</li><li><b class=\"pista\">Como desfazer:</b> só por <b>ação rescisória</b>.</li></ul>"
     }
    ]
+  },
+  {
+   "id": "2026-12-21-DPT Revisão",
+   "titulo": "DPT: correções da revisão",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Composição do TST e órgãos"
+     },
+     "confere": "113:1uj4oyy",
+     "html": "<ul><li><b>ENAMAT</b> (escola de formação dos magistrados do trabalho).</li><li><b class=\"pista\">CSJT:</b> supervisão <b>administrativa, orçamentária, financeira e patrimonial</b> da Justiça do Trabalho de 1º e 2º graus.</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -4504,6 +4520,103 @@
      "html": "<ul><li><b class=\"pista\">Quem pede:</b> o <b>interessado</b>, às autoridades.</li><li><b class=\"pista\">O quê:</b> <b>certidões e informações</b>.</li><li><b class=\"pista\">Prazo para fornecer:</b> <b>15 dias</b>.</li></ul>"
     }
    ]
+  },
+  {
+   "id": "2026-12-21-DPC Revisão",
+   "titulo": "DPC: correções da revisão",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Eleição de foro"
+     },
+     "confere": "103:14xvej4",
+     "html": "<ul><li><b class=\"pista\">O que se pode modificar:</b> competência em razão do <b>valor e do território</b>.</li><li><b class=\"pista\">Quem fica obrigado:</b> também <b>herdeiros e sucessores</b>.</li><li><b class=\"pista\">Pertinência:</b> o foro eleito precisa ter relação com o <b>domicílio ou a residência de uma das partes</b> ou com o <b>local da obrigação</b> (§ 1º, Lei 14.879/2024).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Eleição de foro"
+     },
+     "confere": "152:4gk1qf",
+     "html": "<ul><li><b class=\"pista\">Antes da citação:</b> o juiz pode, <b>de ofício</b>, reputá-la ineficaz e remeter os autos ao foro do domicílio do réu.</li><li><b class=\"pista\">Depois da citação:</b> o <b>réu</b> deve alegar na contestação, sob pena de preclusão.</li><li><b class=\"pista\">Ação em juízo aleatório:</b> é prática abusiva e autoriza declinar da competência <b>de ofício</b> (§ 5º).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Eleição de foro"
+     },
+     "confere": "216:h2mnsd",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O foro de eleição é personalíssimo.</span> <b class=\"ok\">Certo:</b> obriga <b>herdeiros e sucessores</b>.</li><li><span class=\"err\">O controle de ofício exige relação de consumo.</span> <b class=\"ok\">Certo:</b> <b>não exige</b>.</li><li><span class=\"err\">O juiz controla de ofício depois da citação.</span> <b class=\"ok\">Certo:</b> em regra, só <b>antes</b>. Depois, o réu alega na contestação. A exceção é a ação em juízo aleatório (§ 5º).</li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Litisconsórcio (CPC"
+     },
+     "confere": "266:1ewu7fh",
+     "html": "<ul><li><b class=\"pista\">Atos e omissões de um no unitário:</b> <b>não prejudicam</b> os outros, <b>mas podem beneficiá-los</b>.</li><li><b class=\"pista\">Andamento:</b> cada um pode promover, e <b>todos devem ser intimados</b>.</li><li><b class=\"pista\">Procuradores diferentes, de escritórios distintos:</b> prazo <b>em dobro</b> para todas as manifestações, em qualquer juízo ou tribunal, <b>independentemente de requerimento</b>.</li><li><b class=\"pista\">Autos eletrônicos:</b> <b>não</b> há prazo em dobro (art. 229, § 2º).</li><li><b class=\"pista\">Só um de dois réus contesta:</b> o prazo em dobro <b>cessa</b> (art. 229, § 1º).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ato atentatório à dignidade da justiça, fraude"
+     },
+     "confere": "1044:1pmia8r",
+     "html": "<table class=\"esq\"><tbody><tr><td>Conduta</td><td>Multa</td><td>Para quem</td></tr><tr><td><b>Litigância de má-fé</b> (art. 81)</td><td>Superior a <b>1%</b> e inferior a <b>10%</b> do valor corrigido da causa, ou até 10 salários mínimos se irrisório ou inestimável</td><td>Parte</td></tr><tr><td><b>Não pagar em 15 dias</b> no cumprimento de sentença (art. 523, § 1º)</td><td><b>10%</b> fixos, mais 10% de honorários</td><td>Parte</td></tr><tr><td><b>Embargos de declaração protelatórios</b> (art. 1.026, §§ 2º e 3º)</td><td>1ª vez até <b>2%</b>, reiteração até <b>10%</b></td><td>Parte</td></tr><tr><td><b>Má-fé na monitória</b> ou nos embargos a ela (art. 702, §§ 10 e 11)</td><td>Até <b>10%</b></td><td>Parte</td></tr><tr><td><b>Agravo interno</b> manifestamente inadmissível ou improcedente, em votação unânime (art. 1.021, § 4º)</td><td>Entre <b>1% e 5%</b> do valor atualizado da causa</td><td>Parte</td></tr><tr><td><b>Não confirmar a citação eletrônica</b>, sem justa causa (art. 246, § 1º-C)</td><td>Até <b>5%</b> do valor da causa, como ato atentatório</td><td>A lei não diz</td></tr><tr><td><b>Ato atentatório na execução</b> (art. 774, parágrafo único)</td><td>Até <b>20%</b> do valor atualizado do débito, exigível nos próprios autos</td><td><b>Exequente</b></td></tr><tr><td><b>Arrependimento do arrematante</b> de bem de incapaz (art. 896, § 2º)</td><td><b>20%</b> fixos sobre a avaliação</td><td><b>Incapaz</b></td></tr><tr><td><b>Ato atentatório fora da execução</b> (art. 77, §§ 2º, 3º e 5º)</td><td>Até <b>20%</b> do valor da causa, ou até 10 salários mínimos se irrisório ou inestimável</td><td><b>União ou Estado</b></td></tr><tr><td><b>Ausência injustificada à audiência</b> de conciliação ou mediação (art. 334, § 8º)</td><td>Até <b>2%</b> da vantagem econômica ou do valor da causa</td><td><b>União ou Estado</b></td></tr></tbody></table>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Bens impenhoráveis"
+     },
+     "confere": "383:1f0bq9k",
+     "html": "<ul><li>Bens <b>inalienáveis</b>. Os frutos e rendimentos deles são <b>penhoráveis à falta de outros bens</b>.</li><li>Móveis e utilidades da residência, vestuário e pertences pessoais, <b>salvo de elevado valor</b>.</li><li><b>Salários, proventos</b> e <b>honorários de profissional liberal</b>.</li><li>Bens móveis <b>necessários ou úteis à profissão</b>.</li><li><b>Seguro de vida</b>.</li><li><b>Poupança até 40 salários mínimos</b> e <b>fundo partidário</b>.</li><li><b>Pequena propriedade rural trabalhada pela família</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Bens impenhoráveis"
+     },
+     "confere": "289:3rzopv",
+     "html": "<ul><li><b class=\"pista\">Antes de 2024:</b> o STJ entendia que <b>sim</b>, por ser matéria de ordem pública.</li><li><b class=\"pista\">Desde outubro de 2024:</b> <b>não</b>, porque não é matéria de ordem pública (Tema 1235 do STJ, Info 828).</li><li><b class=\"pista\">Quem alega:</b> o <b>executado</b>, no primeiro momento em que lhe couber falar nos autos, sob pena de <b>preclusão</b>.</li><li><b class=\"pista\">Onde também pode alegar:</b> em embargos à execução ou impugnação ao cumprimento de sentença.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Bens impenhoráveis"
+     },
+     "confere": "429:1b5fdaz",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Quaisquer móveis ou pertences pessoais são impenhoráveis.</span> <b class=\"ok\">Certo:</b> <b>salvo</b> os de elevado valor.</li><li><span class=\"err\">A pequena propriedade rural é impenhorável ainda que ociosa.</span> <b class=\"ok\">Certo:</b> só se <b>trabalhada pela família</b>.</li><li><span class=\"err\">Os frutos de bem inalienável são sempre impenhoráveis.</span> <b class=\"ok\">Certo:</b> <b>penhoráveis</b> à falta de outros bens.</li><li><span class=\"err\">A exceção alimentar é só para alimentos de parentesco.</span> <b class=\"ok\">Certo:</b> alimentos de <b>qualquer origem</b>.</li><li><span class=\"err\">Os 40 salários mínimos são reconhecidos de ofício.</span> <b class=\"ok\">Certo:</b> o <b>executado</b> precisa arguir (Tema 1235 do STJ).</li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Adjudicação, remição do bem hipotecado"
+     },
+     "confere": "95:1jju59m",
+     "html": "<ul><li><b class=\"pista\">Na adjudicação:</b> até a assinatura do <b>auto de adjudicação</b> (art. 877, § 3º).</li><li><b class=\"pista\">Na arrematação:</b> até a assinatura do <b>auto de arrematação</b>, pelo maior lance (art. 902).</li><li><b class=\"pista\">Quanto na adjudicação:</b> o valor da <b>avaliação</b> (sem licitantes) ou do <b>maior lance</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Adjudicação, remição do bem hipotecado"
+     },
+     "confere": "230:1ndxzbn",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O exequente só arremata pelo valor da avaliação.</span> <b class=\"ok\">Certo:</b> pode por <b>menos</b>, respeitado o preço vil.</li><li><span class=\"err\">O descendente prefere ao cônjuge.</span> <b class=\"ok\">Certo:</b> o <b>cônjuge</b> vem antes.</li><li><span class=\"err\">O bem hipotecado é remido até a imissão na posse.</span> <b class=\"ok\">Certo:</b> até a <b>assinatura do auto</b> de adjudicação ou de arrematação.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dci": [
@@ -6501,6 +6614,40 @@
      },
      "confere": "247:r3o3st",
      "html": "<table class=\"esq\"><tbody><tr><td>Entram na comunhão</td><td>Não entram</td></tr><tr><td><b>Aquisições onerosas, mesmo em nome de um só</b></td><td>Bens <b>anteriores</b></td></tr><tr><td>Doação ou herança <b>em favor de ambos</b></td><td>Doação ou herança <b>a um só</b>, e os sub-rogados</td></tr><tr><td><b>Fato eventual</b></td><td>Bens de <b>uso pessoal</b></td></tr><tr><td><b>Benfeitorias</b> em bens particulares</td><td><b>Instrumentos de profissão</b></td></tr><tr><td><b>Frutos</b></td><td><b>Proventos do trabalho</b> e <b>pensões</b></td></tr></tbody></table>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-DCI Revisão",
+   "titulo": "DCI: correções da revisão",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos de prescrição: regra geral e prazos"
+     },
+     "confere": "198:qt640d",
+     "html": "<ul><li><b>Hospedagem ou alimentos</b>.</li><li><b>Serventuários da justiça</b>, em relação a emolumentos, custas e honorários.</li><li>Formação de capital e <b>liquidação de sociedade</b>.</li></ul><p><b>Seguro, fora do CC (Lei 15.040/2024, Art. 126)</b></p><ul><li><b class=\"pista\">Segurado contra seguradora:</b> <b>1 ano</b>, da ciência da recusa expressa e motivada.</li><li><b class=\"pista\">Seguradora contra segurado:</b> <b>1 ano</b>, da ciência do fato.</li><li><b class=\"pista\">Beneficiário ou terceiro prejudicado:</b> <b>3 anos</b>, da ciência do fato.</li></ul><p class=\"obs\"><b>Cuidado.</b> O inciso do CC sobre segurado e segurador (Art. 206, § 1º, II) foi revogado por essa lei, em vigor desde dezembro de 2025.</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos de prescrição: regra geral e prazos"
+     },
+     "confere": "306:1mgqr1j",
+     "html": "<ul><li><b class=\"pista\">1 ano:</b> hospedeiros, tabeliães, auxiliares da justiça, serventuários, árbitros e peritos, credores não pagos.</li><li><b class=\"pista\">2 anos:</b> <b>só alimentos</b>.</li><li><b class=\"pista\">3 anos:</b> por exclusão, as <b>demais hipóteses</b>.</li><li><b class=\"pista\">4 anos:</b> <b>só tutela</b>.</li><li><b class=\"pista\">5 anos, PENTA:</b> profissionais liberais, procuradores judiciais, professores e curadores, vencedor contra vencido e cobrança de dívidas.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Empreitada (CC"
+     },
+     "confere": "201:14ih6s6",
+     "html": "<ul><li><b class=\"pista\">Queda no preço do material ou da mão de obra acima de 1/10 do preço global:</b> permite <b>revisão</b> do preço, a pedido do dono (art. 620).</li><li><b class=\"pista\">Morte de qualquer das partes:</b> <b>não extingue</b>, salvo se ajustada pelas <b>qualidades pessoais do empreiteiro</b> (art. 626).</li></ul>"
     }
    ]
   }
@@ -8590,6 +8737,93 @@
       "texto": "Prazos, termo inicial e prescrição"
      },
      "soma": 1
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-DT Revisão",
+   "titulo": "DT: correções da revisão",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Dispositivo, inquisitivo e extrapetição"
+     },
+     "confere": "123:1ggvp38",
+     "html": "<ul><li>Execução de ofício, só quando as partes estão <b>sem advogado</b> (art. 878).</li><li>Encaminhamento pelo órgão administrativo quando se nega o vínculo (art. 39).</li><li>Dissídio coletivo.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Vínculo e responsabilidade do tomador"
+     },
+     "confere": "85:kznd9d",
+     "html": "<ul><li>Abrange <b>todas as verbas</b> do período da prestação.</li><li>Na Administração, o mero inadimplemento <b>não basta</b>.</li><li><b class=\"pista\">Ônus da prova da falha na fiscalização:</b> é do <b>autor</b> da ação, sem condenação só pela inversão do ônus (Tema 1118 do STF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Insalubridade e periculosidade (CLT"
+     },
+     "confere": "88:zp4r1x",
+     "html": "<ul><li><b class=\"pista\">Trabalho em motocicleta:</b> é <b>perigoso</b> (CLT, Art. 193, § 4º). A regulamentação atual é a Portaria MTE 2.021/2025, em vigor desde 3/4/2026.</li></ul><p class=\"obs\"><b>Questão antiga.</b> A portaria anterior (1.565/2014) foi anulada na Justiça.</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Adicionais"
+     },
+     "confere": "109:1dnofs1",
+     "html": "<h3 data-inc=\"3\">Caracterização, perícia e cessação dos adicionais (Arts. 189 a 191, 194 e 195 da CLT e Súmulas 47, 80, 132, 248, 289, 447, 448 e 453 do TST)</h3>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cipeiro: composição da CIPA"
+     },
+     "confere": "102:13gbja",
+     "html": "<ul><li><b>1 ano</b>, com 1 reeleição.</li><li>O limite de 1 reeleição <b>não vale</b> para o suplente que participou de <b>menos da metade</b> das reuniões no mandato (Art. 164, § 4º).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Horas extras, banco de horas"
+     },
+     "confere": "86:15dqpl0",
+     "html": "<ul><li><b class=\"pista\">Inglesa:</b> compensa na <b>mesma semana</b> (sem sábado).</li><li><b class=\"pista\">Espanhola:</b> alterna <b>48 horas</b> numa semana e <b>40</b> na outra.</li></ul><p class=\"obs\"><b>Cuidado.</b> A semana espanhola dá média de 44 horas, acima do limite de 42 horas da EC 141/2026. A emenda não fala dela.</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Licença-maternidade da gestante e do adotante"
+     },
+     "confere": "229:1drfb36",
+     "html": "<ul><li><b class=\"pista\">Adoção ou guarda para adoção de criança ou adolescente:</b> a <b>mesma</b>, mediante termo judicial de guarda.</li><li><b class=\"pista\">Adoção conjunta:</b> <b>licença-maternidade</b> para um adotante e <b>licença-paternidade</b> para o outro, nunca a mesma para os dois (Art. 392-A, § 5º).</li><li><b class=\"pista\">Mãe não gestante em união homoafetiva:</b> tem direito. Se a companheira já usou, prazo da <b>licença-paternidade</b> (Tema 1.072 do STF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Licença-maternidade da gestante e do adotante"
+     },
+     "confere": "162:idp41",
+     "html": "<p class=\"obs\"><b>Vigência.</b> A regra da adoção conjunta é da Lei 15.371/2026, em vigor em 1º/1/2027. Antes, a licença-maternidade ia para apenas um dos adotantes.</p><p><b>Licença-paternidade (Lei 15.371/2026, em vigor em 1º/1/2027)</b></p><ul><li><b class=\"pista\">Duração:</b> <b>10 dias</b> em 2027, <b>15</b> em 2028 e <b>20</b> em 2029 (os 20 dependem da meta fiscal).</li><li><b class=\"pista\">Aviso ao empregador:</b> <b>30 dias</b> antes.</li><li><b class=\"pista\">Garantia de emprego:</b> do início da licença até <b>1 mês</b> após o término.</li><li><b class=\"pista\">Internação da mãe ou do bebê ligada ao parto:</b> <b>prorroga</b> a licença pelo mesmo período.</li><li><b class=\"pista\">Morte da mãe ou do pai:</b> quem assumir os deveres parentais, se empregado, goza a licença ou o tempo restante, o que for mais favorável (Art. 392-B).</li><li><b class=\"pista\">Sem mãe no registro ou adoção só pelo pai:</b> licença-paternidade <b>igual à maternidade</b>, com a mesma estabilidade (Art. 392-D).</li><li><b class=\"pista\">Férias:</b> podem ser gozadas logo após a licença, com aviso de <b>30 dias</b> (Art. 134, § 4º).</li></ul>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Jornada normal, tempo à disposição"
+     },
+     "html": "<p><b>Limites da CF com a EC 141/2026 (Art. 7º, XIII e XV)</b></p><ul><li><b class=\"pista\">Por dia:</b> <b>8 horas</b>.</li><li><b class=\"pista\">Por semana:</b> <b>42 horas</b> desde 16/12/2026 e <b>40 horas</b> a partir de 16/12/2027.</li><li><b class=\"pista\">Repouso semanal remunerado:</b> <b>2 dias</b> desde 16/12/2026, um preferencialmente aos domingos.</li><li><b class=\"pista\">Norma coletiva:</b> pode compensar o repouso, com média de 2 dias no mês e ao menos 1 por semana.</li><li><b class=\"pista\">Salário:</b> <b>sem redução</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> Questões antigas usam 44 horas semanais e 1 dia de repouso. As regras da CLT e da Lei 605 abaixo seguem o texto dessas leis.</p>"
     }
    ]
   }
@@ -11854,6 +12088,103 @@
      "tipo": "limpar_fim"
     }
    ]
+  },
+  {
+   "id": "2026-12-21-DA Revisão",
+   "titulo": "DA: correções da revisão",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Concurso público: edital, validade"
+     },
+     "confere": "506:1168ir2",
+     "html": "<ul><li><b class=\"pista\">Crença religiosa:</b> é possível fazer a prova em data e horário distintos, com razoabilidade, isonomia e <b>sem ônus desproporcional</b> para a Administração (STF, Tema 386).</li><li><b class=\"pista\">Inquérito ou ação penal:</b> <b>não barra</b> o candidato, salvo restrição <b>instituída por lei</b> e constitucionalmente adequada.</li><li><b class=\"pista\">Fraude em concurso organizado por entidade privada:</b> o Estado responde <b>subsidiariamente</b>.</li><li><b class=\"pista\">Aprovado dentro das vagas:</b> pandemia, crise econômica e limite prudencial <b>não bastam</b> para deixar de nomear.</li><li><b class=\"pista\">Candidata lactante:</b> é <b>constitucional</b> remarcar o curso de formação, mesmo sem previsão no edital (STJ, RMS 52.622).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Classificação dos bens públicos: uso"
+     },
+     "confere": "157:iypcba",
+     "html": "<ul><li>Os das <b>pessoas jurídicas de direito público</b>. Os demais são privados.</li><li><b class=\"pista\">Inclui:</b> União, Estados, DF, Municípios, <b>autarquias</b>, fundações públicas <b>de direito público</b> e consórcios públicos de direito público.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Teoria do risco integral"
+     },
+     "confere": "138:1yw6wgb",
+     "html": "<ul><li><b>Ataque terrorista</b>.</li><li><b>Dano nuclear</b>. A responsabilidade independe de culpa.</li><li><b>Atentado terrorista ou ato de guerra contra aeronave brasileira</b> (Lei 10.744/2003).</li><li><b>Dano ao meio ambiente</b>.</li></ul><p class=\"obs\"><b>Questão antiga.</b> O acidente de trânsito coberto pelo DPVAT também entrava na lista. O DPVAT foi extinto (LC 207/2024 e LC 211/2024).</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Inalienabilidade e requisitos da alienação"
+     },
+     "confere": "87:1h8ap0u",
+     "html": "<ul><li>Também autorização do <b>Presidente da República</b>, delegável ao Ministro da Fazenda, com subdelegação.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Inalienabilidade e requisitos da alienação"
+     },
+     "confere": "72:86ivf3",
+     "html": "<ul><li><b>Interesse público</b> justificado.</li><li><b>Avaliação</b> prévia.</li><li>Licitação na modalidade <b>leilão</b>, salvo os casos de licitação dispensada (art. 76, I e II).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Desapropriação: fundamentos"
+     },
+     "confere": "312:y8tgbj",
+     "html": "<ul><li><b class=\"pista\">Como é:</b> <b>justa, prévia e em dinheiro</b>, ressalvados os casos previstos na própria Constituição.</li><li><b class=\"pista\">Concordância do expropriado:</b> <b>não depende</b>. Sem acordo, o juiz arbitra o valor.</li><li><b class=\"pista\">Escolha do imóvel:</b> o Estado pode desapropriar o <b>mais adequado</b> à sua finalidade.</li><li><b class=\"pista\">Compra direta por inexigibilidade (Lei 14.133/2021, art. 74, V):</b> <b>não afasta</b> a desapropriação.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Modalidades, vedações e concessão comum"
+     },
+     "confere": "35:1alt3d7",
+     "html": "<p><b>Vedada a PPP com objeto único (só uma destas atividades)</b></p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Prescrição, cancelamento e registro"
+     },
+     "confere": "86:17r6lcp",
+     "html": "<ul><li><b class=\"pista\">Improbidade e ação punitiva federal (Lei 9.873):</b> da <b>prática do ato</b>.</li><li><b class=\"pista\">Lei 8.112 e licitação:</b> da data em que se <b>tomou conhecimento</b>.</li></ul><p class=\"obs\"><b>Não confundir.</b> Os 5 anos da Lei 9.784 (art. 54) também contam da prática do ato, mas são decadência para anular ato favorável, e não prescrição da punição.</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Anulação, revogação e convalidação"
+     },
+     "confere": "583:yd6ael",
+     "html": "<table class=\"esq\"><tbody><tr><td>Ponto</td><td>Anulação</td><td>Revogação</td><td>Convalidação (FoCo)</td></tr><tr><td><b>O que é</b></td><td>Retirada de ato <b>inválido</b>, com vício ilegal</td><td>Retirada de ato <b>válido</b>, sem qualquer vício</td><td><b>Correção</b> de vício sanável (<b>CO</b>mpetência e <b>FO</b>rma), sem lesão ao interesse público</td></tr><tr><td><b>Motivo</b></td><td><b>Ilegalidade</b></td><td><b>Conveniência e oportunidade</b></td><td>Supremacia do interesse público</td></tr><tr><td><b>Competência</b></td><td><b>Administração e Poder Judiciário</b></td><td><b>Administração</b></td><td><b>Administração</b></td></tr><tr><td><b>Efeitos</b></td><td>Retroativos (<b>ex tunc</b>)</td><td>Não retroativos (<b>ex nunc</b>)</td><td>Retroativos (<b>ex tunc</b>)</td></tr><tr><td><b>Natureza</b></td><td>Decisão <b>vinculada</b></td><td>Decisão <b>discricionária</b></td><td>Decisão <b>discricionária</b></td></tr><tr><td><b>Alcance</b></td><td>Atos vinculados e discricionários</td><td>Só atos <b>discricionários</b>, perfeitos e eficazes</td><td>Atos discricionários e vinculados</td></tr><tr><td><b>Prazo</b></td><td><b>5 anos</b> para atos favoráveis, salvo má-fé</td><td>Não tem</td><td>Não tem</td></tr></tbody></table>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Fundações públicas"
+     },
+     "confere": "203:1ey46do",
+     "html": "<ul><li><b class=\"pista\">De direito público:</b> precatórios, prerrogativas processuais e regime <b>estatutário</b>.</li><li><b class=\"pista\">De direito privado:</b> regime <b>celetista</b>, sem precatórios nem prerrogativas processuais.</li><li><b class=\"pista\">As duas:</b> têm imunidade tributária e licitam pela Lei 14.133/2021.</li></ul><p class=\"obs\"><b>Regime jurídico único.</b> O STF validou a EC 19/1998 (ADI 2135, 2024) e o regime único deixou de ser obrigatório. Vale só para a frente, sem mudar o regime de quem já é servidor. Contratar pela CLT depende de lei de cada ente.</p>"
+    }
+   ]
   }
  ],
  "tudao-dco": [
@@ -14002,6 +14333,112 @@
      },
      "confere": "140:1t4k7ka",
      "html": "<ul><li><b class=\"pista\">Cabimento:</b> <b>cabe</b>, por <b>maioria absoluta</b> do STF.</li><li><b class=\"pista\">Efeito:</b> <b>suspende o julgamento</b> dos processos que envolvam a norma.</li><li><b class=\"pista\">Prazo:</b> o STF deve julgar em <b>180 dias</b>, sob pena de perder a eficácia.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-DCO Revisão",
+   "titulo": "DCO: correções da revisão",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Mandado de segurança individual, coletivo"
+     },
+     "confere": "156:16lnxsk",
+     "html": "<ul><li><b class=\"pista\">Partido:</b> com representação no Congresso.</li><li><b class=\"pista\">Sindicato e entidade de classe:</b> legalmente constituídos.</li><li><b class=\"pista\">Associação:</b> legalmente constituída e em funcionamento há pelo menos <b>1 ano</b>.</li><li><b class=\"pista\">Pessoas físicas:</b> <b>não</b> impetram.</li><li><b class=\"pista\">Autorização especial:</b> <b>dispensada</b> (Súmula 629 do STF).</li></ul><p class=\"obs\"><b>Cuidado.</b> A letra da CF cita os três juntos antes do prazo de 1 ano. Para o STF, o prazo é só da associação (RE 198.919).</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Direitos dos trabalhadores urbanos e rurais"
+     },
+     "confere": "79:qyg6m3",
+     "html": "<p class=\"obs\"><b>Cuidado.</b> Jornada e repouso seguem a redação da EC 141/2026. Questões antigas usam a anterior.</p><p><b>Exceções da EC 141/2026 (Art. 7º, §§ 2º e 3º)</b></p><ul><li><b class=\"pista\">Norma coletiva:</b> pode criar regime compensatório com <b>média de 2 dias</b> de repouso no mês, garantido <b>ao menos 1</b> por semana.</li><li><b class=\"pista\">Lei:</b> pode prever regimes diferenciados, dentro dos limites do Art. 7º.</li><li><b class=\"pista\">Diploma superior e salário a partir de 2,5 vezes o teto do RGPS:</b> fora das regras de duração e controle da jornada, salvo norma coletiva ou liberalidade do empregador. <b>Não</b> vale para empregado público (EC, Art. 8º).</li></ul><p><b>Transição da EC 141/2026</b></p><ul><li><b class=\"pista\">Repouso de 2 dias:</b> desde <b>16/12/2026</b>.</li><li><b class=\"pista\">Jornada semanal:</b> <b>42 horas</b> desde 16/12/2026 e <b>40 horas</b> a partir de 16/12/2027.</li><li><b class=\"pista\">Jornada diária até lá:</b> norma coletiva pode ampliar, para distribuir as 42 horas.</li><li><b class=\"pista\">Salário:</b> <b>sem redução</b>, inclusive nos contratos em vigor e nos pisos.</li><li><b class=\"pista\">Cláusulas coletivas incompatíveis:</b> perderam efeito 2 meses após a publicação.</li><li><b class=\"pista\">Contratos administrativos com mão de obra:</b> aditamento em até <b>1 ano</b> da publicação.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos sociais (Arts. 6º a 11)"
+     },
+     "confere": "57:9luwyr",
+     "html": "<h4 data-inc=\"1\">Direitos dos trabalhadores domésticos (Art. 7º, § 1º)</h4>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Onde começa a tramitação"
+     },
+     "confere": "30:9di63m",
+     "html": "<ul><li>Projetos de <b>senador</b> ou de <b>comissão do Senado</b> (arts. 61 e 64).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Onde começa a tramitação"
+     },
+     "confere": "132:1kbdvgd",
+     "html": ""
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Onde começa a tramitação"
+     },
+     "confere": "197:11s5b8j",
+     "html": ""
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Medida provisória (Art. 62)"
+     },
+     "confere": "535:7wvfqh",
+     "html": "<ul>\n<li>Nacionalidade, cidadania, direitos políticos, partidos políticos e <b>direito eleitoral</b>.</li>\n<li><b>Direito penal, processual penal e processual civil</b> (direito civil e direitos individuais não estão vedados).</li>\n<li>Organização do Poder Judiciário e do <b>Ministério Público</b>, a carreira e a garantia de seus membros.</li>\n<li>Planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o <b>crédito extraordinário</b> (art. 167, § 3º).</li>\n<li>Detenção ou sequestro de bens, poupança popular ou qualquer outro ativo financeiro.</li>\n<li>Matéria reservada a <b>lei complementar</b> (a MP tem natureza de lei ordinária).</li>\n<li>Matéria já disciplinada em projeto aprovado e pendente de sanção ou veto.</li>\n</ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Conflitos de competência trabalhista"
+     },
+     "confere": "174:1ltan6d",
+     "html": "<ul><li><b class=\"pista\">Vara x Vara do mesmo TRT:</b> <b>TRT</b>.</li><li><b class=\"pista\">Vara x Vara de TRT diferente:</b> <b>TST</b>.</li><li><b class=\"pista\">TRT x TRT:</b> <b>TST</b>.</li><li><b class=\"pista\">TRT x Vara a ele não vinculada:</b> <b>TST</b>.</li><li><b class=\"pista\">TRT x TJ ou TRF:</b> <b>STJ</b>.</li><li><b class=\"pista\">Juiz trabalhista x juiz de direito ou TJ ou TRF:</b> <b>STJ</b>.</li><li><b class=\"pista\">Vara x juiz de direito investido na jurisdição trabalhista, na mesma região:</b> <b>TRT</b> (Súmula 180 do STJ).</li><li><b class=\"pista\">TST x qualquer outro:</b> <b>STF</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Defensoria Pública (Art. 134"
+     },
+     "confere": "20:mcqg24",
+     "html": "<p><b>Autonomia (Estados e, desde a EC 74/2013, também DPU e DP do DF)</b></p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Providências após a declaração de omissão"
+     },
+     "confere": "156:1fjm5x4",
+     "html": "<ul><li><b class=\"pista\">Órgão administrativo:</b> prazo de <b>30 dias</b>, ou prazo razoável fixado excepcionalmente pelo STF.</li><li><b class=\"pista\">Legislativo:</b> a CF <b>não fixa</b> prazo, mas o STF já fixou prazo razoável (ADO 25).</li><li><b class=\"pista\">Parâmetro:</b> norma constitucional de <b>eficácia limitada</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Providências após a declaração de omissão"
+     },
+     "confere": "54:pkzd4",
+     "html": "<ul><li><b class=\"pista\">PGR:</b> <b>sim</b>.</li><li><b class=\"pista\">AGU:</b> <b>não</b> é obrigatório.</li><li><b class=\"pista\">Autoridade responsável pela omissão:</b> <b>sim</b>, presta informações em 30 dias (Lei 9.868, arts. 6º e 12-E).</li></ul>"
     }
    ]
   }
