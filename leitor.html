@@ -1399,14 +1399,17 @@ function separarIncisos(){
 function leiPadrao(inc){
   const cod=(meta&&meta.codigo)||'',tit=(meta&&meta.titulo)||'';
   const pre=x=>Object.keys(inc.slugs).find(s=>s.startsWith(x))||null;
+  // material de lei própria: vale a lei do título, nunca a lei geral da disciplina (Lei do FGTS não é a CLT; LINDB não é o CC). Fora do compilado = null
+  const propria=[[/\bFGTS\b/i,'lei-8036-'],[/\bLINDB\b|Introdução às Normas/i,'lindb-'],[/Bem de fam[ií]lia/i,'lei-8009-'],[/Lei de Greve/i,'lei-7783-'],[/\bLei (?:da )?ACP\b/i,'lei-7347-']].find(([re])=>re.test(tit));
+  if(propria)return pre(propria[1]);
+  const m=/\bLei(?:\s+Complementar)?\s*(?:n[º°o.]*)?\s*(\d[\d.]*)/i.exec(tit)||/\bL(\d{4})\b/.exec(tit);
+  if(m){const d=m[1].replace(/\./g,'');return pre('lei-'+d+'-')||pre('lc-'+d+'-')}
   const fixo={DCO:'cf-1988',DPC:'cpc-2015'};
   if(fixo[cod]&&inc.slugs[fixo[cod]])return fixo[cod];
   if(/\bRI TRT8\b|Regimento Interno/i.test(tit)&&inc.slugs['ri-trt8'])return 'ri-trt8';
   if(/Resolu[çc][ãa]o n[º°o.]*\s*65\/2025 do TRT-?8/i.test(tit)&&inc.slugs['res-trt8-65-2025'])return 'res-trt8-65-2025';
   if(cod==='DCI')return pre('cc-')||pre('codigo-civil');
   if(['DT','DPT','DCT'].includes(cod)||/\bCLT\b/.test(tit))return pre('clt');
-  const m=/\bLei(?:\s+Complementar)?\s*(?:n[º°o.]*)?\s*(\d[\d.]*)/i.exec(tit)||/\bL(\d{4})\b/.exec(tit);
-  if(m){const d=m[1].replace(/\./g,'');return pre('lei-'+d+'-')||pre('lc-'+d+'-')}
   return null}
 
 const FAIXA=n=>n>=5?5:n; // 1,2,3,4,5+
