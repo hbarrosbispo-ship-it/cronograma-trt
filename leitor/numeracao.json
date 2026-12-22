@@ -567,18 +567,8 @@
   ],
   "ri-trt8-maior-incidencia-33-pgs": [
    "Noções de Legislação",
-   "03.1",
+   "03",
    "Regimento Interno do TRT8 - maior incidência"
-  ],
-  "questoes-ri-trt8-fcc-e-cebraspe-com-resposta": [
-   "Noções de Legislação",
-   "03.2",
-   "Regimento Interno do TRT8 - questões com resposta"
-  ],
-  "questoes-ri-trt8-fcc-e-cebraspe-sem-resposta": [
-   "Noções de Legislação",
-   "03.3",
-   "Regimento Interno do TRT8 - questões sem resposta"
   ],
   "resolucao-n-368-do-csjt-11-paginas": [
    "Noções de Legislação",
@@ -1464,6 +1454,7 @@
   "direito-coletivo-do-trabalho-sumulas-ojs-irr-9-pgs": "dct-sumulas-ojs-irr-10-pgs",
   "ri-trt8-51-pgs": "ri-trt8-maior-incidencia-33-pgs",
   "ri-trt8-reduzido-20-pgs": "ri-trt8-maior-incidencia-33-pgs",
-  "portugues-completo-2026-trteiros-71-paginas": "portugues-pt-1-ortografia-crase-e-pontuacao-7-paginas"
+  "questoes-ri-trt8-fcc-e-cebraspe-com-resposta": "ri-trt8-maior-incidencia-33-pgs",
+  "questoes-ri-trt8-fcc-e-cebraspe-sem-resposta": "ri-trt8-maior-incidencia-33-pgs"
  }
 }
