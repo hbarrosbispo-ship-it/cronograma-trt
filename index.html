@@ -455,6 +455,19 @@
   }
 .ed-mat.ed-bib{background:#eef3ff;color:#305496;text-decoration:none;border:1px solid #cdd9f3}.ed-mat.ed-bib:hover{background:#dbe6ff}
 .ed-badge.ed-material{background:#e8f0fe;color:#305496}
+.fase-sep{margin:22px 0 8px;padding:9px 14px;border-left:4px solid var(--blue);background:#E3F0FF;border-radius:0 8px 8px 0;font-size:13px;color:var(--gray)}.fase-sep b{color:var(--blue-dark);margin-right:8px;font-size:14px}
+.prova-tag{display:inline-block;margin-left:10px;background:#FCEBE9;color:#B03A2E;font-weight:bold;font-size:12px;border-radius:10px;padding:2px 10px}
+@media(max-width:640px){.conc-tab tbody td{display:block;text-align:left}.fase-row{flex-wrap:wrap}.fase-row .fn,.fase-row .fd{min-width:0}.fase-row .fb{flex:1 1 100%}}
+.cc-s{font-size:12px;color:var(--gray);line-height:1.5;margin-top:3px}
+.ed-conc{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}.ed-conc button{background:#fff;border:2px solid var(--border);border-radius:10px;padding:9px 16px;text-align:left;cursor:pointer;font-family:inherit;color:var(--blue-dark)}.ed-conc button b{display:block;font-size:14.5px}.ed-conc button span{font-size:12px;color:var(--gray)}.ed-conc button.on{border-color:var(--blue);background:#E3F0FF}
+.ed-nov{display:inline-block;font-size:11px;font-weight:bold;border-radius:8px;padding:1px 7px;white-space:nowrap}.ed-nov.n{background:#FCEBE9;color:#B03A2E}.ed-nov.p{background:#FDF1DD;color:#96600A}
+.inc-aviso{background:#FFF9E5;border:1px solid #F0E0A8;border-radius:8px;padding:10px 14px;font-size:13px;line-height:1.5;margin:12px 0}
+.inc-fil{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}.inc-fil label{font-size:12px;color:var(--gray);display:flex;flex-direction:column;gap:3px}.inc-fil select{font-family:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--border);border-radius:7px;background:#fff;max-width:240px}
+.inc-cg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--gray)}.inc-cg button{background:#fff;border:1px solid var(--border);border-radius:16px;padding:5px 12px;font-size:12.5px;cursor:pointer;font-family:inherit;color:#444}.inc-cg button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.inc-leg{font-size:12px;color:var(--gray);margin:8px 0;line-height:1.5}.inc-topo{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 8px;font-size:13.5px}.inc-topo input{flex:1;min-width:180px;max-width:320px;padding:7px 10px;border:1px solid var(--border);border-radius:7px;font-family:inherit;font-size:13px}.inc-topo button{background:none;border:none;color:var(--blue);cursor:pointer;font-family:inherit;font-size:13px;text-decoration:underline}
+.inc-rol{overflow-x:auto;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)}table.inc-tab{display:table;width:100%;border-collapse:collapse;font-size:13px}.inc-tab thead{display:table-header-group}.inc-tab tbody{display:table-row-group}.inc-tab tr{display:table-row}.inc-tab th,.inc-tab td{display:table-cell;width:auto;padding:7px 9px;border:none;border-bottom:1px solid #EDF0F4;text-align:left}.inc-tab td::before{content:none!important}.inc-tab th{font-size:11.5px;color:var(--gray);background:#F5F7FA;vertical-align:bottom}.inc-tab th small{display:block;font-weight:normal}.inc-tab .n,.inc-tab .inc-c,.inc-tab td.inc-z{text-align:center}.inc-tab .inc-c{font-weight:bold;border-left:1px solid #fff}.inc-tab .inc-z{color:#B5BCC6}.inc-r{cursor:pointer}.inc-r:hover td:first-child,.inc-r.ab td:first-child{background:#F2F7FC}.inc-r td:first-child{min-width:260px}
+.inc-m{display:inline-block;color:#fff;font-size:10.5px;font-weight:bold;border-radius:5px;padding:1px 6px;margin-right:7px}.inc-b{display:inline-block;width:80px;height:8px;background:#E3E8EF;border-radius:4px;overflow:hidden;margin-right:8px;vertical-align:middle}.inc-b span{display:block;height:100%;background:var(--blue)}.inc-tab td:nth-child(2){white-space:nowrap}
+.inc-q td{background:#FAFBFD}.inc-q a{display:inline-block;font-size:12px;color:#333;text-decoration:none;border:1px solid #DDE3EB;border-radius:7px;padding:4px 9px;margin:3px;background:#fff}.inc-q a:hover{border-color:var(--blue)}.inc-q i{font-style:normal;font-weight:bold}.inc-q .e{color:#C0392B}.inc-q .d{color:#9A6B00}
 </style>
 </head>
 <body>
@@ -617,10 +630,12 @@ body > .wrap > .tab-bar{display:none}
     <div class="subtab-bar">
       <button class="subtab-btn" id="edSubGeral">Visão geral</button>
       <button class="subtab-btn" id="edSubItens">Itens do edital</button>
+      <button class="subtab-btn" id="edSubInc">Incidência das questões</button>
     </div>
     <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="ritmoBox"></div></div>
+    <div id="edital-inc-content" style="display:none;"><div id="incBox"></div></div>
     <div id="edital-itens-content" style="display:none;">
-      <p class="note">Conteúdo programático do edital (cargo 01, Analista Judiciário, Área Judiciária) item por item. Os itens se atualizam sozinhos: cada um é casado com as leituras do cronograma e com os títulos e sumários dos capítulos da biblioteca (📖 abre o trecho). Conta como estudado quando todas as leituras que o cobrem estão concluídas ou quando você já fez questões sobre o tema (filtro ou caderno concluído); só o que foi feito de fato entra na conta. Clique em um item ou em uma matéria para guardar anotações.</p>
+      <p class="note">Conteúdo programático de cada edital, item por item. Os itens se atualizam sozinhos: cada um é casado com as leituras do cronograma e com os títulos e sumários dos capítulos da biblioteca (📖 abre o trecho). Conta como estudado quando todas as leituras que o cobrem estão concluídas ou quando você já fez questões sobre o tema (filtro ou caderno concluído); só o que foi feito de fato entra na conta. Clique em um item ou em uma matéria para guardar anotações.</p>
     <div id="editalResumo"></div>
     <div id="editalDetalhe"></div>
     </div>
@@ -637,6 +652,7 @@ body > .wrap > .tab-bar{display:none}
 </div>
 
 <script src="leitor/acrescimos.js?v=4"></script>
+<script src="editais.js?v=1"></script>
 <script>
 // ---------- Dados ----------
 // Quantidade de páginas conferida com os arquivos reais da pasta (não com o cronograma sugerido original).
@@ -1533,7 +1549,14 @@ const PLANO_REVISAO = [
 {"rid":"x022","de":"u094","date":"01/01/2027","mins":103,"amount":25},
 {"rid":"x023","de":"u113","date":"01/01/2027","mins":67,"amount":21},
 {"rid":"x024","de":"u074","date":"01/01/2027","mins":58,"amount":19},
-{"rid":"x025","de":null,"date":"13/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou de ler todos os tudões? Pedir ao Claude a folha da véspera, para ler no sábado 16/01","amount":null,"unit":"","inst":"instrucoes/folha-da-vespera.html"}
+{"rid":"x025","de":null,"date":"13/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou de ler todos os tudões? Pedir ao Claude a folha da véspera, para ler no sábado 16/01","amount":null,"unit":"","inst":"instrucoes/folha-da-vespera.html"},
+// Depois do TRT-8 (17/01): inscrições e datas da PGE-BA e do TRT-23
+{"rid":"y001","de":null,"date":"18/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"LEMBRETE: fazer a inscrição no TRT-23 (MT), cargo 01, R$ 120. Inscrição até 12/02, pagamento até 15/02","amount":null,"unit":""},
+{"rid":"y002","de":null,"date":"18/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"LEMBRETE: fazer a inscrição na PGE-BA, cargo D04, R$ 190. Inscrição até 19/02, pagamento até 22/02","amount":null,"unit":""},
+{"rid":"y003","de":null,"date":"12/02/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: último dia de inscrição no TRT-23 (até 23h59). Pagar até segunda, 15/02","amount":null,"unit":""},
+{"rid":"y004","de":null,"date":"19/02/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: último dia de inscrição na PGE-BA (até 23h59). Pagar até segunda, 22/02","amount":null,"unit":""},
+{"rid":"y005","de":null,"date":"30/03/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: sai a convocação do TRT-23 (local e horário da prova)","amount":null,"unit":""},
+{"rid":"y006","de":null,"date":"07/04/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: sai a convocação da PGE-BA (local e horário da prova)","amount":null,"unit":""}
 ];
 PLANO_REVISAO.forEach(n=>{
   const molde = n.de ? BUILTIN_TASKS.find(t=>t.id===n.de) : null;
@@ -1874,6 +1897,15 @@ const DAY_INFO = {
   '15/01/2027':{day:'Sexta-feira', week:'Semana 27'},
   '16/01/2027':{day:'Sábado', week:'Semana 27'},
 };
+// Semanas depois da prova do TRT-8: de 18/01/2027 até a última prova de editais.js (vazias até receberem tarefas).
+(function(){
+  const p2 = n=>String(n).padStart(2,'0'), nomes = ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
+  const fim = Math.max(...CONCURSOS_FUTUROS.map(c=>{ const [d,m,y] = c.prova.split('/').map(Number); return +new Date(y, m-1, d); }));
+  for(let i=0, dt=new Date(2027,0,18); +dt<=fim; i++, dt=new Date(2027,0,18+i)){
+    const s = p2(dt.getDate())+'/'+p2(dt.getMonth()+1)+'/'+dt.getFullYear();
+    if(!DAY_INFO[s]){ DATE_ORDER.push(s); DAY_INFO[s] = { day:nomes[dt.getDay()], week:'Semana '+(28+Math.floor(i/7)) }; }
+  }
+})();
 function shortLabel(date){ const info=DAY_INFO[date]; return date.slice(0,5)+' · '+info.day.replace('-feira',''); }
 
 // ---------- Storage helpers ----------
@@ -2327,7 +2359,10 @@ function defaultWeekCollapsed(weekName){
   const dates = weekDates(weekName).map(parseBrDate);
   const maxDate = new Date(Math.max.apply(null, dates));
   const today = new Date(); today.setHours(0,0,0,0);
-  return maxDate < today;
+  if(maxDate < today) return true;
+  // semanas das próximas provas: fechadas até chegar a vez delas
+  const minDate = new Date(Math.min.apply(null, dates));
+  return minDate >= parseBR(FASES_FUTURAS[0].a) && minDate > today;
 }
 function isWeekCollapsed(weekName){
   const stored = lsGet('weekCollapsed_'+weekName, null);
@@ -2414,6 +2449,7 @@ function renderActiveSubview(){
 // Visão principal: por dia, agrupada em semanas minimizáveis, com os flashcards de cada dia.
 function renderDiariaInto(panel){
   const groups = groupByDate(tasks);
+  let faseAnt = null;
   weekNamesInOrder().forEach(weekName=>{
     const datesInWeek = weekDates(weekName);
     if(!datesInWeek.length) return;
@@ -2422,6 +2458,10 @@ function renderDiariaInto(panel){
     const totalStudied = datesInWeek.reduce((s,d)=>s+groups[d].reduce((ss,t)=>ss+taskMinutes(t),0),0);
     const rangeLabel = datesInWeek[0].slice(0,5)+' a '+datesInWeek[datesInWeek.length-1].slice(0,5);
 
+    const fase = FASES_FUTURAS.find(f=>datesInWeek.some(d=>parseBR(d)>=parseBR(f.a) && parseBR(d)<=parseBR(f.b)));
+    if(fase && fase!==faseAnt){ const h = document.createElement('div'); h.className = 'fase-sep'; h.innerHTML = `<b>${fase.n}</b> ${fase.a} a ${fase.b}`; panel.appendChild(h); }
+    faseAnt = fase;
+    const provas = CONCURSOS_FUTUROS.filter(c=>datesInWeek.includes(c.prova));
     const section = document.createElement('div');
     section.className = 'week-section';
 
@@ -2430,7 +2470,7 @@ function renderDiariaInto(panel){
     header.innerHTML = `
       <span class="week-toggle-arrow">${collapsed ? '&#9654;' : '&#9660;'}</span>
       <span class="week-toggle-title">${weekName}</span>
-      <span class="week-toggle-sub">${rangeLabel} &middot; ${totalAtividades} atividade${totalAtividades!==1?'s':''} &middot; ${fmtMin(totalStudied)} estudados</span>
+      <span class="week-toggle-sub">${rangeLabel} &middot; ${totalAtividades} atividade${totalAtividades!==1?'s':''} &middot; ${fmtMin(totalStudied)} estudados</span>${provas.map(c=>`<span class="prova-tag">🎯 Prova ${c.nome} · ${c.prova.slice(0,5)}</span>`).join('')}
     `;
     header.addEventListener('click', ()=>{
       setWeekCollapsed(weekName, !isWeekCollapsed(weekName));
@@ -2451,7 +2491,7 @@ function renderDiariaInto(panel){
           <div class="day-head">
             <div class="d-left">
               <span class="d-date">${date}</span>
-              <span class="d-name">${info.day}</span>
+              <span class="d-name">${info.day}</span>${CONCURSOS_FUTUROS.filter(c=>c.prova===date).map(c=>`<span class="prova-tag">🎯 Prova ${c.nome}</span>`).join('')}
             </div>
             <span class="d-badge">${items.length} atividade${items.length!==1?'s':''} &middot; ~${fmtMin(dayEffort)} estimados</span>
             <span class="d-studied-wrap"><span class="d-badge d-badge-studied">${fmtMin(dayStudied)} estudados hoje</span><span class="d-badge d-totals">${totaisDoDia(items)}</span></span>
@@ -2510,6 +2550,7 @@ function renderMateriaInto(panel){
   const subjGroups = groupBySubject(tasks);
   SUBJECTS.forEach(subj=>{
     let items = subjGroups[subj] || [];
+    if(!items.length && SUBJ_FUTURAS.includes(subj)) return;
     items = sortByCapitulo(items);
     const subjEffort = items.reduce((s,t)=>s+effectiveEffort(t),0);
     const subjStudied = items.reduce((s,t)=>s+taskMinutes(t),0);
@@ -3066,18 +3107,19 @@ document.getElementById('swApply').addEventListener('click', ()=>{
 // ---------- Desempenho por matéria ----------
 // Ordem alinhada com a numeração dos filtros (DCO 1-10, DA 11-24, DT 25-35, DPT 36-43, DCI 44-53,
 // DPC 54-63) - usada em toda a UI que lista matérias (visão por matéria, por filtro, gráficos).
-const SUBJECTS = ['DCO','DA','DT','DPT','DCI','DPC','DCT','INF','PORT','RLM','DH','LEG','PCD'];
-const SUBJECT_NAMES = {DA:'Direito Administrativo', DCO:'Direito Constitucional', DCI:'Direito Civil', DPC:'Direito Processual Civil', DPT:'Direito Processual do Trabalho', DT:'Direito do Trabalho', DCT:'Direito Coletivo do Trabalho', INF:'Informática', PORT:'Português', RLM:'Raciocínio Lógico', DH:'Direitos Humanos', LEG:'Legislação (TRT-8, CNJ, CSJT)', PCD:'Pessoas com Deficiência'};
+const SUBJECTS = ['DCO','DA','DT','DPT','DCI','DPC','DCT','INF','PORT','RLM','DH','LEG','PCD','PREV','TRIB','EMP','FIN','GP','ERG','DIG'];
+const SUBJ_FUTURAS = ['PREV','TRIB','EMP','FIN','GP','ERG','DIG'];   // só dos próximos concursos: aparecem quando tiverem tarefa
+const SUBJECT_NAMES = {PREV:'Direito Previdenciário', TRIB:'Direito Tributário', EMP:'Direito Empresarial', FIN:'Direito Financeiro e Econômico', GP:'Gestão de Pessoas', ERG:'Relações Étnico-Raciais e de Gênero', DIG:'Direito Digital e IA', DA:'Direito Administrativo', DCO:'Direito Constitucional', DCI:'Direito Civil', DPC:'Direito Processual Civil', DPT:'Direito Processual do Trabalho', DT:'Direito do Trabalho', DCT:'Direito Coletivo do Trabalho', INF:'Informática', PORT:'Português', RLM:'Raciocínio Lógico', DH:'Direitos Humanos', LEG:'Legislação (TRT-8, CNJ, CSJT)', PCD:'Pessoas com Deficiência'};
 
 function refreshEditalIfVisible(){ const el=document.getElementById('view-edital'); if(!el || el.style.display==='none') return;
   // Visão geral e Itens acompanham o cronograma: qualquer mudança nas tarefas redesenha a subaba aberta.
   const sub = lsGet('editalSub','geral');
-  if(sub==='itens') renderEdital(); else renderGeral();
+  if(sub==='itens') renderEdital(); else if(sub==='inc') return; else renderGeral();
 }
 // ---------- Estatísticas ----------
 const WEEKDAY_ORDER = ['Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado','Domingo'];
 const MONTH_NAMES = {'01':'Janeiro','02':'Fevereiro','03':'Março','04':'Abril','05':'Maio','06':'Junho','07':'Julho','08':'Agosto','09':'Setembro','10':'Outubro','11':'Novembro','12':'Dezembro'};
-const SUBJ_COLORS = {DA:'#305496', DCO:'#2E86AB', DCI:'#6C63FF', DPC:'#E67E22', DPT:'#16A085', DT:'#C0392B', DCT:'#922B21', INF:'#2874A6', PORT:'#117A65', RLM:'#7D6608', DH:'#AF601A', LEG:'#5D6D7E', PCD:'#1ABC9C', Flashcards:'#8E44AD', 'Estudo de Caso':'#F39C12', Outros:'#95A5A6'};
+const SUBJ_COLORS = {PREV:'#4A7C59', TRIB:'#8C5A2B', EMP:'#5B5EA6', FIN:'#3F7D8C', GP:'#A05195', ERG:'#B5651D', DIG:'#46627F', DA:'#305496', DCO:'#2E86AB', DCI:'#6C63FF', DPC:'#E67E22', DPT:'#16A085', DT:'#C0392B', DCT:'#922B21', INF:'#2874A6', PORT:'#117A65', RLM:'#7D6608', DH:'#AF601A', LEG:'#5D6D7E', PCD:'#1ABC9C', Flashcards:'#8E44AD', 'Estudo de Caso':'#F39C12', Outros:'#95A5A6'};
 const STATS_EXTRA_KEYS = ['Flashcards', 'Estudo de Caso'];
 
 function fmtHours(min){
@@ -3117,7 +3159,9 @@ function errosMakeChart(canvasId, config){
 
 
 // ---------- Visão geral ----------
-const DATA_PROVA = '17/01/2027';
+// Concursos em ordem de prova. A visão geral conta sempre para a próxima.
+const CONCURSOS = [{id:'TRT8', nome:'TRT-8 (PA/AP)', orgao:'Tribunal Regional do Trabalho da 8ª Região', cargo:'Analista Judiciário, Área Judiciária (cargo 01)', banca:'FCC', prova:'17/01/2027', formato:'20 gerais (peso 1), 40 específicas (peso 2) e Estudo de Caso', edital:'Edital nº 1, de 01/10/2026', feita:true}].concat(CONCURSOS_FUTUROS);
+function provaAtual(){ const h = new Date(), h0 = new Date(h.getFullYear(), h.getMonth(), h.getDate()); return CONCURSOS.find(c=>parseBR(c.prova)>=h0) || CONCURSOS[CONCURSOS.length-1]; }
 const REZENDE = [
   {n:1, lib:'20/10/2026', escrever:'24/10/2026', enviar:'27/10/2026', corr:'09/11/2026'},
   {n:2, lib:'03/11/2026', escrever:'07/11/2026', enviar:'10/11/2026', corr:'23/11/2026'},
@@ -3134,7 +3178,7 @@ function planoFases(){
   const ts = tasks.filter(t=>dtOf(t)>=ini);
   const range = fn=>{ const x = ts.filter(fn).map(dtOf).sort((a,b)=>a-b); return x.length ? [x[0], x[x.length-1]] : null; };
   const tud = range(t=>/^Tudão/.test(t.desc||'')), red = range(t=>/^Refazer (Filtro|Caderno)/i.test(t.desc||'')), sim = range(t=>/^Simulado \+/.test(t.desc||'')), ult = range(t=>/^Último simulado/.test(t.desc||''));
-  const prova = parseBR(DATA_PROVA);
+  const prova = parseBR(CONCURSOS[0].prova);
   const dia = n=>new Date(n.getFullYear(), n.getMonth(), n.getDate()+1);
   const menos = n=>new Date(n.getFullYear(), n.getMonth(), n.getDate()-1);
   const f = [
@@ -3143,12 +3187,13 @@ function planoFases(){
     { n:'Fase 3 · Cadernos gerais e leitura dos tudões', a:parseBR('04/01/2027'), b:parseBR('13/01/2027'), d:'Cadernos gerais por incidência (04 a 06/01), um tudão por matéria (DPT e DT por último) e as duas últimas provas do TRT-8 (TJAA na segunda, AJAJ na terça)' },
     { n:'Fase 4 · Reta final', a:parseBR('14/01/2027'), b:prova, d:'Cadernos gerais (2ª rodada) na quinta e na sexta; revisão leve de todos os tudões no sábado' }
   ];
+  FASES_FUTURAS.forEach(x=>f.push({ n:x.n, a:parseBR(x.a), b:parseBR(x.b), d:x.d }));
   return f;
 }
 function renderGeral(){
   const box = document.getElementById('geralBox'); if(!box) return;
   const hoje = new Date(); const h0 = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
-  const prova = parseBR(DATA_PROVA);
+  const alvo = provaAtual(), prova = parseBR(alvo.prova);
   const MS = 86400000;
   const diasProva = Math.round((prova - h0)/MS);
   const semanas = Math.floor(Math.max(diasProva,0)/7), resto = Math.max(diasProva,0)%7;
@@ -3156,13 +3201,13 @@ function renderGeral(){
   let atual = null, prox = null;
   fases.forEach(f=>{ if(!atual && h0>=f.a && h0<=f.b) atual = f; });
   if(!atual){ prox = fases.find(f=>f.a>h0) || null; } else { const i = fases.indexOf(atual); prox = fases[i+1] || null; }
-  const diasEstudo = DATE_ORDER.filter(d=>parseBR(d)>=h0).filter(d=>tasks.some(t=>effectiveDate(t)===d && t.type!=='Flashcards' && t.type!=='Estudo de Caso')).length;
+  const diasEstudo = DATE_ORDER.filter(d=>parseBR(d)>=h0 && parseBR(d)<=prova).filter(d=>tasks.some(t=>effectiveDate(t)===d && t.type!=='Flashcards' && t.type!=='Estudo de Caso')).length;
   const faseTxt = atual ? atual.n : (h0>prova ? 'Prova realizada' : (fases.length && h0<fases[0].a ? 'Antes do plano' : '—'));
   const faseSub = atual ? `${fmtBR(atual.a)} a ${fmtBR(atual.b)} · restam ${Math.round((atual.b-h0)/MS)+1} dia(s)` : (prox ? `Começa em ${fmtBR(prox.a)}` : '');
   const proxTxt = prox ? `${prox.n.split(' · ')[1]||prox.n}` : 'Prova';
   const proxSub = prox ? `Começa em ${fmtBR(prox.a)} (em ${Math.round((prox.a-h0)/MS)} dias)` : fmtBR(prova);
   const top = `<div class="geral-top">
-    <div class="geral-card"><div class="lbl">Dias até a prova</div><div class="val">${diasProva>=0?diasProva:0}</div><div class="sub">${DATA_PROVA}${diasProva>=7?` · ${semanas} semana(s)${resto?' e '+resto+' dia(s)':''}`:''}</div></div>
+    <div class="geral-card"><div class="lbl">Dias até a prova · ${alvo.nome}</div><div class="val">${diasProva>=0?diasProva:0}</div><div class="sub">${alvo.prova}${diasProva>=7?` · ${semanas} semana(s)${resto?' e '+resto+' dia(s)':''}`:''}</div></div>
     <div class="geral-card"><div class="lbl">Fase atual</div><div class="val" style="font-size:21px;padding:5px 0">${faseTxt}</div><div class="sub">${faseSub}</div></div>
     <div class="geral-card"><div class="lbl">Próxima fase</div><div class="val" style="font-size:21px;padding:5px 0">${proxTxt}</div><div class="sub">${proxSub}</div></div>
     <div class="geral-card"><div class="lbl">Dias de estudo restantes</div><div class="val">${diasEstudo}</div><div class="sub">dias com leitura ou questões a partir de hoje</div></div></div>`;
@@ -3186,7 +3231,7 @@ function renderGeral(){
   const rezHtml = rezRows.map(x=>`<tr class="${x===proxRez?'rez-prox':''}"><td><b>Simulado nº ${x.r.n}</b></td><td>${x.r.lib}</td><td>${x.r.escrever}</td><td>${x.r.enviar}</td><td>${x.r.corr}</td><td>${x.sit}</td></tr>`).join('');
   const refaz = tasks.filter(t=>/^Estudo de Caso( FCC|: refazer)/.test(t.desc||''));
   const refazFeitos = refaz.filter(t=>lsGet('status_'+t.id,'Pendente')==='Concluído').length;
-  box.innerHTML = top + `
+  box.innerHTML = top + concursosHtml(h0) + `
     <div class="geral-sec"><h3>Fases do cronograma</h3>${faseRows}</div>
     ${simuladosHtml()}
     <div class="geral-sec"><h3>Estudo de Caso: curso de dissertativas Rezende</h3>
@@ -3194,6 +3239,23 @@ function renderGeral(){
       <div style="font-size:12px;color:var(--gray);margin-top:8px">Nos demais sábados e às quartas: Estudos de Caso de provas anteriores da FCC (enunciados na Biblioteca, em Estudo de Caso) ou refazer um antigo: ${refazFeitos} de ${refaz.length} concluídos.</div></div>`;
   document.getElementById('ritmoBox').innerHTML = ritmosHtml();
 }
+// Provas, inscrições e prazos de todos os concursos do plano
+function concursosHtml(h0){
+  const MS = 86400000, atual = provaAtual();
+  const linhas = CONCURSOS.map(c=>{
+    const p = parseBR(c.prova), dias = Math.round((p-h0)/MS);
+    let insc = '<span class="ed-badge ed-estudado">Inscrição feita</span>';
+    if(!c.feita){
+      const ts = tasks.filter(t=>/^LEMBRETE: fazer a inscrição/.test(t.desc||'') && (t.desc||'').includes(c.nome.split(' ')[0])), ok = ts.some(t=>lsGet('status_'+t.id,'Pendente')==='Concluído');
+      const quando = ts.length ? effectiveDate(ts[0]) : c.fazer;
+      insc = ok ? insc : (h0>parseBR(c.inscFim) ? '<span class="ed-badge ed-sem">Inscrição encerrada</span>' : `<b>Fazer em ${quando}</b>`) ;
+      insc += `<div class="cc-s">Aberta de ${c.inscIni} a ${c.inscFim}<br>Pagar ${c.taxa} até ${c.pagar}<br>Isenção só de ${c.isencao}</div>`;
+    }
+    return `<tr class="${c===atual?'rez-prox':''}"><td><b>${c.nome}</b><div class="cc-s">${c.cargo}<br>${c.edital}${c.url?` · <a href="${c.url}" target="_blank" rel="noopener">abrir edital ↗</a>`:''}</div></td><td><b>${c.prova}</b><div class="cc-s">${dias>0?'faltam '+dias+' dias':dias===0?'é hoje':'realizada'}${c.local?'<br>'+c.local:''}</div></td><td>${insc}</td><td>${c.formato}</td><td><button type="button" class="subtab-btn" onclick="edAbrirConcurso('${c.id}')">Ver itens</button></td></tr>`;
+  }).join('');
+  return `<div class="geral-sec"><h3>Provas e inscrições</h3><div style="overflow-x:auto"><table class="ed-tab conc-tab"><thead><tr><th>Concurso</th><th>Prova</th><th>Inscrição</th><th>Formato</th><th></th></tr></thead><tbody>${linhas}</tbody></table></div></div>`;
+}
+function edAbrirConcurso(id){ lsSet('edConcurso', id); activateEditalSub('itens'); }
 function simuladosHtml(){
   const hoje = new Date(), h0 = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
   const sims = tasks.filter(isSimulado).sort((a,b)=>parseBR(effectiveDate(a))-parseBR(effectiveDate(b)));
@@ -3240,7 +3302,7 @@ function calMudar(n){
 function calMesAberto(){ const h = new Date(); return calYM || h.getFullYear()+'-'+pad(h.getMonth()+1); }
 function calFiltrar(k){ calSo = calSo===k ? '' : k; renderActiveSubview(); }
 function renderCalendarioInto(panel){
-  const h = new Date(), h0 = new Date(h.getFullYear(), h.getMonth(), h.getDate()), prova = parseBR(DATA_PROVA);
+  const h = new Date(), h0 = new Date(h.getFullYear(), h.getMonth(), h.getDate());
   const ym = calMesAberto(), [Y,M] = ym.split('-').map(Number);
   const porDia = {}, flash = {}, cont = {}; let min = ym, max = ym, feitas = 0, total = 0;
   tasks.forEach(t=>{
@@ -3251,12 +3313,13 @@ function renderCalendarioInto(panel){
     const x = { t, tp:calTipo(t), ok:lsGet('status_'+t.id,'Pendente')==='Concluído' };
     (porDia[d] = porDia[d]||[]).push(x); cont[x.tp] = (cont[x.tp]||0)+1; total++; if(x.ok) feitas++;
   });
+  CONCURSOS.forEach(c=>{ const p = c.prova.split('/'), k = p[2]+'-'+p[1]; if(k<min) min = k; if(k>max) max = k; });
   if(calSo && !cont[calSo]) calSo = '';
   const vazias = (new Date(Y, M-1, 1).getDay()+6)%7, ult = new Date(Y, M, 0).getDate(); // segunda primeiro
   const sem = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
   let cel = '<div class="c2-nada"></div>'.repeat(vazias);
   for(let i=1;i<=ult;i++){
-    const dt = new Date(Y, M-1, i), d = fmtBR(dt), ehProva = +dt===+prova;
+    const dt = new Date(Y, M-1, i), d = fmtBR(dt), provaDia = CONCURSOS.find(c=>c.prova===d), ehProva = !!provaDia;
     const lst = (porDia[d]||[]).slice().sort((a,b)=>taskSortKey(a.t)-taskSortKey(b.t));
     const ok = lst.filter(x=>x.ok).length, fim = lst.length>0 && ok===lst.length;
     const tot = lst.reduce((s,x)=>s+effectiveEffort(x.t),0) + (flash[d]||0);
@@ -3268,7 +3331,7 @@ function renderCalendarioInto(panel){
     }).join('');
     cel += `<div class="c2-dia${+dt===+h0?' hoje':''}${fim?' fim':''}${ehProva?' prova':''}${lst.length||ehProva?'':' livre'}"><div class="c2-h"><b>${i}</b><span class="c2-sem">${sem[dt.getDay()]}${+dt===+h0?' · hoje':''}</span>
       ${fim ? '<span class="c2-ok" title="Todas as tarefas do dia concluídas">✓ OK</span>' : (ok ? `<span class="c2-par" title="${ok} de ${lst.length} tarefas concluídas">${ok} de ${lst.length}</span>` : '')}</div>
-      ${ehProva ? '<div class="c2-prova">🎯 PROVA</div>' : ''}${lst.length ? `<div class="c2-tempo">~${fmtMin(tot)} no dia</div>` : ''}${grupos}</div>`;
+      ${ehProva ? `<div class="c2-prova">🎯 PROVA ${provaDia.nome}</div>` : ''}${lst.length ? `<div class="c2-tempo">~${fmtMin(tot)} no dia</div>` : ''}${grupos}</div>`;
   }
   panel.innerHTML = `<div class="c2"><div class="c2-topo">
       <button type="button" onclick="calMudar(-1)" ${ym<=min?'disabled':''} aria-label="Mês anterior">‹</button>
@@ -3428,7 +3491,7 @@ function renderDes(){
   Object.values(dsCharts).forEach(c=>c.destroy()); dsCharts = {};
   acCarregarErros();
   const sub = dsSub(lsGet('desempenhoSub','geral')), F = dsFiltro();
-  fb.innerHTML = `<label>Matéria: <select data-ds="mtMat">${dsOp(F.mat,[['*','Todas as matérias']].concat(SUBJECTS.map(k=>[k,k+' · '+SUBJECT_NAMES[k]])))}</select></label>
+  fb.innerHTML = `<label>Matéria: <select data-ds="mtMat">${dsOp(F.mat,[['*','Todas as matérias']].concat(SUBJECTS.filter(k=>!SUBJ_FUTURAS.includes(k) || tasks.some(t=>t.subj===k)).map(k=>[k,k+' · '+SUBJECT_NAMES[k]])))}</select></label>
     <label>Período: <select data-ds="mtPer">${dsOp(F.per,[[0,'todo o cronograma'],[7,'últimos 7 dias'],[15,'últimos 15 dias'],[30,'últimos 30 dias'],[60,'últimos 60 dias']])}</select></label>
     <span class="ds-fil-nota">vale para Visão geral, Matérias e Cadernos</span>`;
   fb.querySelectorAll('[data-ds]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.ds, el.value); renderDes(); }));
@@ -3725,7 +3788,15 @@ function edQuestoesFeitas(it, m){
     return n>=need && n/I.length>=0.6;
   });
 }
+function edConc(){ const id = lsGet('edConcurso','') ; return CONCURSOS.find(c=>c.id===id) || provaAtual(); }
+function edPref(){ const c = edConc(); return c.id==='TRT8' ? '' : c.id+'_'; }   // as anotações de cada edital ficam separadas
 function editalItemState(it, m){
+  const r = editalItemStateAuto(it, m);
+  if(it.s==='p' && r.st==='estudado') r.st = 'andamento';   // a parte nova ainda falta
+  return r;
+}
+function editalItemStateAuto(it, m){
+  if(it.s==='n') return editalItemStateNovo(it, m);
   const r = editalItemState0(it, m);
   if(r.st==='estudado') return r;
   const qs = edQuestoesFeitas(it, m);
@@ -3734,6 +3805,14 @@ function editalItemState(it, m){
     r.mats = (r.mats||[]).concat(qs.slice(0,2).map(t=>({ label:'Questões: '+normDescEd(effectiveDesc(t)).slice(0,40)+' (auto)', ok:true, reserva:false })));
   }
   return r;
+}
+// Item novo: só conta tarefa da própria matéria criada depois do TRT-8 (nada de "parecido" com o que já foi estudado).
+function editalItemStateNovo(it, m){
+  const I = edToks(it.t).filter(w=>!ED_GEN.has(w)), ini = parseBR(FASES_FUTURAS[0].a);
+  const ts = !I.length ? [] : tasks.filter(t=>t.subj===m.id && (t.type==='Leitura' || t.type==='Questões') && parseBR(effectiveDate(t))>=ini).filter(t=>{ const tk = new Set(edToks(effectiveDesc(t)+' '+(effectiveTopics(t)||''))); const n = I.filter(w=>tk.has(w)).length; return n>=Math.min(2,I.length) && n/I.length>=0.4; });
+  if(!ts.length) return { st:'sem', mats:[], docs:[] };
+  const ok = t=>lsGet('status_'+t.id,'Pendente')==='Concluído', f = ts.filter(ok).length;
+  return { st:f===ts.length ? 'estudado' : f ? 'andamento' : 'pendente', mats:ts.slice(0,3).map(t=>({ label:normDescEd(effectiveDesc(t)).slice(0,48)+' (auto)', ok:ok(t), reserva:false })), docs:[] };
 }
 function editalItemState0(it, m){
   const base = editalItemStateBase(it);
@@ -3794,49 +3873,56 @@ function renderEdital(){
   edLoadDocs();
   const resumo = document.getElementById('editalResumo'), det = document.getElementById('editalDetalhe');
   if(!resumo) return;
-  if(!editalSel) editalSel = lsGet('editalSel','') || EDITAL[0].id;
-  const st = {}; EDITAL.forEach(m=>{ st[m.id] = editalStats(m); });
-  let tot = 0, est = 0; EDITAL.forEach(m=>{ tot += st[m.id].total; est += st[m.id].c.estudado; });
-  const card = m=>{ const s = st[m.id]; const temNota = lsGet('nota_m_'+m.id,'')!=='';
+  const conc = edConc(), novoEd = conc.id!=='TRT8', LISTA = novoEd ? conc.materias : EDITAL, pref = edPref();
+  if(!editalSel) editalSel = lsGet('editalSel','') || LISTA[0].id;
+  if(!LISTA.some(m=>m.id===editalSel)) editalSel = LISTA[0].id;
+  const st = {}; LISTA.forEach(m=>{ st[m.id] = editalStats(m); });
+  let tot = 0, est = 0; LISTA.forEach(m=>{ tot += st[m.id].total; est += st[m.id].c.estudado; });
+  const card = m=>{ const s = st[m.id]; const temNota = lsGet('nota_m_'+pref+m.id,'')!=='';
     return `<div class="ed-card ${m.id===editalSel?'sel':''}" data-ed="${m.id}"><div class="ed-n">${m.nome}${temNota?' 📝':''}</div>
       <div class="ed-p">${s.pct.toFixed(0)}%</div><div class="ed-s">${s.c.estudado} de ${s.total} itens estudados · faltam ${s.total-s.c.estudado}</div>
       <div class="ed-bar"><span style="width:${s.pct}%"></span></div></div>`; };
-  const grp = g=>EDITAL.filter(m=>m.grupo===g).map(card).join('');
+  const grp = g=>LISTA.filter(m=>m.grupo===g).map(card).join('');
   const semPdfHtml = (()=>{
     let n = 0;
-    const blocos = EDITAL.map(m=>{
+    const blocos = LISTA.map(m=>{
       const li = []; st[m.id].rows.forEach((r,i)=>{ if(r.st==='sem' || r.st==='reserva'){ n++; li.push(`<li data-ed="${m.id}"><span class="ed-badge ed-${r.st}">${ED_LABEL[r.st]}</span> <b>${i+1}.</b> ${m.itens[i].t}</li>`); } });
       return li.length ? `<div class="ed-sp-m"><div class="ed-sp-t">${m.nome} <span>(${li.length})</span></div><ul>${li.join('')}</ul></div>` : '';
     }).join('');
     return `<div class="ed-sempdf"><div class="ed-sp-h">Tópicos do edital sem material (${n})</div>${n ? blocos : '<div style="color:#718096;font-size:13px">Todos os itens do edital têm material no cronograma ou na biblioteca.</div>'}</div>`;
   })();
-  resumo.innerHTML = `<div class="ed-total"><b>Edital completo:</b> ${est} de ${tot} itens estudados (<b>${(est/tot*100).toFixed(1)}%</b>) · faltam ${tot-est}
+  const cN = s=>LISTA.reduce((n,m)=>n+m.itens.filter(i=>i.s===s).length,0);
+  const seletor = `<div class="ed-conc" role="group" aria-label="Concurso">${CONCURSOS.map(c=>`<button type="button" data-conc="${c.id}" class="${c===conc?'on':''}" aria-pressed="${c===conc}"><b>${c.nome}</b><span>prova ${c.prova}</span></button>`).join('')}</div>
+    <p class="note">${conc.orgao}: ${conc.cargo}. ${conc.edital}.${conc.url?` <a href="${conc.url}" target="_blank" rel="noopener">Abrir o edital ↗</a>`:''}</p>`;
+  const aproveita = novoEd ? `<div class="ed-total"><b>Em relação ao TRT-8:</b> ${cN('c')} itens em comum · ${cN('p')} com parte nova · <b>${cN('n')} novos</b> (sem material ainda)</div>` : '';
+  resumo.innerHTML = `${seletor}${aproveita}<div class="ed-total"><b>Edital completo:</b> ${est} de ${tot} itens estudados (<b>${(est/tot*100).toFixed(1)}%</b>) · faltam ${tot-est}
       <div class="ed-bar" style="height:10px"><span style="width:${est/tot*100}%"></span></div></div>
     ${semPdfHtml}
     <div class="ed-group">Conhecimentos específicos</div><div class="ed-cards">${grp('Específicos')}</div>
     <div class="ed-group">Conhecimentos gerais</div><div class="ed-cards">${grp('Gerais')}</div>`;
+  resumo.querySelectorAll('[data-conc]').forEach(b=>b.addEventListener('click', ()=>{ lsSet('edConcurso', b.dataset.conc); editalFiltro = 'todos'; renderEdital(); }));
   resumo.querySelectorAll('.ed-sp-m li').forEach(el=>el.addEventListener('click', ()=>{ editalSel = el.dataset.ed; lsSet('editalSel', editalSel); renderEdital(); document.getElementById('editalDetalhe').scrollIntoView({behavior:'smooth', block:'start'}); }));
   resumo.querySelectorAll('.ed-card').forEach(el=>el.addEventListener('click', ()=>{ editalSel = el.dataset.ed; lsSet('editalSel', editalSel); renderEdital(); document.getElementById('editalDetalhe').scrollIntoView({behavior:'smooth', block:'start'}); }));
-  const m = EDITAL.find(x=>x.id===editalSel) || EDITAL[0]; const s = st[m.id];
-  const filtros = [['todos','Todos'],['estudado','Estudados'],['faltam','Faltam'],['material','Com material, sem tarefa'],['sem','Sem material']];
-  const rows = m.itens.map((it,i)=>({ it, i:i+1, r:s.rows[i] })).filter(x=> editalFiltro==='todos' ? true : editalFiltro==='faltam' ? (x.r.st!=='estudado') : editalFiltro==='sem' ? (x.r.st==='sem'||x.r.st==='reserva') : (x.r.st===editalFiltro));
+  const m = LISTA.find(x=>x.id===editalSel) || LISTA[0]; const s = st[m.id];
+  const filtros = [['todos','Todos'],['estudado','Estudados'],['faltam','Faltam'],['material','Com material, sem tarefa'],['sem','Sem material']].concat(novoEd ? [['c','Em comum com o TRT-8'],['p','Com parte nova'],['n','Novos']] : []);
+  const rows = m.itens.map((it,i)=>({ it, i:i+1, r:s.rows[i] })).filter(x=> editalFiltro==='todos' ? true : /^[cpn]$/.test(editalFiltro) ? x.it.s===editalFiltro : editalFiltro==='faltam' ? (x.r.st!=='estudado') : editalFiltro==='sem' ? (x.r.st==='sem'||x.r.st==='reserva') : (x.r.st===editalFiltro));
   const body = rows.map(x=>{
-    const key = 'nota_i_'+m.id+'_'+x.i; const seed = EDITAL_SEEDS[m.id+'_'+x.i]; const tem = notaGet(key, seed)!=='';
+    const key = 'nota_i_'+pref+m.id+'_'+x.i; const seed = novoEd ? '' : EDITAL_SEEDS[m.id+'_'+x.i]; const tem = notaGet(key, seed)!=='';
     const mats = x.r.mats.map(t=>`<span class="ed-mat ${t.ok?'ok':''}">${t.ok?'✓ ':''}${t.label}</span>`).join('') + (x.r.docs||[]).map(d=>`<a class="ed-mat ed-bib" target="_blank" rel="noopener" href="leitor.html?doc=${d.slug}${d.h.i>=0?'&h='+d.h.i:''}" title="Abrir na Biblioteca: ${escapeHtml(d.titulo)}">📖 ${escapeHtml(d.h.t.slice(0,44))}</a>`).join('');
-    return `<tr><td>${x.i}</td><td>${x.it.t}</td><td><span class="ed-badge ed-${x.r.st}">${ED_LABEL[x.r.st]}</span></td><td>${mats||'<span style="color:#A0AEC0">-</span>'}</td>
+    return `<tr><td>${x.i}</td><td>${x.it.t}${x.it.s==='n' ? ' <span class="ed-nov n">Novo</span>' : x.it.s==='p' ? ' <span class="ed-nov p">Tem parte nova</span>' : ''}</td><td><span class="ed-badge ed-${x.r.st}">${ED_LABEL[x.r.st]}</span></td><td>${mats||'<span style="color:#A0AEC0">-</span>'}</td>
       <td><button class="ed-nota-btn ${tem?'tem':''}" data-nota="${key}" data-i="${x.i}" title="Anotações deste item">📝</button></td></tr>`;
   }).join('');
-  const mNota = lsGet('nota_m_'+m.id,'')!=='';
+  const mNota = lsGet('nota_m_'+pref+m.id,'')!=='';
   det.innerHTML = `<div class="ed-det"><h3>${m.nome}</h3>
     <div class="ed-s" style="font-size:12px;color:var(--gray)">${s.c.estudado} estudados · ${s.c.andamento} em andamento · ${s.c.pendente} pendentes · ${s.c.material} com material e sem tarefa · ${s.c.sem + s.c.reserva} sem material · ${s.total} itens no edital (${s.pct.toFixed(1)}% estudado)</div>
     <div class="ed-tools">${filtros.map(f=>`<button data-f="${f[0]}" class="${editalFiltro===f[0]?'on':''}">${f[1]}</button>`).join('')}
       <span style="flex:1"></span><button id="edNotaMateria" class="${mNota?'on':''}">📝 Anotações da matéria</button></div>
     <table class="ed-tab"><thead><tr><th>#</th><th>Item do edital</th><th>Situação</th><th>Material no cronograma</th><th></th></tr></thead><tbody>${body || '<tr><td colspan="5" style="color:#718096">Nenhum item neste filtro.</td></tr>'}</tbody></table></div>`;
   det.querySelectorAll('.ed-tools button[data-f]').forEach(b=>b.addEventListener('click', ()=>{ editalFiltro = b.dataset.f; renderEdital(); }));
-  det.querySelector('#edNotaMateria').addEventListener('click', ()=>openNota('nota_m_'+m.id, 'Anotações: '+m.nome, 'Notas gerais da matéria, salvas na sua conta.', ''));
+  det.querySelector('#edNotaMateria').addEventListener('click', ()=>openNota('nota_m_'+pref+m.id, 'Anotações: '+m.nome, 'Notas gerais da matéria, salvas na sua conta.', ''));
   det.querySelectorAll('.ed-nota-btn').forEach(b=>b.addEventListener('click', ()=>{
     const i = Number(b.dataset.i); const it = m.itens[i-1];
-    openNota(b.dataset.nota, m.nome+' · item '+i, it.t, EDITAL_SEEDS[m.id+'_'+i]);
+    openNota(b.dataset.nota, m.nome+' · item '+i, it.t, novoEd ? '' : EDITAL_SEEDS[m.id+'_'+i]);
   }));
 }
 
@@ -3848,13 +3934,15 @@ function activateDesempenhoSub(sub){
   renderDes();
 }
 function activateEditalSub(sub){
-  if(['geral','itens'].indexOf(sub)<0) sub = 'geral';
+  if(['geral','itens','inc'].indexOf(sub)<0) sub = 'geral';
   lsSet('editalSub', sub);
   document.getElementById('edital-geral-content').style.display = sub==='geral' ? '' : 'none';
   document.getElementById('edital-itens-content').style.display = sub==='itens' ? '' : 'none';
   document.getElementById('edSubGeral').classList.toggle('active', sub==='geral');
   document.getElementById('edSubItens').classList.toggle('active', sub==='itens');
-  if(sub==='geral') renderGeral(); else renderEdital();
+  document.getElementById('edSubInc').classList.toggle('active', sub==='inc');
+  document.getElementById('edital-inc-content').style.display = sub==='inc' ? '' : 'none';
+  if(sub==='geral') renderGeral(); else if(sub==='inc') renderIncidencia(); else renderEdital();
 }
 function activateTab(name){
   let sub = null, edSub = null;
@@ -3887,6 +3975,7 @@ document.getElementById('tabBtnDesempenho').addEventListener('click', ()=>activa
 document.getElementById('tabBtnEdital').addEventListener('click', ()=>activateTab('edital'));
 document.getElementById('edSubGeral').addEventListener('click', ()=>activateEditalSub('geral'));
 document.getElementById('edSubItens').addEventListener('click', ()=>activateEditalSub('itens'));
+document.getElementById('edSubInc').addEventListener('click', ()=>activateEditalSub('inc'));
 Object.keys(DS_SUBS).forEach(k=>document.getElementById(DS_SUBS[k]).addEventListener('click', ()=>activateDesempenhoSub(k)));
 
 document.getElementById('saveIndicator').addEventListener('click', ()=>{
@@ -4068,6 +4157,7 @@ boot();
 // Tudão ao backend, sem precisar abrir o Tudão. Roda depois de o cronograma carregar, sem atrasar nada.
 setTimeout(()=>{if(window.TudaoAcrescimos)TudaoAcrescimos.sincronizarTudo().catch(e=>console.warn('Tudões:',e))},4000);
 </script>
+<script src="incidencia.js?v=1"></script>
 <script>
 (function(){
   var orig = window.activateTab, ids = {cronograma:'sn-cronograma', desempenho:'sn-desempenho', edital:'sn-edital'};
