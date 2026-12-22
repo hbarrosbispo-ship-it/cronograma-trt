@@ -520,7 +520,7 @@ function ordemMateria(l){
   return out;
 }
 // capítulos que aparecem como um só na biblioteca (numeracao.json › grupos)
-let GRUPOS={};
+let GRUPOS={},REDIR={};   // REDIR: capítulo retirado -> capítulo que ficou no lugar (numeracao.json › redir)
 function juntaGrupos(docs){
   let res=docs;
   Object.entries(GRUPOS).forEach(([id,g])=>{
@@ -539,7 +539,7 @@ function dadosDoGrupo(id){
     off+=d.paginas||0});
   if(CORTES)CORTES[id]=cortes;if(atu.length)ATU[id]=atu;if(temDif)DIFF[id]=dif}
 async function prepDocs(docs){
-  let tab={};try{const j=await (await fetch('leitor/numeracao.json',{cache:'no-cache'})).json();tab=j.docs||{};GRUPOS=j.grupos||{}}catch(e){}
+  let tab={};try{const j=await (await fetch('leitor/numeracao.json',{cache:'no-cache'})).json();tab=j.docs||{};GRUPOS=j.grupos||{};REDIR=j.redir||{}}catch(e){}
   docs.forEach(d=>{const m=/[\\/]TRT[\\/]([^\\/]+)[\\/](?:(.*)[\\/])?[^\\/]+$/.exec(d.arquivo||'');if(m){d.materia=m[1];d.grupo=(m[2]||'').split(/[\\/]/).filter(Boolean).join(' / ')}
     const n=tab[d.slug];d.nome=d.titulo;if(n){[d.materia,d.num,d.nome]=n;d.grupo=''}})}
 async function biblioteca(){
@@ -1771,6 +1771,7 @@ async function editor(){
   const docs=await (await fetch('leitor/docs/index.json',{cache:'no-cache'})).json();
   await carregarAtu();
   await prepDocs(docs);
+  if(REDIR[slug]){location.replace('?doc='+encodeURIComponent(REDIR[slug]));return}
   // parte de um grupo (link antigo, cronograma, mapa): abre o capítulo único já no trecho dela
   const dono=Object.entries(GRUPOS).find(([,g])=>g.partes.includes(slug));
   if(dono){const [id,g]=dono,i=g.partes.indexOf(slug);

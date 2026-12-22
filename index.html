@@ -444,6 +444,11 @@
 
   .note{font-size:12px;color:var(--gray);margin:10px 0 4px;font-style:italic;}
 
+  .ds-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;} @media(max-width:820px){ .ds-par{grid-template-columns:minmax(0,1fr);} }
+  .hq-resp{font-size:15px;color:#222;margin:8px 0 12px;} .hq-turnos{display:flex;gap:10px;flex-wrap:wrap;} .hq-t{flex:1 1 150px;border:1px solid #dfe5ee;border-radius:8px;padding:9px 12px;font-size:12.5px;color:#333;} .hq-t b{display:block;font-size:20px;color:var(--blue-dark);} .hq-t small{color:var(--gray);} .hq-t.on{border-color:#2E9E5B;background:#EFF8F2;} .hq-t.on b{color:#1E7A45;}
+  .hq-tit{font-weight:bold;font-size:13px;color:var(--blue-dark);margin:16px 0 4px;} .hq-tit small{font-weight:normal;color:var(--gray);margin-left:6px;}
+  .hq-l{display:grid;grid-template-columns:88px minmax(0,1fr) 44px 68px 270px;gap:10px;align-items:center;padding:6px 0;border-top:1px solid #eef1f6;font-size:13px;color:#222;} .hq-b{position:relative;height:12px;background:#e9edf3;border-radius:3px;} .hq-b i{display:block;height:100%;border-radius:3px;background:#8FA6CB;} .hq-l.on .hq-b i{background:#2E9E5B;} .hq-l.on .hq-h{font-weight:bold;} .hq-b u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#333;} .hq-l small{color:var(--gray);font-size:11.5px;} .hq-d{font-size:12px;color:var(--gray);} .hq-d.up{color:#1E7A45;font-weight:bold;} .hq-d.down{color:#B03A2E;font-weight:bold;}
+  @media(max-width:760px){ .hq-l{grid-template-columns:80px minmax(0,1fr) 40px 62px;} .hq-l small{grid-column:1/-1;} }
   .week-summary{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0;}
   .week-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:12px 16px;flex:1;min-width:220px;}
   .week-card .w-title{font-size:12px;color:var(--gray);font-weight:bold;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px;}
@@ -3533,7 +3538,7 @@ function renderDesGeral(box){
   }
 }
 
-// ---- Estatísticas: horário em que rende mais nas questões, horas por dia da semana e por matéria ----
+// ---- Estatísticas: horas por dia da semana e por matéria (lado a lado) e, no fim, o horário em que rende mais nas questões ----
 const HR_MIN = 20;   // menos questões que isso não dá para comparar
 // A hora vem do registro da extensão do QConcursos. Várias questões gravadas no mesmo instante foram lançadas em lote: a hora delas não é a da resposta.
 function dsHorarios(){
@@ -3547,21 +3552,27 @@ function renderDesEstat(box){
   const hs = dsHoras(), hr = dsHorarios(), bons = hr.filter(x=>x.n>=HR_MIN), fora = hr.filter(x=>x.n<HR_MIN);
   const hSoma = {}; hs.forEach(x=>{ const k = dsChave(x.t); hSoma[k] = (hSoma[k]||0)+x.min; });
   const hKeys = Object.keys(hSoma).sort((a,b)=>hSoma[b]-hSoma[a]);
-  const faixa = x=>`${x.h}h às ${(x.h+1)%24}h`, top = bons.slice().sort((a,b)=>(b.c+b.d)/b.n-(a.c+a.d)/a.n)[0], topC = bons.slice().sort((a,b)=>b.c/b.n-a.c/a.n)[0];
+  // cada hora comparada com a média de todas as questões com horário; da melhor para a pior
+  const faixa = x=>`${x.h}h às ${(x.h+1)%24}h`, soma = l=>l.reduce((a,x)=>({n:a.n+x.n, c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {n:0,c:0,d:0,e:0});
+  const ac = x=>x.n ? (x.c+x.d)/x.n*100 : 0, geral = soma(hr), med = ac(geral), rank = bons.slice().sort((a,b)=>ac(b)-ac(a) || b.n-a.n);
+  const difTxt = p=>{ const d = difPp(med, p); return d ? `${d>0?'+':'-'}${Math.abs(d)} pp` : 'na média'; }, difCls = p=>{ const d = difPp(med, p); return d>0 ? 'up' : d<0 ? 'down' : ''; };
+  const turnos = [['Madrugada',0,6],['Manhã',6,12],['Tarde',12,18],['Noite',18,24]].map(([nome,i,f])=>({ nome, i, f, ...soma(hr.filter(x=>x.h>=i && x.h<f)) })).filter(x=>x.n);
+  const melhorT = turnos.filter(x=>x.n>=HR_MIN).sort((a,b)=>ac(b)-ac(a))[0];
+  const detalhe = x=>`${pct1(x.c,x.n)} com certeza · ${pct1(x.d,x.n)} com dúvida · ${pct1(x.e,x.n)} erros`;
   const horario = acCapturas===null ? `<div class="chart-empty">${acErrosLoading ? 'Carregando os horários...' : 'Não consegui carregar os horários.'}</div>` : !bons.length ? '<div class="chart-empty">Ainda não há questões suficientes com horário registrado.</div>'
-    : `<div class="chart-sub">Mais acertos das <b>${faixa(top)}</b> (${pct1(top.c+top.d,top.n)} em ${top.n} questões)${topC===top ? ', também o horário com mais certeza' : `; mais certeza das <b>${faixa(topC)}</b> (${pct1(topC.c,topC.n)})`}. A matéria de cada horário também influencia.</div>
-      <div style="position:relative;height:320px"><canvas id="ds-hora"></canvas></div><div class="chart-sub" style="margin:8px 0 0">${bons.reduce((s,x)=>s+x.n,0)} questões do QConcursos com horário registrado desde 03/11.${fora.length ? ` Fora do gráfico, por ter menos de ${HR_MIN} questões: ${fora.map(x=>x.h+'h').join(', ')}.` : ''}</div>`;
-  box.innerHTML = `<div class="chart-card"><h3>Em que horário você se sai melhor nas questões</h3>${horario}</div>${hs.length ? `
-    <div class="chart-card" style="margin-top:14px"><h3>Horas por dia da semana</h3><div class="chart-sub">Soma das horas que caíram em cada dia da semana.</div><div style="position:relative;height:250px"><canvas id="ds-dia"></canvas></div></div>
-    <div class="chart-card" style="margin-top:14px"><h3>Horas por matéria</h3><div class="chart-sub">Da que mais para a que menos teve horas, com Flashcards e Estudo de Caso à parte.</div><div style="position:relative;height:${Math.max(120, hKeys.length*26+50)}px"><canvas id="ds-hmat" style="max-height:none"></canvas></div></div>` : ''}`;
-  if(acCapturas!==null && bons.length){
-    const ds = [['Certeza','c',AC_COR.certeza],['Dúvida','d',AC_COR.duvida],['Erro','e',AC_COR.erro]].map(([label,k,cor])=>({ label, backgroundColor:cor, data:bons.map(x=>acPct(x[k],x.n)), qt:bons.map(x=>x[k]) }));
-    dsMake('ds-hora', { type:'bar', data:{ labels:bons.map(x=>[x.h+'h', x.n+' q.']), datasets:ds }, options:{ responsive:true, maintainAspectRatio:false, interaction:{mode:'index', intersect:false},
-      scales:{ x:{stacked:true, grid:{display:false}}, y:{stacked:true, min:0, max:100, ticks:{callback:v=>v+'%'}} }, plugins:{ legend:{position:'bottom'}, tooltip:{ callbacks:{ title:i=>`${faixa(bons[i[0].dataIndex])}, ${bons[i[0].dataIndex].n} questões`, label:i=>`${i.dataset.label}: ${Math.round(i.parsed.y)}% (${i.dataset.qt[i.dataIndex]})` } } } } });
-  }
+    : `<p class="hq-resp">Seu melhor horário é das <b>${faixa(rank[0])}</b>: você acerta <b>${pct1(rank[0].c+rank[0].d,rank[0].n)}</b> das questões. Sua média geral é ${Math.round(med)}%.</p>
+      <div class="hq-turnos">${turnos.map(x=>`<div class="hq-t ${x===melhorT?'on':''}"><span>${x.nome} <small>${x.i}h às ${x.f}h</small></span><b>${pct1(x.c+x.d,x.n)}</b><small>de acerto em ${x.n} questões${x.n<HR_MIN ? ' (poucas para comparar)' : ''}</small></div>`).join('')}</div>
+      <div class="hq-tit">Hora a hora, da melhor para a pior <small>o traço marca a sua média (${Math.round(med)}%)</small></div>
+      ${rank.map((x,i)=>`<div class="hq-l ${i?'':'on'}"><span class="hq-h">${faixa(x)}</span><span class="hq-b"><i style="width:${ac(x)}%"></i><u style="left:${med}%"></u></span><b>${pct1(x.c+x.d,x.n)}</b><span class="hq-d ${difCls(ac(x))}">${difTxt(ac(x))}</span><small>${x.n} questões<br>${detalhe(x)}</small></div>`).join('')}
+      <div class="chart-sub" style="margin:10px 0 0">Acerto = com certeza + com dúvida. ${geral.n} questões do QConcursos com horário registrado desde 03/11. A matéria estudada em cada horário também influencia.${fora.length ? ` Fora da lista, por ter menos de ${HR_MIN} questões: ${fora.map(x=>x.h+'h').join(', ')}.` : ''}</div>`;
+  const alt = Math.max(210, hKeys.length*15+45);   // os dois gráficos com a mesma altura
+  box.innerHTML = `${hs.length ? `<div class="ds-par">
+    <div class="chart-card"><h3>Horas por dia da semana</h3><div class="chart-sub">Soma das horas em cada dia da semana.</div><div style="position:relative;height:${alt}px"><canvas id="ds-dia"></canvas></div></div>
+    <div class="chart-card"><h3>Horas por matéria</h3><div class="chart-sub">Da que mais para a que menos teve horas, com Flashcards e Estudo de Caso à parte.</div><div style="position:relative;height:${alt}px"><canvas id="ds-hmat" style="max-height:none"></canvas></div></div></div>` : ''}
+    <div class="chart-card" style="margin-top:14px"><h3>Em que horário você se sai melhor nas questões</h3>${horario}</div>`;
   if(!hs.length) return;
   dsMake('ds-hmat', { type:'bar', data:{ labels:hKeys, datasets:[{ label:'Horas', data:hKeys.map(k=>+(hSoma[k]/60).toFixed(2)), backgroundColor:hKeys.map(k=>SUBJ_COLORS[k]) }] },
-    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} }, scales:{ x:{ title:{display:true, text:'horas'} } } } });
+    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} }, scales:{ x:{ title:{display:true, text:'horas'} }, y:{ ticks:{ autoSkip:false, font:{size:11} } } } } });
   dsMake('ds-dia', { type:'bar', data:{ labels: WEEKDAY_ORDER.map(w=>w.replace('-feira','')), datasets:[{ label:'Horas', backgroundColor:'#6C63FF', data: WEEKDAY_ORDER.map(w=>+(hs.filter(x=>x.day===w).reduce((s,x)=>s+x.min,0)/60).toFixed(2)) }] },
     options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} } } });
 }
