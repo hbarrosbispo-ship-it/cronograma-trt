@@ -77,13 +77,13 @@
     const qs = filtrar(), tot = qs.length, L = new Map(), b = fold(busca);
     qs.forEach(q=>[].concat(q[F.ver]).forEach(t=>{ const k = F.ver==='t' ? q.m+'|'+t : t; let r = L.get(k); if(!r) L.set(k, r = {k, t, m:q.m, q:[]}); r.q.push(q); }));
     const todas = [...L.values()].sort((x,y)=>y.q.length-x.q.length || x.t.localeCompare(y.t,'pt',{numeric:true}));
-    const ls = todas.filter(r=>!b || fold(r.t).includes(b)), vis = ls.slice(0,limite), max = todas.length ? todas[0].q.length : 1;
+    const ls = todas.filter(r=>!b || fold(r.t).includes(b)), vis = ls.slice(0,limite);
     const semComp = F.ver==='t' ? 0 : qs.filter(q=>!q[F.ver].length).length;
     const linha = r=>{
-      const f = r.q.filter(q=>q.r).length, ed = r.q.filter(q=>q.r==='e' || q.r==='d').length, ab = aberto===r.k;
+      const k = x=>r.q.filter(q=>q.r===x).length, c = k('c'), d = k('d'), e = k('e'), f = c+d+e, ab = aberto===r.k;
       return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${selo(r.m)}<span>${titulo(r.t)}</span></span>
-        <span class="bar"><i style="width:${r.q.length/max*100}%"></i></span><b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span><span class="ed${f && ed/f>=.5 ? ' alto' : ''}">${f ? ed+' de '+f : ''}</span></button>${ab ? detalheHtml(r) : ''}</li>`; };
-    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="ed" title="Das questões que você já resolveu, em quantas errou ou marcou dúvida">Errei ou tive dúvida</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
+        <b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span>${f ? [['acerto','acertos',c+d],['cert','com certeza',c],['duv','com dúvida',d],['erro','erros',e]].map(x=>`<span class="r mt-k-${x[0]}${x[2] ? '' : ' z'}" data-r="${x[1]}" title="${x[2]} de ${f} já resolvidas">${x[2]}<small>${Math.round(x[2]/f*100)}%</small></span>`).join('') : '<span class="nr">ainda sem resultado</span>'}</button>${ab ? detalheHtml(r) : ''}</li>`; };
+    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="h mt-k-acerto">Acertos</span><span class="h mt-k-cert">com certeza</span><span class="h mt-k-duv">com dúvida</span><span class="h mt-k-erro">Erros</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
       ${ls.length>limite ? `<button type="button" class="in-mais" data-mais>Mostrar mais ${Math.min(25,ls.length-limite)} de ${ls.length-limite}</button>` : ''}
       ${semComp ? `<p class="in-obs">${nq(semComp)} ainda sem compilado não ${semComp===1?'entra':'entram'} nesta lista, porque a lei e o artigo vêm do compilado.</p>` : ''}`;
   }
