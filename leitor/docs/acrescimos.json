@@ -4793,6 +4793,68 @@
      "html": "<h3 data-inc=\"1\">Reclamação (CPC, Arts. 988 e 989)</h3><p><b>Serve para</b></p><ul><li>Preservar a <b>competência</b> do tribunal.</li><li>Garantir a <b>autoridade</b> das decisões do tribunal.</li><li>Garantir <b>súmula vinculante</b> e decisão do STF em controle concentrado.</li><li>Garantir acórdão de <b>IRDR</b> ou de <b>IAC</b>.</li></ul><p><b>Não cabe</b></p><ul><li>Depois do <b>trânsito em julgado</b> da decisão reclamada.</li><li>Para RE com repercussão geral ou recurso repetitivo, antes de <b>esgotar as instâncias ordinárias</b>.</li></ul><p><b>Procedimento</b></p><ul><li><b class=\"pista\">Informações da autoridade:</b> <b>10 dias</b>.</li></ul><p class=\"obs\"><b>Não é recurso.</b> Não substitui recurso sem efeito suspensivo nem supre omissão não sanada em embargos de declaração.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Cabe reclamação para garantir súmula de qualquer tribunal.</span> <b class=\"ok\">Certo:</b> só a vinculante.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-22-DPC Lei 9.099 JEC",
+   "titulo": "DPC Lei 9.099 JEC: critérios, competência, advogado, intervenção de terceiros e recurso",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem pode ser parte (Lei 9.099"
+     },
+     "html": "<h3 data-inc=\"1\">Critérios do processo nos Juizados (Lei 9.099/1995, Art. 2º)</h3><ul><li><b class=\"pista\">Oralidade:</b> prioridade da <b>forma oral</b> nos atos.</li><li><b class=\"pista\">Simplicidade:</b> atos <b>sem burocracia</b>.</li><li><b class=\"pista\">Informalidade:</b> o ato vale se <b>atingiu o objetivo</b>.</li><li><b class=\"pista\">Economia processual:</b> melhor resultado com o <b>mínimo de dispêndio</b>.</li><li><b class=\"pista\">Celeridade:</b> trâmite em <b>tempo razoável</b>.</li></ul><p class=\"obs\"><b>Finalidade.</b> Sempre que possível, busca-se a conciliação ou a transação.</p><h3 data-inc=\"6\">Competência do Juizado Especial Cível e renúncia ao excedente (Lei 9.099/1995, Art. 3º)</h3><p><b>Entram</b></p><ul><li>Causas de até <b>40 salários mínimos</b>.</li><li>Ação de <b>despejo para uso próprio</b>.</li><li>Ação <b>possessória sobre imóvel</b> de até 40 salários mínimos.</li></ul><p><b>Execução</b></p><ul><li>Dos <b>próprios julgados</b>.</li><li>De <b>título extrajudicial</b> de até 40 salários mínimos.</li></ul><p><b>Ficam fora, qualquer que seja o valor</b></p><ul><li>Natureza <b>alimentar</b>, <b>falimentar</b> ou <b>fiscal</b>.</li><li>Interesse da <b>Fazenda Pública</b>.</li><li><b>Acidente de trabalho</b>.</li><li>Resíduos.</li><li><b>Estado e capacidade</b> das pessoas, ainda que de cunho patrimonial.</li></ul><p><b>Causa acima de 40 salários mínimos</b></p><ul><li><b class=\"pista\">Opção pelo Juizado:</b> <b>renúncia</b> ao crédito excedente.</li><li><b class=\"pista\">Exceção:</b> na <b>conciliação</b>, o acordo pode superar o limite.</li><li><b class=\"pista\">Rito:</b> continua <b>sumaríssimo</b>, sem remessa à Vara Cível.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A opção pelo Juizado importa renúncia ao excedente, inclusive na conciliação.</span> <b class=\"ok\">Certo:</b> <b>exceto</b> na conciliação.</li><li><span class=\"err\">A matéria possessória é incompatível com o Juizado e os autos vão para a Vara Cível.</span> <b class=\"ok\">Certo:</b> a possessória sobre imóvel de até <b>40 salários mínimos</b> é do Juizado.</li><li><span class=\"err\">O Juizado julga ações possessórias independentemente do valor do imóvel.</span> <b class=\"ok\">Certo:</b> só até <b>40 salários mínimos</b>.</li><li><span class=\"err\">O Juizado executa títulos extrajudiciais de até 60 salários mínimos.</span> <b class=\"ok\">Certo:</b> até <b>40</b>.</li><li><span class=\"err\">Cabe causa de acidente de trabalho de até 40 salários mínimos.</span> <b class=\"ok\">Certo:</b> <b>não cabe</b>, qualquer que seja o valor.</li></ul></div>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem pode ser parte (Lei 9.099"
+     },
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O cessionário de direito de pessoa jurídica pode propor ação, se for pessoa física capaz.</span> <b class=\"ok\">Certo:</b> fica <b>excluído</b>.</li><li><span class=\"err\">O incapaz pode ser parte, se representado ou assistido.</span> <b class=\"ok\">Certo:</b> <b>não pode</b>, nem com representação.</li><li><span class=\"err\">O insolvente civil pode ser autor.</span> <b class=\"ok\">Certo:</b> <b>não pode</b> ser parte.</li></ul></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Reconvenção e pedido contraposto (Lei 9.099"
+     },
+     "html": "<h3 data-inc=\"2\">Assistência por advogado (Lei 9.099/1995, Arts. 9º e 41, § 2º)</h3><ul><li><b class=\"pista\">Até 20 salários mínimos:</b> advogado <b>facultativo</b>.</li><li><b class=\"pista\">Acima de 20:</b> advogado <b>obrigatório</b>.</li><li><b class=\"pista\">No recurso:</b> <b>sempre obrigatório</b>, qualquer que seja o valor.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As partes litigam sem advogado, independentemente do valor da causa.</span> <b class=\"ok\">Certo:</b> só até <b>20 salários mínimos</b>.</li><li><span class=\"err\">O recurso dispensa advogado nas causas de até 20 salários mínimos.</span> <b class=\"ok\">Certo:</b> no recurso o advogado é <b>sempre obrigatório</b>.</li></ul></div><h3 data-inc=\"1\">Intervenção de terceiros e litisconsórcio (Lei 9.099/1995, Art. 10)</h3><ul><li><b class=\"pista\">Intervenção de terceiros e assistência:</b> <b>não se admitem</b>, em nenhuma forma.</li><li><b class=\"pista\">Litisconsórcio:</b> <b>admite-se</b>.</li></ul>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Reconvenção e pedido contraposto (Lei 9.099"
+     },
+     "html": "<h3 data-inc=\"1\">Recurso contra a sentença: prazo, preparo e julgamento (Lei 9.099/1995, Arts. 41 e 42)</h3><ul><li><b class=\"pista\">Cabimento:</b> contra a sentença, para o <b>próprio Juizado</b>.</li><li><b class=\"pista\">Não cabe:</b> contra sentença homologatória de <b>conciliação</b> ou de <b>laudo arbitral</b>.</li><li><b class=\"pista\">Quem julga:</b> turma de <b>3 juízes togados</b> do primeiro grau.</li><li><b class=\"pista\">Prazo:</b> <b>10 dias</b> da ciência da sentença, por petição escrita.</li><li><b class=\"pista\">Preparo:</b> nas <b>48 horas seguintes</b> à interposição, sem intimação, sob pena de <b>deserção</b>.</li><li><b class=\"pista\">Resposta do recorrido:</b> <b>10 dias</b>, por escrito, depois do preparo.</li></ul><p class=\"obs\"><b>Nome.</b> Não é apelação. A doutrina e a jurisprudência chamam de recurso inominado.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O preparo deve acompanhar a petição do recurso, sob pena de deserção.</span> <b class=\"ok\">Certo:</b> é feito nas <b>48 horas seguintes</b> à interposição.</li><li><span class=\"err\">O recurso dispensa custas e preparo.</span> <b class=\"ok\">Certo:</b> o preparo é <b>exigido</b>.</li><li><span class=\"err\">O recurso não admite contraditório, em razão da celeridade.</span> <b class=\"ok\">Certo:</b> o recorrido responde em <b>10 dias</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Reconvenção e pedido contraposto (Lei 9.099"
+     },
+     "soma": 2
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-DPC Lei 9.099 JEC pedido contraposto",
+   "titulo": "DPC Lei 9.099 JEC: pedido contraposto detalhado",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Reconvenção e pedido contraposto (Lei 9.099"
+     },
+     "confere": "109:lnk8uu",
+     "html": "<ul><li><b class=\"pista\">Reconvenção:</b> <b>não se admite</b>.</li><li><b class=\"pista\">Pedido contraposto:</b> <b>cabe</b>, na própria contestação, oral ou escrita.</li><li><b class=\"pista\">Limite de valor:</b> <b>40 salários mínimos</b> (art. 3º), também nas possessórias.</li><li><b class=\"pista\">Fatos:</b> os <b>mesmos fatos</b> da causa. Fatos diversos não cabem.</li><li><b class=\"pista\">Resposta do autor:</b> na <b>própria audiência</b> ou em nova data, fixada desde logo.</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dci": [
