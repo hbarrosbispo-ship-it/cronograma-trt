@@ -309,12 +309,12 @@
   .ed-tools button.on{background:var(--blue);color:#fff;border-color:var(--blue);}
   table.ed-tab{width:100%;border-collapse:collapse;font-size:13px;}
   .c2{width:min(100vw - 40px,1560px);margin-left:calc(50% - min(50vw - 20px,780px));}
-  .c2-topo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 10px;}
+  .c2-topo{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0 10px;}
   .c2-topo h2{margin:0;font-size:26px;color:var(--blue-dark);min-width:220px;text-align:center;} .c2-topo h2 span{font-weight:400;color:var(--gray);}
   .c2-topo button{border:0;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);border-radius:20px;height:36px;min-width:36px;font:inherit;font-size:20px;line-height:1;color:var(--blue-dark);cursor:pointer;}
   .c2-topo button:disabled{opacity:.35;cursor:default;} .c2-topo .c2-hj{font-size:13px;font-weight:bold;padding:0 16px;}
-  .c2-res{margin-left:auto;font-size:13px;color:var(--gray);}
-  .c2-fil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .c2-res{flex-basis:100%;text-align:center;font-size:13px;color:var(--gray);}
+  .c2-fil{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
   .c2-fil button{border:1px solid var(--c);background:var(--f);color:var(--c);border-radius:20px;padding:6px 13px;font:inherit;font-size:12.5px;cursor:pointer;} .c2-fil button.on{background:var(--c);color:#fff;}
   .c2 .questoes{--c:#1F5F99;--f:#E8F1FA;} .c2 .leitura{--c:#96600A;--f:#FDF1DD;} .c2 .tudao{--c:#6B3FA0;--f:#F1EAFA;} .c2 .simulado{--c:#B03A2E;--f:#FCEBE9;} .c2 .estudo{--c:#1E7A45;--f:#E4F5EB;} .c2 .lembrete{--c:#56606E;--f:#EEF1F5;}
   .c2-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:stretch;}
@@ -334,7 +334,7 @@
   .c2-leg{font-size:12px;color:var(--gray);margin-top:12px;}
   body:has(#view-cronograma:not([style*="none"]) .c2) .stopwatch:not(:has(.running)){display:none;}
   body:has(#view-cronograma:not([style*="none"]) .c2) .sync-top{position:absolute;}
-  @media (max-width:900px){ .c2-grid{grid-template-columns:1fr;} .c2-sh,.c2-nada,.c2-dia.livre{display:none;} .c2-dia{min-height:0;} .c2-res{margin-left:0;flex-basis:100%;} }
+  @media (max-width:900px){ .c2-grid{grid-template-columns:1fr;} .c2-sh,.c2-nada,.c2-dia.livre{display:none;} .c2-dia{min-height:0;} }
   table.ed-tab th{text-align:left;font-size:11px;color:var(--gray);text-transform:uppercase;padding:6px 8px;border-bottom:2px solid var(--border);}
   table.ed-tab td{padding:7px 8px;border-bottom:1px solid #EDF0F4;vertical-align:top;}
   .ed-badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;}
@@ -367,7 +367,7 @@
   .mt-hd,.mt-row summary{display:grid;grid-template-columns:26px minmax(140px,1.3fr) minmax(70px,1fr) repeat(5,48px) 58px 62px 58px 104px;gap:4px 10px;align-items:center;}
   .mt-hd{font-size:11px;font-weight:bold;color:var(--gray);padding:12px 10px 6px;border-bottom:2px solid var(--border);} .mt-hd span:nth-child(n+4){text-align:right;}
   .mt-row{border-bottom:1px solid #EDF0F4;} .mt-row summary{cursor:pointer;list-style:none;padding:9px 10px;} .mt-row summary::-webkit-details-marker{display:none;}
-  .mt-row summary:hover,.mt-row[open] summary{background:#F3F6FB;} .mt-ic{font-size:18px;}
+  .mt-row summary:hover,.mt-row[open] summary{background:#F3F6FB;} .mt-ic{font-size:20px;line-height:1;text-align:center;}
   .mt-n b{font-size:13.5px;} .mt-n b::before{content:"▸ ";color:var(--gray);} .mt-row[open] .mt-n b::before{content:"▾ ";} .mt-n small,.mt-c small{display:block;font-size:11px;color:var(--gray);font-weight:400;}
   .mt-c{text-align:right;font-size:14px;color:#444;} .mt-c.on{font-weight:800;color:var(--blue-dark);}
   .mt-det{padding:12px 14px 16px 48px;font-size:12.5px;color:var(--gray);} .mt-dt{font-weight:bold;color:var(--blue-dark);font-size:13px;margin-bottom:8px;} .mt-dt small{font-weight:400;color:var(--gray);margin-left:6px;}
@@ -2395,6 +2395,8 @@ function renderActiveSubview(){
   if(btnMateria) btnMateria.classList.toggle('active', subview==='materia');
 
   document.getElementById('subtabCal').classList.toggle('active', subview==='cal');
+  closeAddMenu();
+  document.querySelector('.add-wrap').style.display = subview==='cal' ? 'none' : '';
 
   if(subview==='cal'){
     renderCalendarioInto(panel);
@@ -3211,7 +3213,7 @@ function simuladosHtml(){
 function isSimulado(t){ return t.type==='Simulado' || (t.type==='Questões' && /^Simulado/.test(t.desc||'')); }
 // ---------- Calendário (Cronograma > Calendário): só os dias do mês, com as tarefas de cada dia separadas por tipo ----------
 const CAL_TIPOS = [ // na ordem em que aparecem dentro do dia
-  ['tudao','Tudão','📚'], ['leitura','Leitura','📖'], ['questoes','Questões','✏️'], ['simulado','Simulado','⏱️'], ['estudo','Estudo de caso','🖊️'], ['lembrete','Lembrete','🔔']
+  ['tudao','Tudão','🧠'], ['leitura','Leitura','📖'], ['questoes','Questões','✏️'], ['simulado','Simulado','⏱️'], ['estudo','Estudo de caso','📝'], ['lembrete','Lembrete','🔔']
 ];
 let calYM = '', calSo = '';   // mês aberto (vazio = o atual) e tipo filtrado
 function calTipo(t){
