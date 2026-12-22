@@ -176,6 +176,7 @@
   .badge-type.questoes{background:#D6EAF8;color:#1F618D;}
   .badge-type.flashcards{background:#E8DAEF;color:#6C3483;}
   .badge-type.estudocaso{background:#D5F0E0;color:#1E7A45;}
+  .badge-type.videoaula{background:#FBE8F1;color:#A8326E;}
   .badge-type.simulado{background:#E9ECF2;color:#3E4C63;}
   .desc-cell{max-width:340px;}
   .qc-link{font-size:10.5px;color:var(--blue-dark);text-decoration:none;font-weight:bold;white-space:nowrap;margin-left:4px;}
@@ -210,10 +211,6 @@
   .btn-del{background:none;border:1px solid transparent;color:var(--red);font-size:15px;line-height:1;cursor:pointer;padding:4px 7px;border-radius:6px;font-weight:bold;}
   .btn-del:hover{background:#fdecea;border-color:#f3c6c1;}
   .add-wrap{position:relative;display:inline-block;}
-  .add-menu{position:absolute;top:100%;left:0;margin-top:4px;background:#fff;border:1px solid var(--border);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.18);z-index:70;min-width:230px;overflow:hidden;}
-  .add-menu button{display:block;width:100%;text-align:left;background:#fff;border:none;padding:10px 14px;font-size:13px;font-family:inherit;cursor:pointer;color:var(--blue-dark);}
-  .add-menu button:hover{background:#e8f0fb;}
-  .add-menu button + button{border-top:1px solid var(--border);}
   #dupList{width:100%;font-size:12px;}
   .dup-hint{font-size:11px;color:var(--gray);margin-top:4px;line-height:1.4;}
   .descedit{cursor:text;border-bottom:1px dotted transparent;}
@@ -316,7 +313,7 @@
   .c2-res{flex-basis:100%;text-align:center;font-size:13px;color:var(--gray);}
   .c2-fil{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
   .c2-fil button{border:1px solid var(--c);background:var(--f);color:var(--c);border-radius:20px;padding:6px 13px;font:inherit;font-size:12.5px;cursor:pointer;} .c2-fil button.on{background:var(--c);color:#fff;}
-  .c2 .questoes{--c:#1F5F99;--f:#E8F1FA;} .c2 .leitura{--c:#96600A;--f:#FDF1DD;} .c2 .tudao{--c:#6B3FA0;--f:#F1EAFA;} .c2 .simulado{--c:#B03A2E;--f:#FCEBE9;} .c2 .estudo{--c:#1E7A45;--f:#E4F5EB;} .c2 .lembrete{--c:#56606E;--f:#EEF1F5;}
+  .c2 .questoes{--c:#1F5F99;--f:#E8F1FA;} .c2 .leitura{--c:#96600A;--f:#FDF1DD;} .c2 .tudao{--c:#6B3FA0;--f:#F1EAFA;} .c2 .simulado{--c:#B03A2E;--f:#FCEBE9;} .c2 .estudo{--c:#1E7A45;--f:#E4F5EB;} .c2 .video{--c:#A8326E;--f:#FBE8F1;} .c2 .lembrete{--c:#56606E;--f:#EEF1F5;}
   .c2-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:stretch;}
   .c2-sh{font-size:12px;font-weight:bold;color:var(--gray);padding:0 4px;}
   .c2-dia{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:10px;min-width:0;min-height:120px;}
@@ -557,11 +554,7 @@ body > .wrap > .tab-bar{display:none}
     </div>
 
     <span class="add-wrap">
-      <button type="button" class="btn-add-task" id="btnAddTask">+ Adicionar tarefa ▾</button>
-      <div class="add-menu" id="addMenu" style="display:none;">
-        <button type="button" id="addMenuNew">Nova tarefa</button>
-        <button type="button" id="addMenuDup">Duplicar tarefa existente</button>
-      </div>
+      <button type="button" class="btn-add-task" id="btnAddTask">+ Adicionar tarefa</button>
     </span>
 
     <div id="panel-cronograma"></div>
@@ -602,6 +595,7 @@ body > .wrap > .tab-bar{display:none}
             <select id="tfType">
               <option value="Leitura">Leitura</option>
               <option value="Questões">Questões</option>
+              <option value="Videoaula">Videoaula</option>
               <option value="Estudo de Caso">Estudo de Caso</option>
               <option value="Flashcards">Flashcards</option>
             </select>
@@ -616,10 +610,10 @@ body > .wrap > .tab-bar{display:none}
           </div>
           <div>
             <label for="tfUnit">Unidade (opcional)</label>
-            <input type="text" id="tfUnit" placeholder="páginas / questões">
+            <input type="text" id="tfUnit" placeholder="páginas / questões / minutos">
           </div>
         </div>
-        <label for="tfLink">Link do caderno (opcional)</label>
+        <label for="tfLink">Link do caderno ou da videoaula (opcional)</label>
         <input type="text" id="tfLink" placeholder="https://www.qconcursos.com/...">
         <label for="tfTopics">Assuntos (opcional)</label>
         <input type="text" id="tfTopics">
@@ -1566,11 +1560,18 @@ PLANO_REVISAO.forEach(n=>{
 let tasks = [];
 let customIdCounter = 0;
 
+// Videoaula: a quantidade é a duração em minutos (ou horas); em outra unidade (aulas), 30 min cada; sem quantidade, 30 min.
+function videoaulaEffort(t){
+  if(!t.amount) return 30;
+  if(/^h/i.test(t.unit||'')) return Math.round(t.amount*60);
+  return /^min/i.test(t.unit||'minutos') ? t.amount : t.amount*30;
+}
 function computeEffort(t){
   if(t.mins!=null) return t.mins;
   if(t.type==='Leitura') return (t.amount||0)*6;
   if(t.type==='Questões') return (t.amount||0)*3;
   if(t.type==='Estudo de Caso') return estudoCasoEffort(t.desc);
+  if(t.type==='Videoaula') return videoaulaEffort(t);
   return 20;
 }
 function loadCustomTasks(){
@@ -1652,7 +1653,7 @@ function duplicateTask(id, copyPages, copyDate){
   }
 }
 
-// ---------- Menu "Adicionar tarefa": nova tarefa ou duplicar uma existente ----------
+// ---------- Duplicar tarefa (só pelo botão direito na tarefa) ----------
 function dupNorm(s){ return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); }
 function dupTasksSorted(){
   const order = {};
@@ -1697,7 +1698,6 @@ function openDupForm(){
   document.getElementById('dupFilter').focus();
 }
 function closeDupForm(){ document.getElementById('dupOverlay').style.display = 'none'; }
-function closeAddMenu(){ document.getElementById('addMenu').style.display = 'none'; }
 
 // ---------- Dias do cronograma (fixo até 24/07 - data da mentoria) ----------
 const DATE_ORDER = ['14/07/2026','15/07/2026','16/07/2026','17/07/2026','20/07/2026','21/07/2026','22/07/2026','23/07/2026','24/07/2026',
@@ -2247,6 +2247,7 @@ function effectiveEffort(t){
   }
   if(t.type==='Leitura' || t.type==='Questões') return Math.round(a * (ritmoPlano(t) || 3));
   if(t.type==='Estudo de Caso') return estudoCasoEffort(t.desc);
+  if(t.type==='Videoaula') return videoaulaEffort(t);
   return 20;
 }
 function fmtRitmo(x){ return x.toFixed(2).replace('.',','); }
@@ -2261,7 +2262,7 @@ function ritmoHtml(t){
   if(real>0) h += `<div class="ritmo ritmo-real" title="Tempo registrado dividido pela quantidade">real: ${fmtRitmo(real/a)} min/${un}</div>`;
   return h;
 }
-const TYPE_RANK = {Leitura:0, 'Questões':1, Simulado:1, 'Estudo de Caso':1.5, Flashcards:2};
+const TYPE_RANK = {Leitura:0, Videoaula:0.5, 'Questões':1, Simulado:1, 'Estudo de Caso':1.5, Flashcards:2};
 // Posição manual dentro do dia: só existe depois que o usuário arrasta uma tarefa pra um
 // lugar específico (entre duas outras). Enquanto isso não acontece, cai no padrão por tipo.
 function manualOrder(t){
@@ -2402,7 +2403,6 @@ function renderActiveSubview(){
   if(btnDiaria) btnDiaria.classList.toggle('active', subview==='diaria');
 
   document.getElementById('subtabCal').classList.toggle('active', subview==='cal');
-  closeAddMenu();
   document.querySelector('.add-wrap').style.display = subview==='cal' ? 'none' : '';
 
   if(subview==='cal'){
@@ -2560,9 +2560,9 @@ function rowHtml(t, firstCol, draggableRow){
   const isQ = t.type==='Questões' || t.type==='Simulado';
   const isFlash = t.type==='Flashcards';
   const acertos = isQ ? acertosTotalStr(t) : '';
-  const typeClass = t.type==='Leitura' ? 'leitura' : (isSimulado(t) ? 'simulado' : t.type==='Questões' ? 'questoes' : (t.type==='Simulado' ? 'simulado' : (t.type==='Estudo de Caso' ? 'estudocaso' : 'flashcards')));
+  const typeClass = t.type==='Leitura' ? 'leitura' : (isSimulado(t) ? 'simulado' : t.type==='Questões' ? 'questoes' : (t.type==='Simulado' ? 'simulado' : (t.type==='Estudo de Caso' ? 'estudocaso' : t.type==='Videoaula' ? 'videoaula' : 'flashcards')));
   const rowClass = (timerTaskId===t.id) ? 'timing' : '';
-  const linkHtml = t.link ? ` <a href="${t.link}" target="_blank" rel="noopener" class="qc-link" title="Abrir o caderno no QConcursos">QConcursos ↗</a>` : '';
+  const linkHtml = t.link ? ` <a href="${t.link}" target="_blank" rel="noopener" class="qc-link" title="${t.type==='Videoaula' ? 'Abrir a videoaula' : 'Abrir o caderno no QConcursos'}">${t.type==='Videoaula' ? 'Assistir' : 'QConcursos'} ↗</a>` : '';
   const offHtml = t.off ? ` <a href="${t.off}" target="_blank" rel="noopener" class="qc-link" title="Abrir o simulado offline (com gabarito comentado)">Offline ↗</a>` : '';
   const instHtml = t.inst ? ` <a href="${t.inst}" target="_blank" rel="noopener" class="qc-link" title="Abrir as instruções desta tarefa">Instruções ↗</a>` : '';
   const bibSlug = t.bib || (t.file && window.LEITOR_MAPA ? window.LEITOR_MAPA[t.file.split(String.fromCharCode(92)).pop().toLowerCase()] : null);
@@ -3155,13 +3155,14 @@ function simuladosHtml(){
 function isSimulado(t){ return t.type==='Simulado' || (t.type==='Questões' && /^Simulado/.test(t.desc||'')); }
 // ---------- Calendário (Cronograma > Calendário): só os dias do mês, com as tarefas de cada dia separadas por tipo ----------
 const CAL_TIPOS = [ // na ordem em que aparecem dentro do dia
-  ['tudao','Tudão','🧠'], ['leitura','Leitura','📖'], ['questoes','Questões','✏️'], ['simulado','Simulado','⏱️'], ['estudo','Estudo de caso','📝'], ['lembrete','Lembrete','🔔']
+  ['tudao','Tudão','🧠'], ['leitura','Leitura','📖'], ['video','Videoaula','🎬'], ['questoes','Questões','✏️'], ['simulado','Simulado','⏱️'], ['estudo','Estudo de caso','📝'], ['lembrete','Lembrete','🔔']
 ];
 let calYM = '', calSo = '';   // mês aberto (vazio = o atual) e tipo filtrado
 function calTipo(t){
   const d = effectiveDesc(t);
   if(isSimulado(t)) return 'simulado';
   if(t.type==='Estudo de Caso') return 'estudo';
+  if(t.type==='Videoaula') return 'video';
   if(/^lembrete/i.test(d)) return 'lembrete';
   if(t.type==='Questões') return 'questoes';
   return /tud[ãa]o|tud[õo]es/i.test(d) ? 'tudao' : 'leitura';
@@ -3206,7 +3207,7 @@ function renderCalendarioInto(panel){
     const grupos = CAL_TIPOS.filter(g=>!calSo || g[0]===calSo).map(([k,rot,ic])=>{
       const g = lst.filter(x=>x.tp===k); if(!g.length) return '';
       return `<div class="c2-g ${k}"><div class="c2-gt"><span aria-hidden="true">${ic}</span>${rot}${g.length>1?`<i>${g.length}</i>`:''}</div>${g.map(x=>{
-        const a = effectiveAmount(x.t), q = a ? a+' '+(x.t.type==='Leitura' ? 'pág.' : a===1 ? 'questão' : 'questões')+' · ' : '';
+        const a = effectiveAmount(x.t), q = a ? a+' '+(x.t.type==='Leitura' ? 'pág.' : x.t.type==='Videoaula' ? (x.t.unit||'minutos') : a===1 ? 'questão' : 'questões')+' · ' : '';
         return `<div class="c2-t" title="${escapeHtml(effectiveDesc(x.t))}"><span class="c2-ck${x.ok?' ok':''}" title="${x.ok?'Concluído':'Pendente'}">${x.ok?'✓':''}</span><span class="c2-n">${calNome(x.t)}<small>${q}~${fmtMin(effectiveEffort(x.t))}</small></span></div>`; }).join('')}</div>`;
     }).join('');
     cel += `<div class="c2-dia${+dt===+h0?' hoje':''}${fim?' fim':''}${ehProva?' prova':''}${lst.length||ehProva?'':' livre'}"><div class="c2-h"><b>${i}</b><span class="c2-sem">${sem[dt.getDay()]}${+dt===+h0?' · hoje':''}</span>
@@ -3900,14 +3901,7 @@ function openTaskForm(){
 function closeTaskForm(){
   document.getElementById('taskFormOverlay').style.display = 'none';
 }
-document.getElementById('btnAddTask').addEventListener('click', (e)=>{
-  e.stopPropagation();
-  const m = document.getElementById('addMenu');
-  m.style.display = m.style.display==='none' ? 'block' : 'none';
-});
-document.addEventListener('click', (e)=>{ if(!e.target.closest('.add-wrap')) closeAddMenu(); });
-document.getElementById('addMenuNew').addEventListener('click', ()=>{ closeAddMenu(); openTaskForm(); });
-document.getElementById('addMenuDup').addEventListener('click', ()=>{ closeAddMenu(); openDupForm(); });
+document.getElementById('btnAddTask').addEventListener('click', openTaskForm);
 document.getElementById('dupFilter').addEventListener('input', dupRenderList);
 document.getElementById('dupList').addEventListener('change', dupOnPick);
 document.getElementById('dupCancel').addEventListener('click', closeDupForm);
@@ -4037,7 +4031,7 @@ document.getElementById('tfSubmit').addEventListener('click', ()=>{
     date, subj, type,
     desc,
     amount: amountRaw==='' ? null : Number(amountRaw),
-    unit: unit || (type==='Questões' ? 'questões' : (type==='Leitura' ? 'páginas' : ''))
+    unit: unit || (type==='Questões' ? 'questões' : (type==='Leitura' ? 'páginas' : (type==='Videoaula' && amountRaw!=='' ? 'minutos' : '')))
   };
   if(link) t.link = link;
   if(topics) t.topics = topics;
