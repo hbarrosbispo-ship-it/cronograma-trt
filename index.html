@@ -364,12 +364,15 @@
   .hist-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;flex:1 1 560px;}
   .hist-tools input[type=search]{padding:8px 14px;border:1px solid var(--border);border-radius:8px;flex:1 1 200px;min-width:0;font-family:inherit;font-size:13px;}
   @media (max-width:760px){ .hist-resumo{flex:1 1 100%;justify-content:space-between;} .hist-resumo>div{padding:0 10px;white-space:normal;} .hist-tools{flex-basis:100%;} .hist-tools input[type=search]{flex-basis:100%;} }
-  .mt-hd,.mt-row summary{display:grid;grid-template-columns:26px minmax(140px,1.3fr) minmax(70px,1fr) repeat(5,48px) 58px 62px 58px 104px;gap:4px 10px;align-items:center;}
-  .mt-hd{font-size:11px;font-weight:bold;color:var(--gray);padding:12px 10px 6px;border-bottom:2px solid var(--border);} .mt-hd span:nth-child(n+4){text-align:right;}
+  .mt-hd,.mt-row summary{display:grid;grid-template-columns:26px minmax(140px,1.3fr) minmax(90px,1fr) repeat(5,84px) 112px;gap:4px 8px;align-items:center;}
+  .mt-hd{font-size:11px;font-weight:bold;color:var(--gray);padding:12px 10px 6px;border-bottom:2px solid var(--border);} .mt-hd span:nth-child(n+4){text-align:center;} .mt-hd span:last-child{text-align:right;} .mt-hd [class^=mt-k]{color:var(--kc);}
   .mt-row{border-bottom:1px solid #EDF0F4;} .mt-row summary{cursor:pointer;list-style:none;padding:9px 10px;} .mt-row summary::-webkit-details-marker{display:none;}
   .mt-row summary:hover,.mt-row[open] summary{background:#F3F6FB;} .mt-ic{font-size:20px;line-height:1;text-align:center;}
   .mt-n b{font-size:13.5px;} .mt-n b::before{content:"▸ ";color:var(--gray);} .mt-row[open] .mt-n b::before{content:"▾ ";} .mt-n small,.mt-c small{display:block;font-size:11px;color:var(--gray);font-weight:400;}
-  .mt-c{text-align:right;font-size:14px;color:#444;} .mt-c.on{font-weight:800;color:var(--blue-dark);}
+  .mt-c{text-align:right;font-size:14px;color:#444;} .mt-k-evol.on{font-weight:800;color:var(--blue-dark);}
+  .mt-k-acerto{--kc:#1F4E78;--kb:#E6EEF7;} .mt-k-cert{--kc:#1E7A45;--kb:#E4F5EA;} .mt-k-duv{--kc:#8A6100;--kb:#FFF3CF;} .mt-k-erro{--kc:#B3312A;--kb:#FCE6E4;} .mt-k-ed{--kc:#A8480C;--kb:#FDEBDD;}
+  .mt-c:not(.mt-k-evol){background:var(--kb);color:var(--kc);border-radius:9px;padding:6px 4px 5px;text-align:center;font-size:18px;font-weight:800;line-height:1.15;} .mt-c:not(.mt-k-evol) small{color:var(--kc);} .mt-c.on:not(.mt-k-evol){box-shadow:inset 0 0 0 2px var(--kc);}
+  .mt-row .des-bar{height:14px;} .mt-ctl{margin:14px 0;} .mt-c.vz:not(.mt-k-evol){background:#F4F6F9;color:#8a94a6;box-shadow:none;font-weight:400;} .mt-c.vz:not(.mt-k-evol) small{color:#8a94a6;}
   .mt-det{padding:12px 14px 16px 48px;font-size:12.5px;color:var(--gray);} .mt-dt{font-weight:bold;color:var(--blue-dark);font-size:13px;margin-bottom:8px;} .mt-dt small{font-weight:400;color:var(--gray);margin-left:6px;}
   .mt-tr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(80px,1fr) 190px;gap:12px;align-items:center;padding:4px 0;font-size:12.5px;color:#222;} .mt-tb{display:flex;gap:2px;height:10px;} .mt-tb i{border-radius:3px;} .mt-tv{font-size:12px;} .mt-tv small{color:var(--gray);display:block;}
   .mt-tp{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px;} .mt-tp span{border-left:3px solid var(--tc);background:#f6f8fb;border-radius:5px;padding:4px 10px;color:#222;}
@@ -383,7 +386,7 @@
   .cd-n b{display:block;font-size:13.5px;color:#222;} .cd-n small,.cd-ed small{font-size:11.5px;color:var(--gray);}
   .cd-ed b{font-size:15px;color:var(--blue-dark);} .cd-ed .des-bar{background:#e9edf3;margin:4px 0 0;} .cd-ev{text-align:right;}
   .mt-card .subtab-btn,.chart-card>.subtab-btn{margin-top:10px;}
-  @media (max-width:760px){ .cd-hd{display:none;} .cd-row{grid-template-columns:1fr;} .cd-ev{text-align:left;} .mt-hd{display:none;} .mt-row summary{grid-template-columns:26px repeat(3,minmax(0,1fr));} .mt-n{grid-column:2/-1;} .mt-row .des-bar{grid-column:1/-1;} .mt-c{text-align:left;} .mt-c::after{display:block;font-size:10px;color:var(--gray);font-weight:400;} .mt-c:nth-child(4)::after{content:"acerto";} .mt-c:nth-child(5)::after{content:"certeza";} .mt-c:nth-child(6)::after{content:"dúvida";} .mt-c:nth-child(7)::after{content:"erro";} .mt-c:nth-child(8)::after{content:"erro + dúvida";} .mt-c:nth-child(9)::after{content:"horas";} .mt-c:nth-child(10)::after{content:"questões";} .mt-c:nth-child(11)::after{content:"leitura";} .mt-c:nth-child(12)::after{content:"1ª vez → refeito";} .mt-c:nth-child(3n+4){grid-column:2;} .mt-det{padding-left:14px;} .mt-tr{grid-template-columns:1fr;gap:3px;} }
+  @media (max-width:760px){ .cd-hd{display:none;} .cd-row{grid-template-columns:1fr;} .cd-ev{text-align:left;} .mt-hd{display:none;} .mt-row summary{grid-template-columns:26px repeat(3,minmax(0,1fr));} .mt-n{grid-column:2/-1;} .mt-row .des-bar{grid-column:1/-1;} .mt-c{text-align:left;} .mt-c::after{display:block;font-size:11px;color:inherit;font-weight:400;} .mt-c:nth-child(4)::after{content:"acerto";} .mt-c:nth-child(5)::after{content:"certeza";} .mt-c:nth-child(6)::after{content:"dúvida";} .mt-c:nth-child(7)::after{content:"erro";} .mt-c:nth-child(8)::after{content:"erro + dúvida";} .mt-c:nth-child(9)::after{content:"1ª vez → refeito";} .mt-row .mt-c:nth-child(n+4){grid-column:auto;} .mt-row summary{grid-template-columns:repeat(6,minmax(0,1fr));} .mt-row .mt-c:nth-child(4),.mt-row .mt-c:nth-child(5),.mt-row .mt-c:nth-child(6){grid-column:span 2;} .mt-row .mt-c:nth-child(7),.mt-row .mt-c:nth-child(8){grid-column:span 3;} .mt-row .mt-c.mt-k-evol{grid-column:1/-1;} .mt-row .mt-c.mt-k-evol:nth-child(9){grid-column:1/-1;} .mt-det{padding-left:14px;} .mt-tr{grid-template-columns:1fr;gap:3px;} }
   .des-bar{display:flex;gap:2px;height:10px;margin:7px 0 5px;border-radius:4px;overflow:hidden;}
   .des-bar i{display:block;min-width:2px;}
   .des-l3{display:flex;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;font-size:11.5px;color:var(--gray);}
@@ -3446,7 +3449,7 @@ function histPctCls(p){ return p===null ? 'na' : (p>=80 ? 'alto' : (p>=60 ? 'med
 const SUBJ_ICONE = {DCO:'📜', DA:'🏛️', DT:'⚖️', DPT:'👷', DCI:'🏠', DPC:'🗂️', DCT:'🤝', INF:'💻', PORT:'📖', RLM:'🧮', DH:'🕊️', LEG:'📑', PCD:'♿'};
 // diferença em pontos percentuais entre os valores arredondados que aparecem na tela
 function difPp(a,b){ return Math.round(b)-Math.round(a); }
-// ---------- Desempenho e Estatísticas: Visão geral, Matérias e Cadernos, com um filtro de matéria e período para as três ----------
+// ---------- Desempenho e Estatísticas: Visão geral, Matérias e Cadernos; o filtro de matéria e período vale para a primeira e a última ----------
 const DS_SUBS = { geral:'desSubGeral', materias:'desSubMaterias', cadernos:'desSubCadernos' };
 const DS_ANTIGAS = { estatisticas:'geral', acertos:'materias', historico:'cadernos' };   // nomes das subabas antigas (links e preferência salva)
 let dsCharts = {}, dsSemModo = 'q', dsCadTodos = false, dsBuscaTxt = '';
@@ -3485,11 +3488,12 @@ function renderDes(){
   Object.values(dsCharts).forEach(c=>c.destroy()); dsCharts = {};
   acCarregarErros();
   const sub = dsSub(lsGet('desempenhoSub','geral')), F = dsFiltro();
+  fb.style.display = sub==='materias' ? 'none' : '';
   fb.innerHTML = `<label>Matéria: <select data-ds="mtMat">${dsOp(F.mat,[['*','Todas as matérias']].concat(SUBJECTS.filter(k=>!SUBJ_FUTURAS.includes(k) || tasks.some(t=>t.subj===k)).map(k=>[k,k+' · '+SUBJECT_NAMES[k]])))}</select></label>
     <label>Período: <select data-ds="mtPer">${dsOp(F.per,[[0,'todo o cronograma'],[7,'últimos 7 dias'],[15,'últimos 15 dias'],[30,'últimos 30 dias'],[60,'últimos 60 dias']])}</select></label>
-    <span class="ds-fil-nota">vale para Visão geral, Matérias e Cadernos</span>`;
+    <span class="ds-fil-nota">vale para Visão geral e Cadernos</span>`;
   fb.querySelectorAll('[data-ds]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.ds, el.value); renderDes(); }));
-  if(sub==='materias') renderDesMaterias(box, F); else if(sub==='cadernos') renderDesCadernos(box, F); else renderDesGeral(box, F);
+  if(sub==='materias') renderDesMaterias(box, { mat:'*', per:0, corte:null, ok:()=>true, sj:()=>true }); else if(sub==='cadernos') renderDesCadernos(box, F); else renderDesGeral(box, F);
 }
 function refreshDesempenhoIfVisible(){
   const v = document.getElementById('view-desempenho');
@@ -3551,8 +3555,8 @@ function dsTabelaSemanas(q){
 }
 
 // ---- Matérias: uma linha por matéria (acerto, horas, ritmo, evolução ao refazer); aberta, mostra onde erra e os piores cadernos ----
-const MT_ORD = [['edital','Ordem padrão'],['acerto','Mais acertos (%)'],['cert','Mais acertos com certeza (%)'],['duv','Mais dúvidas (%)'],['erro','Mais erros (%)'],['ed','Mais erros + dúvidas (%)'],['n','Mais questões feitas'],['horas','Mais horas'],['ritmo','Mais lento nas questões'],['rapido','Mais rápido nas questões'],['lento_l','Mais lento na leitura'],['rapido_l','Mais rápido na leitura'],['evol','Mais melhorou ao refazer']];
-const mtAbertas = new Set(); let mtTodos = false;
+const MT_ORD = [['edital','Ordem padrão'],['acerto','Mais acertos (%)'],['cert','Mais acertos com certeza (%)'],['duv','Mais dúvidas (%)'],['erro','Mais erros (%)'],['ed','Mais erros + dúvidas (%)'],['n','Mais questões feitas'],['evol','Mais melhorou ao refazer']];
+const mtAbertas = new Set(), mtTrechos = new Set(); let mtTodos = false;
 function mtSigla(m){ return m==='Noções de Legislação' ? 'LEG' : (SUBJECTS.find(k=>SUBJECT_NAMES[k]===m) || ''); }
 function dsEvolucao(data){
   const r = {};
@@ -3571,20 +3575,13 @@ function renderDesMaterias(box, F){
   const O = { ord:lsGet('mtOrd','ed'), conta:lsGet('mtConta','ed'), tipo:lsGet('mtTipo','*'), trOrd:lsGet('mtTrOrd','p') };
   if(!MT_ORD.some(o=>o[0]===O.ord)) O.ord = 'ed';
   const q = dsQuest(F), hs = dsHoras(F), evo = dsEvolucao(filterAttemptsBySubject()), cads = dsListaCadernos(F);
-  const rit = {};
-  tasks.forEach(t=>{
-    if((t.type!=='Leitura' && t.type!=='Questões') || lsGet('status_'+t.id,'Pendente')!=='Concluído') return;
-    const m = Number(lsGet('min_'+t.id,''))||0, a = effectiveAmount(t); if(!m || !a || !F.ok(parseBR(effectiveDate(t)))) return;
-    const r = rit[t.subj+'|'+t.type] = rit[t.subj+'|'+t.type] || {min:0, amt:0}; r.min += m; r.amt += a;
-  });
-  const rv = (sj, tp)=>{ const r = rit[sj+'|'+tp]; return r ? r.min/r.amt : null; };
   const base = SUBJECTS.filter(F.sj).map(sj=>{
     const r = { sj, n:0, c:0, d:0, e:0 }; q.forEach(x=>{ if(x.sj===sj){ r.n += x.n; r.c += x.c; r.d += x.d; r.e += x.e; } });
-    r.h = hs.filter(x=>x.sj===sj).reduce((s,x)=>s+x.min,0); r.rq = rv(sj,'Questões'); r.rl = rv(sj,'Leitura'); r.ev = evo[sj] || {};
+    r.h = hs.filter(x=>x.sj===sj).reduce((s,x)=>s+x.min,0); r.ev = evo[sj] || {};
     r.tot = tasks.reduce((s,t)=>t.type==='Questões' && t.subj===sj ? s+(effectiveAmount(t)||0) : s, 0);
     return r;
   });
-  const val = { rapido:x=>x.rq==null ? null : -x.rq, lento_l:x=>x.rl, rapido_l:x=>x.rl==null ? null : -x.rl, cert:x=>x.n ? x.c/x.n : null, acerto:x=>x.n ? (x.c+x.d)/x.n : null, duv:x=>x.n ? x.d/x.n : null, erro:x=>x.n ? x.e/x.n : null, ed:x=>x.n ? (x.e+x.d)/x.n : null, n:x=>x.n||null, horas:x=>x.h||null, ritmo:x=>x.rq, evol:x=>x.ev.pr1!=null && x.ev.pr2!=null ? x.ev.pr2-x.ev.pr1 : null };
+  const val = { cert:x=>x.n ? x.c/x.n : null, acerto:x=>x.n ? (x.c+x.d)/x.n : null, duv:x=>x.n ? x.d/x.n : null, erro:x=>x.n ? x.e/x.n : null, ed:x=>x.n ? (x.e+x.d)/x.n : null, n:x=>x.n||null, evol:x=>x.ev.pr1!=null && x.ev.pr2!=null ? x.ev.pr2-x.ev.pr1 : null };
   const lst = base.filter(x=>x.n || x.h || F.mat!=='*' || (!F.corte && x.tot));
   if(O.ord!=='edital') lst.sort((a,b)=>dsPrimeiro(val[O.ord](a), val[O.ord](b)));
   const pc = v=>Math.round(v*100)+'%';
@@ -3606,8 +3603,7 @@ function renderDesMaterias(box, F){
   const tipos = l=>{ const c = l.filter(e=>e.tp); return c.length ? `<div class="mt-tp">${AC_TIPOS.map(t=>{ const n = c.filter(e=>e.tp===t).length; return `<span style="--tc:${AC_TIPO_COR[t]}">${t} <b>${n}</b> (${Math.round(n/c.length*100)}%)</span>`; }).join('')}<small>de ${c.length} com tipo registrado</small></div>` : ''; };
   const nR = r=>noPeriodo.filter(e=>e.r===r).length;
   const nT = t=>noPeriodo.filter(e=>e.tp===t).length, temTipo = noPeriodo.some(e=>e.tp) || O.tipo!=='*';
-  const em = k=>k===O.ord || (k==='ritmo' && O.ord==='rapido') || (k==='rl' && /_l$/.test(O.ord));
-  const col = (k, txt, sub)=>`<span class="mt-c ${em(k)?'on':''}">${txt}<small>${sub}</small></span>`;
+  const col = (k, txt, sub)=>`<span class="mt-c mt-k-${k} ${k===O.ord?'on':''} ${txt==='-'?'vz':''}">${txt}<small>${sub}</small></span>`;
   const linhas = lst.map(x=>{
     const ev = x.ev, temEv = ev.pr1!=null && ev.pr2!=null, dEv = temEv ? difPp(ev.pr1, ev.pr2) : null;
     const seg = (n, cor, r)=>n ? `<i style="flex:${n};background:${cor}" title="${r}: ${n} de ${x.n}"></i>` : '';
@@ -3616,27 +3612,26 @@ function renderDesMaterias(box, F){
     return `<details class="mt-row" data-sj="${x.sj}" ${mtAbertas.has(x.sj) || F.mat!=='*' ? 'open' : ''}><summary><span class="mt-ic" aria-hidden="true">${SUBJ_ICONE[x.sj]||'📘'}</span><span class="mt-n"><b>${SUBJECT_NAMES[x.sj]}</b><small>${F.corte ? x.n+' questões feitas' : x.n+' de '+x.tot+' questões'}</small></span>
       <span class="des-bar">${seg(x.c,AC_COR.certeza,'Com certeza')}${seg(x.d,AC_COR.duvida,'Com dúvida')}${seg(x.e,AC_COR.erro,'Erros')}</span>
       ${col('acerto', x.n ? pc((x.c+x.d)/x.n) : '-', x.n ? (x.c+x.d) : 'sem questões')}${col('cert', x.n ? pc(x.c/x.n) : '-', x.c)}${col('duv', x.n ? pc(x.d/x.n) : '-', x.d)}${col('erro', x.n ? pc(x.e/x.n) : '-', x.e)}${col('ed', x.n ? pc((x.e+x.d)/x.n) : '-', x.e+x.d)}
-      ${col('horas', x.h ? fmtHours(x.h) : '-', x.h ? 'estudadas' : 'sem tempo')}${col('ritmo', x.rq!=null ? fmtRitmo(x.rq) : '-', 'min/questão')}${col('rl', x.rl!=null ? fmtRitmo(x.rl) : '-', 'min/página')}
       ${col('evol', temEv ? `${fmtPct(ev.pr1)} → ${fmtPct(ev.pr2)}` : '-', temEv ? `<span class="${dEv>=0?'up':'down'}">${dEv>=0?'+':''}${dEv} pp</span> · ${ev.nR} refeito${ev.nR>1?'s':''}` : 'nenhum refeito')}</summary>
-      <div class="mt-det"><div class="mt-info">Acerto na 1ª vez: <b>${fmtPct(ev.p1==null ? null : ev.p1)}</b> · ${ev.nResp||0} de ${ev.nTot||0} cadernos resolvidos${x.rl!=null ? ` · leitura: <b>${fmtRitmo(x.rl)}</b> min/página` : ''}</div>
+      <div class="mt-det"><div class="mt-info">Acerto na 1ª vez: <b>${fmtPct(ev.p1==null ? null : ev.p1)}</b> · ${ev.nResp||0} de ${ev.nTot||0} cadernos resolvidos</div>
       ${carregando ? '<p>Carregando os erros dos compilados...</p>' : !meus.length ? `<p>Nenhum registro de ${rot} nos compilados desta matéria com esse filtro.</p>` : `<div class="mt-dt">Onde mais erra: lei e capítulo <small>${meus.length} ${rot} nos compilados</small></div>
         ${tipos(meus)}
-        ${barras(F.mat==='*' ? tr.slice(0,8) : tr)}${F.mat==='*' && tr.length>8 ? `<button type="button" class="subtab-btn" data-mat="${x.sj}">Ver os ${tr.length} trechos</button>` : ''}`}
+        ${barras(mtTrechos.has(x.sj) ? tr : tr.slice(0,8))}${tr.length>8 ? `<button type="button" class="subtab-btn" data-mat="${x.sj}">${mtTrechos.has(x.sj) ? 'Mostrar só os 8 primeiros' : 'Ver os '+tr.length+' trechos'}</button>` : ''}`}
       ${piores.length ? `<div class="mt-dt" style="margin-top:14px">Cadernos com mais erros e dúvidas <small>na última vez que resolveu</small></div>${piores.map(c=>`<div class="mt-tr"><span class="mt-tn">${escapeHtml(c.nome)}</span><span class="mt-tb mt-tb-p"><i style="width:${c.e/c.n*100}%;background:${AC_COR.erro}"></i><i style="width:${c.d/c.n*100}%;background:${AC_COR.duvida}"></i></span><span class="mt-tv">${pc((c.e+c.d)/c.n)} <small>${c.e} erros e ${c.d} dúvidas em ${c.n}</small></span></div>`).join('')}` : ''}
       <button type="button" class="subtab-btn" data-cad="${x.sj}">Ver todos os cadernos de ${SUBJECT_NAMES[x.sj]}</button></div></details>`;
   }).join('');
   const tr = trechos(erros);
   box.innerHTML = `<p class="note">Cada matéria em proporção às questões feitas nela. Clique em uma matéria para ver onde mais erra e os cadernos que mais pesam. <span class="des-leg"><i style="background:#2E9E5B"></i>certeza <i style="background:#F0B429"></i>dúvida <i style="background:#D64545"></i>erro</span></p>
     <div class="chart-card mt-card"><div class="ac-fil" style="margin-top:0">
-      <label>Ordenar por: <select data-mt="mtOrd">${dsOp(O.ord,MT_ORD)}</select></label>
-      <label>Na lei e capítulo, contar: <select data-mt="mtConta">${dsOp(O.conta,[['ed','erros + dúvidas'],['e','só erros'],['d','só dúvidas']])}</select></label>
+      <label>Ordenar por: <select data-mt="mtOrd">${dsOp(O.ord,MT_ORD)}</select></label></div>
+      ${lst.length ? `<div class="mt-hd"><span></span><span>Matéria</span><span></span><span class="mt-k-acerto">Acerto</span><span class="mt-k-cert">Certeza</span><span class="mt-k-duv">Dúvida</span><span class="mt-k-erro">Erro</span><span class="mt-k-ed">Erro + dúvida</span><span>1ª vez → refeito</span></div>${linhas}` : '<div class="chart-empty">Nada registrado nesse período.</div>'}
+      <div class="chart-sub" style="margin:10px 0 0">1ª vez → refeito: só os cadernos já refeitos.</div></div>
+    ${noPeriodo.length ? `<div class="ac-fil ds-fil mt-ctl"><label>Na lei e capítulo, contar: <select data-mt="mtConta">${dsOp(O.conta,[['ed','erros + dúvidas'],['e','só erros'],['d','só dúvidas']])}</select></label>
       <label>e ordenar por: <select data-mt="mtTrOrd">${dsOp(O.trOrd,[['p','% do caderno'],['n','quantidade']])}</select></label>
       ${temTipo ? `<label>Tipo: <select data-mt="mtTipo">${dsOp(O.tipo,[['*','todos']].concat(AC_TIPOS.map(t=>[t,t+' ('+nT(t)+')'])))}</select></label>` : ''}</div>
-      ${lst.length ? `<div class="mt-hd"><span></span><span>Matéria</span><span></span><span>Acerto</span><span>Certeza</span><span>Dúvida</span><span>Erro</span><span>Erro + dúvida</span><span>Horas</span><span>Questões</span><span>Leitura</span><span>1ª vez → refeito</span></div>${linhas}` : '<div class="chart-empty">Nada registrado nesse período.</div>'}
-      <div class="chart-sub" style="margin:10px 0 0">Questões e Leitura: minutos por questão e por página, na média das tarefas concluídas com tempo registrado. 1ª vez → refeito: só os cadernos já refeitos, sem o filtro de período.</div></div>
-    ${F.mat==='*' && tr.length ? `<div class="chart-card" style="margin-top:14px"><h3>Onde mais erra: lei e capítulo</h3><div class="chart-sub">Quanto os ${rot} de cada trecho pesam no total de questões do caderno. ${nR('erro')} erros e ${nR('duvida')} dúvidas nos compilados de revisão. Cadernos com menos de 5 questões ficam no fim da ordem por %.</div>${tipos(erros)}${barras(mtTodos ? tr : tr.slice(0,12), true)}${tr.length>12 ? `<button type="button" class="subtab-btn" data-tr>${mtTodos ? 'Mostrar só os 12 primeiros' : 'Ver todos os '+tr.length+' trechos'}</button>` : ''}</div>` : ''}`;
+    <div class="chart-card"><h3>Onde mais erra: lei e capítulo</h3><div class="chart-sub">Quanto ${O.conta==='d'?'as':'os'} ${rot} de cada trecho pesam no total de questões do caderno. ${nR('erro')} erros e ${nR('duvida')} dúvidas nos compilados de revisão. Cadernos com menos de 5 questões ficam no fim da ordem por %.</div>${tr.length ? '' : `<div class="chart-empty">Nenhum registro de ${rot} com esse filtro.</div>`}${tipos(erros)}${barras(mtTodos ? tr : tr.slice(0,12), true)}${tr.length>12 ? `<button type="button" class="subtab-btn" data-tr>${mtTodos ? 'Mostrar só os 12 primeiros' : 'Ver todos os '+tr.length+' trechos'}</button>` : ''}</div>` : ''}`;
   box.querySelectorAll('[data-mt]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.mt, el.value); renderDes(); }));
-  box.querySelectorAll('[data-mat]').forEach(b=>b.addEventListener('click', ()=>{ lsSet('mtMat', b.dataset.mat); renderDes(); }));
+  box.querySelectorAll('[data-mat]').forEach(b=>b.addEventListener('click', ()=>{ const k = b.dataset.mat; if(mtTrechos.has(k)) mtTrechos.delete(k); else mtTrechos.add(k); renderDes(); }));
   box.querySelectorAll('[data-cad]').forEach(b=>b.addEventListener('click', ()=>{ lsSet('mtMat', b.dataset.cad); activateDesempenhoSub('cadernos'); }));
   if(F.mat==='*') box.querySelectorAll('details.mt-row').forEach(d=>d.addEventListener('toggle', ()=>{ if(d.open) mtAbertas.add(d.dataset.sj); else mtAbertas.delete(d.dataset.sj); }));
   const bt = box.querySelector('[data-tr]'); if(bt) bt.addEventListener('click', ()=>{ mtTodos = !mtTodos; renderDes(); });
