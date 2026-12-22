@@ -250,23 +250,24 @@ body.tud #folha li:last-child{margin-bottom:0}
 body.tud #folha>div:not(.band):not(.ecq)>:last-child{margin-bottom:0}
 body.tud #folha>div:not(.band):not(.ecq){padding-bottom:8px}
 /* observação, exemplo ou comentário: recuado, menor e sem marcador, para não se misturar com a regra */
-body.tud #folha p.obs{margin:.15em 0 .9em 78px;padding:.15em 0;color:#5b6472;font-size:.92em;text-align:left}
-body.tud #folha p.obs+p.obs{margin-top:-.4em}
-body.tud #folha p.obs b{color:#4a5568}body.tud #folha p.obs b:first-child{color:#8a5a00}
-@media(max-width:700px){body.tud #folha p.obs{margin-left:36px}}
+#folha p.obs{margin:.15em 0 .9em 78px;padding:.15em 0;color:#5b6472;font-size:.92em;text-align:left}
+#folha p.obs+p.obs{margin-top:-.4em}
+#folha p.obs b{color:#4a5568}#folha p.obs b:first-child{color:#8a5a00}
+@media(max-width:700px){#folha p.obs{margin-left:36px}}
 /* Tudões: tabela de esquema (1ª linha = cabeçalho, 1ª coluna = pista) */
-body.tud #folha table.esq{margin:.3em 0 1em;text-align:left}
-body.tud #folha table.esq td{padding:6px 10px;background:#fff}
-body.tud #folha table.esq tr:first-child td{background:#E4EAF5;font-weight:bold}
+#folha table.esq{margin:.3em 0 1em;text-align:left}
+#folha table.esq td{padding:6px 10px;background:#fff}
+#folha table.esq tr:first-child td{background:#E4EAF5;font-weight:bold}
+#folha .esp li{margin-bottom:.45em}
 /* Trocas da banca: errado à esquerda, certo à direita, com uma linha no meio. O texto salvo continua uma lista; só o rótulo é colorido.
    O .err flutua para a metade esquerda (margem negativa), assim o certo fica inteiro na direita mesmo com negritos e grifos no meio */
-body.tud #folha b.ok{color:#1b7f3b}
-body.tud #folha ul.trocas{list-style:none;margin:.35em 0 0;padding:0}
-body.tud #folha ul.trocas>li{margin:0;padding:.45em 0;text-align:left;break-inside:avoid}
-body.tud #folha ul.trocas>li+li{border-top:1px solid #aab6ca}
-body.tud #folha ul.trocas>li:has(>.err){display:flow-root;padding-left:calc(50% + 14px);background:linear-gradient(#8a9ab5,#8a9ab5) 50% 0/1px 100% no-repeat}
-body.tud #folha ul.trocas>li>.err{float:left;box-sizing:border-box;width:calc(100% + 14px);margin-left:calc(-100% - 28px);padding-right:14px}
-body.tud #folha ul.trocas>li>.err::before{content:'Errado: ';font-weight:bold;color:#b42318}
+#folha b.ok{color:#1b7f3b}
+#folha ul.trocas{list-style:none;margin:.35em 0 0;padding:0}
+#folha ul.trocas>li{margin:0;padding:.45em 0;text-align:left;break-inside:avoid}
+#folha ul.trocas>li+li{border-top:1px solid #aab6ca}
+#folha ul.trocas>li:has(>.err){display:flow-root;padding-left:calc(50% + 14px);background:linear-gradient(#8a9ab5,#8a9ab5) 50% 0/1px 100% no-repeat}
+#folha ul.trocas>li>.err{float:left;box-sizing:border-box;width:calc(100% + 14px);margin-left:calc(-100% - 28px);padding-right:14px}
+#folha ul.trocas>li>.err::before{content:'Errado: ';font-weight:bold;color:#b42318}
 /* Tudões: modo lembrar (cobre as respostas; um clique abre cada uma) */
 #lembra{position:absolute;left:0;top:0;width:100%;height:0;z-index:4}
 #lembra button{position:absolute;right:59px;border:1px solid #305496;background:#fff;color:#305496;border-radius:999px;font:700 9pt Arial,sans-serif;padding:3px 11px;cursor:pointer;white-space:nowrap}
