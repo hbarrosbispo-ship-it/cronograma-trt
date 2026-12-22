@@ -1317,16 +1317,16 @@
    "Organização e competência da Justiça do Trabalho"
   ],
   "SIM15-DPT-IN40": [
-   "11",
-   "Instrução Normativa nº 40"
+   "08",
+   "Recursos"
   ],
   "SIM15-DPT-Recursos": [
    "08",
    "Recursos"
   ],
   "SIM15-DPT-Processo-Eletronico": [
-   "15",
-   "Processo eletrônico - Lei nº 11.419/2006"
+   "04",
+   "Atos processuais e processo eletrônico"
   ],
   "SIM15-DPT-Procedimentos": [
    "06",
@@ -1345,8 +1345,8 @@
    "Remuneração"
   ],
   "SIM15-DT-Terceirizacao": [
-   "14",
-   "Terceirização de serviços e empregado temporário"
+   "14.2",
+   "Terceirização de serviços"
   ],
   "SIM15-DT-Normas-Especiais": [
    "09",
@@ -1386,12 +1386,12 @@
    "Poderes administrativos"
   ],
   "SIM15-DA-Licitacoes": [
-   "18",
-   "Nova Lei de Licitações - Lei nº 14.133/2021"
+   "11",
+   "Contratos licitatórios - Lei nº 14.133/2021"
   ],
   "SIM15-DCO-Judiciario": [
-   "09",
-   "Poder Judiciário - tribunais"
+   "08",
+   "Poder Judiciário - introdução e tribunais"
   ],
   "SIM15-DCO-Direitos": [
    "02",
@@ -1402,8 +1402,8 @@
    "Seguridade e previdência"
   ],
   "SIM15-PCD-Reservas": [
-   "02",
-   "Legislação extravagante"
+   "01",
+   "Estatuto da Pessoa com Deficiência e legislação extravagante"
   ],
   "SIM15-INF-Navegadores": [
    "01.1",
