@@ -505,11 +505,6 @@
    "11",
    "Estabilidade + CCP"
   ],
-  "dt-capitulo-12-extra-direito-do-trabalho-comissao-de-conciliacao-previa-2-pgs": [
-   "Direito do Trabalho",
-   "12",
-   "Comissão de Conciliação Prévia"
-  ],
   "dt-capitulo-13-extra-direito-do-trabalho-arts-611-a-e-611-b-da-clt-13-pgs": [
    "Direito do Trabalho",
    "13",
@@ -570,29 +565,19 @@
    "02",
    "Código de Ética do TRT8"
   ],
-  "ri-trt8-51-pgs": [
-   "Noções de Legislação",
-   "03.1",
-   "Regimento Interno do TRT8 - completo"
-  ],
   "ri-trt8-maior-incidencia-33-pgs": [
    "Noções de Legislação",
-   "03.2",
+   "03.1",
    "Regimento Interno do TRT8 - maior incidência"
-  ],
-  "ri-trt8-reduzido-20-pgs": [
-   "Noções de Legislação",
-   "03.3",
-   "Regimento Interno do TRT8 - reduzido"
   ],
   "questoes-ri-trt8-fcc-e-cebraspe-com-resposta": [
    "Noções de Legislação",
-   "03.4",
+   "03.2",
    "Regimento Interno do TRT8 - questões com resposta"
   ],
   "questoes-ri-trt8-fcc-e-cebraspe-sem-resposta": [
    "Noções de Legislação",
-   "03.5",
+   "03.3",
    "Regimento Interno do TRT8 - questões sem resposta"
   ],
   "resolucao-n-368-do-csjt-11-paginas": [
@@ -659,11 +644,6 @@
    "Informática",
    "04",
    "Sistemas Operacionais"
-  ],
-  "portugues-completo-2026-trteiros-71-paginas": [
-   "Português",
-   "00",
-   "Português completo 2026"
   ],
   "portugues-pt-1-ortografia-crase-e-pontuacao-7-paginas": [
    "Português",
@@ -1479,6 +1459,11 @@
   }
  },
  "redir": {
-  "dt-lei-8-036-1990-fgts-texto-vigente-do-planalto": "dt-capitulo-15-extra-direito-do-trabalho-lei-do-fgts-7-pgs"
+  "dt-lei-8-036-1990-fgts-texto-vigente-do-planalto": "dt-capitulo-15-extra-direito-do-trabalho-lei-do-fgts-7-pgs",
+  "dt-capitulo-12-extra-direito-do-trabalho-comissao-de-conciliacao-previa-2-pgs": "dt-capitulo-11-extra-direito-do-trabalho-estabilidade-ccp-16-pgs",
+  "direito-coletivo-do-trabalho-sumulas-ojs-irr-9-pgs": "dct-sumulas-ojs-irr-10-pgs",
+  "ri-trt8-51-pgs": "ri-trt8-maior-incidencia-33-pgs",
+  "ri-trt8-reduzido-20-pgs": "ri-trt8-maior-incidencia-33-pgs",
+  "portugues-completo-2026-trteiros-71-paginas": "portugues-pt-1-ortografia-crase-e-pontuacao-7-paginas"
  }
 }
