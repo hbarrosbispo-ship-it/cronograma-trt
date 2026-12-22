@@ -1,4 +1,4 @@
-// Editais › Incidência das questões: o que mais cai nos cadernos, por matéria, cargo, ano e tribunal.
+// Desempenho e Estatísticas › Incidência das questões: o que mais cai nos cadernos, por matéria, cargo, ano e tribunal.
 // Dados: questoes-mapa.json, gerado por ../mapa-questoes/gerar_mapa.py a partir da leitura dos cadernos no QConcursos.
 (function(){
   // Cargos do filtro. Os de menor interesse ficam juntos em "Outros cargos".
@@ -6,7 +6,7 @@
   const NOME = {AJAJ:'AJAJ', OJAF:'OJAF', TJAA:'TJAA', AJAA:'AJAA', AJAE:'Analista, apoio especializado', TJAE:'Técnico, apoio especializado', JUR:'Juiz, procurador e defensor', OUT:'Outros'};
   const ORG = {TRT:'TRTs', TST:'TST e CSJT', TJ:'Tribunais de Justiça', TRF:'TRFs', TRE:'TREs', MPDP:'MP, Defensoria e Procuradoria', OUT:'Outros órgãos'};
   const VER = [['t','Tópicos'],['l','Leis e capítulos'],['d','Artigos, súmulas e doutrina']];
-  const RES = [['*','Resolvidas ou não'],['ed','Errei ou tive dúvida'],['e','Só as que errei'],['d','Só as com dúvida'],['c','Só as que acertei'],['n','Ainda sem resultado']];
+  const RES = [['*','Resolvidas ou não'],['r','Só as resolvidas'],['ed','Errei ou tive dúvida'],['e','Só as que errei'],['d','Só as com dúvida'],['c','Só as que acertei'],['n','Ainda sem resultado']];
   const PADRAO = {mat:'*', cargos:[], ano:'', trib:'*', res:'*', ver:'t'};
   const F = Object.assign({}, PADRAO);
   let D = null, erro = '', pediu = false, lido = false, aberto = null, todasQ = false, limite = 25, busca = '';
@@ -33,7 +33,7 @@
       && (menos==='cargos' || !F.cargos.length || F.cargos.includes(grupo(q)))
       && (!F.ano || (F.ano[0]==='>' ? q.y>=+a : q.y===+a))
       && (F.trib==='*' || (F.trib[0]==='#' ? q.o===F.trib.slice(1) : q.g===F.trib))
-      && (F.res==='*' || (F.res==='ed' ? q.r==='e' || q.r==='d' : F.res==='n' ? !q.r : q.r===F.res)));
+      && (F.res==='*' || (F.res==='ed' ? q.r==='e' || q.r==='d' : F.res==='n' ? !q.r : F.res==='r' ? !!q.r : q.r===F.res)));
   }
   const op = (v,n,sel)=>`<option value="${escapeHtml(v)}" ${v===sel?'selected':''}>${escapeHtml(n)}</option>`;
   function salvar(){ lsSet('incFiltro2', JSON.stringify(F)); }
@@ -82,8 +82,8 @@
     const linha = r=>{
       const k = x=>r.q.filter(q=>q.r===x).length, c = k('c'), d = k('d'), e = k('e'), f = c+d+e, ab = aberto===r.k;
       return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${selo(r.m)}<span>${titulo(r.t)}</span></span>
-        <b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span>${f ? [['acerto','acertos',c+d],['cert','com certeza',c],['duv','com dúvida',d],['erro','erros',e]].map(x=>`<span class="r mt-k-${x[0]}${x[2] ? '' : ' z'}" data-r="${x[1]}" title="${x[2]} de ${f} já resolvidas">${x[2]}<small>${Math.round(x[2]/f*100)}%</small></span>`).join('') : '<span class="nr">ainda sem resultado</span>'}</button>${ab ? detalheHtml(r) : ''}</li>`; };
-    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="h mt-k-acerto">Acertos</span><span class="h mt-k-cert">com certeza</span><span class="h mt-k-duv">com dúvida</span><span class="h mt-k-erro">Erros</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
+        <b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span>${f ? acUnico(f,c,d)+[['erro','erros',e]].map(x=>`<span class="r mt-k-${x[0]}${x[2] ? '' : ' z'}" data-r="${x[1]}" title="${x[2]} de ${f} já resolvidas">${Math.round(x[2]/f*100)}%<small>${x[2]}</small></span>`).join('') : '<span class="nr">ainda sem resultado</span>'}</button>${ab ? detalheHtml(r) : ''}</li>`; };
+    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="h mt-k-acerto">Acertos</span><span class="h mt-k-erro">Erros</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
       ${ls.length>limite ? `<button type="button" class="in-mais" data-mais>Mostrar mais ${Math.min(25,ls.length-limite)} de ${ls.length-limite}</button>` : ''}
       ${semComp ? `<p class="in-obs">${nq(semComp)} ainda sem compilado não ${semComp===1?'entra':'entram'} nesta lista, porque a lei e o artigo vêm do compilado.</p>` : ''}`;
   }
@@ -97,13 +97,12 @@
     const box = document.getElementById('incBox'), tot = filtrar().length;
     box.innerHTML = `${filtrosHtml()}<div class="in-corpo">${materiasHtml()}<div class="in-princ">
       <div class="in-topo"><h3>${F.mat==='*' ? 'Todas as matérias' : selo(F.mat)+escapeHtml(SUBJECT_NAMES[F.mat]||F.mat)} <span class="qt">${nq(tot)}${recorte() ? ' em '+escapeHtml(recorte()) : ''}${F.mat==='*' ? '' : ', '+pct(tot,filtrar('mat').length)+' do total'}</span></h3>
-        <div class="in-ver" role="group" aria-label="Ver por">${VER.map(v=>`<button type="button" data-ver="${v[0]}" aria-pressed="${F.ver===v[0]}">${v[1]}</button>`).join('')}</div>
+        <label class="in-ver">Ver por <select data-f="ver">${VER.map(v=>op(v[0],v[1],F.ver)).join('')}</select></label>
         <input type="search" id="incBusca" placeholder="Buscar nesta lista" value="${escapeHtml(busca)}" aria-label="Buscar nesta lista"></div>
       <div id="inLista"></div></div></div>`;
     box.querySelectorAll('[data-f]').forEach(s=>s.addEventListener('change', ()=>mudar({[s.dataset.f]:s.value})));
     box.querySelectorAll('[data-cg]').forEach(x=>x.addEventListener('click', ()=>{ const c = x.dataset.cg; mudar({cargos: !c ? [] : F.cargos.includes(c) ? F.cargos.filter(y=>y!==c) : F.cargos.concat(c)}); }));
     box.querySelectorAll('[data-mat]').forEach(x=>x.addEventListener('click', ()=>mudar({mat:x.dataset.mat})));
-    box.querySelectorAll('[data-ver]').forEach(x=>x.addEventListener('click', ()=>mudar({ver:x.dataset.ver})));
     const l = box.querySelector('[data-limpar]'); if(l) l.addEventListener('click', ()=>{ busca = ''; mudar(Object.assign({}, PADRAO, {ver:F.ver})); });
     const i = box.querySelector('#incBusca'); i.addEventListener('input', ()=>{ busca = i.value; aberto = null; limite = 25; desenharLista(); });
     desenharLista();
