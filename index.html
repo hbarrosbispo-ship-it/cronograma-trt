@@ -457,17 +457,25 @@
 .ed-badge.ed-material{background:#e8f0fe;color:#305496}
 .fase-sep{margin:22px 0 8px;padding:9px 14px;border-left:4px solid var(--blue);background:#E3F0FF;border-radius:0 8px 8px 0;font-size:13px;color:var(--gray)}.fase-sep b{color:var(--blue-dark);margin-right:8px;font-size:14px}
 .prova-tag{display:inline-block;margin-left:10px;background:#FCEBE9;color:#B03A2E;font-weight:bold;font-size:12px;border-radius:10px;padding:2px 10px}
-@media(max-width:640px){.conc-tab tbody td{display:block;text-align:left}.fase-row{flex-wrap:wrap}.fase-row .fn,.fase-row .fd{min-width:0}.fase-row .fb{flex:1 1 100%}}
-.cc-s{font-size:12px;color:var(--gray);line-height:1.5;margin-top:3px}
+@media(max-width:640px){.fase-row{flex-wrap:wrap}.fase-row .fn,.fase-row .fd{min-width:0}.fase-row .fb{flex:1 1 100%}}
+
 .ed-conc{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}.ed-conc button{background:#fff;border:2px solid var(--border);border-radius:10px;padding:9px 16px;text-align:left;cursor:pointer;font-family:inherit;color:var(--blue-dark)}.ed-conc button b{display:block;font-size:14.5px}.ed-conc button span{font-size:12px;color:var(--gray)}.ed-conc button.on{border-color:var(--blue);background:#E3F0FF}
 .ed-nov{display:inline-block;font-size:11px;font-weight:bold;border-radius:8px;padding:1px 7px;white-space:nowrap}.ed-nov.n{background:#FCEBE9;color:#B03A2E}.ed-nov.p{background:#FDF1DD;color:#96600A}
-.inc-aviso{background:#FFF9E5;border:1px solid #F0E0A8;border-radius:8px;padding:10px 14px;font-size:13px;line-height:1.5;margin:12px 0}
-.inc-fil{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}.inc-fil label{font-size:12px;color:var(--gray);display:flex;flex-direction:column;gap:3px}.inc-fil select{font-family:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--border);border-radius:7px;background:#fff;max-width:240px}
-.inc-cg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--gray)}.inc-cg button{background:#fff;border:1px solid var(--border);border-radius:16px;padding:5px 12px;font-size:12.5px;cursor:pointer;font-family:inherit;color:#444}.inc-cg button.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.inc-leg{font-size:12px;color:var(--gray);margin:8px 0;line-height:1.5}.inc-topo{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 8px;font-size:13.5px}.inc-topo input{flex:1;min-width:180px;max-width:320px;padding:7px 10px;border:1px solid var(--border);border-radius:7px;font-family:inherit;font-size:13px}.inc-topo button{background:none;border:none;color:var(--blue);cursor:pointer;font-family:inherit;font-size:13px;text-decoration:underline}
-.inc-rol{overflow-x:auto;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)}table.inc-tab{display:table;width:100%;border-collapse:collapse;font-size:13px}.inc-tab thead{display:table-header-group}.inc-tab tbody{display:table-row-group}.inc-tab tr{display:table-row}.inc-tab th,.inc-tab td{display:table-cell;width:auto;padding:7px 9px;border:none;border-bottom:1px solid #EDF0F4;text-align:left}.inc-tab td::before{content:none!important}.inc-tab th{font-size:11.5px;color:var(--gray);background:#F5F7FA;vertical-align:bottom}.inc-tab th small{display:block;font-weight:normal}.inc-tab .n,.inc-tab .inc-c,.inc-tab td.inc-z{text-align:center}.inc-tab .inc-c{font-weight:bold;border-left:1px solid #fff}.inc-tab .inc-z{color:#B5BCC6}.inc-r{cursor:pointer}.inc-r:hover td:first-child,.inc-r.ab td:first-child{background:#F2F7FC}.inc-r td:first-child{min-width:260px}
-.inc-m{display:inline-block;color:#fff;font-size:10.5px;font-weight:bold;border-radius:5px;padding:1px 6px;margin-right:7px}.inc-b{display:inline-block;width:80px;height:8px;background:#E3E8EF;border-radius:4px;overflow:hidden;margin-right:8px;vertical-align:middle}.inc-b span{display:block;height:100%;background:var(--blue)}.inc-tab td:nth-child(2){white-space:nowrap}
-.inc-q td{background:#FAFBFD}.inc-q a{display:inline-block;font-size:12px;color:#333;text-decoration:none;border:1px solid #DDE3EB;border-radius:7px;padding:4px 9px;margin:3px;background:#fff}.inc-q a:hover{border-color:var(--blue)}.inc-q i{font-style:normal;font-weight:bold}.inc-q .e{color:#C0392B}.inc-q .d{color:#9A6B00}
+.in-filtros{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:14px 16px;margin:14px 0 16px;display:flex;flex-direction:column;gap:12px}
+.in-cargos,.in-sel{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.in-cargos button{background:#F5F7FA;border:1px solid transparent;border-radius:18px;padding:7px 14px;font:inherit;font-size:13.5px;color:#333;cursor:pointer}.in-cargos button span{color:var(--gray);margin-left:3px}.in-cargos button:hover{border-color:#B9C7DE}.in-cargos button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:bold}.in-cargos button[aria-pressed=true] span{color:#DCE6F7}
+.in-sel select,.in-matsel,.in-topo input{font:inherit;font-size:13.5px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:#fff;color:#333}.in-link{background:none;border:none;padding:4px 2px;color:var(--blue);font:inherit;font-size:13.5px;text-decoration:underline;cursor:pointer}
+.in-corpo{display:grid;grid-template-columns:250px minmax(0,1fr);gap:18px;align-items:start}.in-matsel{display:none}
+.in-mats{display:flex;flex-direction:column;gap:2px}.in-mats button{position:relative;display:flex;justify-content:space-between;gap:10px;text-align:left;background:none;border:none;border-radius:8px;padding:8px 12px 11px;font:inherit;font-size:13.5px;color:#333;cursor:pointer}.in-mats button b{font-weight:normal;color:var(--gray)}.in-mats button i{position:absolute;left:12px;bottom:5px;height:3px;max-width:calc(100% - 24px);border-radius:2px;background:#B9C7DE}.in-mats button:hover{background:#EDF1F7}.in-mats button[aria-pressed=true]{background:#E3F0FF;color:var(--blue-dark);font-weight:bold}.in-mats button[aria-pressed=true] b{color:var(--blue-dark);font-weight:bold}.in-mats button[aria-pressed=true] i{background:var(--blue)}
+.in-princ{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:16px 18px}.in-topo{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:10px}.in-topo h3{margin:0;font-size:17px;color:var(--blue-dark);flex:1 1 100%}.in-topo h3 span{font-weight:normal;font-size:14px;color:var(--gray);margin-left:6px}.in-topo input{flex:1;min-width:160px;max-width:300px}
+.in-ver{display:inline-flex;background:#EDF1F7;border-radius:9px;padding:3px}.in-ver button{background:none;border:none;border-radius:7px;padding:6px 12px;font:inherit;font-size:13px;color:#444;cursor:pointer}.in-ver button[aria-pressed=true]{background:#fff;color:var(--blue-dark);font-weight:bold;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.in-cab,.in-lin{display:grid;grid-template-columns:minmax(0,1fr) 130px 34px 40px 78px;gap:10px;align-items:center}.in-cab{font-size:12px;color:var(--gray);padding:6px 10px;border-bottom:1px solid #E3E8EF}.in-cab .n{grid-column:2/5}.in-cab .ed{line-height:1.2;text-align:right}
+.in-lista{list-style:none;margin:0;padding:0}.in-lista li{border-bottom:1px solid #EDF0F4}.in-lin{width:100%;background:none;border:none;text-align:left;font:inherit;font-size:14px;color:#222;padding:9px 10px;cursor:pointer}.in-lin:hover,.in-lista li.ab .in-lin{background:#F5F8FC}.in-lin .nm small{color:var(--gray);font-size:12px;white-space:nowrap;margin-left:4px}.in-lin .nm em{display:block;font-style:normal;font-size:12px;color:var(--gray)}.in-lin .bar{height:10px}.in-lin .bar i{display:block;height:100%;min-width:3px;background:var(--blue);border-radius:0 4px 4px 0}.in-lin .n{text-align:right}.in-lin .p{font-size:12.5px;color:var(--gray)}.in-lin .ed{text-align:right;font-size:13px;color:var(--gray)}.in-lin .ed.alto{color:var(--red);font-weight:bold}
+.in-det{padding:6px 14px 16px;background:#F5F8FC}.in-det h4{margin:12px 0 6px;font-size:13px;color:var(--blue-dark)}.in-det p{margin:4px 0;font-size:12.5px;color:var(--gray)}.in-3{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.2fr) minmax(0,.8fr);gap:8px 24px}.in-mini{list-style:none;margin:0;padding:0;font-size:13px}.in-mini li{display:grid;grid-template-columns:minmax(0,1fr) 56px 22px;gap:8px;align-items:center;padding:3px 0;border:none}.in-mini i{height:7px;display:block}.in-mini em{display:block;height:100%;min-width:2px;background:#7F9BCB;border-radius:0 3px 3px 0}.in-mini b{text-align:right;font-weight:normal}
+.in-qs{display:flex;flex-wrap:wrap;gap:6px}.in-qs a{font-size:12.5px;color:#333;text-decoration:none;border:1px solid #DDE3EB;border-radius:7px;padding:5px 9px;background:#fff}.in-qs a:hover{border-color:var(--blue)}.in-qs i{font-style:normal;font-weight:bold}.in-qs .e{color:var(--red)}.in-qs .d{color:#8A6000}.in-qs .c{color:var(--green)}
+.in-mais{margin-top:12px;background:#fff;border:1px solid var(--border);border-radius:8px;padding:8px 14px;font:inherit;font-size:13.5px;color:var(--blue-dark);cursor:pointer}.in-obs{font-size:12.5px;color:var(--gray);margin:12px 0 0}.in-vazio{color:var(--gray);padding:18px 10px}
+#incBox button:focus-visible,#incBox select:focus-visible,#incBox a:focus-visible,#incBox input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+@media(max-width:820px){.in-corpo{grid-template-columns:1fr;gap:12px}.in-mats{display:none}.in-matsel{display:block;width:100%}.in-princ{padding:14px 10px}.in-3{grid-template-columns:1fr}}
+@media(max-width:560px){.in-cargos button{padding:6px 11px;font-size:13px}.in-ver{width:100%}.in-ver button{flex:1;padding:6px 4px}.in-topo input{max-width:none}.in-cab{display:none}.in-lin{grid-template-columns:minmax(0,1fr) 30px 36px;gap:4px 8px;padding:10px 6px}.in-lin .nm{grid-column:1/-1}.in-lin .ed{grid-column:1/-1;text-align:left}.in-lin .ed:empty{display:none}.in-lin .ed::before{content:"errei ou tive dúvida: ";font-weight:normal}}
 </style>
 </head>
 <body>
@@ -479,7 +487,7 @@
 .stopwatch{top:92px!important}
 body > .wrap > .tab-bar{display:none}
 </style>
-<nav class="sitenav"><span class="logo">Cronograma TRT</span><a id="sn-cronograma" data-tab="cronograma" class="on" href="index.html#cronograma">Cronograma</a><a href="leitor.html">Biblioteca</a><a id="sn-desempenho" data-tab="desempenho" href="index.html#desempenho">Desempenho e Estatísticas</a><a id="sn-edital" data-tab="edital" href="index.html#edital">Edital</a><a href="compilado/index.html">Compilado de Revisão</a></nav>
+<nav class="sitenav"><span class="logo">Cronograma TRT</span><a id="sn-cronograma" data-tab="cronograma" class="on" href="index.html#cronograma">Cronograma</a><a href="leitor.html">Biblioteca</a><a id="sn-desempenho" data-tab="desempenho" href="index.html#desempenho">Desempenho e Estatísticas</a><a id="sn-edital" data-tab="edital" href="index.html#edital">Editais</a><a href="compilado/index.html">Compilado de Revisão</a></nav>
 
 
 <div id="bootOverlay" style="position:fixed;inset:0;background:#F5F7FA;z-index:999;display:flex;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif;color:#305496;font-size:15px;">Carregando cronograma…</div>
@@ -528,7 +536,7 @@ body > .wrap > .tab-bar{display:none}
   <div class="tab-bar">
     <button class="tab-btn active" id="tabBtnCronograma">Cronograma</button>
     <button class="tab-btn" id="tabBtnDesempenho">Desempenho e Estatísticas</button>
-    <button class="tab-btn" id="tabBtnEdital">Edital</button>
+    <button class="tab-btn" id="tabBtnEdital">Editais</button>
   </div>
 
   <div id="view-cronograma">
@@ -629,7 +637,7 @@ body > .wrap > .tab-bar{display:none}
   <div id="view-edital" style="display:none;">
     <div class="subtab-bar">
       <button class="subtab-btn" id="edSubGeral">Visão geral</button>
-      <button class="subtab-btn" id="edSubItens">Itens do edital</button>
+      <button class="subtab-btn" id="edSubItens">Itens dos editais</button>
       <button class="subtab-btn" id="edSubInc">Incidência das questões</button>
     </div>
     <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="ritmoBox"></div></div>
@@ -652,7 +660,7 @@ body > .wrap > .tab-bar{display:none}
 </div>
 
 <script src="leitor/acrescimos.js?v=4"></script>
-<script src="editais.js?v=1"></script>
+<script src="editais.js?v=2"></script>
 <script>
 // ---------- Dados ----------
 // Quantidade de páginas conferida com os arquivos reais da pasta (não com o cronograma sugerido original).
@@ -3187,7 +3195,6 @@ function planoFases(){
     { n:'Fase 3 · Cadernos gerais e leitura dos tudões', a:parseBR('04/01/2027'), b:parseBR('13/01/2027'), d:'Cadernos gerais por incidência (04 a 06/01), um tudão por matéria (DPT e DT por último) e as duas últimas provas do TRT-8 (TJAA na segunda, AJAJ na terça)' },
     { n:'Fase 4 · Reta final', a:parseBR('14/01/2027'), b:prova, d:'Cadernos gerais (2ª rodada) na quinta e na sexta; revisão leve de todos os tudões no sábado' }
   ];
-  FASES_FUTURAS.forEach(x=>f.push({ n:x.n, a:parseBR(x.a), b:parseBR(x.b), d:x.d }));
   return f;
 }
 function renderGeral(){
@@ -3197,7 +3204,9 @@ function renderGeral(){
   const MS = 86400000;
   const diasProva = Math.round((prova - h0)/MS);
   const semanas = Math.floor(Math.max(diasProva,0)/7), resto = Math.max(diasProva,0)%7;
-  const fases = planoFases();
+  // Cada ciclo tem as próprias fases, contadas da 1. Depois da prova do TRT-8 entra o ciclo dos próximos editais.
+  const novoCiclo = h0 > parseBR(CONCURSOS[0].prova);
+  const fasesTrt8 = planoFases(), fases = novoCiclo ? FASES_FUTURAS.map(x=>({ n:x.n, a:parseBR(x.a), b:parseBR(x.b), d:x.d })) : fasesTrt8;
   let atual = null, prox = null;
   fases.forEach(f=>{ if(!atual && h0>=f.a && h0<=f.b) atual = f; });
   if(!atual){ prox = fases.find(f=>f.a>h0) || null; } else { const i = fases.indexOf(atual); prox = fases[i+1] || null; }
@@ -3211,7 +3220,7 @@ function renderGeral(){
     <div class="geral-card"><div class="lbl">Fase atual</div><div class="val" style="font-size:21px;padding:5px 0">${faseTxt}</div><div class="sub">${faseSub}</div></div>
     <div class="geral-card"><div class="lbl">Próxima fase</div><div class="val" style="font-size:21px;padding:5px 0">${proxTxt}</div><div class="sub">${proxSub}</div></div>
     <div class="geral-card"><div class="lbl">Dias de estudo restantes</div><div class="val">${diasEstudo}</div><div class="sub">dias com leitura ou questões a partir de hoje</div></div></div>`;
-  const faseRows = fases.map(f=>{
+  const linhasFase = ls=>ls.map(f=>{
     const ehAtual = f===atual, passou = h0>f.b;
     const tot = Math.max(1, Math.round((f.b-f.a)/MS)+1), feito = ehAtual ? Math.round((h0-f.a)/MS)+1 : (passou ? tot : 0);
     return `<div class="fase-row ${ehAtual?'atual':''} ${passou?'passou':''}"><span class="fn">${f.n}${ehAtual?' <span class="fase-tag">ESTAMOS AQUI</span>':''}</span><span class="fd">${fmtBR(f.a)} a ${fmtBR(f.b)}</span><span class="fb"><div class="ed-bar"><span style="width:${feito/tot*100}%"></span></div><span style="font-size:11px;color:var(--gray)">${f.d}</span></span></div>`;
@@ -3231,31 +3240,16 @@ function renderGeral(){
   const rezHtml = rezRows.map(x=>`<tr class="${x===proxRez?'rez-prox':''}"><td><b>Simulado nº ${x.r.n}</b></td><td>${x.r.lib}</td><td>${x.r.escrever}</td><td>${x.r.enviar}</td><td>${x.r.corr}</td><td>${x.sit}</td></tr>`).join('');
   const refaz = tasks.filter(t=>/^Estudo de Caso( FCC|: refazer)/.test(t.desc||''));
   const refazFeitos = refaz.filter(t=>lsGet('status_'+t.id,'Pendente')==='Concluído').length;
-  box.innerHTML = top + concursosHtml(h0) + `
-    <div class="geral-sec"><h3>Fases do cronograma</h3>${faseRows}</div>
-    ${simuladosHtml()}
+  const doTrt8 = `${simuladosHtml()}
     <div class="geral-sec"><h3>Estudo de Caso: curso de dissertativas Rezende</h3>
       <table class="ed-tab"><thead><tr><th>Simulado</th><th>Liberado em</th><th>Escrever (sábado)</th><th>Enviar até</th><th>Correção (prevista)</th><th>Situação</th></tr></thead><tbody>${rezHtml}</tbody></table>
       <div style="font-size:12px;color:var(--gray);margin-top:8px">Nos demais sábados e às quartas: Estudos de Caso de provas anteriores da FCC (enunciados na Biblioteca, em Estudo de Caso) ou refazer um antigo: ${refazFeitos} de ${refaz.length} concluídos.</div></div>`;
+  const fasesSec = (tit,ls)=>`<div class="geral-sec"><h3>${tit}</h3>${linhasFase(ls)}</div>`;
+  box.innerHTML = top + fasesSec('Fases até a prova'+(novoCiclo ? '' : ' do TRT-8'), fases)
+    + (novoCiclo ? `<details class="geral-sec"><summary style="cursor:pointer;font-weight:bold;color:var(--blue-dark)">TRT-8 (prova realizada em ${CONCURSOS[0].prova})</summary>${fasesSec('Fases', fasesTrt8)}${doTrt8}</details>` : doTrt8);
   document.getElementById('ritmoBox').innerHTML = ritmosHtml();
 }
 // Provas, inscrições e prazos de todos os concursos do plano
-function concursosHtml(h0){
-  const MS = 86400000, atual = provaAtual();
-  const linhas = CONCURSOS.map(c=>{
-    const p = parseBR(c.prova), dias = Math.round((p-h0)/MS);
-    let insc = '<span class="ed-badge ed-estudado">Inscrição feita</span>';
-    if(!c.feita){
-      const ts = tasks.filter(t=>/^LEMBRETE: fazer a inscrição/.test(t.desc||'') && (t.desc||'').includes(c.nome.split(' ')[0])), ok = ts.some(t=>lsGet('status_'+t.id,'Pendente')==='Concluído');
-      const quando = ts.length ? effectiveDate(ts[0]) : c.fazer;
-      insc = ok ? insc : (h0>parseBR(c.inscFim) ? '<span class="ed-badge ed-sem">Inscrição encerrada</span>' : `<b>Fazer em ${quando}</b>`) ;
-      insc += `<div class="cc-s">Aberta de ${c.inscIni} a ${c.inscFim}<br>Pagar ${c.taxa} até ${c.pagar}<br>Isenção só de ${c.isencao}</div>`;
-    }
-    return `<tr class="${c===atual?'rez-prox':''}"><td><b>${c.nome}</b><div class="cc-s">${c.cargo}<br>${c.edital}${c.url?` · <a href="${c.url}" target="_blank" rel="noopener">abrir edital ↗</a>`:''}</div></td><td><b>${c.prova}</b><div class="cc-s">${dias>0?'faltam '+dias+' dias':dias===0?'é hoje':'realizada'}${c.local?'<br>'+c.local:''}</div></td><td>${insc}</td><td>${c.formato}</td><td><button type="button" class="subtab-btn" onclick="edAbrirConcurso('${c.id}')">Ver itens</button></td></tr>`;
-  }).join('');
-  return `<div class="geral-sec"><h3>Provas e inscrições</h3><div style="overflow-x:auto"><table class="ed-tab conc-tab"><thead><tr><th>Concurso</th><th>Prova</th><th>Inscrição</th><th>Formato</th><th></th></tr></thead><tbody>${linhas}</tbody></table></div></div>`;
-}
-function edAbrirConcurso(id){ lsSet('edConcurso', id); activateEditalSub('itens'); }
 function simuladosHtml(){
   const hoje = new Date(), h0 = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
   const sims = tasks.filter(isSimulado).sort((a,b)=>parseBR(effectiveDate(a))-parseBR(effectiveDate(b)));
@@ -4157,7 +4151,7 @@ boot();
 // Tudão ao backend, sem precisar abrir o Tudão. Roda depois de o cronograma carregar, sem atrasar nada.
 setTimeout(()=>{if(window.TudaoAcrescimos)TudaoAcrescimos.sincronizarTudo().catch(e=>console.warn('Tudões:',e))},4000);
 </script>
-<script src="incidencia.js?v=2"></script>
+<script src="incidencia.js?v=3"></script>
 <script>
 (function(){
   var orig = window.activateTab, ids = {cronograma:'sn-cronograma', desempenho:'sn-desempenho', edital:'sn-edital'};

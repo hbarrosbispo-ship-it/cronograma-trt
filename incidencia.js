@@ -1,74 +1,113 @@
-// Edital › Incidência: mapa de todas as questões dos cadernos (cargo, ano, tribunal, assunto e artigo).
+// Editais › Incidência das questões: o que mais cai nos cadernos, por matéria, cargo, ano e tribunal.
 // Dados: questoes-mapa.json, gerado por ../mapa-questoes/gerar_mapa.py a partir da leitura dos cadernos no QConcursos.
 (function(){
-  const CARGOS = [['AJAJ','Analista, Área Judiciária'],['OJAF','Oficial de Justiça'],['TJAA','Técnico, Área Administrativa'],['AJAA','Analista, Área Administrativa'],['AJAE','Analista, Apoio Especializado'],['TJAE','Técnico, Apoio Especializado e outros'],['JUR','Carreiras jurídicas (juiz, procurador, defensor, promotor)'],['OUT','Outros cargos']];
-  const NIVEIS = [['cap','Tópico (caderno)'],['ass','Assunto do QConcursos'],['lei','Lei e capítulo'],['art','Artigo, súmula ou tema']];
-  const COLS = [['cargo','Cargo'],['ano','Ano'],['org','Tipo de órgão'],['nada','Sem colunas']];
-  const ORG = {TRT:'TRT', TST:'TST e outros da Justiça do Trabalho', TJ:'TJ', TRF:'TRF', TRE:'TRE', MPDP:'MP, Defensoria e Procuradoria', OUT:'Outros órgãos'};
-  let D = null, erro = '', aberto = new Set(), limite = 40, busca = '';
-  const F = Object.assign({ mat:'*', cargos:[], a1:'', a2:'', org:'*', orgao:'*', res:'*', niv:'cap', col:'cargo', sim:'1' }, (()=>{ try{ return JSON.parse(lsGet('incFiltro','{}')) || {}; }catch(e){ return {}; } })());
+  // Cargos do filtro. Os de menor interesse ficam juntos em "Outros cargos".
+  const CARGOS = [['AJAJ','AJAJ','Analista, Área Judiciária'],['OJAF','OJAF','Oficial de Justiça'],['TJAA','TJAA','Técnico, Área Administrativa'],['AJAA','AJAA','Analista, Área Administrativa'],['DEMAIS','Outros cargos','Apoio especializado, juiz, procurador, defensor e outros']];
+  const NOME = {AJAJ:'AJAJ', OJAF:'OJAF', TJAA:'TJAA', AJAA:'AJAA', AJAE:'Analista, apoio especializado', TJAE:'Técnico, apoio especializado', JUR:'Juiz, procurador e defensor', OUT:'Outros'};
+  const ORG = {TRT:'TRTs', TST:'TST e CSJT', TJ:'Tribunais de Justiça', TRF:'TRFs', TRE:'TREs', MPDP:'MP, Defensoria e Procuradoria', OUT:'Outros órgãos'};
+  const VER = [['t','Tópicos'],['l','Leis e capítulos'],['d','Artigos, súmulas e doutrina']];
+  const PADRAO = {mat:'*', cargos:[], ano:'', trib:'*', res:'*', ver:'t'};
+  const F = Object.assign({}, PADRAO);
+  let D = null, erro = '', pediu = false, lido = false, aberto = null, todasQ = false, limite = 25, busca = '';
   const fold = s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const pct = (n,t)=>t ? (n/t*100).toFixed(1).replace('.',',')+'%' : '-';
-  function carregar(){
-    fetch('questoes-mapa.json?v=2').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; renderIncidencia(); }).catch(e=>{ erro = String(e); renderIncidencia(); });
-  }
-  const temas = q=>F.niv==='cap' ? [q.t] : F.niv==='ass' ? (q.a.length ? q.a : ['(sem assunto no QConcursos)']) : (q[F.niv==='lei' ? 'l' : 'd'].length ? q[F.niv==='lei' ? 'l' : 'd'] : ['(ainda sem compilado)']);
+  const nq = n=>n+(n===1 ? ' questão' : ' questões');
+  const pct = (n,t)=>{ const p = n/t*100; return (p>0 && p<1) ? '<1%' : Math.round(p)+'%'; };
+  const grupo = q=>['AJAJ','OJAF','TJAA','AJAA'].includes(q.c[0]) ? q.c[0] : 'DEMAIS';
+  const conta = (ls,f)=>{ const m = new Map(); ls.forEach(q=>new Set([].concat(f(q))).forEach(k=>m.set(k,(m.get(k)||0)+1))); return [...m].sort((a,b)=>b[1]-a[1] || String(a[0]).localeCompare(String(b[0]),'pt',{numeric:true})); };
+  // "13 - Estatuto dos servidores" vira nome + número do capítulo, para o número não parecer posição no ranking
+  const semPref = t=>String(t).replace(/^Tópicos: [^›]* › /,'');   // doutrina do compilado: mostra só o tema
+  const titulo = t0=>{ const t = semPref(t0), m = /^(\d+(?:\.\d+)?) - (.*)$/.exec(t); return m ? `${escapeHtml(m[2])} <small>cap. ${m[1]}</small>` : escapeHtml(t); };
+
   // "menos" deixa um filtro de fora, para contar as opções dele
   function filtrar(menos){
+    const a = F.ano.slice(1);
     return D.q.filter(q=>(menos==='mat' || F.mat==='*' || q.m===F.mat)
-      && (menos==='cargos' || !F.cargos.length || q.c.some(c=>F.cargos.includes(c)))
-      && (!F.a1 || q.y>=+F.a1) && (!F.a2 || q.y<=+F.a2)
-      && (menos==='org' || F.org==='*' || q.o===F.org) && (F.orgao==='*' || q.g===F.orgao)
-      && (F.res==='*' || (F.res==='ed' ? q.r==='e' || q.r==='d' : q.r===F.res)));
+      && (menos==='cargos' || !F.cargos.length || F.cargos.includes(grupo(q)))
+      && (!F.ano || (F.ano[0]==='>' ? q.y>=+a : q.y===+a))
+      && (F.trib==='*' || (F.trib[0]==='#' ? q.o===F.trib.slice(1) : q.g===F.trib))
+      && (F.res==='*' || (F.res==='ed' ? q.r==='e' || q.r==='d' : F.res==='n' ? !q.r : q.r===F.res)));
   }
-  const op = (v,ls)=>ls.map(o=>`<option value="${escapeHtml(o[0])}" ${String(v)===String(o[0])?'selected':''}>${escapeHtml(o[1])}</option>`).join('');
-  function nomeCargo(c){ return (CARGOS.find(x=>x[0]===c)||[c,c])[1]; }
-  function renderIncidencia(){
+  const op = (v,n,sel)=>`<option value="${escapeHtml(v)}" ${v===sel?'selected':''}>${escapeHtml(n)}</option>`;
+  function salvar(){ lsSet('incFiltro2', JSON.stringify(F)); }
+  function mudar(o){ Object.assign(F,o); aberto = null; limite = 25; salvar(); desenhar(); }
+
+  function filtrosHtml(){
+    const anos = [...new Set(D.q.map(q=>q.y))].sort((a,b)=>b-a);
+    const cC = new Map(conta(filtrar('cargos'), grupo));
+    const orgs = Object.keys(ORG).filter(o=>D.q.some(q=>q.o===o));
+    const nomes = o=>[...new Set(D.q.filter(q=>q.o===o).map(q=>q.g))].sort((a,b)=>a.localeCompare(b,'pt',{numeric:true}));
+    const mexeu = F.cargos.length || F.ano || F.trib!=='*' || F.res!=='*' || F.mat!=='*';
+    return `<div class="in-filtros">
+      <div class="in-cargos" role="group" aria-label="Cargo"><button type="button" data-cg="" aria-pressed="${!F.cargos.length}">Todos os cargos</button>${CARGOS.map(c=>`<button type="button" data-cg="${c[0]}" title="${c[2]}" aria-pressed="${F.cargos.includes(c[0])}">${c[1]} <span>${cC.get(c[0])||0}</span></button>`).join('')}</div>
+      <div class="in-sel">
+        <select data-f="ano" aria-label="Ano da prova"><option value="">Todos os anos</option><optgroup label="A partir de">${anos.filter(a=>a>=2016 && a<anos[0]).map(a=>op('>'+a,a+' em diante',F.ano)).join('')}</optgroup><optgroup label="Só um ano">${anos.map(a=>op('='+a,'Só '+a,F.ano)).join('')}</optgroup></select>
+        <select data-f="trib" aria-label="Tribunal"><option value="*">Todos os tribunais</option>${orgs.map(o=>`<optgroup label="${ORG[o]}">${op('#'+o,'Todos: '+ORG[o],F.trib)}${nomes(o).map(g=>op(g,g,F.trib)).join('')}</optgroup>`).join('')}</select>
+        <select data-f="res" aria-label="Meu resultado">${[['*','Resolvidas ou não'],['ed','Errei ou tive dúvida'],['e','Só as que errei'],['d','Só as com dúvida'],['c','Só as que acertei'],['n','Ainda sem resultado']].map(o=>op(o[0],o[1],F.res)).join('')}</select>
+        ${mexeu ? '<button type="button" class="in-link" data-limpar>Limpar filtros</button>' : ''}
+      </div></div>`;
+  }
+  function materiasHtml(){
+    const ls = conta(filtrar('mat'), q=>q.m), tot = ls.reduce((s,x)=>s+x[1],0), max = ls.length ? ls[0][1] : 1;
+    if(F.mat!=='*' && !ls.some(x=>x[0]===F.mat)) ls.push([F.mat,0]);
+    const b = (m,nome,n,w)=>`<button type="button" data-mat="${m}" aria-pressed="${F.mat===m}"><span class="nm">${escapeHtml(nome)}</span><b>${n}</b><i style="width:${w}%"></i></button>`;
+    return `<nav class="in-mats" aria-label="Matéria">${b('*','Todas as matérias',tot,0)}${ls.map(x=>b(x[0],SUBJECT_NAMES[x[0]]||x[0],x[1],x[1]/max*100)).join('')}</nav>
+      <select class="in-matsel" data-f="mat" aria-label="Matéria">${op('*','Todas as matérias ('+tot+')',F.mat)}${ls.map(x=>op(x[0],(SUBJECT_NAMES[x[0]]||x[0])+' ('+x[1]+')',F.mat)).join('')}</select>`;
+  }
+  const barras = (ls,nome)=>{ const mx = Math.max(1,...ls.map(x=>x[1])); return `<ul class="in-mini">${ls.map(x=>`<li><span>${escapeHtml(nome ? nome(x[0]) : semPref(x[0]))}</span><i><em style="width:${x[1]/mx*100}%"></em></i><b>${x[1]}</b></li>`).join('')}</ul>`; };
+  function detalheHtml(r){
+    const qs = r.q.slice().sort((a,b)=>b.y-a.y || a.g.localeCompare(b.g,'pt',{numeric:true}));
+    const disp = F.ver==='d' ? [] : conta(qs.filter(q=>q.d.length), q=>q.d), ass = conta(qs.filter(q=>q.a.length), q=>q.a);
+    const principal = disp.length ? ['Artigos, súmulas e temas mais cobrados',disp] : F.ver==='d' ? ['Tópicos em que aparece',conta(qs,q=>q.t.replace(/^\d+(\.\d+)? - /,''))] : ['Assuntos mais cobrados',ass];
+    const pc = conta(qs,q=>q.c[0]), pa = conta(qs,q=>q.y).sort((a,b)=>b[0]-a[0]).slice(0,8);
+    const vis = todasQ ? qs : qs.slice(0,12);
+    return `<div class="in-det"><div class="in-3"><section><h4>${principal[0]}</h4>${barras(principal[1].slice(0,8))}${principal[1].length>8 ? `<p>e mais ${principal[1].length-8}</p>` : ''}</section>
+      ${pc.length>1 ? `<section><h4>Por cargo</h4>${barras(pc, c=>NOME[c])}</section>` : ''}${pa.length>1 ? `<section><h4>Por ano</h4>${barras(pa)}</section>` : ''}</div>
+      <h4>Questões</h4><div class="in-qs">${vis.map(q=>`<a href="https://www.qconcursos.com/questoes-de-concursos/questoes${q.u?'/'+q.u:'?q='+q.q}" target="_blank" rel="noopener" title="${escapeHtml(D.p[q.p]||'')}"><b>${q.q}</b> ${escapeHtml(q.g)}, ${q.y}${q.r==='e'?' <i class="e">errei</i>':q.r==='d'?' <i class="d">dúvida</i>':q.r==='c'?' <i class="c">acertei</i>':''}</a>`).join('')}</div>
+      ${qs.length>vis.length ? `<button type="button" class="in-link" data-todasq>Ver as ${qs.length} questões</button>` : ''}</div>`;
+  }
+  function listaHtml(){
+    const qs = filtrar(), tot = qs.length, L = new Map(), b = fold(busca);
+    qs.forEach(q=>[].concat(q[F.ver]).forEach(t=>{ const k = F.ver==='t' ? q.m+'|'+t : t; let r = L.get(k); if(!r) L.set(k, r = {k, t, m:q.m, q:[]}); r.q.push(q); }));
+    const todas = [...L.values()].sort((x,y)=>y.q.length-x.q.length || x.t.localeCompare(y.t,'pt',{numeric:true}));
+    const ls = todas.filter(r=>!b || fold(r.t).includes(b)), vis = ls.slice(0,limite), max = todas.length ? todas[0].q.length : 1;
+    const semComp = F.ver==='t' ? 0 : qs.filter(q=>!q[F.ver].length).length;
+    const linha = r=>{
+      const f = r.q.filter(q=>q.r).length, ed = r.q.filter(q=>q.r==='e' || q.r==='d').length, ab = aberto===r.k;
+      return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${titulo(r.t)}${F.mat==='*' && F.ver==='t' ? `<em>${escapeHtml(SUBJECT_NAMES[r.m]||r.m)}</em>` : ''}</span>
+        <span class="bar"><i style="width:${r.q.length/max*100}%"></i></span><b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span><span class="ed${f && ed/f>=.5 ? ' alto' : ''}">${f ? ed+' de '+f : ''}</span></button>${ab ? detalheHtml(r) : ''}</li>`; };
+    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões</span><span class="ed" title="Das questões que você já resolveu, em quantas errou ou marcou dúvida">Errei ou tive dúvida</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
+      ${ls.length>limite ? `<button type="button" class="in-mais" data-mais>Mostrar mais ${Math.min(25,ls.length-limite)} de ${ls.length-limite}</button>` : ''}
+      ${semComp ? `<p class="in-obs">${nq(semComp)} ainda sem compilado não ${semComp===1?'entra':'entram'} nesta lista, porque a lei e o artigo vêm do compilado.</p>` : ''}`;
+  }
+  function desenharLista(){
+    const el = document.getElementById('inLista'); el.innerHTML = listaHtml();
+    el.querySelectorAll('.in-lin').forEach(x=>x.addEventListener('click', ()=>{ const k = x.dataset.k; aberto = aberto===k ? null : k; todasQ = false; desenharLista(); const n = [...el.querySelectorAll('.in-lin')].find(y=>y.dataset.k===k); if(n) n.focus({preventScroll:true}); }));
+    const m = el.querySelector('[data-mais]'); if(m) m.addEventListener('click', ()=>{ limite += 25; desenharLista(); });
+    const t = el.querySelector('[data-todasq]'); if(t) t.addEventListener('click', ()=>{ todasQ = true; desenharLista(); });
+  }
+  function desenhar(){
+    const box = document.getElementById('incBox'), tot = filtrar().length;
+    box.innerHTML = `${filtrosHtml()}<div class="in-corpo">${materiasHtml()}<div class="in-princ">
+      <div class="in-topo"><h3>${escapeHtml(F.mat==='*' ? 'Todas as matérias' : SUBJECT_NAMES[F.mat]||F.mat)} <span>${nq(tot)}</span></h3>
+        <div class="in-ver" role="group" aria-label="Ver por">${VER.map(v=>`<button type="button" data-ver="${v[0]}" aria-pressed="${F.ver===v[0]}">${v[1]}</button>`).join('')}</div>
+        <input type="search" id="incBusca" placeholder="Buscar nesta lista" value="${escapeHtml(busca)}" aria-label="Buscar nesta lista"></div>
+      <div id="inLista"></div></div></div>`;
+    box.querySelectorAll('[data-f]').forEach(s=>s.addEventListener('change', ()=>mudar({[s.dataset.f]:s.value})));
+    box.querySelectorAll('[data-cg]').forEach(x=>x.addEventListener('click', ()=>{ const c = x.dataset.cg; mudar({cargos: !c ? [] : F.cargos.includes(c) ? F.cargos.filter(y=>y!==c) : F.cargos.concat(c)}); }));
+    box.querySelectorAll('[data-mat]').forEach(x=>x.addEventListener('click', ()=>mudar({mat:x.dataset.mat})));
+    box.querySelectorAll('[data-ver]').forEach(x=>x.addEventListener('click', ()=>mudar({ver:x.dataset.ver})));
+    const l = box.querySelector('[data-limpar]'); if(l) l.addEventListener('click', ()=>{ busca = ''; mudar(Object.assign({}, PADRAO, {ver:F.ver})); });
+    const i = box.querySelector('#incBusca'); i.addEventListener('input', ()=>{ busca = i.value; aberto = null; limite = 25; desenharLista(); });
+    desenharLista();
+  }
+  window.renderIncidencia = function(){
     const box = document.getElementById('incBox'); if(!box) return;
-    if(!D){ box.innerHTML = `<p class="note">${erro ? 'Não consegui carregar o mapa das questões ('+escapeHtml(erro)+').' : 'Carregando o mapa das questões…'}</p>`; if(!erro) carregar(); return; }
-    const qs = filtrar(), tot = qs.length, anos = [...new Set(D.q.map(q=>q.y))].sort((a,b)=>b-a);
-    const conta = (ls,f)=>{ const m = {}; ls.forEach(q=>[].concat(f(q)).forEach(k=>{ m[k] = (m[k]||0)+1; })); return m; };
-    const cM = conta(filtrar('mat'), q=>q.m), cC = conta(filtrar('cargos'), q=>q.c), cO = conta(filtrar('org'), q=>q.o);
-    const mats = SUBJECTS.filter(s=>D.q.some(q=>q.m===s));
-    const orgaos = [...new Set(D.q.filter(q=>F.org==='*' || q.o===F.org).map(q=>q.g))].sort((a,b)=>a.localeCompare(b,'pt',{numeric:true}));
-    // linhas
-    const L = {}; qs.forEach(q=>new Set(temas(q)).forEach(t=>{ const k = q.m+'|'+t, r = L[k] = L[k] || {k, m:q.m, t, q:[], c:{}}; r.q.push(q); const cs = F.col==='cargo' ? q.c : F.col==='ano' ? [q.y] : F.col==='org' ? [q.o] : []; cs.forEach(c=>{ r.c[c] = (r.c[c]||0)+1; }); }));
-    const b = fold(busca);
-    const linhas = Object.values(L).filter(r=>!b || fold(r.t).includes(b) || fold(SUBJECT_NAMES[r.m]).includes(b)).sort((x,y)=>(x.t[0]==='(')-(y.t[0]==='(') || y.q.length-x.q.length || x.t.localeCompare(y.t,'pt',{numeric:true}));
-    const cols = F.col==='cargo' ? CARGOS.map(c=>c[0]).filter(c=>qs.some(q=>q.c.includes(c)) && (!F.cargos.length || F.cargos.includes(c))) : F.col==='ano' ? [...new Set(qs.map(q=>q.y))].sort((a,b2)=>b2-a) : F.col==='org' ? Object.keys(ORG).filter(o=>qs.some(q=>q.o===o)) : [];
-    const cTot = {}; cols.forEach(c=>{ cTot[c] = qs.filter(q=>F.col==='cargo' ? q.c.includes(c) : F.col==='ano' ? q.y===c : q.o===c).length; });
-    const max = Math.max(1, ...linhas.map(r=>r.q.length));
-    const cel = (r,c)=>{ const n = r.c[c]||0; if(!n) return '<td class="inc-z">·</td>'; const p = n/cTot[c], a = Math.min(.62, .08+p*3.2); return `<td class="inc-c" style="background:rgba(48,84,150,${a.toFixed(2)});${a>.42?'color:#fff':''}" title="${n} de ${cTot[c]} questões (${pct(n,cTot[c])})">${n}</td>`; };
-    const lista = r=>`<tr class="inc-q"><td colspan="${cols.length+4}">${r.q.slice().sort((x,y)=>y.y-x.y).map(q=>`<a href="https://www.qconcursos.com/questoes-de-concursos/questoes${q.u?'/'+q.u:'?q='+q.q}" target="_blank" rel="noopener" title="${escapeHtml(D.p[q.p]||'')}"><b>${q.q}</b> ${q.y} · ${escapeHtml(q.g)} · ${q.c.join(' e ')}${q.r==='e'?' <i class="e">errei</i>':q.r==='d'?' <i class="d">dúvida</i>':''}</a>`).join('')}</td></tr>`;
-    const ed = r=>{ const f = r.q.filter(q=>q.r).length, e = r.q.filter(q=>q.r==='e').length, d = r.q.filter(q=>q.r==='d').length; return f ? `<span title="${e} erros e ${d} dúvidas em ${f} resolvidas">${Math.round((e+d)/f*100)}% <small>de ${f}</small></span>` : '<span class="inc-z">-</span>'; };
-    const rotCol = c=>F.col==='org' ? ORG[c].split(' ')[0].replace(/,$/,'') : c;
-    const vis = linhas.slice(0,limite);
-    box.innerHTML = `<div class="inc-aviso">São <b>${D.q.length} questões</b> dos seus cadernos, lidas em ${D.data}. A incidência é a dos cadernos, que você montou por seleção (quase só FCC, provas recentes, questões que o PDF responde). Serve para comparar assuntos, cargos e anos entre si; não é o total que a FCC já cobrou.</div>
-      <div class="inc-fil">
-        <label>Matéria<select data-inc="mat">${op(F.mat,[['*','Todas as matérias']].concat(mats.map(m=>[m,SUBJECT_NAMES[m]+' ('+(cM[m]||0)+')'])))}</select></label>
-        <label>Agrupar por<select data-inc="niv">${op(F.niv,NIVEIS)}</select></label>
-        <label>Colunas<select data-inc="col">${op(F.col,COLS)}</select></label>
-        <label>De<select data-inc="a1">${op(F.a1,[['','início']].concat(anos.map(a=>[a,a])))}</select></label>
-        <label>Até<select data-inc="a2">${op(F.a2,[['','hoje']].concat(anos.map(a=>[a,a])))}</select></label>
-        <label>Tipo de órgão<select data-inc="org">${op(F.org,[['*','Todos']].concat(Object.keys(ORG).filter(o=>D.q.some(q=>q.o===o)).map(o=>[o,ORG[o]+' ('+(cO[o]||0)+')'])))}</select></label>
-        <label>Órgão<select data-inc="orgao">${op(F.orgao,[['*','Todos']].concat(orgaos.map(o=>[o,o])))}</select></label>
-        <label>Meu resultado<select data-inc="res">${op(F.res,[['*','Todos'],['ed','Errei ou tive dúvida'],['e','Só erros'],['d','Só dúvidas'],['c','Só acertos']])}</select></label>
-      </div>
-      <div class="inc-cg"><span>Cargo:</span><button type="button" data-cg="" class="${F.cargos.length?'':'on'}">Todos</button>${CARGOS.filter(c=>D.q.some(q=>q.c.includes(c[0]))).map(c=>`<button type="button" data-cg="${c[0]}" class="${F.cargos.includes(c[0])?'on':''}" aria-pressed="${F.cargos.includes(c[0])}" title="${c[1]}"><b>${c[0]}</b> ${cC[c[0]]||0}</button>`).join('')}</div>
-      <div class="inc-leg">${CARGOS.filter(c=>D.q.some(q=>q.c.includes(c[0]))).map(c=>`<b>${c[0]}</b> ${c[1]}`).join(' · ')}. Questão aplicada em mais de um cargo conta uma vez só, no primeiro desta ordem.</div>
-      <div class="inc-topo"><span><b>${tot}</b> questões no filtro · <b>${linhas.length}</b> ${F.niv==='art'?'dispositivos':'assuntos'}</span><input type="search" id="incBusca" placeholder="Buscar assunto" value="${escapeHtml(busca)}" aria-label="Buscar assunto"><button type="button" id="incLimpar">Limpar filtros</button></div>
-      <div class="inc-rol"><table class="inc-tab"><thead><tr><th>Assunto</th><th>Questões</th><th>% do filtro</th>${cols.map(c=>`<th class="n" title="${F.col==='cargo'?nomeCargo(c):F.col==='org'?ORG[c]:''}">${rotCol(c)}<small>${cTot[c]}</small></th>`).join('')}<th class="n" title="Erros e dúvidas sobre as questões já resolvidas">Erro ou<br>dúvida</th></tr></thead><tbody>
-      ${vis.map(r=>`<tr class="inc-r${aberto.has(r.k)?' ab':''}" data-k="${escapeHtml(r.k)}" tabindex="0" role="button" aria-expanded="${aberto.has(r.k)}"><td><span class="inc-m" style="background:${SUBJ_COLORS[r.m]||'#305496'}">${r.m}</span>${escapeHtml(r.t)}</td><td><div class="inc-b"><span style="width:${r.q.length/max*100}%"></span></div><b>${r.q.length}</b></td><td>${pct(r.q.length,tot)}</td>${cols.map(c=>cel(r,c)).join('')}<td class="n">${ed(r)}</td></tr>${aberto.has(r.k)?lista(r):''}`).join('') || `<tr><td colspan="${cols.length+4}" class="inc-z" style="padding:16px">Nenhuma questão com esses filtros.</td></tr>`}
-      </tbody></table></div>
-      ${linhas.length>limite ? `<button type="button" class="subtab-btn" id="incMais" style="margin-top:10px">Mostrar mais (${linhas.length-limite})</button>` : ''}
-      <p class="note">Clique em um assunto para ver as questões. ${F.niv==='lei'||F.niv==='art' ? 'Lei e artigo vêm dos compilados de revisão: questão de caderno sem compilado aparece em "ainda sem compilado". Uma questão pode citar vários dispositivos, então a soma passa de 100%.' : F.niv==='ass' ? 'Uma questão pode ter mais de um assunto no QConcursos, então a soma pode passar de 100%.' : ''}</p>`;
-    const muda = ()=>{ lsSet('incFiltro', JSON.stringify(F)); limite = 40; renderIncidencia(); };
-    box.querySelectorAll('[data-inc]').forEach(s=>s.addEventListener('change', ()=>{ F[s.dataset.inc] = s.value; if(s.dataset.inc==='org') F.orgao = '*'; muda(); }));
-    box.querySelectorAll('[data-cg]').forEach(x=>x.addEventListener('click', ()=>{ const c = x.dataset.cg; F.cargos = !c ? [] : F.cargos.includes(c) ? F.cargos.filter(y=>y!==c) : F.cargos.concat(c); muda(); }));
-    box.querySelectorAll('.inc-r').forEach(tr=>{ const f = ()=>{ const k = tr.dataset.k; aberto.has(k) ? aberto.delete(k) : aberto.add(k); renderIncidencia(); }; tr.addEventListener('click', f); tr.addEventListener('keydown', e=>{ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); f(); } }); });
-    const i = box.querySelector('#incBusca'); i.addEventListener('input', ()=>{ busca = i.value; limite = 40; renderIncidencia(); const n = document.getElementById('incBusca'); n.focus(); n.setSelectionRange(busca.length,busca.length); });
-    box.querySelector('#incLimpar').addEventListener('click', ()=>{ Object.assign(F,{mat:'*',cargos:[],a1:'',a2:'',org:'*',orgao:'*',res:'*'}); busca = ''; muda(); });
-    const m = box.querySelector('#incMais'); if(m) m.addEventListener('click', ()=>{ limite += 60; renderIncidencia(); });
-  }
-  window.renderIncidencia = renderIncidencia;
+    if(!D){
+      box.innerHTML = `<p class="note">${erro ? 'Não consegui carregar as questões. Recarregue a página para tentar de novo.' : 'Carregando as questões…'}</p>`;
+      if(!pediu){ pediu = true; fetch('questoes-mapa.json?v=3').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
+      return;
+    }
+    if(!lido){ lido = true; try{ const s = JSON.parse(lsGet('incFiltro2','{}')); Object.keys(PADRAO).forEach(k=>{ if(s && s[k]!==undefined && typeof s[k]===typeof PADRAO[k]) F[k] = s[k]; }); }catch(e){} }
+    desenhar();
+  };
 })();
