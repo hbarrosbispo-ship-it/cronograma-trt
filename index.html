@@ -463,7 +463,7 @@
   }
 .ed-mat.ed-bib{background:#eef3ff;color:#305496;text-decoration:none;border:1px solid #cdd9f3}.ed-mat.ed-bib:hover{background:#dbe6ff}
 .ed-badge.ed-material{background:#e8f0fe;color:#305496}
-.fase-sep{margin:22px 0 8px;padding:9px 14px;border-left:4px solid var(--blue);background:#E3F0FF;border-radius:0 8px 8px 0;font-size:13px;color:var(--gray)}.fase-sep b{color:var(--blue-dark);margin-right:8px;font-size:14px}
+
 .prova-tag{display:inline-block;margin-left:10px;background:#FCEBE9;color:#B03A2E;font-weight:bold;font-size:12px;border-radius:10px;padding:2px 10px}
 @media(max-width:640px){.fase-row{flex-wrap:wrap}.fase-row .fn,.fase-row .fd{min-width:0}.fase-row .fb{flex:1 1 100%}}
 
@@ -1498,7 +1498,6 @@ const PLANO_REVISAO = [
 {"rid":"v010","de":null,"date":"13/01/2027","mins":57,"subj":"DCO","type":"Questões","desc":"Caderno geral por incidência: Constitucional (montar em janeiro)","amount":27,"unit":"questões"},
 {"rid":"v011","de":null,"date":"12/01/2027","mins":82,"subj":"DT","type":"Questões","desc":"Caderno geral por incidência: Direito do Trabalho (montar em janeiro)","amount":39,"unit":"questões"},
 {"rid":"v012","de":null,"date":"12/01/2027","mins":4,"subj":"DCT","type":"Questões","desc":"Caderno geral por incidência (rodada única): Direito Coletivo (montar em janeiro)","amount":2,"unit":"questões"},
-{"rid":"w006","de":null,"date":"04/01/2027","mins":102,"subj":"-","type":"Questões","desc":"Simulado: TRT-8 (2022, Cebraspe) AJAJ, última prova do TRT-8","amount":51,"unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=15985216"},
 {"rid":"w012","de":null,"date":"14/01/2027","mins":44,"subj":"DPT","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Processo do Trabalho (montar em janeiro)","amount":21,"unit":"questões"},
 {"rid":"w013","de":null,"date":"14/01/2027","mins":50,"subj":"DPC","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Processo Civil (montar em janeiro)","amount":24,"unit":"questões"},
 {"rid":"w014","de":null,"date":"14/01/2027","mins":52,"subj":"DCI","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Direito Civil (montar em janeiro)","amount":25,"unit":"questões"},
@@ -2420,7 +2419,6 @@ function renderActiveSubview(){
 // Visão principal: por dia, agrupada em semanas minimizáveis, com os flashcards de cada dia.
 function renderDiariaInto(panel){
   const groups = groupByDate(tasks);
-  let faseAnt = null;
   weekNamesInOrder().forEach(weekName=>{
     const datesInWeek = weekDates(weekName);
     if(!datesInWeek.length) return;
@@ -2429,9 +2427,6 @@ function renderDiariaInto(panel){
     const totalStudied = datesInWeek.reduce((s,d)=>s+groups[d].reduce((ss,t)=>ss+taskMinutes(t),0),0);
     const rangeLabel = datesInWeek[0].slice(0,5)+' a '+datesInWeek[datesInWeek.length-1].slice(0,5);
 
-    const fase = FASES_FUTURAS.find(f=>datesInWeek.some(d=>parseBR(d)>=parseBR(f.a) && parseBR(d)<=parseBR(f.b)));
-    if(fase && fase!==faseAnt){ const h = document.createElement('div'); h.className = 'fase-sep'; h.innerHTML = `<b>${fase.n}</b> ${fase.a} a ${fase.b}`; panel.appendChild(h); }
-    faseAnt = fase;
     const provas = CONCURSOS_FUTUROS.filter(c=>datesInWeek.includes(c.prova));
     const section = document.createElement('div');
     section.className = 'week-section';
@@ -3083,7 +3078,7 @@ function planoFases(){
   const f = [
     { n:'Fase 1 · Conteúdo novo', a:ini, b:parseBR('26/11/2026'), d:'Leituras e questões de cada PDF' },
     { n:'Fase 2 · Refazer os cadernos anotando o essencial', a:parseBR('27/11/2026'), b:parseBR('03/01/2027'), d:'Cadernos inteiros (os feitos nos últimos 2 meses ficam para o fim), Estudo de Caso às quartas, simulado e Estudo de Caso aos sábados' },
-    { n:'Fase 3 · Cadernos gerais e leitura dos tudões', a:parseBR('04/01/2027'), b:parseBR('13/01/2027'), d:'Cadernos gerais por incidência (04 a 06/01), um tudão por matéria (DPT e DT por último) e as duas últimas provas do TRT-8 (TJAA na segunda, AJAJ na terça)' },
+    { n:'Fase 3 · Cadernos gerais e leitura dos tudões', a:parseBR('04/01/2027'), b:parseBR('13/01/2027'), d:'Cadernos gerais por incidência (04 a 06/01) e um tudão por matéria (DPT e DT por último)' },
     { n:'Fase 4 · Reta final', a:parseBR('14/01/2027'), b:prova, d:'Cadernos gerais (2ª rodada) na quinta e na sexta; revisão leve de todos os tudões no sábado' }
   ];
   return f;
