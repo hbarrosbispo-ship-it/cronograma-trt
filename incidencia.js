@@ -1,7 +1,7 @@
 // Edital › Incidência: mapa de todas as questões dos cadernos (cargo, ano, tribunal, assunto e artigo).
 // Dados: questoes-mapa.json, gerado por ../mapa-questoes/gerar_mapa.py a partir da leitura dos cadernos no QConcursos.
 (function(){
-  const CARGOS = [['AJAJ','Analista, Área Judiciária'],['OJAF','Oficial de Justiça'],['AJAA','Analista, Área Administrativa'],['AJAE','Analista, Apoio Especializado'],['TJAA','Técnico, Área Administrativa'],['TJAE','Técnico, Apoio Especializado e outros'],['JUR','Carreiras jurídicas (juiz, procurador, defensor, promotor)'],['OUT','Outros cargos']];
+  const CARGOS = [['AJAJ','Analista, Área Judiciária'],['OJAF','Oficial de Justiça'],['TJAA','Técnico, Área Administrativa'],['AJAA','Analista, Área Administrativa'],['AJAE','Analista, Apoio Especializado'],['TJAE','Técnico, Apoio Especializado e outros'],['JUR','Carreiras jurídicas (juiz, procurador, defensor, promotor)'],['OUT','Outros cargos']];
   const NIVEIS = [['cap','Tópico (caderno)'],['ass','Assunto do QConcursos'],['lei','Lei e capítulo'],['art','Artigo, súmula ou tema']];
   const COLS = [['cargo','Cargo'],['ano','Ano'],['org','Tipo de órgão'],['nada','Sem colunas']];
   const ORG = {TRT:'TRT', TST:'TST e outros da Justiça do Trabalho', TJ:'TJ', TRF:'TRF', TRE:'TRE', MPDP:'MP, Defensoria e Procuradoria', OUT:'Outros órgãos'};
@@ -10,7 +10,7 @@
   const fold = s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const pct = (n,t)=>t ? (n/t*100).toFixed(1).replace('.',',')+'%' : '-';
   function carregar(){
-    fetch('questoes-mapa.json').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; renderIncidencia(); }).catch(e=>{ erro = String(e); renderIncidencia(); });
+    fetch('questoes-mapa.json?v=2').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; renderIncidencia(); }).catch(e=>{ erro = String(e); renderIncidencia(); });
   }
   const temas = q=>F.niv==='cap' ? [q.t] : F.niv==='ass' ? (q.a.length ? q.a : ['(sem assunto no QConcursos)']) : (q[F.niv==='lei' ? 'l' : 'd'].length ? q[F.niv==='lei' ? 'l' : 'd'] : ['(ainda sem compilado)']);
   // "menos" deixa um filtro de fora, para contar as opções dele
@@ -55,7 +55,7 @@
         <label>Meu resultado<select data-inc="res">${op(F.res,[['*','Todos'],['ed','Errei ou tive dúvida'],['e','Só erros'],['d','Só dúvidas'],['c','Só acertos']])}</select></label>
       </div>
       <div class="inc-cg"><span>Cargo:</span><button type="button" data-cg="" class="${F.cargos.length?'':'on'}">Todos</button>${CARGOS.filter(c=>D.q.some(q=>q.c.includes(c[0]))).map(c=>`<button type="button" data-cg="${c[0]}" class="${F.cargos.includes(c[0])?'on':''}" aria-pressed="${F.cargos.includes(c[0])}" title="${c[1]}"><b>${c[0]}</b> ${cC[c[0]]||0}</button>`).join('')}</div>
-      <div class="inc-leg">${CARGOS.filter(c=>D.q.some(q=>q.c.includes(c[0]))).map(c=>`<b>${c[0]}</b> ${c[1]}`).join(' · ')}. Questão aplicada em mais de um cargo conta em cada um.</div>
+      <div class="inc-leg">${CARGOS.filter(c=>D.q.some(q=>q.c.includes(c[0]))).map(c=>`<b>${c[0]}</b> ${c[1]}`).join(' · ')}. Questão aplicada em mais de um cargo conta uma vez só, no primeiro desta ordem.</div>
       <div class="inc-topo"><span><b>${tot}</b> questões no filtro · <b>${linhas.length}</b> ${F.niv==='art'?'dispositivos':'assuntos'}</span><input type="search" id="incBusca" placeholder="Buscar assunto" value="${escapeHtml(busca)}" aria-label="Buscar assunto"><button type="button" id="incLimpar">Limpar filtros</button></div>
       <div class="inc-rol"><table class="inc-tab"><thead><tr><th>Assunto</th><th>Questões</th><th>% do filtro</th>${cols.map(c=>`<th class="n" title="${F.col==='cargo'?nomeCargo(c):F.col==='org'?ORG[c]:''}">${rotCol(c)}<small>${cTot[c]}</small></th>`).join('')}<th class="n" title="Erros e dúvidas sobre as questões já resolvidas">Erro ou<br>dúvida</th></tr></thead><tbody>
       ${vis.map(r=>`<tr class="inc-r${aberto.has(r.k)?' ab':''}" data-k="${escapeHtml(r.k)}" tabindex="0" role="button" aria-expanded="${aberto.has(r.k)}"><td><span class="inc-m" style="background:${SUBJ_COLORS[r.m]||'#305496'}">${r.m}</span>${escapeHtml(r.t)}</td><td><div class="inc-b"><span style="width:${r.q.length/max*100}%"></span></div><b>${r.q.length}</b></td><td>${pct(r.q.length,tot)}</td>${cols.map(c=>cel(r,c)).join('')}<td class="n">${ed(r)}</td></tr>${aberto.has(r.k)?lista(r):''}`).join('') || `<tr><td colspan="${cols.length+4}" class="inc-z" style="padding:16px">Nenhuma questão com esses filtros.</td></tr>`}
