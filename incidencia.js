@@ -6,12 +6,20 @@
   const NOME = {AJAJ:'AJAJ', OJAF:'OJAF', TJAA:'TJAA', AJAA:'AJAA', AJAE:'Analista, apoio especializado', TJAE:'Técnico, apoio especializado', JUR:'Juiz, procurador e defensor', OUT:'Outros'};
   const ORG = {TRT:'TRTs', TST:'TST e CSJT', TJ:'Tribunais de Justiça', TRF:'TRFs', TRE:'TREs', MPDP:'MP, Defensoria e Procuradoria', OUT:'Outros órgãos'};
   const VER = [['t','Tópicos'],['l','Leis e capítulos'],['d','Artigos, súmulas e doutrina']];
+  const RES = [['*','Resolvidas ou não'],['ed','Errei ou tive dúvida'],['e','Só as que errei'],['d','Só as com dúvida'],['c','Só as que acertei'],['n','Ainda sem resultado']];
   const PADRAO = {mat:'*', cargos:[], ano:'', trib:'*', res:'*', ver:'t'};
   const F = Object.assign({}, PADRAO);
   let D = null, erro = '', pediu = false, lido = false, aberto = null, todasQ = false, limite = 25, busca = '';
   const fold = s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const nq = n=>n+(n===1 ? ' questão' : ' questões');
-  const pct = (n,t)=>{ const p = n/t*100; return (p>0 && p<1) ? '<1%' : Math.round(p)+'%'; };
+  const pct = (n,t)=>!t ? '' : n && n/t<.0005 ? '<0,1%' : (n/t*100).toFixed(1).replace('.',',')+'%';
+  const selo = m=>`<span class="ic" aria-hidden="true">${SUBJ_ICONE[m]||'📘'}</span><span class="sg">${m}</span>`;
+  // o recorte escolhido, em palavras: é sobre ele que a porcentagem é calculada
+  function recorte(){
+    const r = F.cargos.map(c=>CARGOS.find(x=>x[0]===c)[1]);
+    const p = []; if(r.length) p.push(r.join(' + ')); if(F.ano) p.push(F.ano[0]==='>' ? F.ano.slice(1)+' em diante' : F.ano.slice(1)); if(F.trib!=='*') p.push(F.trib[0]==='#' ? ORG[F.trib.slice(1)] : F.trib); if(F.res!=='*') p.push(RES.find(x=>x[0]===F.res)[1].toLowerCase());
+    return p.join(', ');
+  }
   const grupo = q=>['AJAJ','OJAF','TJAA','AJAA'].includes(q.c[0]) ? q.c[0] : 'DEMAIS';
   const conta = (ls,f)=>{ const m = new Map(); ls.forEach(q=>new Set([].concat(f(q))).forEach(k=>m.set(k,(m.get(k)||0)+1))); return [...m].sort((a,b)=>b[1]-a[1] || String(a[0]).localeCompare(String(b[0]),'pt',{numeric:true})); };
   // "13 - Estatuto dos servidores" vira nome + número do capítulo, para o número não parecer posição no ranking
@@ -42,16 +50,16 @@
       <div class="in-sel">
         <select data-f="ano" aria-label="Ano da prova"><option value="">Todos os anos</option><optgroup label="A partir de">${anos.filter(a=>a>=2016 && a<anos[0]).map(a=>op('>'+a,a+' em diante',F.ano)).join('')}</optgroup><optgroup label="Só um ano">${anos.map(a=>op('='+a,'Só '+a,F.ano)).join('')}</optgroup></select>
         <select data-f="trib" aria-label="Tribunal"><option value="*">Todos os tribunais</option>${orgs.map(o=>`<optgroup label="${ORG[o]}">${op('#'+o,'Todos: '+ORG[o],F.trib)}${nomes(o).map(g=>op(g,g,F.trib)).join('')}</optgroup>`).join('')}</select>
-        <select data-f="res" aria-label="Meu resultado">${[['*','Resolvidas ou não'],['ed','Errei ou tive dúvida'],['e','Só as que errei'],['d','Só as com dúvida'],['c','Só as que acertei'],['n','Ainda sem resultado']].map(o=>op(o[0],o[1],F.res)).join('')}</select>
+        <select data-f="res" aria-label="Meu resultado">${RES.map(o=>op(o[0],o[1],F.res)).join('')}</select>
         ${mexeu ? '<button type="button" class="in-link" data-limpar>Limpar filtros</button>' : ''}
       </div></div>`;
   }
   function materiasHtml(){
     const ls = conta(filtrar('mat'), q=>q.m), tot = ls.reduce((s,x)=>s+x[1],0), max = ls.length ? ls[0][1] : 1;
     if(F.mat!=='*' && !ls.some(x=>x[0]===F.mat)) ls.push([F.mat,0]);
-    const b = (m,nome,n,w)=>`<button type="button" data-mat="${m}" aria-pressed="${F.mat===m}"><span class="nm">${escapeHtml(nome)}</span><b>${n}</b><i style="width:${w}%"></i></button>`;
+    const b = (m,nome,n,w)=>`<button type="button" data-mat="${m}" aria-pressed="${F.mat===m}">${m==='*' ? '' : selo(m)}<span class="nm">${escapeHtml(nome)}</span><b>${n}</b><span class="p">${pct(n,tot)}</span><i style="width:${w}%"></i></button>`;
     return `<nav class="in-mats" aria-label="Matéria">${b('*','Todas as matérias',tot,0)}${ls.map(x=>b(x[0],SUBJECT_NAMES[x[0]]||x[0],x[1],x[1]/max*100)).join('')}</nav>
-      <select class="in-matsel" data-f="mat" aria-label="Matéria">${op('*','Todas as matérias ('+tot+')',F.mat)}${ls.map(x=>op(x[0],(SUBJECT_NAMES[x[0]]||x[0])+' ('+x[1]+')',F.mat)).join('')}</select>`;
+      <select class="in-matsel" data-f="mat" aria-label="Matéria">${op('*','Todas as matérias ('+tot+')',F.mat)}${ls.map(x=>op(x[0],`${SUBJ_ICONE[x[0]]||'📘'} ${x[0]} · ${SUBJECT_NAMES[x[0]]||x[0]} (${x[1]} · ${pct(x[1],tot)})`,F.mat)).join('')}</select>`;
   }
   const barras = (ls,nome)=>{ const mx = Math.max(1,...ls.map(x=>x[1])); return `<ul class="in-mini">${ls.map(x=>`<li><span>${escapeHtml(nome ? nome(x[0]) : semPref(x[0]))}</span><i><em style="width:${x[1]/mx*100}%"></em></i><b>${x[1]}</b></li>`).join('')}</ul>`; };
   function detalheHtml(r){
@@ -73,9 +81,9 @@
     const semComp = F.ver==='t' ? 0 : qs.filter(q=>!q[F.ver].length).length;
     const linha = r=>{
       const f = r.q.filter(q=>q.r).length, ed = r.q.filter(q=>q.r==='e' || q.r==='d').length, ab = aberto===r.k;
-      return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${titulo(r.t)}${F.mat==='*' && F.ver==='t' ? `<em>${escapeHtml(SUBJECT_NAMES[r.m]||r.m)}</em>` : ''}</span>
+      return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${selo(r.m)}<span>${titulo(r.t)}</span></span>
         <span class="bar"><i style="width:${r.q.length/max*100}%"></i></span><b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span><span class="ed${f && ed/f>=.5 ? ' alto' : ''}">${f ? ed+' de '+f : ''}</span></button>${ab ? detalheHtml(r) : ''}</li>`; };
-    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões</span><span class="ed" title="Das questões que você já resolveu, em quantas errou ou marcou dúvida">Errei ou tive dúvida</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
+    return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="ed" title="Das questões que você já resolveu, em quantas errou ou marcou dúvida">Errei ou tive dúvida</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
       ${ls.length>limite ? `<button type="button" class="in-mais" data-mais>Mostrar mais ${Math.min(25,ls.length-limite)} de ${ls.length-limite}</button>` : ''}
       ${semComp ? `<p class="in-obs">${nq(semComp)} ainda sem compilado não ${semComp===1?'entra':'entram'} nesta lista, porque a lei e o artigo vêm do compilado.</p>` : ''}`;
   }
@@ -88,7 +96,7 @@
   function desenhar(){
     const box = document.getElementById('incBox'), tot = filtrar().length;
     box.innerHTML = `${filtrosHtml()}<div class="in-corpo">${materiasHtml()}<div class="in-princ">
-      <div class="in-topo"><h3>${escapeHtml(F.mat==='*' ? 'Todas as matérias' : SUBJECT_NAMES[F.mat]||F.mat)} <span>${nq(tot)}</span></h3>
+      <div class="in-topo"><h3>${F.mat==='*' ? 'Todas as matérias' : selo(F.mat)+escapeHtml(SUBJECT_NAMES[F.mat]||F.mat)} <span class="qt">${nq(tot)}${recorte() ? ' em '+escapeHtml(recorte()) : ''}${F.mat==='*' ? '' : ', '+pct(tot,filtrar('mat').length)+' do total'}</span></h3>
         <div class="in-ver" role="group" aria-label="Ver por">${VER.map(v=>`<button type="button" data-ver="${v[0]}" aria-pressed="${F.ver===v[0]}">${v[1]}</button>`).join('')}</div>
         <input type="search" id="incBusca" placeholder="Buscar nesta lista" value="${escapeHtml(busca)}" aria-label="Buscar nesta lista"></div>
       <div id="inLista"></div></div></div>`;
@@ -104,7 +112,7 @@
     const box = document.getElementById('incBox'); if(!box) return;
     if(!D){
       box.innerHTML = `<p class="note">${erro ? 'Não consegui carregar as questões. Recarregue a página para tentar de novo.' : 'Carregando as questões…'}</p>`;
-      if(!pediu){ pediu = true; fetch('questoes-mapa.json?v=3').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
+      if(!pediu){ pediu = true; fetch('questoes-mapa.json?v=4').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
       return;
     }
     if(!lido){ lido = true; try{ const s = JSON.parse(lsGet('incFiltro2','{}')); Object.keys(PADRAO).forEach(k=>{ if(s && s[k]!==undefined && typeof s[k]===typeof PADRAO[k]) F[k] = s[k]; }); }catch(e){} }
