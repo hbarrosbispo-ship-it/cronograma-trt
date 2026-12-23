@@ -17,7 +17,7 @@
   // o recorte escolhido, em palavras: é sobre ele que a porcentagem é calculada
   function recorte(){
     const r = F.cargos.map(c=>CARGOS.find(x=>x[0]===c)[1]);
-    const p = []; if(r.length) p.push(r.join(' + ')); if(F.ano) p.push(F.ano[0]==='>' ? F.ano.slice(1)+' em diante' : F.ano.slice(1)); if(F.trib!=='*') p.push(F.trib[0]==='#' ? ORG[F.trib.slice(1)] : F.trib); if(F.res!=='*') p.push(RES.find(x=>x[0]===F.res)[1].toLowerCase());
+    const p = []; if(r.length) p.push(r.join(' + ')); if(F.ano) p.push(F.ano[0]==='>' ? F.ano.slice(1)+' em diante' : F.ano.slice(1)); if(F.trib!=='*') p.push(F.trib==='@' ? '6 provas inteiras de AJAJ' : F.trib[0]==='#' ? ORG[F.trib.slice(1)] : F.trib); if(F.res!=='*') p.push(RES.find(x=>x[0]===F.res)[1].toLowerCase());
     return p.join(', ');
   }
   const grupo = q=>['AJAJ','OJAF','TJAA','AJAA'].includes(q.c[0]) ? q.c[0] : 'DEMAIS';
@@ -32,7 +32,7 @@
     return D.q.filter(q=>(menos==='mat' || F.mat==='*' || q.m===F.mat)
       && (menos==='cargos' || !F.cargos.length || F.cargos.includes(grupo(q)))
       && (!F.ano || (F.ano[0]==='>' ? q.y>=+a : q.y===+a))
-      && (F.trib==='*' || (F.trib[0]==='#' ? q.o===F.trib.slice(1) : q.g===F.trib))
+      && (F.trib==='*' || (F.trib==='@' ? !!q.s : F.trib[0]==='#' ? q.o===F.trib.slice(1) : q.g===F.trib))
       && (F.res==='*' || (F.res==='ed' ? q.r==='e' || q.r==='d' : F.res==='n' ? !q.r : F.res==='r' ? !!q.r : q.r===F.res)));
   }
   const op = (v,n,sel)=>`<option value="${escapeHtml(v)}" ${v===sel?'selected':''}>${escapeHtml(n)}</option>`;
@@ -49,7 +49,7 @@
       <div class="in-cargos" role="group" aria-label="Cargo"><button type="button" data-cg="" aria-pressed="${!F.cargos.length}">Todos os cargos</button>${CARGOS.map(c=>`<button type="button" data-cg="${c[0]}" title="${c[2]}" aria-pressed="${F.cargos.includes(c[0])}">${c[1]} <span>${cC.get(c[0])||0}</span></button>`).join('')}</div>
       <div class="in-sel">
         <select data-f="ano" aria-label="Ano da prova"><option value="">Todos os anos</option><optgroup label="A partir de">${anos.filter(a=>a>=2016 && a<anos[0]).map(a=>op('>'+a,a+' em diante',F.ano)).join('')}</optgroup><optgroup label="Só um ano">${anos.map(a=>op('='+a,'Só '+a,F.ano)).join('')}</optgroup></select>
-        <select data-f="trib" aria-label="Tribunal"><option value="*">Todos os tribunais</option>${orgs.map(o=>`<optgroup label="${ORG[o]}">${op('#'+o,'Todos: '+ORG[o],F.trib)}${nomes(o).map(g=>op(g,g,F.trib)).join('')}</optgroup>`).join('')}</select>
+        <select data-f="trib" aria-label="Tribunal"><option value="*">Todos os tribunais</option>${op('@','Só as 6 provas inteiras de AJAJ (2024 e 2025)',F.trib)}${orgs.map(o=>`<optgroup label="${ORG[o]}">${op('#'+o,'Todos: '+ORG[o],F.trib)}${nomes(o).map(g=>op(g,g,F.trib)).join('')}</optgroup>`).join('')}</select>
         <select data-f="res" aria-label="Meu resultado">${RES.map(o=>op(o[0],o[1],F.res)).join('')}</select>
         ${mexeu ? '<button type="button" class="in-link" data-limpar>Limpar filtros</button>' : ''}
       </div></div>`;
@@ -85,7 +85,7 @@
         <b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span>${f ? acUnico(f,c,d)+[['erro','erros',e]].map(x=>`<span class="r mt-k-${x[0]}${x[2] ? '' : ' z'}" data-r="${x[1]}" title="${x[2]} de ${f} já resolvidas">${Math.round(x[2]/f*100)}%<small>${x[2]}</small></span>`).join('') : '<span class="nr">ainda sem resultado</span>'}</button>${ab ? detalheHtml(r) : ''}</li>`; };
     return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="h mt-k-acerto">Acertos</span><span class="h mt-k-erro">Erros</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
       ${ls.length>limite ? `<button type="button" class="in-mais" data-mais>Mostrar mais ${Math.min(25,ls.length-limite)} de ${ls.length-limite}</button>` : ''}
-      ${semComp ? `<p class="in-obs">${nq(semComp)} ainda sem compilado não ${semComp===1?'entra':'entram'} nesta lista, porque a lei e o artigo vêm do compilado.</p>` : ''}`;
+      ${semComp ? `<p class="in-obs">${nq(semComp)} de interpretação de texto ou de RLM não ${semComp===1?'entra':'entram'} nesta lista, porque não ${semComp===1?'tem':'têm'} artigo nem tema marcado.</p>` : ''}`;
   }
   function desenharLista(){
     const el = document.getElementById('inLista'); el.innerHTML = listaHtml();
@@ -111,7 +111,7 @@
     const box = document.getElementById('incBox'); if(!box) return;
     if(!D){
       box.innerHTML = `<p class="note">${erro ? 'Não consegui carregar as questões. Recarregue a página para tentar de novo.' : 'Carregando as questões…'}</p>`;
-      if(!pediu){ pediu = true; fetch('questoes-mapa.json?v=4').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
+      if(!pediu){ pediu = true; fetch('questoes-mapa.json?v=5').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
       return;
     }
     if(!lido){ lido = true; try{ const s = JSON.parse(lsGet('incFiltro2','{}')); Object.keys(PADRAO).forEach(k=>{ if(s && s[k]!==undefined && typeof s[k]===typeof PADRAO[k]) F[k] = s[k]; }); }catch(e){} }
