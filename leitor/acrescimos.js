@@ -7,6 +7,8 @@
 // só se o texto atual dela ainda for o conferido em op.confere; se o usuário editou o trecho, o pacote não entra),
 // trocar_no (substitui um único bloco da seção, quadro, lista ou parágrafo, achado pelo texto em op.confere) e
 // trocar_item (tira um item de uma lista da seção, achado por op.confere, e põe op.html logo depois da lista; sem html, só tira).
+// trocar_explicacao troca o texto entre o título e a primeira questão (div.ecq) ou o próximo título; as questões e os cortes ficam.
+// Operação com "flex": true: se o trecho foi editado ou grifado, só ela fica de fora.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Pacote com "parcial": true: o trecho que o usuário editou ou grifou fica de fora e os demais entram.
 (function () {
@@ -28,6 +30,7 @@
   // Conteúdo de uma seção (sem o título) e a impressão digital do texto dela
   function nosDaSecao(h) { const u = fimDaSecao(h), l = []; let n = h; while (n !== u) { n = n.nextSibling; if (!n) break; l.push(n); } return l; }
   function marcaSecao(h) { const t = semAc(nosDaSecao(h).map(n => n.textContent).join('')).replace(/ /g, ''); return t.length + ':' + hash(t); }
+  function nosDaExplicacao(h) { const l = []; for (let n = h.nextSibling; n && !(n.nodeType === 1 && (/^H[2-4]$/.test(n.tagName) || n.matches('.ecq'))); n = n.nextSibling) l.push(n); return l; }
   const marcaTexto = t => { t = semAc(t).replace(/ /g, ''); return t.length + ':' + hash(t); };
   // grifo do usuário: marca-texto, sublinhado, riscado ou cor (negrito e tamanho de letra não contam)
   const temGrifo = n => n.nodeType === 1 && [n, ...n.querySelectorAll('*')].some(e => e.matches('mark,u,s,font') || /background|color|underline|line-through/i.test(e.getAttribute('style') || ''));
@@ -37,7 +40,7 @@
     const pulados = [];
     for (const op of p.ops || []) {
       const erro = aplicarOp(tmp, op);
-      if (erro && p.parcial) pulados.push(erro); else if (erro) return { erro };
+      if (erro && (p.parcial || op.flex)) pulados.push(erro); else if (erro) return { erro };
     }
     return { html: tmp.innerHTML, pulados };
   }
@@ -55,6 +58,11 @@
       if (!op.confere || !op.html || marcaSecao(h) !== op.confere) return editado;
       if (nosDaSecao(h).some(temGrifo)) return grifado;
       nosDaSecao(h).forEach(n => n.remove()); h.after(t.content);
+    } else if (op.tipo === 'trocar_explicacao') {
+      const nos = nosDaExplicacao(h);
+      if (!op.confere || !op.html || marcaTexto(nos.map(n => n.textContent).join('')) !== op.confere) return editado;
+      if (nos.some(temGrifo)) return grifado;
+      nos.forEach(n => n.remove()); h.after(t.content);
     } else if (op.tipo === 'trocar_no' || op.tipo === 'trocar_item') {
       let nos = nosDaSecao(h).filter(n => n.nodeType === 1);
       if (op.tipo === 'trocar_item') nos = nos.flatMap(n => [...n.querySelectorAll('li')]);

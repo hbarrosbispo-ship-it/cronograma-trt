@@ -270,6 +270,7 @@ body.tud #folha>div:not(.band):not(.ecq){padding-bottom:8px}
 #folha p.obs b{color:#4a5568}#folha p.obs b:first-child{color:#8a5a00}
 @media(max-width:700px){#folha p.obs{margin-left:36px}}
 /* Tudões: tabela de esquema (1ª linha = cabeçalho, 1ª coluna = pista) */
+#folha li>.exq{display:block;margin:.2em 0 .1em;color:#3f4a5c;font-size:.95em}#folha li>.exq>b:first-child{color:#8a5a00}
 #folha table.esq{margin:.3em 0 1em;text-align:left}
 #folha table.esq td{padding:6px 10px;background:#fff}
 #folha table.esq tr:first-child td{background:#E4EAF5;font-weight:bold}
@@ -430,7 +431,7 @@ body.tud #folha [data-lbt]{padding-right:130px}
   <button data-a="restaurar">Restaurar o texto original</button>
 </div>
 
-<script src="leitor/acrescimos.js?v=4"></script>
+<script src="leitor/acrescimos.js?v=5"></script>
 <script>
 const $=s=>document.querySelector(s);
 const semAcento=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -1160,13 +1161,13 @@ function numerarTudao(){
     const nv=NIVEL[h.tagName];c[nv-1]++;for(let i=nv;i<3;i++)c[i]=0;
     const num=c.slice(0,nv).map(x=>x||1).join('.');if(h.dataset.num!==num)h.dataset.num=num;
   });
-  // incidência: título sem subtítulos mostra a própria (data-inc); com subtítulos, a soma deles
+  // incidência: título sem subtítulos mostra a própria (data-inc); com subtítulos, a própria (questões distintas) ou, se não houver, a soma deles
   const val=new Map();
   // liga cada título ao pai (o último título de nível menor antes dele)
   const pais=[];const filhos=new Map();
   hs.forEach(h=>{if(ehTituloDoc(h)){pais.length=0;return}const nv=NIVEL[h.tagName];while(pais.length&&NIVEL[pais[pais.length-1].tagName]>=nv)pais.pop();
     const p=pais[pais.length-1];if(p){if(!filhos.has(p))filhos.set(p,[]);filhos.get(p).push(h)}pais.push(h)});
-  const calc=h=>{if(val.has(h))return val.get(h);const f=filhos.get(h);const v=f&&f.length?f.reduce((z,x)=>z+calc(x),0):(+h.dataset.inc||0);val.set(h,v);return v};
+  const calc=h=>{if(val.has(h))return val.get(h);const f=filhos.get(h);const v=+h.dataset.inc||(f?f.reduce((z,x)=>z+calc(x),0):0);val.set(h,v);return v};
   hs.forEach(h=>{if(ehTituloDoc(h))return;const v=calc(h);
     if(v){if(h.dataset.incv!==String(v))h.dataset.incv=v;const f=String(v>=5?5:v);if(h.dataset.incf!==f)h.dataset.incf=f}
     else{h.removeAttribute('data-incv');h.removeAttribute('data-incf')}});
