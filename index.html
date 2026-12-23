@@ -1543,15 +1543,15 @@ const PLANO_REVISAO = [
 {"rid":"y004","de":null,"date":"19/02/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: último dia de inscrição na PGE-BA (até 23h59). Pagar até segunda, 22/02","amount":null,"unit":""},
 {"rid":"y005","de":null,"date":"30/03/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: sai a convocação do TRT-23 (local e horário da prova)","amount":null,"unit":""},
 {"rid":"y006","de":null,"date":"07/04/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: sai a convocação da PGE-BA (local e horário da prova)","amount":null,"unit":""},
-{"rid":"k001","date":"23/12/2026","mins":160,"amount":49,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 1 a 3: PORT Termos da oração e relativos","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003049","topics":"Termos da oração; pronomes relativos; derivação imprópria","parte":1},
+{"rid":"k001","date":"23/12/2026","mins":113,"amount":35,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 1 a 3: PORT Termos da oração e relativos","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003049","topics":"Termos da oração; pronomes relativos; derivação imprópria","parte":1},
 {"rid":"k002","date":"24/12/2026","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 4 (período composto e conjunções)","amount":6,"unit":"páginas","bib":"tudao-port"},
-{"rid":"k003","date":"24/12/2026","mins":62,"amount":15,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 4: PORT Período composto e conjunções","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003042","topics":"Conjunções; orações coordenadas e subordinadas","parte":1},
+{"rid":"k003","date":"24/12/2026","mins":53,"amount":13,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 4: PORT Período composto e conjunções","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003042","topics":"Conjunções; orações coordenadas e subordinadas","parte":1},
 {"rid":"k004","date":"26/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 5 (verbos: modos, tempos e correlação)","amount":4,"unit":"páginas","bib":"tudao-port"},
-{"rid":"k005","date":"26/12/2026","mins":62,"amount":15,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 5: PORT Verbos e correlação","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003050","topics":"Verbos; tempos e modos; correlação verbal","parte":1},
+{"rid":"k005","date":"26/12/2026","mins":49,"amount":12,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 5: PORT Verbos e correlação","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003050","topics":"Verbos; tempos e modos; correlação verbal","parte":1},
 {"rid":"k006","date":"27/12/2026","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 6 (vozes verbais)","amount":3,"unit":"páginas","bib":"tudao-port"},
-{"rid":"k007","date":"27/12/2026","mins":53,"amount":13,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 6: PORT Vozes verbais","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003052","topics":"Vozes verbais","parte":1},
+{"rid":"k007","date":"27/12/2026","mins":36,"amount":9,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 6: PORT Vozes verbais","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003052","topics":"Vozes verbais","parte":1},
 {"rid":"k008","date":"28/12/2026","mins":16,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 8 (concordância verbal)","amount":4,"unit":"páginas","bib":"tudao-port"},
-{"rid":"k009","date":"28/12/2026","mins":77,"amount":20,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 8: PORT Concordância verbal","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003053","topics":"Concordância verbal","parte":1}
+{"rid":"k009","date":"28/12/2026","mins":47,"amount":12,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 8: PORT Concordância verbal","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003053","topics":"Concordância verbal","parte":1}
 ];
 PLANO_REVISAO.forEach(n=>{
   const molde = n.de ? BUILTIN_TASKS.find(t=>t.id===n.de) : null;
@@ -3305,7 +3305,7 @@ function acCarregarErros(){
 let histCharts = {};
 // Tarefas com "parte":1 são pedaços de cadernos já existentes (Português dividido pelos capítulos do Tudão): contam em questões,
 // acertos e horas no dia em que são feitas, mas não aparecem como cadernos. Quando todas terminam, o resultado de cada questão é
-// somado no caderno de origem e entra aqui como uma vez refeita. Ex.: {subj:'PORT', nome:'PORT Sintaxe', date:'28/12/2026', amt:53, c:40, d:5, min:170}
+// somado no caderno de origem e entra aqui como uma vez refeita. Ex.: {subj:'PORT', nome:'PORT Sintaxe', date:'28/12/2026', amt:36, c:28, d:4, min:115}
 const REFEITOS_UNIFICADOS = [];
 function dateKey(d){ const p=(d||'').split('/'); return p.length===3 ? p[2]+p[1]+p[0] : d; }
 function chapNum(nome){ const a = RLM_ASSUNTOS.findIndex(x=>x[1]===nome); if(a>=0) return a+1; const m = /^(?:Pt\.|Cap\.|Questões)\s*(\d+)/i.exec(nome||''); return m ? Number(m[1]) : null; }
