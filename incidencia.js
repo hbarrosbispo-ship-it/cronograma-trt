@@ -9,7 +9,7 @@
   const RES = [['*','Resolvidas ou não'],['r','Só as resolvidas'],['ed','Errei ou tive dúvida'],['e','Só as que errei'],['d','Só as com dúvida'],['c','Só as que acertei'],['n','Ainda sem resultado']];
   const PADRAO = {mat:'*', cargos:[], ano:'', trib:'*', res:'*', ver:'t'};
   const F = Object.assign({}, PADRAO);
-  let D = null, erro = '', pediu = false, lido = false, aberto = null, todasQ = false, limite = 25, busca = '';
+  let W = null, pesoAb = false, D = null, erro = '', pediu = false, lido = false, aberto = null, todasQ = false, limite = 25, busca = '';
   const fold = s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const nq = n=>n+(n===1 ? ' questão' : ' questões');
   const pct = (n,t)=>!t ? '' : n && n/t<.0005 ? '<0,1%' : (n/t*100).toFixed(1).replace('.',',')+'%';
@@ -73,6 +73,18 @@
       <h4>Questões</h4><div class="in-qs">${vis.map(q=>`<a href="https://www.qconcursos.com/questoes-de-concursos/questoes${q.u?'/'+q.u:'?q='+q.q}" target="_blank" rel="noopener" title="${escapeHtml(D.p[q.p]||'')}"><b>${q.q}</b> ${escapeHtml(q.g)}, ${q.y}${q.r==='e'?' <i class="e">errei</i>':q.r==='d'?' <i class="d">dúvida</i>':q.r==='c'?' <i class="c">acertei</i>':''}</a>`).join('')}</div>
       ${qs.length>vis.length ? `<button type="button" class="in-link" data-todasq>Ver as ${qs.length} questões</button>` : ''}</div>`;
   }
+  // peso medido nas provas inteiras da FCC de 2022 em diante (mapa-questoes/provas/somar.py), que vale mais que a contagem dos cadernos
+  const mil = n=>String(n).replace(/\B(?=(\d{3})+$)/g,'.');
+  const virg = n=>Number(n).toFixed(1).replace('.',',');
+  const emProvas = (m,t)=>{ const x = W && W.top.find(y=>y[0]===m && y[1]===t); return x ? x[2] : 0; };
+  function pesoHtml(){
+    if(!W) return '';
+    const N = W.provas.length, base = new Map(conta(D.q,q=>q.m));
+    const ls = W.mat.filter(x=>W.esperado[x[0]]!==undefined).sort((a,b)=>W.esperado[b[0]]-W.esperado[a[0]]);
+    return `<details class="in-peso" ${pesoAb?'open':''}><summary>Peso de cada matéria na prova (${N} provas da FCC, 2022 a 2025)</summary><div>
+      <p>Analista, Área Judiciária, com ${mil(W.tot)} questões. A do TRT-5 é a de Oficial de Justiça. A última coluna leva a mesma divisão para as 20 gerais e 40 específicas do TRT-8. É uma estimativa, porque o edital não diz quantas questões cada matéria terá.</p>
+      <table><thead><tr><th>Matéria</th><th>Nas provas</th><th>Nos seus cadernos</th><th>Esperado no TRT-8</th></tr></thead><tbody>${ls.map(x=>`<tr><td>${selo(x[0])} ${escapeHtml(SUBJECT_NAMES[x[0]]||x[0])}</td><td>${pct(x[1],W.tot)}</td><td>${pct(base.get(x[0])||0,D.q.length)}</td><td>${virg(W.esperado[x[0]])}</td></tr>`).join('')}</tbody></table></div></details>`;
+  }
   function listaHtml(){
     const qs = filtrar(), tot = qs.length, L = new Map(), b = fold(busca);
     qs.forEach(q=>[].concat(q[F.ver]).forEach(t=>{ const k = F.ver==='t' ? q.m+'|'+t : t; let r = L.get(k); if(!r) L.set(k, r = {k, t, m:q.m, q:[]}); r.q.push(q); }));
@@ -81,7 +93,7 @@
     const semComp = F.ver==='t' ? 0 : qs.filter(q=>!q[F.ver].length).length;
     const linha = r=>{
       const k = x=>r.q.filter(q=>q.r===x).length, c = k('c'), d = k('d'), e = k('e'), f = c+d+e, ab = aberto===r.k;
-      return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${selo(r.m)}<span>${titulo(r.t)}</span></span>
+      return `<li class="${ab?'ab':''}"><button type="button" class="in-lin" data-k="${escapeHtml(r.k)}" aria-expanded="${ab}"><span class="nm">${selo(r.m)}<span>${titulo(r.t)}${F.ver==='t' && emProvas(r.m,r.t) ? `<span class="in-pv">caiu em ${emProvas(r.m,r.t)} de ${W.provas.length} provas</span>` : ''}</span></span>
         <b class="n">${r.q.length}</b><span class="p">${pct(r.q.length,tot)}</span>${f ? acUnico(f,c,d)+[['erro','erros',e]].map(x=>`<span class="r mt-k-${x[0]}${x[2] ? '' : ' z'}" data-r="${x[1]}" title="${x[2]} de ${f} já resolvidas">${Math.round(x[2]/f*100)}%<small>${x[2]}</small></span>`).join('') : '<span class="nr">ainda sem resultado</span>'}</button>${ab ? detalheHtml(r) : ''}</li>`; };
     return `${vis.length ? `<div class="in-cab"><span>${F.ver==='t'?'Tópico':F.ver==='l'?'Lei e capítulo':'Artigo, súmula ou tema de doutrina'}</span><span class="n">Questões e % ${F.mat==='*' ? 'do total' : 'de '+F.mat}${recorte() ? ' em '+escapeHtml(recorte()) : ''}</span><span class="h mt-k-acerto">Acertos</span><span class="h mt-k-erro">Erros</span></div><ol class="in-lista">${vis.map(linha).join('')}</ol>` : `<p class="in-vazio">Nenhum resultado${b ? ' para "'+escapeHtml(busca)+'"' : ' com esses filtros'}.</p>`}
       ${ls.length>limite ? `<button type="button" class="in-mais" data-mais>Mostrar mais ${Math.min(25,ls.length-limite)} de ${ls.length-limite}</button>` : ''}
@@ -95,7 +107,7 @@
   }
   function desenhar(){
     const box = document.getElementById('incBox'), tot = filtrar().length;
-    box.innerHTML = `${filtrosHtml()}<div class="in-corpo">${materiasHtml()}<div class="in-princ">
+    box.innerHTML = `${pesoHtml()}${filtrosHtml()}<div class="in-corpo">${materiasHtml()}<div class="in-princ">
       <div class="in-topo"><h3>${F.mat==='*' ? 'Todas as matérias' : selo(F.mat)+escapeHtml(SUBJECT_NAMES[F.mat]||F.mat)} <span class="qt">${nq(tot)}${recorte() ? ' em '+escapeHtml(recorte()) : ''}${F.mat==='*' ? '' : ', '+pct(tot,filtrar('mat').length)+' do total'}</span></h3>
         <label class="in-ver">Ver por <select data-f="ver">${VER.map(v=>op(v[0],v[1],F.ver)).join('')}</select></label>
         <input type="search" id="incBusca" placeholder="Buscar nesta lista" value="${escapeHtml(busca)}" aria-label="Buscar nesta lista"></div>
@@ -103,6 +115,7 @@
     box.querySelectorAll('[data-f]').forEach(s=>s.addEventListener('change', ()=>mudar({[s.dataset.f]:s.value})));
     box.querySelectorAll('[data-cg]').forEach(x=>x.addEventListener('click', ()=>{ const c = x.dataset.cg; mudar({cargos: !c ? [] : F.cargos.includes(c) ? F.cargos.filter(y=>y!==c) : F.cargos.concat(c)}); }));
     box.querySelectorAll('[data-mat]').forEach(x=>x.addEventListener('click', ()=>mudar({mat:x.dataset.mat})));
+    const pz = box.querySelector('.in-peso'); if(pz) pz.addEventListener('toggle', ()=>{ pesoAb = pz.open; });
     const l = box.querySelector('[data-limpar]'); if(l) l.addEventListener('click', ()=>{ busca = ''; mudar(Object.assign({}, PADRAO, {ver:F.ver})); });
     const i = box.querySelector('#incBusca'); i.addEventListener('input', ()=>{ busca = i.value; aberto = null; limite = 25; desenharLista(); });
     desenharLista();
@@ -111,7 +124,7 @@
     const box = document.getElementById('incBox'); if(!box) return;
     if(!D){
       box.innerHTML = `<p class="note">${erro ? 'Não consegui carregar as questões. Recarregue a página para tentar de novo.' : 'Carregando as questões…'}</p>`;
-      if(!pediu){ pediu = true; fetch('questoes-mapa.json?v=5').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
+      if(!pediu){ pediu = true; fetch('provas-peso.json?v=1').then(r=>r.ok ? r.json() : null).then(j=>{ W = j; if(D) window.renderIncidencia(); }).catch(()=>{}); fetch('questoes-mapa.json?v=5').then(r=>r.ok ? r.json() : Promise.reject(r.status)).then(j=>{ D = j; window.renderIncidencia(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); }); }
       return;
     }
     if(!lido){ lido = true; try{ const s = JSON.parse(lsGet('incFiltro2','{}')); Object.keys(PADRAO).forEach(k=>{ if(s && s[k]!==undefined && typeof s[k]===typeof PADRAO[k]) F[k] = s[k]; }); }catch(e){} }
