@@ -247,7 +247,13 @@ body.tud #folha>div.ecq.tq{margin:.9em 0 1.3em;padding:10px 16px 12px;border:1px
 #folha>div.ecq.tq .ec-ref{margin-bottom:.6em;padding-bottom:.35em;font-size:.88em}
 #folha>div.ecq.tq .ec-gab{margin-top:.9em}
 #folha>div.ecq.tq .tqs{text-decoration:underline;text-underline-offset:3px;background:#eef3fb;padding:0 2px}
-#folha>div.ecq.tq ol{margin:.4em 0 0;padding-left:1.8em}
+#folha>div.ecq.tq ol{margin:.4em 0 0;padding-left:3.4em}
+#folha>div.ecq.tq>ol>li{position:relative}
+#folha>div.ecq.tq>ol>li::before{content:'✂';position:absolute;left:-3.4em;top:0;bottom:0;width:3.4em;padding-left:.2em;box-sizing:border-box;color:#a9b4c6;cursor:pointer;user-select:none;text-align:left}
+#folha>div.ecq.tq>ol>li:hover::before{color:#b42318}
+#folha>div.ecq.tq>ol>li.cortada{color:#9aa3b2;text-decoration:line-through}
+#folha>div.ecq.tq>ol>li.cortada .tqs{background:none}
+@media print{#folha>div.ecq.tq>ol>li::before{display:none}}
 #folha>div.ecq.tq .ec-gab-c>ul{margin:.3em 0 .6em}
 #folha>div.ecq.tq p.obs{margin:.5em 0 .2em;color:#374151;font-size:1em}
 body.tud #folha>div:not(.band)+h2[data-num]{margin-top:1em}
@@ -1240,7 +1246,15 @@ async function salvar(){
   catch(e){$('#status').textContent='não foi possível salvar';aviso('Não foi possível salvar. Não feche a aba: use ⋯ Mais › Baixar este capítulo.')}}
 folha.addEventListener('input',marcar);
 // Estudos de Caso: clique no rótulo abre/fecha o padrão de resposta (o estado aberto não é salvo)
-folha.addEventListener('click',e=>{const t=e.target.closest('.ec-gab-t');if(!t)return;e.preventDefault();t.closest('.ec-gab').classList.toggle('aberto')});
+// o mousedown é barrado para cliques seguidos (duplo, triplo) não selecionarem o texto da resolução
+folha.addEventListener('mousedown',e=>{if(e.target.closest('.ec-gab-t')||alternativaNoCorte(e))e.preventDefault()});
+folha.addEventListener('click',e=>{const t=e.target.closest('.ec-gab-t');if(!t)return;e.preventDefault();const g=t.closest('.ec-gab');g.classList.toggle('aberto');
+  const s=getSelection();if(s.rangeCount&&!s.isCollapsed&&s.getRangeAt(0).intersectsNode(g))s.removeAllRanges()});
+// Questão no Tudão: clique na letra ou na tesoura corta a alternativa; outro clique desfaz (fica salvo)
+function alternativaNoCorte(e){const li=e.target.closest&&e.target.closest('.ecq.tq>ol>li');return li&&e.clientX<li.getBoundingClientRect().left?li:null}
+folha.addEventListener('click',e=>{const li=alternativaNoCorte(e);if(!li)return;e.preventDefault();li.classList.toggle('cortada');if(!li.classList.length)li.removeAttribute('class');marcar()});
+// rótulo antigo das questões já inseridas (23/12/2026)
+function rotuloMemorize(){let n=0;folha.querySelectorAll('.ecq.tq p.obs>b:first-child').forEach(b=>{if(b.textContent.trim()==='Leve daqui.'){b.textContent='Memorize:';n++}});return n}
 folha.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t)});
 let UNI_L=null;
 // comSalvos: na primeira abertura de um grupo, usa o texto que o leitor já tinha grifado/editado em cada parte
@@ -1823,6 +1837,7 @@ async function editor(){
     if(pronto&&folha.innerText.trim().length<30){const o=await original();if(o&&o.length>100){folha.innerHTML=semMarcas(o);try{await Cofre.apagar('doc:'+slug)}catch(e){}}}
   }catch(e){}
   if(pronto)try{await aplicarAcrescimos()}catch(e){console.warn('acréscimos do Tudão:',e)}
+  if(pronto&&rotuloMemorize())salvar();
   if(pronto)agendarEnvioTudao(3000);
   if(ehTudao()&&aparaFimTudao(folha)&&pronto&&slug.startsWith('tudao-'))salvar();
   marcarTitulos();montarSumario();marcarLeiSeca();mostrarAtu();{const bu=$('#btnUlt');document.body.classList.remove('ver-ult');bu.classList.remove('on');
