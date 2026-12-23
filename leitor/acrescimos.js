@@ -8,6 +8,7 @@
 // trocar_no (substitui um único bloco da seção, quadro, lista ou parágrafo, achado pelo texto em op.confere) e
 // trocar_item (tira um item de uma lista da seção, achado por op.confere, e põe op.html logo depois da lista; sem html, só tira).
 // trocar_explicacao troca o texto entre o título e a primeira questão (div.ecq) ou o próximo título; as questões e os cortes ficam.
+// trocar_resolucao (sem âncora) troca só a resolução da questão de código op.questao.
 // Operação com "flex": true: se o trecho foi editado ou grifado, só ela fica de fora.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Pacote com "parcial": true: o trecho que o usuário editou ou grifou fica de fora e os demais entram.
@@ -48,6 +49,13 @@
     if (op.tipo === 'limpar_fim') { // tira parágrafos e quebras de página vazios do fim do documento
       let n; while ((n = tmp.lastChild) && (n.nodeType !== 1 ? !n.textContent.trim() : /^(P|HR|BR)$/.test(n.tagName) && !n.textContent.trim() && !n.querySelector('img,svg'))) n.remove();
       return;
+    }
+    if (op.tipo === 'trocar_resolucao') { // só o texto de "Ver a resolução" da questão; enunciado, opções e cortes ficam
+      const qs = [...tmp.querySelectorAll('div.ecq')].filter(d => { const r = d.querySelector('.ec-ref'); return r && r.textContent.trim().endsWith(op.questao); });
+      const c = qs.length === 1 && qs[0].querySelector('.ec-gab-c');
+      if (!c || !op.html || marcaTexto(c.textContent) !== op.confere) return 'a resolução da ' + op.questao + ' foi editada depois da minha leitura, então não mexi nela';
+      if ([...c.children].some(temGrifo)) return 'a resolução da ' + op.questao + ' tem grifos seus, então não mexi nela';
+      c.innerHTML = op.html; return;
     }
     const h = acharTitulo(tmp, op.ancora || {}), nome = '"' + (op.ancora || {}).texto + '"';
     if (!h || h === 'várias') return (h ? 'mais de um título começa com ' : 'não achei o título ') + nome;
