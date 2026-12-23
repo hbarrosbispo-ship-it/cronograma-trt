@@ -241,6 +241,15 @@ body.tud #folha [data-incf="5"]::after{background:#FFD9D9;color:#a30f0f;border-c
 @media(max-width:700px){body.tud #folha [data-incv]::after{left:-42px;font-size:7.5pt;padding:0 3px}}
 /* Tudões: menos espaço depois do quadro e mais entre os pontos das listas (18/12/2026) */
 body.tud #folha>div:not(.band){margin-bottom:.5em}
+/* Tudões: questão da banca abaixo do tópico; resolução só com clique (23/12/2026) */
+body.tud #folha>div.ecq.tq{margin:.9em 0 1.3em;padding:10px 16px 12px;border:1px solid #b9c4d6;border-left:4px solid #5b7db1;box-shadow:none;break-inside:avoid}
+#folha>div.ecq.tq+div.ecq.tq::before{display:none}
+#folha>div.ecq.tq .ec-ref{margin-bottom:.6em;padding-bottom:.35em;font-size:.88em}
+#folha>div.ecq.tq .ec-gab{margin-top:.9em}
+#folha>div.ecq.tq .tqs{text-decoration:underline;text-underline-offset:3px;background:#eef3fb;padding:0 2px}
+#folha>div.ecq.tq ol{margin:.4em 0 0;padding-left:1.8em}
+#folha>div.ecq.tq .ec-gab-c>ul{margin:.3em 0 .6em}
+#folha>div.ecq.tq p.obs{margin:.5em 0 .2em;color:#374151;font-size:1em}
 body.tud #folha>div:not(.band)+h2[data-num]{margin-top:1em}
 body.tud #folha>div:not(.band)+h3[data-num]{margin-top:.8em}
 body.tud #folha>div:not(.band)+h4[data-num]{margin-top:.7em}
