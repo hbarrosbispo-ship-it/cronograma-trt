@@ -1544,13 +1544,13 @@ const PLANO_REVISAO = [
 {"rid":"y005","de":null,"date":"30/03/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: sai a convocação do TRT-23 (local e horário da prova)","amount":null,"unit":""},
 {"rid":"y006","de":null,"date":"07/04/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: sai a convocação da PGE-BA (local e horário da prova)","amount":null,"unit":""},
 {"rid":"k001","date":"23/12/2026","mins":160,"amount":49,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 1 a 3: PORT Termos da oração e relativos","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003049","topics":"Termos da oração; pronomes relativos; derivação imprópria","parte":1},
-{"rid":"k002","date":"24/12/2026","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 4 (período composto e conjunções)","amount":null,"unit":"","bib":"tudao-port"},
+{"rid":"k002","date":"24/12/2026","mins":30,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 4 (período composto e conjunções)","amount":6,"unit":"páginas","bib":"tudao-port"},
 {"rid":"k003","date":"24/12/2026","mins":62,"amount":15,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 4: PORT Período composto e conjunções","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003042","topics":"Conjunções; orações coordenadas e subordinadas","parte":1},
-{"rid":"k004","date":"26/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 5 (verbos: modos, tempos e correlação)","amount":null,"unit":"","bib":"tudao-port"},
+{"rid":"k004","date":"26/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 5 (verbos: modos, tempos e correlação)","amount":4,"unit":"páginas","bib":"tudao-port"},
 {"rid":"k005","date":"26/12/2026","mins":62,"amount":15,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 5: PORT Verbos e correlação","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003050","topics":"Verbos; tempos e modos; correlação verbal","parte":1},
-{"rid":"k006","date":"27/12/2026","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 6 (vozes verbais)","amount":null,"unit":"","bib":"tudao-port"},
+{"rid":"k006","date":"27/12/2026","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 6 (vozes verbais)","amount":3,"unit":"páginas","bib":"tudao-port"},
 {"rid":"k007","date":"27/12/2026","mins":53,"amount":13,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 6: PORT Vozes verbais","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003052","topics":"Vozes verbais","parte":1},
-{"rid":"k008","date":"28/12/2026","mins":16,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 8 (concordância verbal)","amount":null,"unit":"","bib":"tudao-port"},
+{"rid":"k008","date":"28/12/2026","mins":16,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português 8 (concordância verbal)","amount":4,"unit":"páginas","bib":"tudao-port"},
 {"rid":"k009","date":"28/12/2026","mins":77,"amount":20,"subj":"PORT","type":"Questões","desc":"Refazer questões do Tudão 8: PORT Concordância verbal","unit":"questões","link":"https://www.qconcursos.com/questoes-de-concursos/questoes?notebook_ids%5B%5D=16003053","topics":"Concordância verbal","parte":1}
 ];
 PLANO_REVISAO.forEach(n=>{
@@ -1601,10 +1601,19 @@ function loadDeletedIds(){
 function saveDeletedIds(set){
   lsSet('deletedTasks', JSON.stringify(Array.from(set)));
 }
+const TUDAO_PAGINAS = {da:62, dci:50, dco:50, dh:7, dpc:52, dpt:34, dt:56, port:38, inf:4, leg:6, pcd:2, rlm:1, dct:2};
 function rebuildTasks(){
   const custom = loadCustomTasks();
   custom.forEach(t=>{ if(t.effort===undefined) t.effort = computeEffort(t); });
   const deleted = loadDeletedIds();
+  // Páginas das leituras de Tudão: o total que o leitor contou na última vez que o Tudão foi aberto aqui; sem isso, o medido em 23/12/2026
+  BUILTIN_TASKS.concat(custom).forEach(t=>{
+    if(t.id==='cmxzz2uxt2' && !t.amount){ t.amount = 14; t.unit = 'páginas'; return; }   // Português, capítulos 1 a 3 (criada à mão, sem quantidade)
+    const m = /^tudao-([a-z]+)$/.exec(t.bib||''); if(!m || !/^Leitura do tudão: /.test(t.desc||'') || (t.amount && !t.pgAuto)) return;
+    let n = 0; try{ n = Number(JSON.parse(localStorage.getItem('pgn:'+t.bib)))||0; }catch(e){}
+    n = n || TUDAO_PAGINAS[m[1]]; if(!n) return;
+    t.pgAuto = 1; t.amount = /metade/.test(t.desc) ? Math.ceil(n/2) : n; t.unit = 'páginas';
+  });
   // Leitura de um único Tudão sem matéria informada ("-"): a matéria vem do próprio Tudão (tudao-da -> DA).
   BUILTIN_TASKS.concat(custom).forEach(t=>{
     const m = t.subj==='-' && /^tudao-([a-z]+)$/.exec(t.bib||''), sj = m && m[1].toUpperCase();
