@@ -15378,6 +15378,37 @@
      "html": "<h2>Regência, concordância nominal e colocação do pronome</h2><h3>Verbos que mudam de sentido com a preposição</h3><ul><li><b class=\"pista\">Aspirar:</b> inalar, sem preposição (\"aspirou o pó\"). Desejar, com <b>a</b> (\"aspira <b>ao</b> cargo\").</li><li><b class=\"pista\">Visar:</b> mirar ou rubricar, sem preposição. Pretender, com <b>a</b> (\"visa <b>ao</b> lucro\").</li><li><b class=\"pista\">Agradar:</b> fazer carinho, sem preposição. Satisfazer, com <b>a</b> (\"agradou <b>ao</b> público\").</li><li><b class=\"pista\">Querer:</b> desejar, sem preposição. Estimar, com <b>a</b> (\"quero bem <b>a</b> ela\").</li><li><b class=\"pista\">Lembrar e esquecer:</b> sem pronome, sem preposição (\"esqueci o nome\"). Com pronome, com <b>de</b> (\"esqueci-<b>me do</b> nome\").</li></ul><h3>Verbos de regência fixa</h3><ul><li><b class=\"pista\">Obedecer, desobedecer:</b> <b>a</b> (\"obedeça <b>ao</b> regulamento\").</li><li><b class=\"pista\">Preferir:</b> uma coisa <b>a</b> outra, sem \"do que\" nem \"mais\".</li><li><b class=\"pista\">Chegar, ir:</b> <b>a</b> (\"cheguei <b>ao</b> fórum\").</li><li><b class=\"pista\">Morar, residir:</b> <b>em</b>.</li><li><b class=\"pista\">Proceder:</b> <b>a</b>, no sentido de realizar (\"procedeu <b>à</b> leitura\").</li><li><b class=\"pista\">Pagar, perdoar:</b> a coisa sem preposição, a pessoa com <b>a</b> (\"perdoou a dívida <b>ao</b> amigo\").</li><li><b class=\"pista\">Informar, avisar:</b> alguém <b>de</b> algo ou algo <b>a</b> alguém, nunca os dois com preposição.</li></ul><h3>Concordância nominal: o que varia e o que não varia</h3><ul><li><b class=\"pista\">Variam:</b> <b>anexo, incluso, obrigado, quite, mesmo, próprio, leso</b> (\"seguem <b>anexas</b> as cópias\", \"ela disse <b>obrigada</b>\").</li><li><b class=\"pista\">Não variam:</b> <b>em anexo, menos, alerta</b> e <b>meio</b> no sentido de um pouco (\"menos horas\", \"meio aflita\").</li><li><b class=\"pista\">É proibido, é necessário:</b> não variam sem artigo (\"é proibid<b>o</b> entrada\") e variam com artigo (\"é proibid<b>a</b> <b>a</b> entrada\").</li></ul><h3>Colocação do pronome: antes, no meio ou depois do verbo</h3><ul><li><b class=\"pista\">Próclise, antes:</b> quando há palavra que atrai: <b>negação, advérbio, conjunção subordinativa, relativo, indefinido, interrogativo</b> (\"Não <b>me</b> avisaram\").</li><li><b class=\"pista\">Mesóclise, no meio:</b> futuro do presente ou do pretérito, sem palavra que atraia (\"Dar-<b>se</b>-ia um jeito\").</li><li><b class=\"pista\">Ênclise, depois:</b> início de período ou depois de pausa (\"Avisaram-<b>me</b> cedo\").</li></ul><p class=\"obs\"><b>Cuidado.</b> Nunca se põe pronome depois do <b>particípio</b> nem depois de verbo no <b>futuro do indicativo</b>.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-23-PORT Anotações nos tópicos",
+   "titulo": "PORT: suas anotações de vírgula, crase e ortografia saíram do começo e foram para os tópicos delas",
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Tudão de Português"
+     },
+     "confere": "1151:1fcpcn5",
+     "html": " "
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Pontuação"
+     },
+     "html": "<h3>Vírgula antes do que: muda o sentido da frase</h3><ul><li><b class=\"pista\">Com vírgula:</b> oração expli<b>C</b>ativa. Vale para o grupo todo.</li><li><b class=\"pista\">Sem vírgula:</b> oração re<b>S</b>tritiva. Separa só uma parte do grupo.</li></ul><p class=\"obs\"><b>Macete.</b> expli<b>C</b>ativa é <b>C</b>om vírgula, re<b>S</b>tritiva é <b>S</b>em vírgula.</p><p class=\"obs\"><b>Exemplo.</b> \"Não se pode cultuar as atividades digitais, <b>que</b> se apresentam na contramão dos interesses humanos.\" Com a vírgula, todas as atividades digitais estão na contramão. Sem ela, só algumas.</p><p class=\"obs\"><b>Na banca.</b> Se a questão pergunta em qual frase tirar a vírgula <b>altera o sentido</b>, procure a vírgula antes de um <b>que</b>.</p>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Reescritura de texto"
+     },
+     "html": "<h2>Crase</h2><h3>Quando não se usa</h3><ul><li><b class=\"pista\">Antes de palavra masculina:</b> \"Andou <b>a</b> cavalo.\"</li><li><b class=\"pista\">Antes de verbo:</b> \"Começou <b>a</b> chover.\"</li><li><b class=\"pista\">\"A\" no singular antes de plural:</b> \"Referiu-se <b>a</b> pessoas ausentes.\"</li><li><b class=\"pista\">Antes de pronome indefinido:</b> \"Não diga nada <b>a</b> ninguém sobre nossos planos futuros.\"</li><li><b class=\"pista\">Depois de para, desde, após e entre:</b> \"O encerramento está previsto <b>para as</b> 16h.\"</li></ul><h3 data-inc=\"1\">Quando se usa</h3><ul><li><b class=\"pista\">Horas:</b> \"Sua reunião vai começar <b>às</b> 8 horas.\"</li><li><b class=\"pista\">À moda de, à maneira de:</b> vale mesmo com a expressão escondida (\"filé <b>à</b> parmegiana\").</li><li><b class=\"pista\">Casa, terra e distância especificadas:</b> \"Voltei <b>à</b> casa da minha infância.\"</li><li><b class=\"pista\">Locução adverbial feminina:</b> \"<b>à</b> disposição\", \"<b>às</b> pressas\", \"<b>à</b> noite\".</li></ul><p class=\"obs\"><b>Cuidado.</b> Sem especificação, casa, terra e distância ficam <b>sem</b> crase (\"Voltei <b>a</b> casa cedo\").</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Não diga nada à ninguém.</span> <b class=\"ok\">Certo:</b> nada <b>a ninguém</b>, porque \"ninguém\" é pronome indefinido.</li></ul></div><h2>Ortografia e acentuação</h2><h3>Questão da mesma regra de acento</h3><p>Aparece quando o enunciado pergunta em qual opção <b>a mesma regra</b> justifica o acento de todas as palavras.</p><ol><li>Ache a <b>sílaba tônica</b> de cada palavra.</li><li>Classifique cada uma em oxítona, paroxítona ou proparoxítona.</li><li>Marque a opção em que <b>todas são do mesmo tipo</b>.</li></ol><ul><li><b class=\"pista\">Oxítona:</b> última sílaba forte (ca<b>fé</b>).</li><li><b class=\"pista\">Paroxítona:</b> penúltima sílaba forte (<b>fá</b>cil).</li><li><b class=\"pista\">Proparoxítona:</b> antepenúltima sílaba forte (<b>mé</b>dico).</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-leg": [
