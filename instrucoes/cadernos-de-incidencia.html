@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadernos de incidência: instruções</title>
+<style>
+body{margin:0;background:#EEF2F8;color:#1a1a1a;font:17px/1.55 Arial,Helvetica,sans-serif}
+main{max-width:760px;margin:24px auto;background:#fff;border-radius:12px;padding:26px 30px;box-shadow:0 1px 8px rgba(0,0,0,.12)}
+h1{font-size:24px;color:#1F3864;margin:0 0 10px;line-height:1.25}h2{font-size:19px;color:#305496;margin:26px 0 8px}
+li{margin-bottom:8px}p{margin:8px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F4F7FC;border:1px solid #cfd9ea;border-radius:8px;padding:16px;font:16px/1.55 Arial,Helvetica,sans-serif}
+button{font:bold 16px Arial;background:#305496;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}button:hover{background:#24427a}
+@media(max-width:800px){main{margin:0;border-radius:0;padding:18px}}
+</style></head><body><main>
+<h1>Lembrete de 04/01 (segunda): montar os cadernos de incidência</h1>
+<p>O primeiro caderno é usado já na terça, 05/01. Copie e cole o texto abaixo para o Claude.</p>
+<h2>Decidir antes de montar</h2>
+<p><b>Você quer priorizar as questões dos simulados TRT-6 (2025) e TRT-20 (2024)?</b></p>
+<p>Os dois simulados saíram do cronograma em 24/12. As questões deles entraram nos cadernos das matérias em 21/12, quando boa parte desses cadernos já tinha sido refeita. Por isso, cerca de 30 questões de cada simulado não reaparecem até a prova, a não ser que entrem nos cadernos de incidência.</p>
+<button id="cp" type="button">Copiar o texto</button>
+<pre id="txt">Vamos montar os cadernos gerais por incidência. Regras:
+1. Antes de montar, me pergunta se quero priorizar as questões dos simulados cortados, TRT-6 (2025) e TRT-20 (2024), e me diz quantas são por matéria. Conta só as que eu ainda não refiz desde 21/12/2026. A lista de questões por caderno está em Downloads\ranking\proposta_revisao\simulados_mapa_questoes_2026-12-21.json (TRT-6: números que começam com 3214; TRT-20: com 3170).
+2. Segue as quantidades por matéria e por rodada que estão no cronograma (05 a 15/01).
+3. Usa só questões que já estão nos meus cadernos. Sem interpretação de texto e sem RLM.
+4. Me mostra a lista por matéria antes de criar os cadernos no QConcursos.
+5. Depois de criar, põe o link de cada caderno na tarefa dele no cronograma.</pre>
+<p>Combinado em 24/12/2026.</p>
+</main><script>
+const b=document.getElementById('cp'),t=document.getElementById('txt');
+b.onclick=async()=>{try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copiado'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado, use Ctrl+C'}setTimeout(()=>b.textContent='Copiar o texto',2500)};
+</script></body></html>
