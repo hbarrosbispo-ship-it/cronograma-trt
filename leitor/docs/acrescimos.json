@@ -17796,6 +17796,108 @@
      "html": "<h2>Greve (Lei 7.783/1989)</h2><h3 data-inc=\"1\">Deflagração e aviso da greve (Arts. 3º, 4º e 13)</h3><p><b>Quem decide</b></p><ul><li>Assembleia geral convocada pelo <b>sindicato</b>, na forma do estatuto.</li><li><b class=\"pista\">Sem entidade sindical:</b> assembleia dos trabalhadores, que forma <b>comissão de negociação</b>.</li></ul><p><b>Aviso prévio da paralisação</b></p><ul><li><b class=\"pista\">Atividade comum:</b> <b>48 horas</b>, à entidade patronal ou aos empregadores (art. 3º).</li><li><b class=\"pista\">Serviço essencial:</b> <b>72 horas</b>, aos <b>empregadores e aos usuários</b> (art. 13).</li><li><b class=\"pista\">Ministério do Trabalho:</b> a lei não exige comunicação em nenhum dos casos.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">No serviço essencial, basta comunicar a empresa com 72 horas.</span> <b class=\"ok\">Certo:</b> é preciso comunicar também os usuários.</li></ul></div><h3>Direitos do grevista e condutas vedadas (Art. 6º)</h3><p><b>Direitos</b></p><ul><li>Meios <b>pacíficos</b> para persuadir ou aliciar os trabalhadores.</li><li>Arrecadação de fundos.</li><li>Livre divulgação do movimento.</li></ul><p><b>Vedações</b></p><ul><li><b class=\"pista\">Empregados e empregadores:</b> violar ou constranger direitos e garantias fundamentais.</li><li><b class=\"pista\">Empresa:</b> constranger o empregado a trabalhar ou frustrar a divulgação.</li><li><b class=\"pista\">Grevistas:</b> impedir o acesso ao trabalho, ameaçar ou causar dano a pessoa ou propriedade.</li></ul><h3>Efeitos no contrato de trabalho (Arts. 7º, 9º e 14, e Súmula 316 do STF)</h3><ul><li><b class=\"pista\">Contrato:</b> fica <b>suspenso</b>.</li><li><b class=\"pista\">Rescisão durante a greve:</b> vedada, salvo <b>abuso</b> do direito de greve.</li><li><b class=\"pista\">Substitutos:</b> vedados, salvo no abuso ou se <b>não houver acordo</b> para manter as equipes que evitam prejuízo irreparável.</li><li><b class=\"pista\">Simples adesão:</b> não é falta grave (Súmula 316 do STF).</li></ul><h3 data-inc=\"1\">Serviços essenciais: atendimento mínimo (Arts. 10 a 12)</h3><ul><li><b class=\"pista\">Exemplos:</b> água, energia, assistência médica, medicamentos e alimentos, <b>transporte coletivo</b>, telecomunicações e compensação bancária.</li><li><b class=\"pista\">Dever de sindicatos, empregadores e trabalhadores:</b> garantir, <b>de comum acordo</b>, os serviços indispensáveis.</li><li><b class=\"pista\">Necessidade inadiável:</b> a que põe em perigo iminente a <b>sobrevivência, a saúde ou a segurança</b> da população.</li><li><b class=\"pista\">Descumprimento:</b> o Poder Público assegura os serviços.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A lei fixa o percentual mínimo da frota em greve de ônibus.</span> <b class=\"ok\">Certo:</b> a lei não fixa percentual.</li></ul></div><h3 data-inc=\"1\">Greve abusiva (Art. 14 e OJs 11 e 38 da SDC do TST)</h3><p><b>É abusiva</b></p><ul><li>Descumprir as normas da lei, como o aviso prévio.</li><li>Continuar depois de acordo, convenção ou decisão da Justiça do Trabalho.</li><li>Não tentar antes, <b>direta e pacificamente</b>, a solução do conflito (OJ 11).</li><li>Não atender às necessidades inadiáveis em serviço essencial (OJ 38).</li></ul><p><b>Não é abusiva, mesmo com norma coletiva em vigor</b></p><ul><li>Para exigir o <b>cumprimento</b> de cláusula ou condição.</li><li>Por <b>fato novo</b> ou acontecimento imprevisto que modifique substancialmente a relação de trabalho.</li></ul><h3>Quem julga a greve (SV 23 e Temas 74 e 544 do STF)</h3><ul><li><b class=\"pista\">Abusividade, celetistas da administração direta, autarquias e fundações:</b> Justiça <b>Comum</b>.</li><li><b class=\"pista\">Abusividade, celetistas das estatais:</b> Justiça do <b>Trabalho</b>.</li><li><b class=\"pista\">Possessória na iniciativa privada:</b> Justiça do <b>Trabalho</b> (SV 23).</li><li><b class=\"pista\">Interdito proibitório em agência bancária:</b> Justiça do <b>Trabalho</b> (Tema 74).</li></ul><h3>Lockout (Art. 17)</h3><ul><li><b class=\"pista\">O que é:</b> paralisação por iniciativa do <b>empregador</b>, para frustrar negociação ou dificultar reivindicações.</li><li><b class=\"pista\">Regra:</b> é <b>vedado</b>, e o empregado recebe os salários do período.</li></ul>"
     }
    ]
+  },
+  {
+   "id": "2026-12-28-DCT Lei de Greve",
+   "titulo": "DCT Greve: quem pode fazer greve, rol completo dos serviços essenciais, responsabilidade e trocas da banca",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Deflagração e aviso da greve"
+     },
+     "html": "<h3 data-inc=\"5\">Quem pode fazer greve e o que vem antes dela (Arts. 1º a 3º; CF, Arts. 9º e 142, § 3º, IV)</h3><ul><li><b class=\"pista\">O que é:</b> suspensão <b>coletiva</b>, temporária e pacífica, total ou parcial, do trabalho.</li><li><b class=\"pista\">Quem decide quando e por quê:</b> os <b>trabalhadores</b>.</li><li><b class=\"pista\">Cargo de confiança:</b> <b>pode</b> aderir à greve.</li><li><b class=\"pista\">Militar:</b> proibidas a greve <b>e a sindicalização</b>.</li><li><b class=\"pista\">Condição prévia:</b> negociação <b>frustrada</b> ou impossibilidade de arbitragem.</li><li><b class=\"pista\">Arbitragem:</b> é facultativa.</li></ul><p class=\"obs\"><b>Cuidado.</b> O direito está na CF, mas não é absoluto. A lei define os serviços essenciais e pune os abusos.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O militar pode se sindicalizar, só não pode fazer greve.</span> <b class=\"ok\">Certo:</b> as <b>duas</b> coisas são proibidas.</li><li><span class=\"err\">Empregado de direção ou gerência não pode aderir à greve.</span> <b class=\"ok\">Certo:</b> cargo de confiança <b>pode</b> aderir.</li><li><span class=\"err\">A liberdade sindical dispensa a tentativa de solução pacífica antes da greve.</span> <b class=\"ok\">Certo:</b> a negociação <b>frustrada</b> é condição para parar.</li><li><span class=\"err\">Por ser garantia constitucional, a greve não depende de exigência alguma.</span> <b class=\"ok\">Certo:</b> o exercício segue as <b>exigências da lei</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Deflagração e aviso da greve"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Deflagração e aviso da greve"
+     },
+     "html": "<ul><li><b class=\"pista\">Formalidades e quórum:</b> previstos no <b>estatuto</b> do sindicato, tanto para deflagrar quanto para encerrar a greve.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Ministério do Trabalho define as formalidades e o quórum da deliberação.</span> <b class=\"ok\">Certo:</b> quem define é o <b>estatuto</b> do sindicato.</li><li><span class=\"err\">Qualquer grupo de trabalhadores pode deflagrar a greve, bastando o consenso entre eles.</span> <b class=\"ok\">Certo:</b> é preciso deliberação em <b>assembleia</b>, mesmo sem sindicato.</li><li><span class=\"err\">Em serviço essencial, o aviso é de 48 horas.</span> <b class=\"ok\">Certo:</b> são <b>72 horas</b>. As 48 horas valem para a atividade comum.</li><li><span class=\"err\">Em serviço essencial, o sindicato avisa também o Ministério do Trabalho.</span> <b class=\"ok\">Certo:</b> o aviso vai só para <b>empregadores e usuários</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Efeitos no contrato de trabalho"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Efeitos no contrato de trabalho"
+     },
+     "html": "<p><b>Salário dos dias parados</b></p><ul><li><b class=\"pista\">Regra:</b> <b>não é devido</b>, porque o contrato está suspenso.</li><li><b class=\"pista\">Acordo, convenção, laudo ou decisão:</b> podem prever o pagamento.</li><li><b class=\"pista\">Empregador que deu causa à greve, como no atraso de salários:</b> <b>não pode</b> descontar.</li></ul><p><b>Equipes para evitar prejuízo irreparável e permitir a retomada (Art. 9º)</b></p><ul><li><b class=\"pista\">Primeiro:</b> o sindicato ou a comissão mantém as equipes, por <b>acordo</b> com o empregador.</li><li><b class=\"pista\">Sem acordo:</b> o empregador contrata <b>diretamente</b> esses serviços, enquanto durar a greve.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O empregador pode contratar substitutos para manter os serviços essenciais à retomada das atividades.</span> <b class=\"ok\">Certo:</b> a regra é a <b>vedação</b>. Só pode se não houver acordo ou no abuso.</li><li><span class=\"err\">Se o acordo que encerrou a greve nada diz, os salários do período são devidos.</span> <b class=\"ok\">Certo:</b> <b>não são devidos</b>, pois o contrato ficou suspenso.</li><li><span class=\"err\">Em qualquer hipótese a empresa pode descontar os dias parados.</span> <b class=\"ok\">Certo:</b> <b>não pode</b> se foi ela que deu causa à greve.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Serviços essenciais: atendimento mínimo"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Serviços essenciais: atendimento mínimo"
+     },
+     "html": "<p><b>Rol do Art. 10 (completo)</b></p><ul><li><b class=\"pista\">Casa:</b> água, energia elétrica, gás e combustíveis, esgoto e lixo.</li><li><b class=\"pista\">Saúde e alimento:</b> assistência médica e hospitalar, medicamentos e alimentos.</li><li><b class=\"pista\">Transporte:</b> transporte coletivo, tráfego e navegação aérea, <b>atividades portuárias</b>.</li><li><b class=\"pista\">Comunicação e dados:</b> <b>telecomunicações</b> e processamento de dados ligados a serviços essenciais.</li><li><b class=\"pista\">Banco:</b> só a <b>compensação bancária</b>.</li><li><b class=\"pista\">Perícia médica:</b> do RGPS, da assistência social e da <b>pessoa com deficiência</b>, além de outras indispensáveis do Perito Médico Federal.</li><li><b class=\"pista\">Os menos lembrados:</b> <b>funerários</b> e substâncias radioativas ou materiais nucleares.</li></ul><p class=\"obs\"><b>Na banca.</b> A lei não traz número. Os 30% em atividade, com rodízio, são costume. A FCC já aceitou a expressão genérica \"percentual mínimo de empregados em atividade\".</p><p class=\"obs\"><b>Cuidado.</b> Na emergência, o Estado pode contratar pessoal extraordinário sem concurso para manter o serviço essencial.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">São inadiáveis as necessidades que, não atendidas, trazem prejuízo financeiro às empresas e à população.</span> <b class=\"ok\">Certo:</b> são as que põem em perigo iminente a <b>sobrevivência, a saúde ou a segurança</b>.</li><li><span class=\"err\">Sindicatos, empregadores e trabalhadores devem garantir ao menos 70% dos serviços indispensáveis.</span> <b class=\"ok\">Certo:</b> a lei <b>não fixa percentual</b>.</li><li><span class=\"err\">O Poder Público deve manter pelo menos 50% do serviço durante a greve.</span> <b class=\"ok\">Certo:</b> ele assegura os serviços indispensáveis se as partes <b>não cumprirem</b> o dever, sem percentual.</li><li><span class=\"err\">A empresa deve pedir ao Poder Público pessoal substituto.</span> <b class=\"ok\">Certo:</b> a lei <b>não prevê</b> esse dever.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Greve abusiva"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Greve abusiva"
+     },
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A greve só é abusiva se houver violência, bloqueio do acesso ou descumprimento de decisão judicial.</span> <b class=\"ok\">Certo:</b> basta <b>descumprir a lei</b>, como faltar o aviso prévio.</li><li><span class=\"err\">A paralisação total de serviço essencial é válida se depois houver negociação em juízo.</span> <b class=\"ok\">Certo:</b> é <b>abusiva</b>. A negociação posterior não conserta.</li><li><span class=\"err\">É abusiva a greve que, com norma coletiva em vigor, só exige o cumprimento de cláusula.</span> <b class=\"ok\">Certo:</b> <b>não é abusiva</b>.</li><li><span class=\"err\">A falta de negociação pelo empregador dispensa o aviso prévio.</span> <b class=\"ok\">Certo:</b> o aviso é <b>sempre</b> exigido.</li></ul></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem julga a greve"
+     },
+     "html": "<h3 data-inc=\"1\">Responsabilidade pelos atos praticados na greve (Art. 15)</h3><ul><li><b class=\"pista\">Ilícitos e crimes:</b> apurados pela legislação <b>trabalhista, civil ou penal</b>, conforme o caso.</li><li><b class=\"pista\">Indício de delito:</b> o MP requisita o inquérito <b>de ofício</b> e oferece denúncia.</li></ul>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Lockout (Art. 17)"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Lockout (Art. 17)"
+     },
+     "html": "<p class=\"obs\"><b>Cuidado.</b> Parar por força maior, falência ou razão econômica não é lockout.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O lockout é permitido se comunicado com 72 horas de antecedência.</span> <b class=\"ok\">Certo:</b> é <b>vedado</b>. O aviso de 72 horas é regra da greve.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-pcd": [
