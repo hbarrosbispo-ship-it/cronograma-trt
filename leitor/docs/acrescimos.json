@@ -1808,6 +1808,30 @@
      "flex": true
     }
    ]
+  },
+  {
+   "id": "2026-12-28-DT Rescisao por acordo 484-A",
+   "titulo": "DPT Homologação de acordo: recusa no acordo judicial x extrajudicial, e suspensão x interrupção da prescrição",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Análise pelo juiz, recusa"
+     },
+     "confere": "139:n1k7jx",
+     "html": "<table class=\"esq\"><tbody><tr><td></td><td>Acordo no processo judicial (art. 831)</td><td>Acordo extrajudicial (art. 855-B)</td></tr><tr><td>Juiz é obrigado a homologar?</td><td>Não</td><td>Não</td></tr><tr><td>Natureza da recusa</td><td>Decisão <b>interlocutória</b></td><td><b>Sentença</b> sem resolução do mérito</td></tr><tr><td>O que acontece depois</td><td>O processo <b>continua</b> até a sentença</td><td>O procedimento <b>termina</b></td></tr><tr><td>Recurso contra a recusa</td><td><b>Não cabe</b> de imediato</td><td><b>Recurso ordinário</b> em 8 dias</td></tr></tbody></table><ul><li><b class=\"pista\">Mandado de segurança contra a recusa:</b> <b>não cabe</b> (Súmula 418 do TST).</li><li><b class=\"pista\">Se o juiz homologar:</b> as partes <b>não recorrem</b>. Só a <b>União</b>, quanto às contribuições que lhe forem devidas.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Recusada a homologação do acordo extrajudicial, nada pode ser feito pelas partes.</span> <b class=\"ok\">Certo:</b> cabe <b>recurso ordinário</b>, porque a recusa é sentença.</li><li><span class=\"err\">As partes podem impetrar mandado de segurança, por violação de direito líquido e certo.</span> <b class=\"ok\">Certo:</b> homologar é <b>faculdade</b> do juiz, sem direito líquido e certo.</li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Efeito sobre a prescrição"
+     },
+     "confere": "148:1goey5p",
+     "html": "<ul><li><b class=\"pista\">Petição de homologação de acordo:</b> <b>suspende</b> a prescrição, só quanto aos <b>direitos nela especificados</b> (art. 855-E).</li><li><b class=\"pista\">Ajuizamento da petição inicial da reclamação:</b> <b>interrompe</b> a prescrição, só quanto aos <b>pedidos idênticos</b>, mesmo em juízo incompetente ou com extinção sem resolução do mérito (art. 11, § 3º).</li><li>O prazo suspenso <b>volta a fluir</b> no <b>dia útil seguinte ao trânsito em julgado</b> da decisão que <b>negar</b> a homologação.</li></ul><p class=\"obs\"><b>Macete.</b> Homologa<b>SÃO</b> <b>S</b>uspende (o erro de grafia é proposital, só para lembrar). Petição <b>IN</b>icial <b>IN</b>terrompe.</p>"
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -9874,6 +9898,53 @@
       "texto": "Teletrabalho: caracterização, forma e quem pode"
      },
      "html": "<ul><li><b class=\"pista\">Admitido no Brasil que opta por trabalhar no exterior:</b> aplica-se a <b>legislação brasileira</b>, salvo ajuste em contrário, com exceção das disposições da Lei 7.064/1982.</li></ul><p><b>Jornada no teletrabalho (Arts. 62, III, e 75-B, §§ 3º e 5º)</b></p><ul><li><b class=\"pista\">Por produção ou tarefa:</b> <b>fora</b> das regras de duração do trabalho.</li><li><b class=\"pista\">Por jornada:</b> as regras se aplicam, e pode haver horas extras.</li><li><b class=\"pista\">Uso de equipamentos e aplicativos fora da jornada:</b> <b>não é</b> tempo à disposição, prontidão nem sobreaviso, salvo previsão em acordo individual, ACT ou CCT.</li></ul><p class=\"obs\"><b>Cuidado.</b> Material antigo diz que todo teletrabalho está fora do controle de jornada. Desde a Lei 14.442/2022, só o prestado por produção ou tarefa.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O retorno ao presencial depende da concordância do empregado.</span> <b class=\"ok\">Certo:</b> o empregador <b>pode determinar</b> sozinho.</li><li><span class=\"err\">A transição para o presencial é de, no mínimo, 30 dias (ou 7, 10, 20 ou 45).</span> <b class=\"ok\">Certo:</b> o mínimo é de <b>15 dias</b>.</li><li><span class=\"err\">O empregador pode deslocar o empregado para o teletrabalho sem acordo.</span> <b class=\"ok\">Certo:</b> a ida para o teletrabalho exige <b>mútuo acordo</b>.</li><li><span class=\"err\">Convocar o empregado para reuniões presenciais descaracteriza o teletrabalho.</span> <b class=\"ok\">Certo:</b> <b>não descaracteriza</b>, ainda que o comparecimento seja habitual.</li><li><span class=\"err\">Os custos com equipamentos e infraestrutura são sempre do empregador.</span> <b class=\"ok\">Certo:</b> depende do que estiver previsto em <b>contrato escrito</b>.</li><li><span class=\"err\">A internet mensal paga pelo empregador compõe a remuneração.</span> <b class=\"ok\">Certo:</b> <b>não integra</b> a remuneração.</li><li><span class=\"err\">O empregador que instruiu o empregado sobre doenças e acidentes não pode ser responsabilizado.</span> <b class=\"ok\">Certo:</b> instruir é <b>dever</b>, e a CLT não prevê essa exclusão de responsabilidade.</li><li><span class=\"err\">O estagiário em teletrabalho só pode ficar até dois dias por semana nesse regime.</span> <b class=\"ok\">Certo:</b> <b>não há limite</b> de frequência na CLT.</li><li><span class=\"err\">A norma coletiva aplicável passa a ser a do local da residência do empregado.</span> <b class=\"ok\">Certo:</b> vale a da base do <b>estabelecimento de lotação</b>.</li><li><span class=\"err\">Pela CLT, a prioridade nas vagas vale para filhos de até 6 anos.</span> <b class=\"ok\">Certo:</b> na CLT são <b>4 anos</b>. Os 6 anos estão na Lei 14.457/2022.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-DT Rescisao por acordo 484-A",
+   "titulo": "DT Rescisão por acordo: contas, prazo e multa, trocas da banca e quadro arbitragem x livre estipulação x acordo extrajudicial",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Remuneração e salário (CLT"
+     },
+     "html": "<h3 data-inc=\"1\">Arbitragem, livre estipulação e acordo extrajudicial: o que cada um exige do empregado (CLT, Arts. 444, 507-A e 855-B)</h3><table class=\"esq\"><tbody><tr><td>Exigência</td><td>Arbitragem (art. 507-A)</td><td>Livre estipulação com força de norma coletiva (art. 444, parágrafo único)</td><td>Homologação de acordo extrajudicial (art. 855-B)</td></tr><tr><td>Remuneração</td><td><b>Superior</b> a 2 vezes o teto do RGPS</td><td><b>Igual ou superior</b> a 2 vezes o teto do RGPS</td><td>Sem exigência</td></tr><tr><td>Diploma de nível superior</td><td>Não</td><td><b>Sim</b></td><td>Não</td></tr><tr><td>O que mais pede</td><td><b>Iniciativa</b> do empregado ou <b>concordância expressa</b></td><td>Matérias do art. 611-A</td><td>Petição conjunta e advogados <b>distintos</b></td></tr></tbody></table><ul><li><b class=\"pista\">Arbitragem:</b> cláusula compromissória pactuada no <b>contrato individual</b>, nos termos da Lei 9.307/1996.</li><li><b class=\"pista\">Livre estipulação, regra geral (art. 444, caput):</b> as partes estipulam livremente <b>tudo o que não contrarie</b> as disposições de proteção ao trabalho, os contratos coletivos aplicáveis e as decisões das autoridades competentes.</li><li><b class=\"pista\">Livre estipulação do hipersuficiente (parágrafo único):</b> o ajuste individual tem a mesma eficácia legal e <b>prevalece sobre os instrumentos coletivos</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A cláusula de arbitragem exige diploma de nível superior.</span> <b class=\"ok\">Certo:</b> exige só a <b>remuneração</b> e a iniciativa ou concordância expressa. O diploma é da livre estipulação.</li><li><span class=\"err\">Só o empregado que ganha mais de 2 vezes o teto do RGPS pode pedir a homologação de acordo extrajudicial.</span> <b class=\"ok\">Certo:</b> <b>qualquer empregado</b> pode, inclusive o doméstico.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Extinção por acordo"
+     },
+     "soma": 11
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Extinção por acordo"
+     },
+     "confere": "91:6j8jtl",
+     "html": "<ul><li><b class=\"pista\">Aviso prévio trabalhado:</b> o empregado cumpre o período e recebe <b>integral</b>. A metade é só do aviso indenizado.</li><li><b class=\"pista\">Prazo de pagamento:</b> continua em <b>10 dias</b> do término do contrato, com multa se atrasar.</li></ul><p><b>Como fazer a conta</b></p><ul><li><b class=\"pista\">Aviso indenizado:</b> último salário x <b>50%</b>.</li><li><b class=\"pista\">Indenização do FGTS:</b> saldo x <b>20%</b>.</li><li><b class=\"pista\">Saque do FGTS:</b> o mesmo saldo x <b>80%</b>.</li></ul><p class=\"obs\"><b>Exemplo.</b> Salário de R$ 2.400,00 e saldo de R$ 1.000,00 dão aviso de R$ 1.200,00, indenização de R$ 200,00 e saque de até R$ 800,00.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">No acordo, o 13º é pago pela metade.</span> <b class=\"ok\">Certo:</b> é <b>integral</b>. Pela metade é na culpa recíproca.</li><li><span class=\"err\">No acordo, o empregado saca todo o saldo do FGTS.</span> <b class=\"ok\">Certo:</b> saca até <b>80%</b> dos depósitos.</li><li><span class=\"err\">No acordo, a indenização é de 40% sobre o saldo do FGTS.</span> <b class=\"ok\">Certo:</b> é de <b>20%</b>, metade dos 40%.</li><li><span class=\"err\">O acordo autoriza o ingresso no seguro-desemprego.</span> <b class=\"ok\">Certo:</b> <b>não autoriza</b>.</li><li><span class=\"err\">A rescisão por mútuo acordo reduz o prazo de pagamento para 5 dias corridos.</span> <b class=\"ok\">Certo:</b> o prazo continua de <b>10 dias</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Verbas rescisórias, prazo de pagamento"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Verbas rescisórias, prazo de pagamento"
+     },
+     "html": "<ul><li><b class=\"pista\">Atraso no pagamento (art. 477, § 8º):</b> multa <b>a favor do empregado</b>, no valor do seu <b>salário</b>, salvo se ele der causa à mora.</li><li><b class=\"pista\">Contagem dos 10 dias (OJ 162 da SDI-1 do TST):</b> <b>exclui</b> o dia da notificação da demissão e <b>inclui</b> o do vencimento.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Com aviso indenizado, o pagamento é no primeiro dia útil após a rescisão.</span> <b class=\"ok\">Certo:</b> o prazo é de <b>10 dias</b> em qualquer caso.</li><li><span class=\"err\">As verbas rescisórias são pagas em até 10 dias úteis.</span> <b class=\"ok\">Certo:</b> são 10 dias <b>corridos</b>.</li></ul></div>"
     }
    ]
   }
