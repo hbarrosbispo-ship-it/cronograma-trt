@@ -9492,6 +9492,28 @@
      "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A norma coletiva pode reduzir o adicional de insalubridade.</span> <b class=\"ok\">Certo:</b> negocia-se o <b>enquadramento do grau</b>, não o adicional.</li><li><span class=\"err\">É ilícito qualquer ajuste sobre o 13º.</span> <b class=\"ok\">Certo:</b> ilícito é suprimir ou reduzir o <b>valor nominal</b>.</li><li><span class=\"err\">A norma coletiva prevalece sobre a lei quando dispuser sobre os locais destinados à guarda dos filhos das empregadas durante a amamentação.</span> <b class=\"ok\">Certo:</b> é direito <b>protegido</b>, que não pode ser suprimido nem reduzido.</li><li><span class=\"err\">O acordo pode igualar a remuneração do trabalho noturno à do diurno, se for por prazo curto.</span> <b class=\"ok\">Certo:</b> é <b>ilícito</b>, mesmo por prazo determinado.</li><li><span class=\"err\">O acordo pode reduzir o percentual dos depósitos do FGTS por 12 meses.</span> <b class=\"ok\">Certo:</b> é <b>ilícito</b>, mesmo por prazo determinado.</li><li><span class=\"err\">O 13º pode ser reduzido para 80% da remuneração em troca de folgas compensatórias.</span> <b class=\"ok\">Certo:</b> a compensação <b>não salva</b> a cláusula.</li><li><span class=\"err\">O acordo pode prever repouso remunerado a cada duas semanas de trabalho.</span> <b class=\"ok\">Certo:</b> o repouso <b>semanal</b> remunerado é protegido.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-28-DT Trabalho Temporário",
+   "titulo": "DT Trabalho Temporário: registro e vedações da empresa de trabalho temporário, jornada do temporário e trocas da banca",
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Hipóteses, prazo e responsabilidades do trabalho temporário"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Hipóteses, prazo e responsabilidades do trabalho temporário"
+     },
+     "html": "<h3 data-inc=\"2\">Empresa de trabalho temporário e direitos do temporário: registro, vedações e jornada (Arts. 4º, 6º, 12, 17 e 18; Decreto 10.854/2021, Art. 52)</h3><p><b>Empresa de trabalho temporário</b></p><ul><li>É sempre <b>pessoa jurídica</b>, registrada no Ministério do Trabalho.</li><li><b class=\"pista\">Para o registro:</b> CNPJ, registro na Junta Comercial e capital social mínimo de <b>R$ 100.000,00</b>.</li></ul><p><b>O que ela não pode fazer</b></p><ul><li><b>Cobrar</b> qualquer valor do trabalhador, nem a título de mediação. Só cabem os descontos previstos em lei.</li><li>Contratar estrangeiro com <b>visto provisório</b> de permanência.</li><li>Usar trabalhador temporário nos <b>próprios serviços</b>.</li></ul><p><b>Exceção: temporário nos próprios serviços (dois requisitos juntos)</b></p><ul><li>O trabalhador é contratado por <b>outra</b> empresa de trabalho temporário.</li><li>Há substituição transitória de pessoal permanente ou demanda complementar de serviços.</li></ul><p class=\"obs\"><b>Cuidado.</b> Essa vedação e a exceção estão no Decreto 10.854/2021, e não na Lei 6.019/1974.</p><p><b>Jornada do temporário</b></p><ul><li><b>Oito horas</b>, com até duas horas extras.</li><li><b class=\"pista\">Adicional de horas extras:</b> <b>50%</b>, pela CF.</li></ul><p class=\"obs\"><b>Cuidado.</b> O texto da Lei 6.019/1974 ainda fala em 20%, percentual que cede ao mínimo da CF.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A empresa de trabalho temporário deve ter capital social de, no mínimo, R$ 150.000,00 (ou R$ 120.000,00).</span> <b class=\"ok\">Certo:</b> o mínimo é <b>R$ 100.000,00</b>.</li><li><span class=\"err\">A empresa de trabalho temporário pode ser pessoa física ou jurídica.</span> <b class=\"ok\">Certo:</b> só <b>pessoa jurídica</b>.</li><li><span class=\"err\">O trabalhador paga à empresa 10% da primeira remuneração como comissão pela intermediação.</span> <b class=\"ok\">Certo:</b> <b>nada</b> pode ser cobrado do trabalhador.</li><li><span class=\"err\">O prazo é de até 120 dias, com uma prorrogação de até 60 dias.</span> <b class=\"ok\">Certo:</b> até <b>180 dias</b>, com prorrogação de até <b>90 dias</b>.</li><li><span class=\"err\">O contrato do temporário pode ser verbal ou escrito.</span> <b class=\"ok\">Certo:</b> é obrigatoriamente <b>escrito</b>.</li><li><span class=\"err\">A jornada do temporário não pode exceder 6 horas diárias.</span> <b class=\"ok\">Certo:</b> a jornada é de <b>8 horas</b>.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
