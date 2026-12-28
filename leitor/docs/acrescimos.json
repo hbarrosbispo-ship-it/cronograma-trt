@@ -9764,6 +9764,28 @@
      "flex": true
     }
    ]
+  },
+  {
+   "id": "2026-12-28-DT Teletrabalho",
+   "titulo": "DT Teletrabalho: jornada por produção ou tarefa, trabalho no exterior e trocas da banca",
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Teletrabalho: caracterização, forma e quem pode"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Teletrabalho: caracterização, forma e quem pode"
+     },
+     "html": "<ul><li><b class=\"pista\">Admitido no Brasil que opta por trabalhar no exterior:</b> aplica-se a <b>legislação brasileira</b>, salvo ajuste em contrário, com exceção das disposições da Lei 7.064/1982.</li></ul><p><b>Jornada no teletrabalho (Arts. 62, III, e 75-B, §§ 3º e 5º)</b></p><ul><li><b class=\"pista\">Por produção ou tarefa:</b> <b>fora</b> das regras de duração do trabalho.</li><li><b class=\"pista\">Por jornada:</b> as regras se aplicam, e pode haver horas extras.</li><li><b class=\"pista\">Uso de equipamentos e aplicativos fora da jornada:</b> <b>não é</b> tempo à disposição, prontidão nem sobreaviso, salvo previsão em acordo individual, ACT ou CCT.</li></ul><p class=\"obs\"><b>Cuidado.</b> Material antigo diz que todo teletrabalho está fora do controle de jornada. Desde a Lei 14.442/2022, só o prestado por produção ou tarefa.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O retorno ao presencial depende da concordância do empregado.</span> <b class=\"ok\">Certo:</b> o empregador <b>pode determinar</b> sozinho.</li><li><span class=\"err\">A transição para o presencial é de, no mínimo, 30 dias (ou 7, 10, 20 ou 45).</span> <b class=\"ok\">Certo:</b> o mínimo é de <b>15 dias</b>.</li><li><span class=\"err\">O empregador pode deslocar o empregado para o teletrabalho sem acordo.</span> <b class=\"ok\">Certo:</b> a ida para o teletrabalho exige <b>mútuo acordo</b>.</li><li><span class=\"err\">Convocar o empregado para reuniões presenciais descaracteriza o teletrabalho.</span> <b class=\"ok\">Certo:</b> <b>não descaracteriza</b>, ainda que o comparecimento seja habitual.</li><li><span class=\"err\">Os custos com equipamentos e infraestrutura são sempre do empregador.</span> <b class=\"ok\">Certo:</b> depende do que estiver previsto em <b>contrato escrito</b>.</li><li><span class=\"err\">A internet mensal paga pelo empregador compõe a remuneração.</span> <b class=\"ok\">Certo:</b> <b>não integra</b> a remuneração.</li><li><span class=\"err\">O empregador que instruiu o empregado sobre doenças e acidentes não pode ser responsabilizado.</span> <b class=\"ok\">Certo:</b> instruir é <b>dever</b>, e a CLT não prevê essa exclusão de responsabilidade.</li><li><span class=\"err\">O estagiário em teletrabalho só pode ficar até dois dias por semana nesse regime.</span> <b class=\"ok\">Certo:</b> <b>não há limite</b> de frequência na CLT.</li><li><span class=\"err\">A norma coletiva aplicável passa a ser a do local da residência do empregado.</span> <b class=\"ok\">Certo:</b> vale a da base do <b>estabelecimento de lotação</b>.</li><li><span class=\"err\">Pela CLT, a prioridade nas vagas vale para filhos de até 6 anos.</span> <b class=\"ok\">Certo:</b> na CLT são <b>4 anos</b>. Os 6 anos estão na Lei 14.457/2022.</li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
