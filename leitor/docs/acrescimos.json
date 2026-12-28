@@ -1686,6 +1686,112 @@
      "html": "<h3 data-inc=\"1\">Legitimidade do MPT para recorrer e arguir prescrição (OJs 130 e 237 da SDI-1 do TST)</h3><p><b>Pode</b></p><ul><li>Recorrer da decisão que reconhece vínculo com estatal <b>sem concurso público</b>, após a CF de 1988, por ser matéria de ordem pública.</li></ul><p><b>Não pode</b></p><ul><li>Recorrer na defesa de interesse <b>patrimonial privado</b>, ainda que de empresa pública ou sociedade de economia mista.</li><li>Arguir <b>prescrição</b> em favor de ente público, em matéria patrimonial, no parecer como fiscal da lei.</li></ul><p class=\"obs\"><b>Substituição processual.</b> Para pedir diferença de adicional de insalubridade, a legitimidade é do <b>sindicato</b> (OJ 121 da SDI-1).</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-28-Resumos qconcursos DPT",
+   "titulo": "DPT: sentença normativa (extensão, cumprimento e revisão), valor das custas, atraso do juiz, embargos de terceiro na precatória e recursos repetitivos",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regra geral de competência territorial"
+     },
+     "html": "<p><b>Ação anulatória</b></p><ul><li>Compete ao <b>mesmo juízo</b> em que foi praticado o ato supostamente viciado (OJ 129 da SDI-2).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem julga o conflito de competência"
+     },
+     "confere": "252:1pb2oel",
+     "html": "<ul><li><b class=\"pista\">TRT:</b> Vara x Vara do mesmo TRT, e Vara x juiz de direito <b>investido</b> na jurisdição trabalhista.</li><li><b class=\"pista\">TST:</b> TRT x TRT, e Vara de um TRT x Vara de outro TRT.</li><li><b class=\"pista\">STJ:</b> Vara do Trabalho x juiz de direito <b>não investido</b> na jurisdição trabalhista, e juízes de tribunais diversos.</li><li><b class=\"pista\">STF:</b> conflito com <b>Tribunal Superior</b> envolvido.</li><li><b class=\"pista\">TRT x Vara a ele vinculada:</b> <b>não há conflito</b> (Súmula 420 do TST). Prevalece a decisão do TRT.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Prescrição e aviso prévio"
+     },
+     "html": "<h3>Custas: valor, base de cálculo e quem paga (CLT, Arts. 789, 789-A e 790, e Súmulas 25 e 36 do TST)</h3><p><b>Valor no processo de conhecimento</b></p><ul><li><b class=\"pista\">Percentual:</b> <b>2%</b>.</li><li><b class=\"pista\">Mínimo:</b> <b>R$ 10,64</b>.</li><li><b class=\"pista\">Máximo:</b> <b>4 vezes</b> o teto do RGPS.</li></ul><p><b>Os 2% incidem sobre</b></p><ul><li><b class=\"pista\">Acordo ou condenação:</b> o <b>respectivo valor</b>.</li><li><b class=\"pista\">Extinção sem mérito ou improcedência total:</b> o <b>valor da causa</b>.</li><li><b class=\"pista\">Procedência em ação declaratória ou constitutiva:</b> o <b>valor da causa</b>.</li><li><b class=\"pista\">Valor indeterminado:</b> o que o <b>juiz fixar</b>.</li><li><b class=\"pista\">Ação plúrima:</b> o valor <b>global</b> (Súmula 36).</li></ul><p><b>Quem paga</b></p><ul><li><b class=\"pista\">Regra:</b> o <b>vencido</b>, após o trânsito em julgado. Se recorrer, dentro do prazo recursal.</li><li><b class=\"pista\">Acordo:</b> <b>partes iguais</b>, se nada for convencionado.</li><li><b class=\"pista\">Dissídio coletivo:</b> as partes vencidas, <b>solidariamente</b>.</li><li><b class=\"pista\">Empregado sem justiça gratuita nem isenção:</b> o <b>sindicato</b> que interveio no processo responde <b>solidariamente</b>.</li><li><b class=\"pista\">Execução:</b> sempre o <b>executado</b>, ao final.</li><li><b class=\"pista\">Venceu na 1ª instância e perdeu na 2ª:</b> paga as custas da sentença <b>sem precisar de intimação</b> (Súmula 25, I).</li></ul><p class=\"obs\"><b>Não confundir.</b> Os 2% não são sempre sobre o valor da causa. Havendo condenação ou acordo, a base é o valor deles.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Presença das partes na audiência"
+     },
+     "html": "<p><b>Atraso do juiz e da audiência (Art. 815)</b></p><ul><li><b class=\"pista\">Juiz não comparece em até <b>15 minutos</b>:</b> os presentes podem retirar-se.</li><li><b class=\"pista\">Audiência não iniciada em até <b>30 minutos</b>, sem justificativa:</b> partes e advogados podem retirar-se.</li><li><b class=\"pista\">Depois dos 30 minutos:</b> a audiência é remarcada para a data <b>mais próxima possível</b>, sem penalidade às partes.</li><li><b class=\"pista\">Nos dois casos:</b> o ocorrido consta do livro de registro das audiências.</li></ul>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ausência à audiência"
+     },
+     "html": "<p class=\"obs\"><b>Só o advogado presente.</b> A CLT manda aceitar a contestação e os documentos (Art. 844, § 5º). A Súmula 122 do TST ainda diz que a reclamada ausente é revel, mesmo com o advogado presente, salvo atestado médico que declare a impossibilidade de locomoção. Veja se o comando pede a CLT ou a jurisprudência.</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Dissídio coletivo econômico"
+     },
+     "confere": "12:5v50tx",
+     "html": "<ul><li><b class=\"pista\">Dissídio de natureza jurídica:</b> <b>não serve</b> para interpretar norma de caráter genérico, como artigo da CLT.</li></ul><p><b>Quem instaura</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Dissídio coletivo econômico"
+     },
+     "confere": "196:fkf623",
+     "html": "<ul><li>Associações sindicais. Na falta de sindicato, a <b>federação</b> e, depois, a <b>confederação</b>.</li><li><b class=\"pista\">Assembleia geral dos trabalhadores:</b> obrigatória (OJ 29 da SDC).</li><li><b class=\"pista\">Dissídio contra uma empresa:</b> autorização dos trabalhadores <b>dela</b> (OJ 19 da SDC).</li><li><b class=\"pista\">Quórum da assembleia (CLT, Art. 859):</b> <b>2/3 dos associados</b> interessados na 1ª convocação e <b>2/3 dos presentes</b> na 2ª.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Liquidação e execução trabalhista"
+     },
+     "html": "<h3>Sentença normativa: extensão, cumprimento e revisão (CLT, Arts. 868 a 875)</h3><p><b>Extensão a toda a categoria (Arts. 869 a 871)</b></p><ul><li><b class=\"pista\">Quem provoca:</b> o tribunal prolator de ofício, a Procuradoria do Trabalho, um ou mais empregadores ou sindicato deles, um ou mais sindicatos de empregados.</li><li><b class=\"pista\">Alcance:</b> a mesma categoria profissional, na <b>jurisdição do tribunal</b>.</li><li><b class=\"pista\">Concordância:</b> <b>3/4 dos empregadores e 3/4 dos empregados</b>, ou os respectivos sindicatos.</li><li><b class=\"pista\">Manifestação dos interessados:</b> prazo de <b>30 a 60 dias</b>.</li><li><b class=\"pista\">Vigência da extensão:</b> o tribunal marca a data.</li></ul><p class=\"obs\"><b>Só parte dos empregados de uma empresa no dissídio.</b> O tribunal pode, na própria decisão, estender as condições aos demais empregados da empresa da mesma profissão. A vigência não pode passar de 4 anos (Art. 868).</p><p><b>Ação de cumprimento (Art. 872)</b></p><ul><li><b class=\"pista\">Para que serve:</b> exigir o que a norma coletiva já reconheceu.</li><li><b class=\"pista\">Quem propõe:</b> os empregados ou o <b>sindicato</b>, sem outorga de poderes dos associados.</li><li><b class=\"pista\">Também cabe:</b> para cumprir <b>acordo ou convenção coletiva</b> (Súmula 286).</li><li><b class=\"pista\">Onde:</b> na <b>Vara do Trabalho</b>, com <b>certidão</b> da decisão.</li><li><b class=\"pista\">Limite:</b> não se rediscute matéria de fato e de direito já apreciada na decisão.</li></ul><p><b>Trânsito em julgado da sentença normativa</b></p><ul><li><b class=\"pista\">Para propor a ação de cumprimento:</b> <b>dispensável</b> (Súmula 246).</li><li><b class=\"pista\">Para começar a prescrição:</b> <b>necessário</b>. O prazo só corre dele (Súmula 350).</li></ul><p><b>Se a sentença normativa for reformada</b></p><ul><li>A coisa julgada da ação de cumprimento é <b>atípica</b>, e a execução se extingue (OJ 277 da SDI-1).</li><li><b class=\"pista\">Meio de defesa:</b> <b>exceção de pré-executividade</b> ou <b>mandado de segurança</b>, e não ação rescisória (Súmula 397).</li></ul><p><b>Revisão (Arts. 873 a 875)</b></p><ul><li><b class=\"pista\">Quando:</b> depois de <b>mais de 1 ano</b> de vigência, se as circunstâncias mudaram e a condição ficou injusta ou inaplicável.</li><li><b class=\"pista\">Quem provoca:</b> o tribunal prolator, a Procuradoria do Trabalho, as associações sindicais ou os empregadores interessados.</li><li><b class=\"pista\">Os demais interessados:</b> são ouvidos em <b>30 dias</b>.</li><li><b class=\"pista\">Quem julga:</b> o <b>tribunal que proferiu</b> a decisão, ouvida a Procuradoria.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos de terceiro do cônjuge"
+     },
+     "confere": "226:13e5f25",
+     "html": "<ul><li><b class=\"pista\">Quem:</b> o <b>cônjuge ou companheiro</b> que defende sua <b>meação</b> sobre bem penhorado é <b>terceiro</b> e usa embargos de terceiro.</li><li><b class=\"pista\">Prazo na execução:</b> até <b>5 dias depois</b> da adjudicação, da alienação por iniciativa particular ou da arrematação.</li><li><b class=\"pista\">Limite:</b> sempre <b>antes da assinatura da carta</b>.</li><li><b class=\"pista\">Execução por carta precatória:</b> os embargos de terceiro vão ao juízo <b>deprecado</b>, salvo se o deprecante indicou o bem ou se a carta já foi devolvida (Súmula 419).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recurso de revista: cabimento"
+     },
+     "confere": "32:5ht28b",
+     "html": "<p><b>Quando não cabe ou não se conhece</b></p><ul><li><b class=\"pista\">Acórdão do TRT em <b>agravo de instrumento</b>:</b> não cabe recurso de revista (Súmula 218).</li><li><b class=\"pista\">Decisão com <b>vários fundamentos</b>:</b> não se conhece se a jurisprudência transcrita não abranger todos (Súmula 23).</li></ul><p><b>O que fazer depois da admissibilidade</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recursos repetitivos no TST"
+     },
+     "confere": "203:4fxehp",
+     "html": "<p><b>Afetação (CLT, Art. 896-C)</b></p><ul><li><b class=\"pista\">Quando:</b> vários recursos de revista com <b>idêntica questão de direito</b>.</li><li><b class=\"pista\">Quem requer:</b> um dos Ministros da <b>Seção Especializada</b>.</li><li><b class=\"pista\">Quem decide:</b> a maioria <b>simples</b>, para julgar na própria Seção ou no <b>Pleno</b>.</li><li><b class=\"pista\">Nos TRTs:</b> suspendem-se os recursos em casos idênticos.</li><li><b class=\"pista\">Informações dos TRTs e vista ao MPT:</b> <b>15 dias</b> cada.</li><li><b class=\"pista\">Interessados:</b> podem ser admitidos, inclusive como <b>assistente simples</b>.</li><li><b class=\"pista\">Questão constitucional:</b> a decisão do Pleno <b>não impede</b> o recurso extraordinário.</li></ul><p><b>Julgamento</b></p><ul><li><b class=\"pista\">Audiência pública:</b> o relator pode marcar, para ouvir especialistas, e admitir <b>amici curiae</b>.</li><li><b class=\"pista\">Sustentação oral:</b> <b>não cabe</b> especificamente sobre a proposta de afetação.</li><li><b class=\"pista\">Prazo:</b> julgamento em até <b>1 ano</b>. Vencido, cessam a afetação e a suspensão.</li></ul>",
+     "flex": true
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -7024,6 +7130,30 @@
      "html": "<p><b>Também ficam fora da comunhão</b></p><ul><li>Obrigações <b>anteriores</b> ao casamento.</li><li>Obrigações por <b>ato ilícito</b>, salvo se revertido em proveito do casal.</li><li>Bens comprados com valores <b>só de um</b>, em sub-rogação dos particulares.</li></ul><p class=\"obs\"><b>Macete.</b> Sub-rogou o particular, continua particular.</p><p><b>Julgados do STJ</b></p><ul><li><b class=\"pista\">FGTS:</b> <b>partilha</b>.</li><li><b class=\"pista\">Previdência privada aberta:</b> <b>comunica</b>.</li><li><b class=\"pista\">Previdência privada fechada:</b> <b>não comunica</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Excluem-se da comunhão as benfeitorias em bens particulares de cada cônjuge.</span> <b class=\"ok\">Certo:</b> <b>entram</b> na comunhão.</li><li><span class=\"err\">Excluem-se da comunhão os bens adquiridos por título oneroso só em nome de um dos cônjuges.</span> <b class=\"ok\">Certo:</b> <b>entram</b>, mesmo em nome de um só.</li><li><span class=\"err\">O bem herdado ou doado a um dos companheiros é partilhado na dissolução.</span> <b class=\"ok\">Certo:</b> <b>não é</b>, salvo se a liberalidade foi em favor de <b>ambos</b>.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-28-Resumos qconcursos DCI",
+   "titulo": "DCI: condição impossível ou ilícita e meação x herança do cônjuge por regime de bens",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Elementos acidentais"
+     },
+     "confere": "37:1bfzup2",
+     "html": "<p><b>Condição com defeito (Arts. 123 e 124)</b></p><ul><li><b class=\"pista\">Invalidam o negócio:</b> a impossível <b>suspensiva</b>, a ilícita ou de fazer coisa ilícita e a incompreensível ou contraditória.</li><li><b class=\"pista\">Têm-se por inexistentes:</b> a impossível <b>resolutiva</b> e a de não fazer coisa impossível.</li></ul><p class=\"obs\"><b>Macete.</b> Suspensi<b>V</b>a in<b>V</b>alida. Resolu<b>T</b>iva é inexis<b>T</b>ente.</p><p><b>Encargo, obrigação imposta a uma das partes</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direito das sucessões"
+     },
+     "html": "<h3>Meação e herança do cônjuge que concorre com descendentes (CC, Arts. 1.829 a 1.832)</h3><table class=\"esq\"><tbody><tr><td>Regime</td><td>É meeiro?</td><td>É herdeiro?</td></tr><tr><td>Comunhão universal</td><td>Sim</td><td><b>Não</b></td></tr><tr><td>Comunhão parcial, com bens particulares</td><td>Sim</td><td><b>Sim</b></td></tr><tr><td>Comunhão parcial, sem bens particulares</td><td>Sim</td><td><b>Não</b></td></tr><tr><td>Separação obrigatória</td><td>Não</td><td><b>Não</b></td></tr><tr><td>Separação convencional</td><td>Não</td><td><b>Sim</b></td></tr><tr><td>Participação final nos aquestos</td><td>Sim</td><td><b>Sim</b></td></tr></tbody></table><p class=\"obs\"><b>Separação obrigatória.</b> Pela Súmula 377 do STF, comunicam-se os bens adquiridos no casamento. O STJ exige prova do esforço comum.</p><p><b>Outros pontos</b></p><ul><li><b class=\"pista\">Concorrendo com <b>ascendentes</b>:</b> herda em qualquer regime. O regime só interfere na concorrência com descendentes.</li><li><b class=\"pista\">Quinhão com descendentes:</b> igual ao dos que herdam por cabeça, no mínimo <b>1/4</b> se for ascendente dos herdeiros com que concorre.</li><li><b class=\"pista\">Separado de fato há mais de <b>2 anos</b>:</b> não herda, salvo prova de que a convivência se tornou impossível sem culpa do sobrevivente.</li><li><b class=\"pista\">Companheiro:</b> segue a mesma regra do cônjuge (STF).</li></ul><p><b>Direito real de habitação do sobrevivente (Art. 1.831)</b></p><ul><li>Vale em <b>qualquer regime</b> de bens, sem prejuízo da herança.</li><li>Recai sobre o imóvel de <b>residência da família</b>, se for o único dessa natureza a inventariar.</li><li><b>Não depende</b> de registro do formal de partilha.</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dt": [
@@ -9526,6 +9656,112 @@
       "texto": "Hipóteses, prazo e responsabilidades do trabalho temporário"
      },
      "html": "<h3 data-inc=\"2\">Empresa de trabalho temporário e direitos do temporário: registro, vedações e jornada (Arts. 4º, 6º, 12, 17 e 18; Decreto 10.854/2021, Art. 52)</h3><p><b>Empresa de trabalho temporário</b></p><ul><li>É sempre <b>pessoa jurídica</b>, registrada no Ministério do Trabalho.</li><li><b class=\"pista\">Para o registro:</b> CNPJ, registro na Junta Comercial e capital social mínimo de <b>R$ 100.000,00</b>.</li></ul><p><b>O que ela não pode fazer</b></p><ul><li><b>Cobrar</b> qualquer valor do trabalhador, nem a título de mediação. Só cabem os descontos previstos em lei.</li><li>Contratar estrangeiro com <b>visto provisório</b> de permanência.</li><li>Usar trabalhador temporário nos <b>próprios serviços</b>.</li></ul><p><b>Exceção: temporário nos próprios serviços (dois requisitos juntos)</b></p><ul><li>O trabalhador é contratado por <b>outra</b> empresa de trabalho temporário.</li><li>Há substituição transitória de pessoal permanente ou demanda complementar de serviços.</li></ul><p class=\"obs\"><b>Cuidado.</b> Essa vedação e a exceção estão no Decreto 10.854/2021, e não na Lei 6.019/1974.</p><p><b>Jornada do temporário</b></p><ul><li><b>Oito horas</b>, com até duas horas extras.</li><li><b class=\"pista\">Adicional de horas extras:</b> <b>50%</b>, pela CF.</li></ul><p class=\"obs\"><b>Cuidado.</b> O texto da Lei 6.019/1974 ainda fala em 20%, percentual que cede ao mínimo da CF.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A empresa de trabalho temporário deve ter capital social de, no mínimo, R$ 150.000,00 (ou R$ 120.000,00).</span> <b class=\"ok\">Certo:</b> o mínimo é <b>R$ 100.000,00</b>.</li><li><span class=\"err\">A empresa de trabalho temporário pode ser pessoa física ou jurídica.</span> <b class=\"ok\">Certo:</b> só <b>pessoa jurídica</b>.</li><li><span class=\"err\">O trabalhador paga à empresa 10% da primeira remuneração como comissão pela intermediação.</span> <b class=\"ok\">Certo:</b> <b>nada</b> pode ser cobrado do trabalhador.</li><li><span class=\"err\">O prazo é de até 120 dias, com uma prorrogação de até 60 dias.</span> <b class=\"ok\">Certo:</b> até <b>180 dias</b>, com prorrogação de até <b>90 dias</b>.</li><li><span class=\"err\">O contrato do temporário pode ser verbal ou escrito.</span> <b class=\"ok\">Certo:</b> é obrigatoriamente <b>escrito</b>.</li><li><span class=\"err\">A jornada do temporário não pode exceder 6 horas diárias.</span> <b class=\"ok\">Certo:</b> a jornada é de <b>8 horas</b>.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-Resumos qconcursos DT",
+   "titulo": "DT: aprendizagem, dispensa em massa, prescrição parcial x total, faltas justificadas e complementos de intermitente, transferência, adicionais e repouso",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Transferência do empregado"
+     },
+     "html": "<p><b>Extinção do estabelecimento e despesas</b></p><ul><li><b class=\"pista\">Extinção do estabelecimento:</b> a transferência é <b>lícita</b>, sem depender de anuência (art. 469, § 2º).</li><li><b class=\"pista\">Despesas da mudança:</b> correm por conta do <b>empregador</b> (art. 470).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Trabalho intermitente"
+     },
+     "confere": "18:sm5xhn",
+     "html": "<p><b>Pagamento ao fim de cada período de prestação (§§ 6º a 8º)</b></p><ul><li>Pago de <b>imediato</b>, com recibo que discrimina cada parcela.</li><li><b class=\"pista\">Parcelas:</b> remuneração, férias proporcionais com 1/3, 13º proporcional, repouso semanal e adicionais legais.</li><li><b class=\"pista\">FGTS e contribuição previdenciária:</b> o <b>empregador</b> recolhe, com base no que pagou no mês.</li></ul><p><b>Inatividade e férias</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Extinção por acordo"
+     },
+     "html": "<h3>Dispensa em massa: intervenção sindical prévia (CLT, Art. 477-A, e Tema 638 do STF)</h3><ul><li><b class=\"pista\">Pela CLT:</b> a dispensa individual, a plúrima e a coletiva <b>se equiparam</b>, sem autorização prévia do sindicato nem norma coletiva.</li><li><b class=\"pista\">Pelo STF:</b> na dispensa em massa, a <b>intervenção sindical prévia</b> é imprescindível.</li></ul><p class=\"obs\"><b>Não confundir.</b> Intervenção não é autorização. O sindicato precisa ser chamado antes, mas não precisa concordar, e não se exige convenção ou acordo coletivo.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Faltas justificadas"
+     },
+     "html": "<p><b>Outras faltas sem prejuízo do salário (Art. 473)</b></p><ul><li><b class=\"pista\">Alistamento eleitoral:</b> <b>2 dias</b>, consecutivos ou não.</li><li><b class=\"pista\">Exames preventivos de câncer:</b> até <b>3 dias</b> a cada 12 meses.</li><li><b class=\"pista\">Consultas e exames da gravidez da esposa ou companheira:</b> o tempo necessário, em até <b>6 consultas</b>.</li><li><b class=\"pista\">Vestibular para ensino superior:</b> os dias de prova.</li><li><b class=\"pista\">Serviço militar:</b> o tempo das exigências legais.</li><li><b class=\"pista\">Representante sindical:</b> reunião oficial de organismo internacional do qual o Brasil seja membro.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Adicional de periculosidade: 30%"
+     },
+     "confere": "103:1lj4qd8",
+     "html": "<ul><li>Inflamáveis, explosivos e energia elétrica.</li><li>Violência física na segurança pessoal ou patrimonial.</li><li>Motocicleta (§ 4º).</li><li><b>Agentes de trânsito</b>, por colisões, atropelamentos e outros acidentes ou violências (inciso III).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Caracterização, perícia"
+     },
+     "confere": "8:1na766q",
+     "html": "<p><b>Pedido e perícia</b></p><ul><li><b class=\"pista\">A perícia acha <b>agente insalubre diverso</b> do indicado na inicial:</b> o pedido <b>não fica prejudicado</b> (Súm. 293).</li></ul><p><b>Cessação</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Teses repetitivas do TST sobre os adicionais"
+     },
+     "confere": "14:dyti2d",
+     "html": "<ul><li><b class=\"pista\">Agente comunitário de saúde:</b> adicional em grau médio, <b>sem laudo pericial</b> (Tema 118). A base é o <b>vencimento ou salário-base</b>, e não o salário mínimo (Tema 306).</li><li><b class=\"pista\">Agente de apoio socioeducativo da Fundação Casa:</b> <b>não tem</b> insalubridade (Tema 8).</li></ul><p><b>Periculosidade</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Repouso semanal remunerado e trabalho"
+     },
+     "confere": "129:9ug4hm",
+     "html": "<ul><li><b class=\"pista\">Horas extras habituais:</b> <b>entram</b> (também Súmula 172).</li><li><b class=\"pista\">Gratificação por tempo de serviço ou produtividade paga mensalmente:</b> <b>não repercute</b> (Súmula 225).</li><li><b class=\"pista\">Repouso majorado pelas horas extras habituais:</b> <b>repercute</b> em férias, 13º, aviso prévio e FGTS, sem bis in idem (Tema 9).</li><li><b class=\"pista\">Comissionista, ainda que pracista:</b> <b>tem direito</b> à remuneração do repouso e dos feriados (Súmula 27).</li><li><b class=\"pista\">Adicional de insalubridade:</b> <b>já remunera</b> o repouso e os feriados (OJ 103 da SDI-1).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Menor empregado em mais de um estabelecimento"
+     },
+     "html": "<h3>Contrato de aprendizagem (CLT, Arts. 428 a 433)</h3><p><b>O contrato</b></p><ul><li><b class=\"pista\">Forma:</b> <b>escrita</b>, por prazo determinado.</li><li><b class=\"pista\">Idade:</b> maior de <b>14</b> e menor de <b>24 anos</b>.</li><li><b class=\"pista\">Duração:</b> até <b>2 anos</b>.</li><li><b class=\"pista\">Aprendiz com deficiência:</b> não se aplicam a idade máxima nem o limite de 2 anos.</li></ul><p><b>Para ser válido</b></p><ul><li>Anotação na <b>CTPS</b>.</li><li>Matrícula e frequência na <b>escola</b>, se não concluiu o ensino médio.</li><li>Inscrição em <b>programa de aprendizagem</b> de entidade qualificada.</li></ul><p class=\"obs\"><b>Onde não há ensino médio.</b> A contratação pode ocorrer sem a frequência à escola, desde que o aprendiz já tenha concluído o ensino fundamental.</p><p><b>Jornada (Art. 432)</b></p><ul><li><b class=\"pista\">Regra:</b> até <b>6 horas</b> diárias, <b>vedadas</b> a prorrogação e a compensação.</li><li><b class=\"pista\">Já concluiu o ensino fundamental:</b> até <b>8 horas</b>, se nelas forem computadas as horas de aprendizagem teórica.</li></ul><p><b>Cota (Art. 429)</b></p><ul><li>De <b>5% a 15%</b> dos trabalhadores cujas funções demandem formação profissional.</li><li><b class=\"pista\">Fração no cálculo:</b> dá lugar a <b>um aprendiz</b>.</li><li><b class=\"pista\">Atividades desportivas:</b> podem receber até <b>10% da cota</b>.</li><li><b class=\"pista\">Entidade sem fins lucrativos de educação profissional:</b> o limite <b>não se aplica</b>.</li></ul><p><b>Extinção antecipada (Art. 433)</b></p><ul><li>Desempenho insuficiente ou inadaptação.</li><li>Falta disciplinar grave.</li><li>Ausência injustificada à escola que implique <b>perda do ano letivo</b>.</li><li>A <b>pedido</b> do aprendiz.</li></ul><p class=\"obs\"><b>Cuidado.</b> Nessas hipóteses não se aplicam as indenizações dos arts. 479 e 480 da CLT. O desempenho insuficiente não extingue o contrato do aprendiz com deficiência que estava sem os recursos de acessibilidade e apoio necessários.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Interrupção, suspensão, prescrição total"
+     },
+     "html": "<p><b>Parcial ou total, nos casos do TST</b></p><table class=\"esq\"><tbody><tr><td>Prescrição parcial</td><td>Prescrição total</td></tr><tr><td>Equiparação salarial (Súmula 6, IX)</td><td>Reenquadramento (Súmula 275, II)</td></tr><tr><td>Desvio de função (Súmula 275, I)</td><td>Horas extras pré-contratadas do bancário, 5 anos da supressão (Súmula 199, II)</td></tr><tr><td><b>Diferenças</b> de complementação de aposentadoria (Súmula 327)</td><td>Complementação de aposentadoria <b>jamais recebida</b>, 2 anos do fim do contrato (Súmula 326)</td></tr><tr><td>Gratificação semestral congelada (Súmula 373)</td><td>Supressão ou alteração de comissões (OJ 175 da SDI-1)</td></tr></tbody></table><p class=\"obs\"><b>Súmula 294.</b> Foi cancelada em 30/06/2025. A regra continua no art. 11, § 2º, da CLT.</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Garantia de emprego da gestante"
+     },
+     "confere": "151:1rjnjc7",
+     "html": "<ul><li>Da <b>confirmação da gravidez</b> até <b>5 meses</b> após o parto.</li><li>Passado o período, restam <b>salários e demais direitos</b>.</li><li>O desconhecimento da gravidez pelo empregador <b>não afasta</b> a indenização.</li><li><b class=\"pista\">Cláusula em que a gestante renuncia à garantia ou transaciona sobre ela:</b> é <b>nula</b> (OJ 30 da SDC).</li></ul>",
+     "flex": true
     }
    ]
   }
@@ -13055,6 +13291,20 @@
       "texto": "Parcerias com organizações da sociedade civil"
      },
      "soma": 5
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-Resumos qconcursos DA",
+   "titulo": "DA: quando não há diária e prazos para devolver diária e ajuda de custo",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Indenizações (Arts. 49"
+     },
+     "html": "<p><b>Quando não há diária (Art. 58)</b></p><ul><li>O deslocamento é <b>exigência permanente</b> do cargo.</li><li>O deslocamento é na mesma <b>região metropolitana</b> ou área equivalente, <b>salvo se houver pernoite</b> fora da sede.</li></ul><p><b>Prazo para devolver</b></p><ul><li><b class=\"pista\">Recebeu diária e não se afastou da sede:</b> tudo, em <b>5 dias</b>.</li><li><b class=\"pista\">Voltou antes do previsto:</b> o <b>excesso</b>, em <b>5 dias</b>.</li><li><b class=\"pista\">Ajuda de custo e não se apresentou na nova sede, sem justificativa:</b> em <b>30 dias</b>.</li></ul>"
     }
    ]
   }
