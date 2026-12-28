@@ -3284,6 +3284,7 @@ function ritmosHtml(){
 // ---------- Desempenho: acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
 let acBase = {}, acCapturas = null, acErrosCache = null, acErrosLoading = false;
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
+const AC_FORA = ['Q3214714'];   // desconsideradas a pedido (redação ambígua): nem erro nem respondida
 const AC_TIPOS = ['Lei seca','Jurisprudência','Doutrina'];
 function acPct(n, t){ return t ? +(n/t*100).toFixed(1) : 0; }
 const AC_TIPO_COR = { 'Lei seca':'#305496', 'Doutrina':'#E67E22', 'Jurisprudência':'#2A9D8F' };
@@ -3295,7 +3296,7 @@ function acCarregarErros(){
   const tipos = {};
   const pCap = fetch(WEBAPP_URL + '?action=capturas&limite=5000&ak=' + encodeURIComponent(accessKey())).then(r=>r.json()).then(j=>{
     (j && j.capturas || []).forEach(c=>{ if(!c.codigo) return; if(c.tipo) tipos[c.codigo] = c.tipo; });
-    acCapturas = j && j.capturas || [];
+    acCapturas = (j && j.capturas || []).filter(c=>!AC_FORA.includes(c.codigo));
   }).catch(()=>{});
   const pDados = fetch('compilado/dados-erros.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   // total de questões de cada caderno (e de cada lei › capítulo nele): base das porcentagens
