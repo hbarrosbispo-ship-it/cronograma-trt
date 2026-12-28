@@ -1411,7 +1411,7 @@ const PLANO_REVISAO = [
 {"rid":"u055","de":"t492","date":"16/12/2026","mins":11,"amount":5},
 {"rid":"u056","de":"t493","date":"11/12/2026","mins":9,"amount":4},
 {"rid":"u057","de":"t614","date":"28/12/2026","mins":29,"amount":21},
-{"rid":"u058","de":"t635","date":"27/12/2026","mins":44,"amount":17},
+{"rid":"u058","de":"t635","date":"27/12/2026","mins":41,"amount":16},
 {"rid":"u059","de":"t636","date":"24/12/2026","mins":18,"amount":11},
 {"rid":"u060","de":"t637","date":"30/12/2026","mins":15,"amount":6},
 {"rid":"u061","de":"t438","date":"27/12/2026","mins":50,"desc":"Estudo de Caso FCC: TRT-15 (2018) AJAJ, questão 1, 30 linhas","bib":"estudos-de-caso-fcc"},
@@ -3284,7 +3284,7 @@ function ritmosHtml(){
 // ---------- Desempenho: acertos e erros (semana a semana; tipo de conteúdo e onde mais erra) ----------
 let acBase = {}, acCapturas = null, acErrosCache = null, acErrosLoading = false;
 const AC_COR = { certeza:'#2E9E5B', duvida:'#F0B429', erro:'#D64545' };
-const AC_FORA = ['Q3214714'];   // desconsideradas a pedido (redação ambígua): nem erro nem respondida
+const AC_FORA = ['Q3214714', 'Q3170813'];   // desconsideradas a pedido (redação ambígua; repetida da Q3233084): nem erro nem respondida
 const AC_TIPOS = ['Lei seca','Jurisprudência','Doutrina'];
 function acPct(n, t){ return t ? +(n/t*100).toFixed(1) : 0; }
 const AC_TIPO_COR = { 'Lei seca':'#305496', 'Doutrina':'#E67E22', 'Jurisprudência':'#2A9D8F' };
