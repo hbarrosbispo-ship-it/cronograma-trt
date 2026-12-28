@@ -17903,6 +17903,231 @@
      "flex": true
     }
    ]
+  },
+  {
+   "id": "2026-12-28-PORT-passo-a-passo",
+   "titulo": "Português: passo a passo geral e por capítulo, guia das classes de palavras com treino e resolução nova da Q3288314",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Morfologia e sintaxe"
+     },
+     "html": "<h3>Passo a passo para qualquer questão de Português</h3><p>Use quando não souber por onde começar. A ordem é sempre a mesma.</p><ol><li><b>O que pedem?</b> Só há quatro pedidos. O que a palavra <b>é</b> (classe), o que ela <b>faz</b> (função), que <b>ideia</b> traz (sentido) ou o que <b>entra no lugar</b> dela (troca).</li><li><b>Volte à frase.</b> Sublinhe o verbo. Olhe a palavra que vem antes e a que vem depois do termo sublinhado.</li><li><b>Faça o teste antes de ler as opções.</b> O teste é sempre uma troca. Para classe, use 1.3 a 1.5. Para função, 1.9. Para sentido e troca de conjunção, o capítulo 4.</li><li><b>Diga a resposta com suas palavras.</b> Basta algo como \"é relativo\" ou \"é causa\".</li><li><b>Parta cada opção em duas.</b> Quase toda opção tem um <b>nome</b> e uma <b>explicação</b>. Nome errado, risque sem ler o resto. Nome certo, confira a explicação.</li><li><b>Ponha na frase a que sobrou.</b> Se o sentido continuou igual, marque.</li></ol><p><b>O passo a passo funcionando</b></p><p>\"Os peritos <span class=\"tqs\">que</span> assinaram o laudo foram ouvidos.\" O que é o \"que\"?</p><ul><li><b class=\"pista\">Pedido:</b> querem saber o que a palavra <b>é</b>. É classe.</li><li><b class=\"pista\">Vizinhos:</b> antes vem \"peritos\", um nome. Depois vem \"assinaram\", um verbo.</li><li><b class=\"pista\">Teste:</b> \"os peritos <b>os quais</b> assinaram\". Coube.</li><li><b class=\"pista\">Resposta:</b> pronome relativo. Agora, sim, leia as opções e risque as que trazem outro nome.</li></ul><p class=\"obs\"><b>Se a opção tem um nome que você não conhece.</b> Procure o nome em 1.6. Lá está a troca que prova se ele serve.</p><p class=\"obs\"><b>Se travou.</b> Vá por eliminação. Risque primeiro os nomes que você sabe testar. Muitas vezes sobra só um.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Morfologia e sintaxe"
+     },
+     "html": "<p><b>Da classe para a função</b></p><p>Descobriu a classe? Ela já limita as funções possíveis.</p><ul><li><b class=\"pista\">Substantivo, ou pronome no lugar dele:</b> sujeito, objeto, predicativo, complemento nominal, agente da passiva, aposto, vocativo.</li><li><b class=\"pista\">Adjetivo:</b> adjunto adnominal se está grudado no nome. Predicativo se há um verbo no meio.</li><li><b class=\"pista\">Artigo, numeral ou pronome ao lado do nome:</b> adjunto adnominal. <span class=\"exq\"><b>Exemplo.</b> \"<b>meus dois</b> processos\".</span></li><li><b class=\"pista\">Advérbio:</b> adjunto adverbial.</li><li><b class=\"pista\">Preposição e conjunção:</b> <b>nenhuma</b>. Elas só ligam.</li><li><b class=\"pista\">Pronome relativo:</b> liga <b>e</b> tem função. É o único que faz as duas coisas (3.1).</li></ul>"
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Classes de palavras"
+     },
+     "confere": "796:ii4og0",
+     "html": "<p>Não decore definição. Parte das classes é <b>lista fechada</b>, que se reconhece de olho. O resto se descobre com um teste.</p><p><b>Primeiro, veja se está numa lista</b></p><ul><li><b class=\"pista\">Artigo:</b> o, a, os, as, um, uma, uns, umas, <b>antes de nome</b>. <span class=\"exq\"><b>Exemplo.</b> <b>o</b> prazo, <b>uma</b> dúvida.</span></li><li><b class=\"pista\">Preposição:</b> a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre. Vem antes de nome ou de verbo em -r. <span class=\"exq\"><b>Exemplo.</b> saiu <b>por</b> medo, saiu <b>para</b> comer.</span></li><li><b class=\"pista\">Conjunção:</b> e, mas, ou, porque, se, quando, embora. Em geral liga orações, e depois dela vem verbo conjugado. <span class=\"exq\"><b>Exemplo.</b> saiu <b>porque</b> choveu.</span></li><li><b class=\"pista\">Pronome:</b> eu, me, seu, este, isso, que, alguém, tudo. Fica no lugar do nome ou o acompanha. Os seis tipos estão em 1.4. <span class=\"exq\"><b>Exemplo.</b> <b>ela</b> saiu, <b>nossa</b> casa.</span></li><li><b class=\"pista\">Numeral:</b> quantidade ou ordem. <span class=\"exq\"><b>Exemplo.</b> <b>dois</b> réus, <b>segundo</b> réu.</span></li></ul><p><b>Não está em lista? Teste nesta ordem</b></p><ol><li><b>Verbo.</b> Muda com ontem, hoje e amanhã. <span class=\"exq\"><b>Exemplo.</b> ele <b>julgou</b>, <b>julga</b>, <b>julgará</b>.</span></li><li><b>Substantivo.</b> Aceita <b>o</b> ou <b>a</b> antes e dá nome a algo. <span class=\"exq\"><b>Exemplo.</b> o medo, a dúvida.</span></li><li><b>Adjetivo.</b> Diz como o nome é e muda com ele. <span class=\"exq\"><b>Exemplo.</b> prazo curt<b>o</b>, prazos curt<b>os</b>.</span></li><li><b>Advérbio.</b> Diz como, quando, onde ou quanto e <b>nunca muda</b>. <span class=\"exq\"><b>Exemplo.</b> ela falou <b>baixo</b>, elas falaram <b>baixo</b>.</span></li></ol><p class=\"obs\"><b>Adjetivo ou advérbio.</b> Passe a frase para o plural. Mudou junto, é adjetivo. Ficou parado, é advérbio. \"A ré saiu <b>calma</b>, as rés saíram <b>calmas</b>\" é adjetivo. \"A ré falou <b>alto</b>, as rés falaram <b>alto</b>\" é advérbio.</p><p class=\"obs\"><b>Preposição ou conjunção.</b> Olhe o que vem depois. Nome ou verbo em -r, preposição. Verbo conjugado, conjunção. \"<b>Desde</b> ontem\" e \"<b>desde que</b> chegou\".</p><p><b>As que a banca troca</b></p><ul><li><b class=\"pista\">Meio:</b> valeu <b>um pouco</b>, não muda. Valeu <b>metade</b>, muda. <span class=\"exq\"><b>Exemplo.</b> <b>meio</b> cansada, <b>meia</b> hora.</span></li><li><b class=\"pista\">Bastante:</b> troque por muito. Deu <b>muito</b>, não muda. Deu <b>muitos</b>, vai ao plural. <span class=\"exq\"><b>Exemplo.</b> <b>bastante</b> cansados, <b>bastantes</b> provas.</span></li><li><b class=\"pista\">Certo:</b> antes do nome é pronome, depois é adjetivo. <span class=\"exq\"><b>Exemplo.</b> <b>certo</b> dia, dia <b>certo</b>.</span></li><li><b class=\"pista\">Segundo:</b> valeu <b>conforme</b>, é conjunção. Valeu ordem, é numeral. <span class=\"exq\"><b>Exemplo.</b> <b>segundo</b> disse a lei, <b>segundo</b> réu.</span></li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Derivação imprópria"
+     },
+     "html": "<h3>Pronomes: os seis tipos e como separar um do outro</h3><p>É pronome a palavra que <b>substitui</b> o nome (\"<b>ela</b> saiu\") ou o <b>acompanha sem dizer como ele é</b> (\"<b>esta</b> casa\"). Se diz como o nome é (\"casa <b>antiga</b>\"), é adjetivo.</p><p><b>Pergunte o que a palavra faz</b></p><table class=\"esq\"><tbody><tr><td>Tipo</td><td>O que faz</td><td>Palavras</td><td>Exemplo</td></tr><tr><td>Pessoal</td><td>indica a pessoa</td><td>eu, ele, nós, me, te, se, nos, o, a, lhe, mim, si</td><td>\"Entreguei-<b>lhe</b>.\"</td></tr><tr><td>Possessivo</td><td>diz de quem é</td><td>meu, teu, seu, nosso, vosso</td><td>\"<b>Seu</b> recurso.\"</td></tr><tr><td>Demonstrativo</td><td>aponta</td><td>este, esse, aquele, isto, isso, aquilo</td><td>\"<b>Esse</b> prazo.\"</td></tr><tr><td>Relativo</td><td>retoma o nome de trás e abre outra oração</td><td>que, o qual, quem, onde, cujo, quanto</td><td>\"O prazo <b>que</b> venceu.\"</td></tr><tr><td>Interrogativo</td><td>pergunta</td><td>que, quem, qual, quanto</td><td>\"<b>Quem</b> recorreu?\"</td></tr><tr><td>Indefinido</td><td>fala de modo vago</td><td>alguém, ninguém, tudo, nada, algum, todo, outro, cada, qualquer</td><td>\"<b>Alguém</b> recorreu.\"</td></tr></tbody></table><p><b>Relativo ou demonstrativo</b></p><ol><li>Troque por <b>o qual, a qual</b>. Coube, é relativo.</li><li>Não coube? Troque por <b>esse, aquele</b> ou <b>isso, aquilo</b>. Coube, é demonstrativo.</li></ol><ul><li><b class=\"pista\">Relativo:</b> precisa de um nome atrás e de um verbo na frente. <span class=\"exq\"><b>Exemplo.</b> \"O prazo <b>que</b> venceu ontem\" = o qual venceu.</span></li><li><b class=\"pista\">Demonstrativo:</b> só aponta. Não abre outra oração. <span class=\"exq\"><b>Exemplo.</b> \"<b>Esse</b> prazo venceu ontem.\"</span></li></ul><p class=\"obs\"><b>Corte.</b> \"Que\" <b>não</b> está na lista dos demonstrativos. Opção que chama o \"que\" de demonstrativo, risque.</p><p class=\"obs\"><b>Cuidado com \"retoma\".</b> O demonstrativo também pode retomar. \"Ele mentiu. <b>Isso</b> pesou.\" Por isso a palavra \"retoma\" na opção não prova nada. Quem prova é a troca.</p><p class=\"obs\"><b>O que, juntos.</b> São duas palavras. Em \"Não entendi <b>o que</b> ele disse\", leia \"<b>aquilo o qual</b> ele disse\". O \"o\" é demonstrativo e o \"que\" é relativo.</p><p class=\"obs\"><b>Outros demonstrativos.</b> Mesmo, próprio, tal e semelhante também são, quando valem idêntico, em pessoa ou esse. \"A <b>própria</b> juíza ligou.\"</p><h3>Palavras que mudam de classe: que, o, a, se, onde, muito</h3><p>Com estas, a lista não basta. Quem decide é a troca que cabe <b>naquela frase</b>.</p><p><b>Que</b></p><ul><li><b class=\"pista\">Cabe o qual:</b> pronome relativo. <span class=\"exq\"><b>Exemplo.</b> \"O laudo <b>que</b> li\" = o qual li.</span></li><li><b class=\"pista\">Ele e o resto viram isso:</b> conjunção integrante. <span class=\"exq\"><b>Exemplo.</b> \"Sei <b>que</b> perdeu\" = sei isso.</span></li><li><b class=\"pista\">Tem tão, tanto, tal antes:</b> conjunção de consequência. <span class=\"exq\"><b>Exemplo.</b> \"Falou tanto <b>que</b> cansou.\"</span></li><li><b class=\"pista\">Tem mais, menos, melhor antes:</b> conjunção de comparação. <span class=\"exq\"><b>Exemplo.</b> \"Mais rápido <b>que</b> o outro.\"</span></li><li><b class=\"pista\">Cabe pois:</b> conjunção explicativa. <span class=\"exq\"><b>Exemplo.</b> \"Corra, <b>que</b> é tarde.\"</span></li><li><b class=\"pista\">Pergunta:</b> pronome interrogativo. <span class=\"exq\"><b>Exemplo.</b> \"<b>Que</b> prazo é esse?\"</span></li><li><b class=\"pista\">Cabe muito ou quão, antes de adjetivo:</b> advérbio. <span class=\"exq\"><b>Exemplo.</b> \"<b>Que</b> bonito!\"</span></li></ul><p><b>O, a, os, as</b></p><ul><li><b class=\"pista\">Antes de nome:</b> artigo. <span class=\"exq\"><b>Exemplo.</b> \"<b>o</b> réu\".</span></li><li><b class=\"pista\">Cabe ele, ela:</b> pronome pessoal, objeto direto. <span class=\"exq\"><b>Exemplo.</b> \"Viu-<b>o</b>\" = viu ele.</span></li><li><b class=\"pista\">Cabe aquele, aquilo:</b> pronome demonstrativo. Costuma vir antes de \"que\" ou \"de\". <span class=\"exq\"><b>Exemplo.</b> \"<b>Os</b> que faltaram\" = aqueles que faltaram.</span></li><li><b class=\"pista\">Só a, antes de verbo em -r ou no lugar de para:</b> preposição. <span class=\"exq\"><b>Exemplo.</b> \"Começou <b>a</b> ler\", \"foi <b>a</b> Belém\".</span></li></ul><p><b>Se</b></p><ul><li><b class=\"pista\">Cabe caso:</b> conjunção de condição. <span class=\"exq\"><b>Exemplo.</b> \"<b>Se</b> vier, avise.\"</span></li><li><b class=\"pista\">Ele e o resto viram isso:</b> conjunção integrante. <span class=\"exq\"><b>Exemplo.</b> \"Não sei <b>se</b> vem.\"</span></li><li><b class=\"pista\">Grudado ao verbo:</b> pronome. Os papéis dele estão em 6.3. <span class=\"exq\"><b>Exemplo.</b> \"Vendem-<b>se</b> casas.\"</span></li></ul><p><b>Onde, muito, mesmo</b></p><ul><li><b class=\"pista\">Onde, com lugar antes:</b> pronome relativo, vale em que. <span class=\"exq\"><b>Exemplo.</b> \"A vara <b>onde</b> trabalho.\"</span></li><li><b class=\"pista\">Onde, em pergunta:</b> advérbio. <span class=\"exq\"><b>Exemplo.</b> \"<b>Onde</b> trabalha?\"</span></li><li><b class=\"pista\">Muito, pouco, com nome:</b> pronome indefinido, varia. <span class=\"exq\"><b>Exemplo.</b> \"<b>muitas</b> provas\".</span></li><li><b class=\"pista\">Muito, pouco, com verbo ou adjetivo:</b> advérbio, não varia. <span class=\"exq\"><b>Exemplo.</b> \"<b>muito</b> cansadas\".</span></li><li><b class=\"pista\">Mesmo, valendo próprio ou idêntico:</b> pronome demonstrativo. <span class=\"exq\"><b>Exemplo.</b> \"no <b>mesmo</b> dia\".</span></li><li><b class=\"pista\">Mesmo, valendo embora:</b> indica concessão. <span class=\"exq\"><b>Exemplo.</b> \"<b>Mesmo</b> doente, foi.\"</span></li></ul><h3>Os nomes que aparecem nas opções e a troca que testa cada um</h3><p>Não precisa decorar. Leia a opção, ache o nome na tabela e faça a troca.</p><table class=\"esq\"><tbody><tr><td>A opção diz</td><td>Quer dizer</td><td>Só aceite se</td></tr><tr><td>pronome relativo</td><td>retoma o nome de trás</td><td>couber <b>o qual</b></td></tr><tr><td>oração subordinada adjetiva</td><td>diz como é o nome de trás</td><td>começar por um relativo</td></tr><tr><td>conjunção integrante</td><td>só liga, não retoma nada</td><td>ela e o resto virarem <b>isso</b></td></tr><tr><td>oração subordinada substantiva</td><td>faz papel de nome</td><td>ela inteira virar <b>isso</b></td></tr><tr><td>oração subordinada adverbial</td><td>indica causa, tempo, condição</td><td>couber <b>porque, quando, se, embora, para que</b></td></tr><tr><td>conjunção aditiva</td><td>soma</td><td>couber <b>e também</b></td></tr><tr><td>conjunção adversativa</td><td>contrasta</td><td>couber <b>mas</b></td></tr><tr><td>conjunção conclusiva</td><td>conclui</td><td>couber <b>portanto</b></td></tr><tr><td>pronome demonstrativo</td><td>aponta</td><td>couber <b>esse, aquele, isso</b></td></tr><tr><td>advérbio de intensidade</td><td>aumenta ou diminui</td><td>couber <b>muito</b></td></tr><tr><td>pronome apassivador</td><td>é o se da voz passiva</td><td>a frase virar com <b>foi</b> + particípio</td></tr><tr><td>índice de indeterminação</td><td>é o se que esconde quem fez</td><td>a frase <b>não</b> virar com foi, e o verbo estiver no singular</td></tr><tr><td>oração reduzida</td><td>oração sem conjunção</td><td>o verbo terminar em <b>-r, -ndo, -do</b></td></tr><tr><td>locução</td><td>duas ou mais palavras que valem por uma</td><td>der para trocar por <b>uma só</b></td></tr></tbody></table><p class=\"obs\"><b>Os pares que andam juntos.</b> <b>Relativo</b> com <b>adjetiva</b>. <b>Integrante</b> com <b>substantiva</b>. Opção que mistura os pares está errada.</p><h3>Treino: diga a classe antes de abrir a resposta</h3><p>Frases curtas, só para o olho acostumar. Faça a troca de cabeça, responda e depois confira. As que errar são as que vale reler.</p><div class=\"ecq tq\"><p class=\"ec-ref\"><b>Treino</b> · que</p><p>O \"que\" é relativo, integrante, de consequência, de comparação ou interrogativo?</p><div><ol><li>A sentença <span class=\"tqs\">que</span> li era curta.</li><li>Acho <span class=\"tqs\">que</span> a sentença é curta.</li><li>Estava tão cansado <span class=\"tqs\">que</span> dormiu.</li><li>Este prazo é menor <span class=\"tqs\">que</span> aquele.</li><li><span class=\"tqs\">Que</span> documento falta?</li><li>É certo <span class=\"tqs\">que</span> haverá recurso.</li></ol></div><div class=\"ec-gab\"><p class=\"ec-gab-t\">Ver as respostas</p><div class=\"ec-gab-c\"><ol><li><b>Relativo.</b> A sentença <b>a qual</b> li.</li><li><b>Integrante.</b> Acho <b>isso</b>.</li><li><b>Consequência.</b> Tem <b>tão</b> antes.</li><li><b>Comparação.</b> Tem <b>menor</b> antes.</li><li><b>Interrogativo.</b> Está perguntando.</li><li><b>Integrante.</b> <b>Isso</b> é certo.</li></ol></div></div></div><div class=\"ecq tq\"><p class=\"ec-ref\"><b>Treino</b> · o e a</p><p>É artigo, pronome pessoal, pronome demonstrativo ou preposição?</p><div><ol><li><span class=\"tqs\">O</span> perito atrasou.</li><li>O perito chegou, mas ninguém <span class=\"tqs\">o</span> viu.</li><li><span class=\"tqs\">Os</span> que chegaram cedo entraram.</li><li>Voltou <span class=\"tqs\">a</span> estudar.</li><li>Não sei <span class=\"tqs\">o</span> que ele quer.</li><li>Minha pasta é azul e <span class=\"tqs\">a</span> dele é preta.</li></ol></div><div class=\"ec-gab\"><p class=\"ec-gab-t\">Ver as respostas</p><div class=\"ec-gab-c\"><ol><li><b>Artigo.</b> Está antes de nome.</li><li><b>Pessoal.</b> Ninguém viu <b>ele</b>. É objeto direto.</li><li><b>Demonstrativo.</b> <b>Aqueles</b> que chegaram.</li><li><b>Preposição.</b> Vem antes de verbo em -r.</li><li><b>Demonstrativo.</b> Não sei <b>aquilo</b> que ele quer.</li><li><b>Demonstrativo.</b> <b>Aquela</b> dele.</li></ol></div></div></div><div class=\"ecq tq\"><p class=\"ec-ref\"><b>Treino</b> · tipo de pronome</p><p>Pessoal, possessivo, demonstrativo, relativo, interrogativo ou indefinido?</p><div><ol><li><span class=\"tqs\">Aquilo</span> me preocupa.</li><li>A cidade <span class=\"tqs\">onde</span> nasci cresceu.</li><li><span class=\"tqs\">Ninguém</span> recorreu.</li><li>O autor <span class=\"tqs\">cujo</span> pedido foi negado recorreu.</li><li>Contaram-<span class=\"tqs\">me</span> a verdade.</li><li><span class=\"tqs\">Nossa</span> audiência foi adiada.</li></ol></div><div class=\"ec-gab\"><p class=\"ec-gab-t\">Ver as respostas</p><div class=\"ec-gab-c\"><ol><li><b>Demonstrativo.</b> Aponta.</li><li><b>Relativo.</b> A cidade <b>na qual</b> nasci.</li><li><b>Indefinido.</b> Fala de modo vago.</li><li><b>Relativo.</b> Retoma autor e indica posse, o pedido <b>do autor</b>.</li><li><b>Pessoal.</b> Contaram <b>a mim</b>.</li><li><b>Possessivo.</b> Diz de quem é.</li></ol></div></div></div><div class=\"ecq tq\"><p class=\"ec-ref\"><b>Treino</b> · substantivo, adjetivo, advérbio, verbo</p><p>Qual é a classe?</p><div><ol><li>As testemunhas falaram <span class=\"tqs\">rápido</span>.</li><li>Foram depoimentos <span class=\"tqs\">rápidos</span>.</li><li>O <span class=\"tqs\">atraso</span> custou caro.</li><li>Eu sempre <span class=\"tqs\">atraso</span>.</li><li>Havia <span class=\"tqs\">muitas</span> dúvidas.</li><li>Elas estavam <span class=\"tqs\">muito</span> atentas.</li></ol></div><div class=\"ec-gab\"><p class=\"ec-gab-t\">Ver as respostas</p><div class=\"ec-gab-c\"><ol><li><b>Advérbio.</b> Diz como falaram e não foi ao plural.</li><li><b>Adjetivo.</b> Acompanha o plural de depoimentos.</li><li><b>Substantivo.</b> Tem <b>o</b> antes.</li><li><b>Verbo.</b> Ontem <b>atrasei</b>, amanhã <b>atrasarei</b>.</li><li><b>Pronome indefinido.</b> Acompanha um nome e varia.</li><li><b>Advérbio.</b> Aumenta o adjetivo e não varia.</li></ol></div></div></div><div class=\"ecq tq\"><p class=\"ec-ref\"><b>Treino</b> · agora a função</p><p>Primeiro a classe, depois o que o termo faz na frase.</p><div><ol><li>Sobraram <span class=\"tqs\">vagas</span>.</li><li>Abriram <span class=\"tqs\">vagas</span>.</li><li>O réu parecia <span class=\"tqs\">aflito</span>.</li><li>O réu <span class=\"tqs\">aflito</span> saiu.</li><li>O réu saiu <span class=\"tqs\">cedo</span>.</li><li>O réu <span class=\"tqs\">que</span> saiu voltou.</li></ol></div><div class=\"ec-gab\"><p class=\"ec-gab-t\">Ver as respostas</p><div class=\"ec-gab-c\"><ol><li>Substantivo, <b>sujeito</b>. As vagas sobraram.</li><li>Substantivo, <b>objeto direto</b>. Abriram o quê?</li><li>Adjetivo, <b>predicativo</b>. Há um verbo de ligação no meio.</li><li>Adjetivo, <b>adjunto adnominal</b>. Está grudado no nome.</li><li>Advérbio, <b>adjunto adverbial</b>. Diz quando.</li><li>Pronome relativo, <b>sujeito</b>. Troque pelo nome, \"o réu saiu\".</li></ol></div></div></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sujeito: como achar"
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>Ache o <b>verbo</b> da oração em que está o termo.</li><li>O termo responde \"o que?\" ou \"quem?\" <b>antes</b> do verbo? É sujeito (2.1).</li><li>Responde <b>depois</b>, sem preposição? É objeto direto (2.3). Com preposição que o verbo pede? É objeto indireto (2.4).</li><li>É uma característica ligada por ser, estar, ficar, parecer? É predicativo (2.5).</li><li>Quem pede o termo é um <b>nome</b>, e não o verbo? É adjunto adnominal ou complemento nominal (2.6).</li><li>Só diz quando, onde ou como? É adjunto adverbial (2.7).</li></ol>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "O que o pronome relativo faz"
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>Troque por <b>o qual</b>. Só siga se couber, porque aí é relativo mesmo (3.1).</li><li>Vá ao <b>verbo que vem depois</b> e veja que preposição ele pede. Ela vem antes do pronome (3.2).</li><li>Há ideia de <b>posse</b> entre o nome de trás e o da frente? Só serve cujo (3.3).</li></ol>"
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Coordenação e subordinação"
+     },
+     "confere": "452:87sw0r",
+     "html": "<p><b>Passo a passo das questões deste capítulo</b></p><ol><li><b>Leia o pedido</b> e vá ao teste dele, na lista abaixo.</li><li><b>Tampe a conjunção</b> e leia as duas partes da frase. Pergunte o que uma é da outra. Soma, contraste, razão, resultado, condição, tempo ou objetivo?</li><li><b>Teste a palavra simples.</b> Ponha no lugar <b>e, mas, porque, portanto, se, quando, para que, embora</b>. A que mantiver o sentido dá o grupo.</li><li><b>Risque</b> as opções dos outros grupos.</li><li><b>Sobraram duas?</b> Olhe o verbo. Embora, conquanto e ainda que pedem subjuntivo (\"embora <b>seja</b>\"). Mas, porém e contudo, não (\"mas <b>é</b>\"). Fica a que entra sem mexer no resto da frase.</li></ol><p><b>O pedido e o teste</b></p><ul><li><b class=\"pista\">\"Pode ser substituído por\":</b> ache o grupo da conjunção (4.2 e 4.3).</li><li><b class=\"pista\">\"Expressa ideia de\":</b> ponha a palavra simples no lugar (4.3). Se não há conjunção, ponha você uma (4.5).</li><li><b class=\"pista\">\"O termo que\" é, exerce ou introduz:</b> troque por <b>o qual</b> e depois por <b>isso</b> (4.7).</li><li><b class=\"pista\">\"Mesma função da oração\":</b> troque por <b>isso</b> e veja onde ele fica (4.6).</li><li><b class=\"pista\">\"Redação alternativa\" ou \"em um único período\":</b> primeiro a relação entre as ideias, depois os erros de gramática (capítulo 12).</li></ul><p class=\"obs\"><b>Duas palavras que confundem.</b> <b>Oração</b> é cada pedaço com um verbo. <b>Período</b> é a frase inteira, até o ponto. Dois verbos, duas orações.</p><p><b>Coordenação ou subordinação</b></p><p>Quase nunca se pede o nome puro. Se pedirem, conte os verbos e faça o teste.</p><ul><li><b class=\"pista\">Separa e as duas ficam em pé:</b> coordenação. <span class=\"exq\"><b>Exemplo.</b> \"Estudou <b>e</b> passou.\"</span></li><li><b class=\"pista\">Uma fica solta sem a outra:</b> subordinação. <span class=\"exq\"><b>Exemplo.</b> \"Passou <b>porque estudou</b>.\"</span></li></ul><p><b>Qual subordinada é</b></p><ul><li><b class=\"pista\">Vira \"isso\":</b> substantiva. <span class=\"exq\"><b>Exemplo.</b> \"Quero <b>que venha</b>\" = quero isso.</span></li><li><b class=\"pista\">Tem \"que\" que vira \"o qual\":</b> adjetiva. <span class=\"exq\"><b>Exemplo.</b> \"O aluno <b>que estuda</b>\" = o qual estuda.</span></li><li><b class=\"pista\">Indica causa, tempo, condição:</b> adverbial. <span class=\"exq\"><b>Exemplo.</b> \"Saiu <b>quando anoiteceu</b>.\"</span></li></ul><p class=\"obs\"><b>Macete.</b> <b>Isso</b> é substantiva, <b>o qual</b> é adjetiva, <b>o resto</b> é adverbial.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conjunções coordenativas"
+     },
+     "confere": "678:1vkfcag",
+     "html": "<p>A questão pede para <b>trocar</b> a conjunção. Descubra o grupo da sublinhada e procure outra do <b>mesmo grupo</b>.</p><ul><li><b class=\"pista\">Mas:</b> porém, contudo, todavia, entretanto, no entanto, não obstante.</li><li><b class=\"pista\">Porque:</b> <b>porquanto</b>, pois (antes do verbo), já que, visto que.</li><li><b class=\"pista\">Portanto:</b> logo, por isso, por conseguinte, pois (depois do verbo).</li><li><b class=\"pista\">E:</b> nem, bem como, não só... mas também.</li><li><b class=\"pista\">Ou:</b> ora... ora, quer... quer.</li></ul><p><b>Faça assim</b></p><ol><li>Troque a sublinhada pela palavra em destaque de cada grupo, <b>mas, porque, portanto, e, ou</b>.</li><li>A que couber dá o grupo.</li><li>Marque a opção que está nesse grupo.</li></ol><p class=\"obs\"><b>Isca 1.</b> <b>POR</b>quanto = <b>POR</b>que. <b>CON</b>quanto = <b>CON</b>cessão, embora. A FCC gosta de pôr os dois nas opções.</p><p class=\"obs\"><b>Isca 2.</b> <b>Embora</b> também contrasta, mas não substitui <b>contudo</b>. Embora pede outro verbo, \"embora se trat<b>e</b>\".</p><p class=\"obs\"><b>Portanto ou porque.</b> O que vem depois é a <b>razão</b>? É porque. É o <b>resultado</b>? É portanto.</p><p><b>Se pedirem a oposição mais fraca, \"atenuada\"</b></p><p><b>Mas</b> destaca o contraste. <b>Embora</b> enfraquece. A troca é essa, mas a conjunção <b>muda de lado</b>.</p><ol><li>Ache o que vinha depois do <b>mas</b>. É a ideia principal e continua sem conjunção.</li><li>Ponha <b>embora</b> ou <b>se bem que</b> na outra parte.</li><li>Passe o verbo dela para o subjuntivo.</li></ol><ul><li><b class=\"pista\">Original:</b> \"O prazo é curto, <b>mas</b> dá para cumprir.\"</li><li><b class=\"pista\">Atenuada:</b> \"<b>Embora</b> o prazo <b>seja</b> curto, dá para cumprir.\"</li></ul><p class=\"obs\"><b>A isca.</b> \"Dá para cumprir, <b>entretanto</b> o prazo é curto.\" Continua com oposição forte e ainda inverte a ideia principal.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Palavras que mudam de sentido"
+     },
+     "confere": "733:41ke7t",
+     "html": "<p>Com estas palavras, a lista não resolve. Faça a troca indicada na tabela.</p><table class=\"esq\"><tbody><tr><td>Palavra</td><td>Sentido</td><td>Como reconhecer</td></tr><tr><td>pois</td><td>explicação</td><td>antes do verbo (\"Corra, <b>pois</b> é tarde\")</td></tr><tr><td>pois</td><td>conclusão</td><td>depois do verbo, entre vírgulas (\"É tarde; corra, <b>pois</b>\")</td></tr><tr><td>como</td><td>causa</td><td>no início da frase, = já que (\"<b>Como</b> choveu, fiquei\")</td></tr><tr><td>como</td><td>comparação</td><td>= igual a (\"Corre <b>como</b> um atleta\")</td></tr><tr><td>como</td><td>conformidade</td><td>= conforme (\"Fiz <b>como</b> pediram\")</td></tr><tr><td>se</td><td>condição</td><td>= caso (\"<b>Se</b> chover, fico\")</td></tr><tr><td>se</td><td>integrante</td><td>a oração vira isso (\"Não sei <b>se</b> choveu\")</td></tr><tr><td>desde que</td><td>condição</td><td>verbo no subjuntivo (\"desde que <b>estude</b>\")</td></tr><tr><td>desde que</td><td>tempo</td><td>verbo no indicativo (\"desde que <b>chegou</b>\")</td></tr><tr><td>não obstante</td><td>adversidade</td><td>verbo no indicativo, = porém</td></tr><tr><td>não obstante</td><td>concessão</td><td>verbo no subjuntivo ou infinitivo, = apesar de</td></tr></tbody></table><p class=\"obs\"><b>Desde que.</b> Olhe só o verbo. \"Desde que <b>estude</b>\" é condição. \"Desde que <b>chegou</b>\" é tempo.</p><p class=\"obs\"><b>Pois.</b> <b>Antes</b> do verbo é porque. <b>Depois</b> do verbo é portanto.</p><p class=\"obs\"><b>Quando mais não fosse.</b> O \"quando\" aí não é tempo. A expressão vale \"se não houvesse outra razão\". A FCC já aceitou trocá-la por <b>até mesmo</b>.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sentido sem conjunção"
+     },
+     "confere": "776:12w9i96",
+     "html": "<p>A questão mostra uma oração sem conjunção e pergunta que ideia ela traz. <b>Ponha você a conjunção</b> e veja qual cabe.</p><p><b>Pela forma, já dá para prever</b></p><ul><li><b class=\"pista\">Por + verbo em -r:</b> <b>causa</b>. <span class=\"exq\"><b>Exemplo.</b> \"<b>Por ter</b> aprendido, ajudava\" = já que aprendeu.</span></li><li><b class=\"pista\">Para + verbo em -r:</b> <b>finalidade</b>. <span class=\"exq\"><b>Exemplo.</b> \"Correu <b>para chegar</b>.\"</span></li><li><b class=\"pista\">Ao + verbo em -r:</b> <b>tempo</b>. <span class=\"exq\"><b>Exemplo.</b> \"<b>Ao chegar</b>, sentou\" = quando chegou.</span></li><li><b class=\"pista\">Apesar de ou mesmo:</b> <b>concessão</b>. <span class=\"exq\"><b>Exemplo.</b> \"<b>Mesmo estando</b> doente, foi.\"</span></li><li><b class=\"pista\">-ado, -ido no começo ou entre vírgulas:</b> em geral <b>tempo</b>. <span class=\"exq\"><b>Exemplo.</b> \"<b>Encerrada</b> a sessão, saiu\" = depois que encerrou.</span></li><li><b class=\"pista\">-ndo:</b> em geral <b>tempo</b>, às vezes causa ou condição. <span class=\"exq\"><b>Exemplo.</b> \"<b>Lendo</b> o processo, achou o erro\" = enquanto lia.</span></li><li><b class=\"pista\">-sse no começo:</b> <b>condição</b>. <span class=\"exq\"><b>Exemplo.</b> \"<b>Tivesse</b> tempo, viajaria\" = se tivesse.</span></li></ul><p class=\"obs\"><b>Confirme.</b> Teste <b>depois que, porque, se, embora, para que</b>. A frase que mantiver o sentido manda, mesmo que a forma sugira outra coisa.</p><p class=\"obs\"><b>Causa.</b> \"<b>O fato de</b> ter aprendido <b>fez com que</b> ajudasse.\" Encaixou, é causa.</p><p><b>Não + verbo em -ndo</b></p><ol><li>Ponha na ordem comum, com a parte principal primeiro.</li><li>Pergunte se o fato <b>atrapalharia</b> o outro ou se o <b>provoca</b>.</li><li>Atrapalharia e não atrapalhou, é <b>embora</b>. Provocou, é <b>porque</b>.</li></ol><ul><li><b class=\"pista\">Embora:</b> \"<b>Não havendo</b> multa, todos pagaram em dia.\" Pagaram, embora não houvesse multa.</li><li><b class=\"pista\">Porque:</b> \"<b>Não havendo</b> quórum, a sessão foi adiada.\" Foi adiada porque não havia quórum.</li></ul><p class=\"obs\"><b>Por que não é \"se\".</b> <b>Se</b> traz hipótese, algo que pode ou não acontecer. Quando a frase conta um fato certo, risque \"se\" e \"quando\".</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Orações adjetivas"
+     },
+     "confere": "380:1lqltdk",
+     "html": "<p><b>Perguntaram o que é o \"que\"? Faça assim</b></p><ol><li><b>Olhe a palavra de trás.</b> Se for nome, desconfie de relativo. Se for verbo, como disse, sei, quero, desconfie de integrante.</li><li><b>Troque o \"que\" por o qual, a qual, os quais, as quais.</b> Coube, é pronome relativo. Pare aqui.</li><li><b>Não coube?</b> Troque o \"que\" e tudo o que vem depois por <b>isso</b>. Coube, é conjunção integrante.</li><li><b>Também não?</b> Veja o que há antes. Tão ou tanto, consequência. Mais ou menos, comparação.</li><li><b>Diga a oração.</b> Relativo abre oração <b>adjetiva</b>. Integrante abre oração <b>substantiva</b>.</li></ol><p><b>Os passos em duas frases parecidas</b></p><ul><li><b class=\"pista\">\"O juiz ouviu testemunhas que moravam longe\":</b> antes vem um nome. \"Testemunhas <b>as quais</b> moravam longe\" coube. É relativo e a oração é adjetiva, porque diz como são as testemunhas.</li><li><b class=\"pista\">\"O juiz disse que ouviria as testemunhas\":</b> antes vem um verbo. \"Disse o qual ouviria\" não coube. \"Disse <b>isso</b>\" coube. É integrante e a oração é substantiva.</li></ul><p><b>Corte na hora</b></p><ul><li>Opção que chama o \"que\" de <b>demonstrativo</b>. Demonstrativo é este, esse, aquele, isto, isso, aquilo.</li><li>Opção que o chama de <b>advérbio</b>, se não couber <b>muito</b> no lugar.</li><li>Opção que o chama de <b>aditiva</b>, se não couber <b>e</b> no lugar.</li><li>Par trocado, como relativo com substantiva ou integrante com adjetiva.</li></ul><p><b>Se pedirem o tipo de adjetiva</b></p><ul><li><b class=\"pista\">Sem vírgula:</b> re<b>S</b>tritiva, só uma parte. <span class=\"exq\"><b>Exemplo.</b> \"Os alunos <b>que estudaram</b> passaram.\" Só esses.</span></li><li><b class=\"pista\">Com vírgula:</b> expli<b>C</b>ativa, o grupo todo. <span class=\"exq\"><b>Exemplo.</b> \"Os alunos, <b>que estudaram</b>, passaram.\" Todos.</span></li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_resolucao",
+     "questao": "Q3288314",
+     "confere": "225:1wkbpvv",
+     "html": "<p>Resposta: <b>B</b></p><ul><li><b class=\"pista\">Atalho:</b> troque por <b>as quais</b>. Coube, é pronome relativo, e só B diz isso.</li></ul><p><b>Passo a passo</b></p><ol><li><b>Palavra de trás.</b> Antes do \"que\" está \"histórias mais longas\". É um nome.</li><li><b>Troca.</b> \"Histórias mais longas, <b>as quais</b> resultem em livros mais cheios.\" Coube. É relativo.</li><li><b>Oração.</b> \"Que resultem em livros mais cheios\" diz como devem ser as histórias. Caracteriza um nome, então é adjetiva.</li></ol><p><b>Cada opção pelo nome que ela dá</b></p><ul><li><b class=\"pista\">A, demonstrativo:</b> \"que\" não está na lista de este, esse, aquele, isso. Além disso, ele retoma um nome, \"histórias\", e não uma ideia inteira.</li><li><b class=\"pista\">C, advérbio:</b> teria de caber <b>muito</b>. \"Muito resultem\" não existe aqui.</li><li><b class=\"pista\">D, integrante:</b> teria de caber <b>isso</b>. \"Pedem histórias mais longas isso\" não faz sentido. O que se pede já está dito, são as histórias.</li><li><b class=\"pista\">E, aditiva:</b> teria de caber <b>e</b>. \"Pedem histórias, e resultem\" quebra a frase.</li></ul><p class=\"obs\"><b>Memorize:</b> Decore o par. <b>Relativo com adjetiva, integrante com substantiva.</b></p>",
+     "flex": true
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Os três modos"
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>Leia só a <b>terminação</b> dos verbos, não a frase inteira.</li><li>Não sabe o modo? Teste <b>que eu, se eu, quando eu</b>. Coube, é subjuntivo (5.1).</li><li>Pediram o <b>sentido</b> de um tempo? Traduza a descrição do enunciado numa terminação (5.2).</li><li>Pediram <b>correlação</b>, ou trocaram um verbo da frase? Monte os pares, -sse com -ria (5.3).</li><li>É <b>ordem ou pedido</b>? Descubra se é tu ou você (5.5).</li></ol>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem age e quem sofre"
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>Ache quem <b>faz</b> e quem <b>sofre</b> a ação.</li><li>Pediram qual frase <b>admite passiva</b>? Procure a que tem objeto direto (6.1).</li><li>Pediram para <b>transpor</b>? Conte os verbos e copie o tempo no ser (6.2).</li><li>A frase tem <b>se</b>? Tente virar com é ou são + particípio (6.3).</li></ol>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Vírgula: onde entra"
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>Perguntaram se a vírgula está <b>certa</b>? Veja se ela separa sujeito e verbo ou verbo e complemento (7.1).</li><li>Perguntaram se tirá-la <b>muda o sentido</b>? Procure a vírgula antes do \"que\" que vale o qual (7.2).</li></ol>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Partícula \"se\""
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>Sublinhe o verbo. É <b>haver</b> valendo existir, ou <b>fazer</b> com tempo? Singular, acabou (8.4).</li><li>Tem <b>se</b>? Tente virar com são + particípio (8.1).</li><li>Pergunte \"o que?\" <b>antes</b> do verbo. A resposta é o sujeito, esteja onde estiver.</li><li>A resposta tem um <b>verbo</b> dentro? Singular (8.3).</li><li>A resposta é um <b>nome</b>? Combine com a palavra principal dela, sem o que vem depois de \"de\" (8.2).</li><li>Apareceu a maioria, mais de um, nem, ou? Veja a lista (8.5).</li></ol>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Verbos que mudam de sentido"
+     },
+     "html": "<p><b>Por onde começar</b></p><ol><li>O sublinhado é um verbo com ou sem preposição? Veja o <b>sentido</b> dele (9.1) e as regências fixas (9.2).</li><li>É um adjetivo perto de um ou mais nomes? Ache o <b>nome</b> a que ele se refere (9.3).</li><li>É me, te, se, o, lhe perto do verbo? Procure uma palavra que <b>puxe</b> o pronome (9.4).</li></ol>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quando não se usa"
+     },
+     "html": "<p class=\"obs\"><b>Na banca.</b> \"<b>À</b> despeito de\" e \"<b>à</b> partir de\" aparecem no meio de reescritas longas e estão errados. Despeito é masculino e partir é verbo. O certo é <b>a</b> despeito de, <b>a</b> partir de.</p>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Período composto e conjunções"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conjunções coordenativas"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Palavras que mudam de sentido"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sentido sem conjunção"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conectivos que se equivalem"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Concordância com o núcleo"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Conectivo concessivo pede"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Regência, crase e vírgula"
+     },
+     "soma": 2
+    }
+   ]
   }
  ],
  "tudao-leg": [
