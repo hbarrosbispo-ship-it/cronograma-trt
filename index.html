@@ -3364,7 +3364,7 @@ function difPp(a,b){ return Math.round(b)-Math.round(a); }
 // ---------- Desempenho e Estatísticas: Estatísticas, Desempenho (matérias e cadernos), Incidência das questões, Evolução ----------
 const DS_SUBS = { estatisticas:'desSubEstat', matcad:'desSubMatCad', inc:'desSubInc', evolucao:'desSubEvol' };
 const DS_ANTIGAS = { acertos:'matcad', historico:'matcad', materias:'matcad', cadernos:'matcad' };   // nomes das subabas antigas (links e preferência salva)
-let dsCharts = {}, dsSemModo = 'q';
+let dsCharts = {}, dsSemModo = 'q', dsAtual = null;   // dsAtual = subaba aberta: a chegada dos dados do servidor não troca de tela
 const cdAbertas = new Set();   // matérias abertas em Cadernos
 function dsSub(s){ s = DS_ANTIGAS[s] || s; return DS_SUBS[s] ? s : 'estatisticas'; }
 // Cadernos que só refazem questões de outros (gerais por incidência, só as erradas): são revisão e não entram na contagem de cadernos
@@ -3395,7 +3395,7 @@ function dsHoras(){
 }
 function renderDes(){
   const box = document.getElementById('desBox'); if(!box) return;
-  const sub = dsSub(lsGet('desempenhoSub','estatisticas'));
+  const sub = dsSub(dsAtual || lsGet('desempenhoSub','estatisticas'));
   if(sub==='inc') return;   // a incidência é desenhada ao abrir a subaba e guarda o próprio estado
   Object.values(dsCharts).forEach(c=>c.destroy()); dsCharts = {};
   acCarregarErros();
@@ -3854,7 +3854,7 @@ function renderEdital(){
 
 // ---------- Abas ----------
 function activateDesempenhoSub(sub){
-  sub = dsSub(sub);
+  sub = dsAtual = dsSub(sub);
   lsSet('desempenhoSub', sub);
   Object.keys(DS_SUBS).forEach(k=>document.getElementById(DS_SUBS[k]).classList.toggle('active', k===sub));
   document.getElementById('desBox').style.display = sub==='inc' ? 'none' : '';
