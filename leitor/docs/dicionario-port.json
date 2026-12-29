@@ -1,0 +1,1375 @@
+[
+ {
+  "termo": "Substantivo",
+  "formas": [
+   "substantivo",
+   "substantivos"
+  ],
+  "oque": "É a palavra que dá nome a pessoas, coisas, lugares, ideias e sentimentos.",
+  "reconhecer": "Ponha \"o\", \"a\", \"um\" ou \"uma\" antes. Se a palavra passa a dar nome a algo, é substantivo.",
+  "exemplos": [
+   {
+    "frase": "Rubião fitava a <b>enseada</b>",
+    "nota": "\"Enseada\" dá nome a um lugar e aceita \"a\" antes.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O adjetivo não dá nome. Ele diz como o nome é. Em \"canoa bonita\", \"canoa\" é o substantivo e \"bonita\" é o adjetivo.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Adjetivo",
+  "formas": [
+   "adjetivo",
+   "adjetivos"
+  ],
+  "oque": "É a palavra que diz como é uma pessoa, uma coisa ou uma ideia.",
+  "reconhecer": "Passe o nome para o plural. Se a palavra acompanhar a mudança, é adjetivo: \"prazo curto\", \"prazos curtos\".",
+  "exemplos": [
+   {
+    "frase": "Wagner era um homem <b>casado</b>",
+    "nota": "\"Casado\" diz como é o homem. No plural, \"homens casados\".",
+    "fonte": "TRT 22, 2022"
+   }
+  ],
+  "confunda": "O advérbio nunca vai ao plural: \"eles falaram alto\", e não \"falaram altos\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Advérbio",
+  "formas": [
+   "advérbio",
+   "advérbios"
+  ],
+  "oque": "É a palavra que diz como, quando, onde ou com que intensidade algo acontece. Acompanha um verbo, um adjetivo ou outro advérbio.",
+  "reconhecer": "Passe a frase para o plural. Se a palavra ficar igual, é advérbio.",
+  "exemplos": [
+   {
+    "frase": "Posso esperar <b>perfeitamente</b> aqui mesmo",
+    "nota": "\"Perfeitamente\" diz como a pessoa pode esperar. No plural, \"podemos esperar perfeitamente\": a palavra não mudou.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O adjetivo acompanha um nome e muda com ele: \"resposta perfeita\", \"respostas perfeitas\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Artigo",
+  "formas": [
+   "artigo definido",
+   "artigo indefinido",
+   "artigo"
+  ],
+  "oque": "É a palavrinha que vem antes de um substantivo: o, a, os, as, um, uma, uns, umas.",
+  "reconhecer": "Veja se logo depois vem um nome, mesmo que haja um adjetivo no meio.",
+  "exemplos": [
+   {
+    "frase": "Deus, de repente, chamara <b>o</b> farmacêutico",
+    "nota": "\"O\" vem antes do nome \"farmacêutico\".",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Em \"viu-o\", o \"o\" não acompanha nome nenhum. Ele está no lugar de \"ele\", então é pronome.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Preposição",
+  "formas": [
+   "preposição",
+   "preposições"
+  ],
+  "oque": "É a palavra que liga outras duas e mostra a relação entre elas: a, de, em, para, por, com, sem, sobre, até, entre, contra.",
+  "reconhecer": "Olhe o que vem depois. Normalmente é um nome ou um verbo terminado em -r.",
+  "exemplos": [
+   {
+    "frase": "entregou-me um rolo <b>de</b> papel",
+    "nota": "\"De\" liga \"rolo\" a \"papel\".",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Depois da conjunção costuma vir uma oração, com verbo: \"saiu porque choveu\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Conjunção",
+  "formas": [
+   "conjunção",
+   "conjunções"
+  ],
+  "oque": "É a palavra que liga duas orações, ou duas palavras de mesmo papel, e mostra a relação entre elas: e, mas, ou, porque, se, quando, embora, portanto.",
+  "reconhecer": "Separe a frase em duas partes, cada uma com seu verbo. A palavra que faz a ligação entre elas, sem ter outra função, é a conjunção.",
+  "exemplos": [
+   {
+    "frase": "O povo dá-lhe o nome de Pai de todos, <b>porque</b> o velho Pio o é na verdade",
+    "nota": "\"Porque\" liga duas partes com verbo (\"dá\" e \"é\") e mostra o motivo.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "O pronome relativo também liga, mas retoma o nome anterior e pode ser trocado por \"o qual\". A conjunção não aceita essa troca.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Pronome",
+  "formas": [
+   "pronome",
+   "pronomes"
+  ],
+  "oque": "É a palavra que fica no lugar de um nome ou que o acompanha para indicar posse, posição ou quantidade vaga: ele, me, seu, este, isso, que, alguém.",
+  "reconhecer": "Pergunte se a palavra aponta para alguém ou algo sem dar o nome e sem dizer como é.",
+  "exemplos": [
+   {
+    "frase": "entregou-<b>me</b> um rolo de papel",
+    "nota": "\"Me\" está no lugar de quem fala.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "\"Casa antiga\" tem adjetivo, porque diz como é a casa. \"Esta casa\" tem pronome, porque só aponta qual é.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Pronome relativo",
+  "formas": [
+   "pronome relativo",
+   "pronomes relativos",
+   "relativo",
+   "relativos"
+  ],
+  "oque": "É o pronome que retoma um nome já dito e começa uma nova oração sobre ele: que, o qual, quem, onde, cujo.",
+  "reconhecer": "Troque por \"o qual\", \"a qual\", \"os quais\" ou \"as quais\". Se couber, é relativo.",
+  "exemplos": [
+   {
+    "frase": "Apesar dos outros, <b>que</b> nos identificam socialmente",
+    "nota": "\"Que\" retoma \"os outros\": os outros, os quais nos identificam.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "A conjunção integrante não retoma nome. Ela e o que vem depois viram \"isso\": \"sei que ele veio\" = \"sei isso\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Pronome demonstrativo",
+  "formas": [
+   "pronome demonstrativo",
+   "pronomes demonstrativos",
+   "demonstrativo",
+   "demonstrativos"
+  ],
+  "oque": "É o pronome que aponta para algo: este, esse, aquele, isto, isso, aquilo e suas variações.",
+  "reconhecer": "Veja se a palavra está nessa lista. \"O\" e \"a\" também são demonstrativos quando valem \"aquele\" ou \"aquilo\".",
+  "exemplos": [
+   {
+    "frase": "Você acha <b>isso</b> republicano?",
+    "nota": "\"Isso\" aponta para algo dito antes.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Que\" não é demonstrativo. Se ele retoma um nome, é pronome relativo.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Pronome pessoal",
+  "formas": [
+   "pronome pessoal",
+   "pronomes pessoais"
+  ],
+  "oque": "É o pronome que indica quem fala, com quem se fala ou de quem se fala: eu, tu, ele, me, te, se, o, a, lhe, nos.",
+  "reconhecer": "Veja se a palavra pode ser trocada pelo nome da pessoa ou da coisa.",
+  "exemplos": [
+   {
+    "frase": "Perguntei-<b>lhe</b> se ele seria capaz",
+    "nota": "\"Lhe\" quer dizer \"a ele\".",
+    "fonte": "TRT 7, 2024"
+   }
+  ],
+  "confunda": "\"O\" antes de nome é artigo: \"o amigo\". Junto de verbo, no lugar de \"ele\", é pronome: \"vi-o\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Pronome indefinido",
+  "formas": [
+   "pronome indefinido",
+   "pronomes indefinidos"
+  ],
+  "oque": "É o pronome que fala de alguém ou de algo sem dizer exatamente quem, qual ou quanto: alguém, ninguém, tudo, nada, algum, todo, muitos.",
+  "reconhecer": "Pergunte \"quem, exatamente?\" ou \"quantos, exatamente?\". Se a palavra não responde, é indefinido.",
+  "exemplos": [
+   {
+    "frase": "<b>Ninguém</b> sustenta fervorosamente que 7 x 8 = 56",
+    "nota": "\"Ninguém\" não aponta uma pessoa determinada.",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "\"Muito\" junto de adjetivo ou verbo é advérbio e não varia: \"muito fundo\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Numeral",
+  "formas": [
+   "numeral",
+   "numerais"
+  ],
+  "oque": "É a palavra que indica quantidade exata ou posição numa ordem.",
+  "reconhecer": "Veja se a palavra responde \"quantos?\" ou \"em que ordem?\".",
+  "exemplos": [
+   {
+    "frase": "Os <b>quatro</b> concordaram",
+    "nota": "\"Quatro\" diz quantos concordaram.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "\"Segundo\" pode valer \"conforme\". Nesse caso não é numeral.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Verbo",
+  "formas": [
+   "verbo",
+   "verbos",
+   "forma verbal",
+   "formas verbais"
+  ],
+  "oque": "É a palavra que indica ação, estado ou acontecimento e que muda conforme a pessoa e o tempo.",
+  "reconhecer": "Troque \"ontem\" por \"amanhã\". A palavra que precisar mudar é o verbo: \"ontem ela saiu\", \"amanhã ela sairá\".",
+  "exemplos": [
+   {
+    "frase": "Rubião <b>fitava</b> a enseada",
+    "nota": "Com \"amanhã\", ficaria \"Rubião fitará a enseada\". A palavra mudou, então é verbo.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"O trabalho\" é nome, porque tem \"o\" antes. \"Eu trabalho\" é verbo.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Verbo conjugado",
+  "formas": [
+   "verbo conjugado",
+   "verbos conjugados"
+  ],
+  "oque": "É o verbo já ajustado a uma pessoa e a um tempo: eu estudo, ela estudou, nós estudaremos.",
+  "reconhecer": "Pergunte quem faz e quando. Se a própria forma do verbo permite responder, ele está conjugado.",
+  "exemplos": [
+   {
+    "frase": "Não <b>desejamos</b> nada",
+    "nota": "A forma \"desejamos\" já mostra que a pessoa é \"nós\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Estudar\", \"estudando\" e \"estudado\", sozinhos, não mostram pessoa nem tempo. São as formas nominais.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Locução verbal",
+  "formas": [
+   "locução verbal",
+   "locuções verbais"
+  ],
+  "oque": "São dois ou mais verbos que trabalham juntos como se fossem um só.",
+  "reconhecer": "Veja se há um verbo conjugado seguido de outro terminado em -r, -ndo, -ado ou -ido, os dois com o mesmo sujeito.",
+  "exemplos": [
+   {
+    "frase": "<b>Posso esperar</b> perfeitamente aqui mesmo",
+    "nota": "\"Posso\" está conjugado e \"esperar\" traz o sentido principal.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Só o primeiro verbo vai ao plural: \"eles podem esperar\", e não \"eles podem esperarem\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Verbo auxiliar",
+  "formas": [
+   "verbo auxiliar",
+   "verbos auxiliares",
+   "auxiliar"
+  ],
+  "oque": "É o primeiro verbo de um conjunto de verbos. Ele mostra a pessoa e o tempo, e o último verbo traz o sentido principal.",
+  "reconhecer": "Num conjunto de verbos, é o que muda quando você troca \"eu\" por \"nós\".",
+  "exemplos": [
+   {
+    "frase": "A chuva já <b>havia</b> voltado com força",
+    "nota": "No plural, \"as chuvas já haviam voltado\". Só \"havia\" mudou.",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "O último verbo do conjunto é o principal. No exemplo, é \"voltado\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Modo verbal",
+  "formas": [
+   "modo verbal",
+   "modos verbais"
+  ],
+  "oque": "É a atitude de quem fala: afirmar um fato (indicativo), imaginar uma possibilidade (subjuntivo) ou dar uma ordem (imperativo).",
+  "reconhecer": "Complete as frases \"Sei que ele...\" e \"Espero que ele...\". A primeira pede indicativo e a segunda pede subjuntivo.",
+  "exemplos": [
+   {
+    "frase": "Talvez o <b>tenha</b> comprado numa dessas casas",
+    "nota": "\"Talvez\" mostra dúvida, então o verbo está no subjuntivo.",
+    "fonte": "TRT 22, 2022"
+   }
+  ],
+  "confunda": "O tempo diz quando acontece. O modo diz se é fato, possibilidade ou ordem.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Indicativo",
+  "formas": [
+   "modo indicativo",
+   "indicativo"
+  ],
+  "oque": "É o modo do verbo usado para afirmar algo como fato, no presente, no passado ou no futuro.",
+  "reconhecer": "Complete \"Sei que ele...\" ou \"Sei que ontem ele...\". A forma que couber é do indicativo: estuda, estudou, estudava, estudará.",
+  "exemplos": [
+   {
+    "frase": "Rubião <b>fitava</b> a enseada",
+    "nota": "A frase conta um fato. \"Sei que Rubião fitava a enseada\" funciona.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O subjuntivo mostra algo desejado, incerto ou imaginado: \"espero que ele estude\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Subjuntivo",
+  "formas": [
+   "modo subjuntivo",
+   "subjuntivo"
+  ],
+  "oque": "É o modo do verbo usado para o que é desejado, incerto, imaginado ou depende de uma condição.",
+  "reconhecer": "Complete \"Espero que ele...\" (estude), \"Esperava que ele...\" (estudasse) ou \"Quando ele..., avise\" (estudar).",
+  "exemplos": [
+   {
+    "frase": "embora o pesquisador <b>aceite</b> o mistério",
+    "nota": "Depois de \"embora\", o verbo vai para o subjuntivo. Compare com o fato: \"sei que o pesquisador aceita\".",
+    "fonte": "TRT 7, 2024"
+   }
+  ],
+  "confunda": "O indicativo afirma um fato: \"sei que ele estuda\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Imperativo",
+  "formas": [
+   "modo imperativo",
+   "imperativo"
+  ],
+  "oque": "É o modo do verbo usado para dar ordem, conselho ou fazer um pedido.",
+  "reconhecer": "Veja se a frase manda, aconselha ou pede algo diretamente a alguém.",
+  "exemplos": [
+   {
+    "frase": "<b>goza</b> o prestígio que já alcançaste!",
+    "nota": "A frase aconselha alguém tratado por \"tu\".",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "\"Ele goza o prestígio\" conta um fato. A forma é igual, mas ali é indicativo, porque ninguém recebe uma ordem.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Presente do indicativo",
+  "formas": [
+   "presente do indicativo"
+  ],
+  "oque": "É a forma que conta o que acontece agora, o que acontece sempre ou uma verdade geral.",
+  "reconhecer": "Veja se cabe \"hoje em dia\" ou \"sempre\" na frase.",
+  "exemplos": [
+   {
+    "frase": "Não <b>desejamos</b> nada",
+    "nota": "A frase conta o que a pessoa quer agora.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O presente do subjuntivo não afirma. Compare \"sei que ele faz\" (indicativo) com \"espero que ele faça\" (subjuntivo).",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Pretérito",
+  "formas": [
+   "pretérito",
+   "pretéritos"
+  ],
+  "oque": "É o mesmo que passado.",
+  "reconhecer": "Veja se o fato aconteceu antes do momento em que se fala.",
+  "exemplos": [
+   {
+    "frase": "João Brandão <b>foi</b> ao Aeroporto Internacional",
+    "nota": "A ida já aconteceu.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Futuro do pretérito\" leva a palavra \"pretérito\", mas é a forma em -ria, usada para hipótese.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Pretérito perfeito",
+  "formas": [
+   "pretérito perfeito do indicativo",
+   "pretérito perfeito"
+  ],
+  "oque": "É o passado de uma ação que começou e terminou.",
+  "reconhecer": "Veja se cabe \"ontem, uma vez\". As terminações mais comuns são -ou, -eu e -iu. Há formas próprias, como fez, foi, disse e teve.",
+  "exemplos": [
+   {
+    "frase": "<b>montei</b> a cavalo e <b>parti</b>",
+    "nota": "São duas ações terminadas, uma depois da outra.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "O imperfeito mostra o que durava ou se repetia: \"eu montava a cavalo todo dia\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Pretérito imperfeito do indicativo",
+  "formas": [
+   "pretérito imperfeito do indicativo",
+   "pretérito imperfeito",
+   "imperfeito do indicativo",
+   "imperfeito"
+  ],
+  "oque": "É o passado de algo que durava, se repetia ou ainda acontecia quando outra coisa aconteceu.",
+  "reconhecer": "Troque por \"costumava\" ou por \"estava\" + verbo em -ndo. As terminações são -va e -ia, além de era, tinha e vinha.",
+  "exemplos": [
+   {
+    "frase": "Rubião <b>fitava</b> a enseada",
+    "nota": "Quer dizer que ele estava fitando a enseada.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Terminar em -ia não basta para ser hipótese. \"Sabia\" é passado comum e \"saberia\" é hipótese.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Pretérito mais-que-perfeito",
+  "formas": [
+   "pretérito mais-que-perfeito",
+   "mais-que-perfeito"
+  ],
+  "oque": "É o passado do passado: um fato que aconteceu antes de outro fato também passado.",
+  "reconhecer": "Troque por \"tinha\" + particípio. Mudara é o mesmo que tinha mudado. A terminação é -ra, sem acento.",
+  "exemplos": [
+   {
+    "frase": "o homem e o peixinho passeavam à margem do rio onde o segundo dos dois <b>fora</b> pescado",
+    "nota": "A pesca aconteceu antes do passeio. \"Fora pescado\" quer dizer \"tinha sido pescado\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Com acento é futuro: \"ele mudará\". Sem acento é passado: \"ele mudara\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Futuro do presente",
+  "formas": [
+   "futuro do presente do indicativo",
+   "futuro do presente"
+  ],
+  "oque": "É a forma que conta o que vai acontecer.",
+  "reconhecer": "Troque por \"vai\" + verbo. As terminações são -rei, -rá, -remos e -rão.",
+  "exemplos": [
+   {
+    "frase": "a criatividade nos <b>resgatará</b>",
+    "nota": "Quer dizer que a criatividade vai nos resgatar.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Depois de \"se\" e \"quando\" não se usa -rá. Usa-se o futuro do subjuntivo: \"quando ele chegar\", e não \"quando ele chegará\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Futuro do pretérito",
+  "formas": [
+   "futuro do pretérito do indicativo",
+   "futuro do pretérito"
+  ],
+  "oque": "É a forma terminada em -ria. Indica principalmente uma hipótese, isto é, algo que aconteceria se uma condição fosse cumprida.",
+  "reconhecer": "Complete a frase com \"se...\". Em geral, a forma é o verbo inteiro + ia: entender, entenderia. Fazer, dizer e trazer viram faria, diria e traria.",
+  "exemplos": [
+   {
+    "frase": "se pudéssemos procurar fundo nas nossas tripas, <b>encontraríamos</b> pérolas",
+    "nota": "Encontrar pérolas depende de uma condição: poder procurar.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "\"Queria\" e \"corria\" também terminam em -ria, mas são passado comum. A hipótese seria \"quereria\" e \"correria\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Presente do subjuntivo",
+  "formas": [
+   "presente do subjuntivo"
+  ],
+  "oque": "É a forma do verbo usada para algo desejado, incerto ou possível, agora ou no futuro.",
+  "reconhecer": "Complete \"Espero que ele...\". A forma que couber é o presente do subjuntivo: estude, faça, venha, seja.",
+  "exemplos": [
+   {
+    "frase": "embora o pesquisador <b>aceite</b> o mistério",
+    "nota": "\"Espero que ele aceite\" funciona, então \"aceite\" é presente do subjuntivo.",
+    "fonte": "TRT 7, 2024"
+   },
+   {
+    "frase": "deseja impedir que artistas e intelectuais <b>sejam</b> vistos",
+    "nota": "\"Espero que sejam\" funciona. O fato é algo que se quer evitar, não algo afirmado.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "O presente do indicativo afirma um fato: \"sei que ele aceita\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Pretérito imperfeito do subjuntivo",
+  "formas": [
+   "pretérito imperfeito do subjuntivo",
+   "imperfeito do subjuntivo",
+   "pretérito do subjuntivo",
+   "passado do subjuntivo"
+  ],
+  "oque": "É a forma terminada em -sse. Mostra algo imaginado ou algo que se desejava, pedia ou temia no passado.",
+  "reconhecer": "Complete \"Esperava que ele...\" ou \"Se ele...\". A forma terá -sse: estudasse, fizesse, viesse, fosse.",
+  "exemplos": [
+   {
+    "frase": "Se o corpo de Sicrano <b>fosse</b> enterrado muito fundo, ele teria dificuldade para receber os sinais",
+    "nota": "É uma situação imaginada. \"Fosse\" traz a condição e \"teria\" traz o resultado.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "\"Disse\" é passado comum do verbo dizer: \"sei que ele disse\". A forma imaginada é \"dissesse\": \"se ele dissesse\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Futuro do subjuntivo",
+  "formas": [
+   "futuro do subjuntivo"
+  ],
+  "oque": "É a forma usada depois de \"se\", \"quando\" e \"quem\" para algo que ainda pode acontecer.",
+  "reconhecer": "Complete \"Quando ele..., avise\". A forma que couber é o futuro do subjuntivo: chegar, fizer, vier, puder, for.",
+  "exemplos": [
+   {
+    "frase": "se o artista <b>seguir</b> sua vocação real",
+    "nota": "Seguir a vocação ainda é possível. Se fosse só imaginação, seria \"se o artista seguisse\".",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Em muitos verbos a forma é igual ao infinitivo. Olhe a palavra anterior. Depois de \"se\" ou \"quando\", é futuro do subjuntivo.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Formas nominais",
+  "formas": [
+   "formas nominais",
+   "forma nominal"
+  ],
+  "oque": "São o infinitivo (estudar), o gerúndio (estudando) e o particípio (estudado). Sozinhas, não mostram quando a ação acontece.",
+  "reconhecer": "Veja se a palavra vem de um verbo e termina em -r, -ndo, -ado ou -ido.",
+  "exemplos": [
+   {
+    "frase": "foi logo <b>dizendo</b>",
+    "nota": "\"Dizendo\" não mostra tempo. Quem mostra o passado é \"foi\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Ele estudou\" não é forma nominal, porque mostra a pessoa e o tempo.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Infinitivo",
+  "formas": [
+   "infinitivo",
+   "infinitivos"
+  ],
+  "oque": "É o nome do verbo, do jeito que aparece no dicionário: estudar, vender, partir.",
+  "reconhecer": "Termina em -r e costuma vir depois de outro verbo ou de uma preposição.",
+  "exemplos": [
+   {
+    "frase": "Posso <b>esperar</b> perfeitamente aqui mesmo",
+    "nota": "\"Esperar\" vem depois de \"posso\" e não indica quem espera nem quando.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Depois de \"se\" ou \"quando\", a forma em -r é futuro do subjuntivo: \"quando ele chegar\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Gerúndio",
+  "formas": [
+   "gerúndio",
+   "gerúndios"
+  ],
+  "oque": "É a forma do verbo que mostra a ação em andamento.",
+  "reconhecer": "Termina em -ndo.",
+  "exemplos": [
+   {
+    "frase": "e, <b>desviando</b> o rosto, atirou o peixinho",
+    "nota": "Ele desviava o rosto enquanto atirava o peixinho.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Quando\" e \"mundo\" também terminam em -ndo, mas não vêm de verbo.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Particípio",
+  "formas": [
+   "particípio passado",
+   "particípio",
+   "particípios"
+  ],
+  "oque": "É a forma do verbo que mostra a ação terminada. É usada depois de \"ter\", \"haver\" e \"ser\", ou para caracterizar um nome.",
+  "reconhecer": "Ponha \"tinha\" antes. A forma que couber é o particípio: tinha estudado, tinha vendido, tinha feito, tinha escrito.",
+  "exemplos": [
+   {
+    "frase": "A chuva já havia <b>voltado</b> com força",
+    "nota": "\"Voltado\" vem depois de \"havia\" e mostra a ação terminada.",
+    "fonte": "TRT 21, 2023"
+   },
+   {
+    "frase": "foram <b>enterrados</b> todos os equipamentos",
+    "nota": "Depois de \"ser\", ele combina com o nome: equipamentos enterrados.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "Nem sempre termina em -ado ou -ido. Feito, dito, escrito, visto, posto e aberto também são particípios.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Correlação verbal",
+  "formas": [
+   "correlação verbal",
+   "correlação entre os tempos",
+   "correlação"
+  ],
+  "oque": "É a combinação correta entre os verbos da mesma frase. A FCC também chama de articulação entre os tempos e os modos.",
+  "reconhecer": "Separe os verbos nos dois grupos do tópico 5.3 e veja se um verbo depende do outro.",
+  "exemplos": [
+   {
+    "frase": "Se o corpo de Sicrano <b>fosse</b> enterrado muito fundo, ele <b>teria</b> dificuldade",
+    "nota": "A condição imaginada (\"fosse\") combina com o resultado imaginado (\"teria\").",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "Dois fatos reais podem ter tempos diferentes sem erro: \"sei que ele saiu\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Voz passiva",
+  "formas": [
+   "voz passiva analítica",
+   "voz passiva sintética",
+   "voz passiva",
+   "passiva analítica",
+   "passiva sintética",
+   "passiva"
+  ],
+  "oque": "É a construção em que o sujeito recebe a ação, em vez de praticá-la.",
+  "reconhecer": "Procure \"ser\" + particípio (\"foi feito\") ou verbo + \"se\" com o mesmo sentido (\"fez-se\").",
+  "exemplos": [
+   {
+    "frase": "os mais poderosos <b>são tratados</b> como divindades",
+    "nota": "Os poderosos não tratam ninguém. Eles recebem o tratamento.",
+    "fonte": "TRT 18, 2023"
+   }
+  ],
+  "confunda": "Na voz ativa, o sujeito faz a ação: \"eles tratam os poderosos como divindades\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Voz ativa",
+  "formas": [
+   "voz ativa"
+  ],
+  "oque": "É a construção em que o sujeito pratica a ação do verbo.",
+  "reconhecer": "Pergunte quem faz a ação. Se a resposta for o sujeito, a voz é ativa.",
+  "exemplos": [
+   {
+    "frase": "O Alaor <b>propôs</b> um plebiscito no escritório",
+    "nota": "O Alaor é o sujeito e é ele quem propõe.",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "Na passiva, o sujeito recebe a ação: \"um plebiscito foi proposto\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Pronome apassivador",
+  "formas": [
+   "pronome apassivador",
+   "partícula apassivadora",
+   "apassivador"
+  ],
+  "oque": "É o \"se\" que deixa a frase na voz passiva.",
+  "reconhecer": "Troque por \"ser\" + particípio. \"Vendem-se casas\" vira \"casas são vendidas\". Se a troca funcionar, o \"se\" é apassivador.",
+  "exemplos": [
+   {
+    "frase": "<b>Evitam-se</b> as viciosas repetições",
+    "nota": "Quer dizer que as viciosas repetições são evitadas.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Se a troca não funcionar e o verbo estiver no singular, o \"se\" costuma indicar sujeito indeterminado: \"precisa-se de ajuda\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Sujeito",
+  "formas": [
+   "sujeito",
+   "sujeitos"
+  ],
+  "oque": "É o termo de quem o verbo fala e com o qual o verbo concorda.",
+  "reconhecer": "Pergunte \"quem?\" ou \"o que?\" antes do verbo. Depois passe a resposta para o plural. Se o verbo mudar junto, é o sujeito.",
+  "exemplos": [
+   {
+    "frase": "Ora, um dia <b>o homem e o peixinho</b> passeavam",
+    "nota": "Quem passeava? O homem e o peixinho.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O sujeito pode vir depois do verbo. Em \"acontecem coisas\", quem acontece são as \"coisas\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Predicado",
+  "formas": [
+   "predicado",
+   "predicados"
+  ],
+  "oque": "É tudo o que se diz do sujeito. Contém o verbo.",
+  "reconhecer": "Tire o sujeito da frase. O que sobrar é o predicado.",
+  "exemplos": [
+   {
+    "frase": "Rubião <b>fitava a enseada</b>",
+    "nota": "Tirando \"Rubião\", sobra o que se diz dele.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Predicativo é outra coisa. É só a característica do sujeito ou do objeto.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Objeto direto",
+  "formas": [
+   "objeto direto",
+   "objetos diretos"
+  ],
+  "oque": "É o termo que completa o verbo sem precisar de preposição.",
+  "reconhecer": "Pergunte \"o quê?\" ou \"quem?\" depois do verbo.",
+  "exemplos": [
+   {
+    "frase": "Rubião fitava <b>a enseada</b>",
+    "nota": "Fitava o quê? A enseada.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Se o verbo pede preposição, o termo é objeto indireto: \"gosto de música\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Objeto indireto",
+  "formas": [
+   "objeto indireto",
+   "objetos indiretos"
+  ],
+  "oque": "É o termo que completa o verbo com uma preposição pedida por ele.",
+  "reconhecer": "Pergunte \"a quem?\", \"de quê?\" ou \"em quê?\" depois do verbo.",
+  "exemplos": [
+   {
+    "frase": "Perguntei-<b>lhe</b> se ele seria capaz",
+    "nota": "Perguntei a quem? A ele. \"Lhe\" vale \"a ele\".",
+    "fonte": "TRT 7, 2024"
+   }
+  ],
+  "confunda": "O adjunto adverbial diz quando, onde ou como. O verbo não precisa dele para ficar completo.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Predicativo",
+  "formas": [
+   "predicativo do sujeito",
+   "predicativo do objeto",
+   "predicativo"
+  ],
+  "oque": "É a característica dada ao sujeito ou ao objeto por meio do verbo.",
+  "reconhecer": "Procure ser, estar, ficar ou parecer. O que vem depois e descreve o sujeito é o predicativo.",
+  "exemplos": [
+   {
+    "frase": "O avião estava <b>atrasado</b>",
+    "nota": "\"Atrasado\" descreve o avião e está ligado a ele pelo verbo \"estava\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Em \"o avião atrasado pousou\", a palavra está colada ao nome. Ali é adjunto adnominal.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Adjunto adnominal",
+  "formas": [
+   "adjunto adnominal",
+   "adjuntos adnominais"
+  ],
+  "oque": "É a palavra ou expressão colada a um nome para caracterizá-lo, dizer de quem é ou quantos são.",
+  "reconhecer": "Troque o nome e tudo o que o acompanha por \"ele\" ou \"ela\". O adjunto adnominal desaparece junto.",
+  "exemplos": [
+   {
+    "frase": "foram convidados por um garçom <b>solícito</b>",
+    "nota": "\"Solícito\" está colado a \"garçom\". Trocando por \"ele\", some junto.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O predicativo não some na troca: \"o avião estava atrasado\" vira \"ele estava atrasado\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Complemento nominal",
+  "formas": [
+   "complemento nominal",
+   "complementos nominais"
+  ],
+  "oque": "É o termo com preposição que completa o sentido de um nome, de um adjetivo ou de um advérbio.",
+  "reconhecer": "Veja se o nome vem de uma ação e se o termo recebe essa ação.",
+  "exemplos": [
+   {
+    "frase": "a descoberta <b>dos micro-organismos</b>",
+    "nota": "Os micro-organismos foram descobertos. Eles recebem a ação da palavra \"descoberta\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Se o termo pratica a ação ou é o dono, é adjunto adnominal: \"a descoberta do cientista\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Adjunto adverbial",
+  "formas": [
+   "adjunto adverbial",
+   "adjuntos adverbiais"
+  ],
+  "oque": "É o termo que diz quando, onde, como, por que ou com que intensidade a ação acontece.",
+  "reconhecer": "Pergunte \"quando?\", \"onde?\", \"como?\" ou \"por quê?\" ao verbo.",
+  "exemplos": [
+   {
+    "frase": "O Alaor propôs um plebiscito <b>no escritório</b>",
+    "nota": "Propôs onde? No escritório.",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "Sem o adjunto, a frase continua completa. Sem o objeto, falta algo ao verbo.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Agente da passiva",
+  "formas": [
+   "agente da passiva"
+  ],
+  "oque": "É quem pratica a ação numa frase de voz passiva.",
+  "reconhecer": "Na frase com \"ser\" + particípio, pergunte \"por quem?\".",
+  "exemplos": [
+   {
+    "frase": "foram convidados <b>por um garçom solícito</b>",
+    "nota": "Convidados por quem? Por um garçom solícito.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O sujeito da passiva recebe a ação. No exemplo, são as pessoas convidadas.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Aposto",
+  "formas": [
+   "aposto",
+   "apostos"
+  ],
+  "oque": "É o termo que explica ou dá outro nome a algo que acabou de ser dito. Costuma vir entre vírgulas.",
+  "reconhecer": "Ponha \"isto é\" antes. Se couber, é aposto.",
+  "exemplos": [
+   {
+    "frase": "o antigo deputado, <b>um homem casado</b>, saiu",
+    "nota": "\"Isto é, um homem casado\" explica quem é o deputado.",
+    "fonte": ""
+   }
+  ],
+  "confunda": "O vocativo chama alguém. O aposto explica alguém.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Vocativo",
+  "formas": [
+   "vocativo",
+   "vocativos"
+  ],
+  "oque": "É o chamamento, a palavra usada para se dirigir a alguém. Vem separada por vírgula.",
+  "reconhecer": "Ponha \"ó\" antes. Se couber, é vocativo.",
+  "exemplos": [
+   {
+    "frase": "Vivemos numa república, <b>João</b>",
+    "nota": "A pessoa fala com João: \"ó João\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O sujeito faz parte da ação. O vocativo só chama. No exemplo, o sujeito é \"nós\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Verbo transitivo",
+  "formas": [
+   "verbo transitivo direto",
+   "verbo transitivo indireto",
+   "verbos transitivos diretos",
+   "verbo transitivo",
+   "verbos transitivos",
+   "transitivo direto",
+   "transitivo indireto",
+   "transitividade"
+  ],
+  "oque": "É o verbo que precisa de um complemento para a frase ficar completa. Transitividade é o nome dessa necessidade.",
+  "reconhecer": "Diga só o sujeito e o verbo. Se der vontade de perguntar \"o quê?\" ou \"de quê?\", ele é transitivo.",
+  "exemplos": [
+   {
+    "frase": "O Alaor <b>propôs</b> um plebiscito",
+    "nota": "\"O Alaor propôs\" deixa a pergunta \"o quê?\".",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "O verbo intransitivo não precisa de complemento: \"o avião chegou\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Núcleo",
+  "formas": [
+   "núcleo",
+   "núcleos"
+  ],
+  "oque": "É a palavra principal de um termo. As outras palavras do termo giram em torno dela.",
+  "reconhecer": "Tire as palavras que só acompanham. A que não pode sair é o núcleo.",
+  "exemplos": [
+   {
+    "frase": "Os <b>homens</b> voltaram desapontados",
+    "nota": "No sujeito \"os homens\", o núcleo é \"homens\". O verbo \"voltaram\" concorda com ele.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Na concordância, olhe o núcleo, e não o nome mais próximo do verbo: \"a lista de nomes chegou\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Oração",
+  "formas": [
+   "oração",
+   "orações"
+  ],
+  "oque": "É cada parte da frase que tem um verbo.",
+  "reconhecer": "Conte os verbos. Cada verbo, ou cada conjunto de verbos que trabalham juntos, forma uma oração.",
+  "exemplos": [
+   {
+    "frase": "<b>Recusei</b> apesar das instâncias, <b>montei</b> a cavalo e <b>parti</b>",
+    "nota": "São três verbos, então são três orações.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Período é a frase inteira, até o ponto. No exemplo, há um período com três orações.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração subordinada",
+  "formas": [
+   "oração subordinada",
+   "orações subordinadas",
+   "subordinada",
+   "subordinadas",
+   "subordinação"
+  ],
+  "oque": "É a oração que depende de outra para ter sentido completo.",
+  "reconhecer": "Diga a oração sozinha. Se ficar faltando algo, ela é subordinada.",
+  "exemplos": [
+   {
+    "frase": "<b>Quando perdeu a voz</b>, passou a ensinar surdos-mudos",
+    "nota": "\"Quando perdeu a voz\", sozinha, fica incompleta.",
+    "fonte": "TRT 7, 2024"
+   }
+  ],
+  "confunda": "Na coordenação, as duas partes ficam de pé sozinhas: \"montei a cavalo e parti\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração coordenada",
+  "formas": [
+   "oração coordenada",
+   "orações coordenadas",
+   "coordenada",
+   "coordenadas",
+   "coordenação"
+  ],
+  "oque": "É a oração que está ligada a outra, mas faz sentido sozinha.",
+  "reconhecer": "Separe as orações com um ponto. Se as duas continuarem completas, há coordenação.",
+  "exemplos": [
+   {
+    "frase": "<b>montei a cavalo</b> e <b>parti</b>",
+    "nota": "\"Montei a cavalo.\" \"Parti.\" As duas funcionam sozinhas.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "A subordinada fica incompleta sem a outra: \"quando perdeu a voz\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração substantiva",
+  "formas": [
+   "oração subordinada substantiva",
+   "orações subordinadas substantivas",
+   "oração substantiva",
+   "orações substantivas",
+   "substantiva",
+   "substantivas"
+  ],
+  "oque": "É a oração que ocupa o lugar de um nome.",
+  "reconhecer": "Troque a oração inteira por \"isso\". Se couber, é substantiva.",
+  "exemplos": [
+   {
+    "frase": "O meu amigo objetou <b>que não era preciso</b>",
+    "nota": "\"O meu amigo objetou isso\" funciona.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "A adjetiva caracteriza um nome anterior e começa por um \"que\" que vale \"o qual\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração adjetiva",
+  "formas": [
+   "oração subordinada adjetiva",
+   "orações subordinadas adjetivas",
+   "oração adjetiva",
+   "orações adjetivas",
+   "adjetiva",
+   "adjetivas"
+  ],
+  "oque": "É a oração que caracteriza um nome dito antes, como faria um adjetivo.",
+  "reconhecer": "Veja se ela começa por um \"que\" que pode ser trocado por \"o qual\".",
+  "exemplos": [
+   {
+    "frase": "entregue por um senhor <b>que foi logo dizendo</b>",
+    "nota": "\"O qual foi logo dizendo\" funciona e fala do nome \"senhor\".",
+    "fonte": "TRT 4, 2022"
+   },
+   {
+    "frase": "Apesar dos outros, <b>que nos identificam socialmente</b>",
+    "nota": "\"Os quais nos identificam\" caracteriza \"os outros\".",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "A substantiva vira \"isso\": \"sei que ele veio\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração adverbial",
+  "formas": [
+   "oração subordinada adverbial",
+   "orações subordinadas adverbiais",
+   "oração adverbial",
+   "orações adverbiais",
+   "adverbial",
+   "adverbiais"
+  ],
+  "oque": "É a oração que indica causa, tempo, condição, finalidade, concessão ou outra circunstância.",
+  "reconhecer": "Pergunte \"quando?\", \"por quê?\" ou \"em que condição?\" à oração principal.",
+  "exemplos": [
+   {
+    "frase": "<b>Quando perdeu a voz</b>, passou a ensinar surdos-mudos",
+    "nota": "Passou a ensinar quando? Quando perdeu a voz. Indica tempo.",
+    "fonte": "TRT 7, 2024"
+   }
+  ],
+  "confunda": "Se a oração vira \"isso\", é substantiva. Se começa por \"que\" com valor de \"o qual\", é adjetiva.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração reduzida",
+  "formas": [
+   "oração reduzida",
+   "orações reduzidas",
+   "reduzida",
+   "reduzidas"
+  ],
+  "oque": "É a oração sem conjunção, com o verbo em -r, -ndo, -ado ou -ido.",
+  "reconhecer": "Ponha uma conjunção e conjugue o verbo. Se o sentido continuar igual, era uma oração reduzida.",
+  "exemplos": [
+   {
+    "frase": "<b>Almejando ser um compositor clássico</b>, atormentava-se o Pestana",
+    "nota": "Equivale a \"como almejava ser um compositor clássico\". Indica causa.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Numa locução verbal, os dois verbos formam uma oração só: \"estava almejando\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Conjunção integrante",
+  "formas": [
+   "conjunção integrante",
+   "conjunções integrantes",
+   "integrante",
+   "integrantes"
+  ],
+  "oque": "É o \"que\" ou o \"se\" que só liga o verbo a uma oração com valor de nome. Não retoma nada.",
+  "reconhecer": "Troque a conjunção e tudo o que vem depois dela por \"isso\".",
+  "exemplos": [
+   {
+    "frase": "O meu amigo objetou <b>que</b> não era preciso",
+    "nota": "\"Objetou isso\" funciona, então o \"que\" é conjunção integrante.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O pronome relativo retoma um nome e pode ser trocado por \"o qual\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Conjunção aditiva",
+  "formas": [
+   "conjunção aditiva",
+   "aditiva",
+   "aditivas",
+   "adição"
+  ],
+  "oque": "É a conjunção que soma: e, nem, não só... mas também.",
+  "reconhecer": "Troque por \"e também\".",
+  "exemplos": [
+   {
+    "frase": "montei a cavalo <b>e</b> parti",
+    "nota": "Uma ação se soma à outra.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "\"Mas também\", junto de \"não só\", soma. Sozinho, \"mas\" contrasta.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Conjunção adversativa",
+  "formas": [
+   "conjunção adversativa",
+   "conjunções adversativas",
+   "adversativa",
+   "adversativas",
+   "adversidade"
+  ],
+  "oque": "É a conjunção que mostra contraste: mas, porém, contudo, todavia, entretanto, no entanto.",
+  "reconhecer": "Troque por \"mas\".",
+  "exemplos": [
+   {
+    "frase": "Na última segunda-feira, <b>porém</b>, eu estava otimista",
+    "nota": "\"Mas eu estava otimista\" mantém o sentido.",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "\"Embora\" também mostra contraste, mas indica concessão e pede o subjuntivo: \"embora estivesse otimista\".",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Conjunção conclusiva",
+  "formas": [
+   "conjunção conclusiva",
+   "conjunções conclusivas",
+   "conclusiva",
+   "conclusivas"
+  ],
+  "oque": "É a conjunção que apresenta uma conclusão: portanto, logo, por isso, por conseguinte.",
+  "reconhecer": "Troque por \"portanto\".",
+  "exemplos": [
+   {
+    "frase": "<b>Portanto</b>, as relações sociais nos parecem sempre suspeitas",
+    "nota": "A frase é a conclusão do que foi dito antes.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "\"Pois\" antes do verbo costuma explicar. Depois do verbo, entre vírgulas, conclui.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Concessão",
+  "formas": [
+   "concessão",
+   "concessiva",
+   "concessivas",
+   "concessivo",
+   "concessivos"
+  ],
+  "oque": "É a ideia de um obstáculo que não impede o fato. Aparece com embora, ainda que, mesmo que, apesar de, conquanto.",
+  "reconhecer": "Troque por \"embora\" e ajuste o verbo.",
+  "exemplos": [
+   {
+    "frase": "Recusei <b>apesar das</b> instâncias",
+    "nota": "Os pedidos eram um obstáculo à recusa, mas não a impediram.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Na causa, um fato provoca o outro. Na concessão, um fato deveria impedir o outro e não impede.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Locução",
+  "formas": [
+   "locução adverbial",
+   "locução adjetiva",
+   "locução",
+   "locuções"
+  ],
+  "oque": "São duas ou mais palavras que funcionam juntas como se fossem uma só.",
+  "reconhecer": "Tente trocar o conjunto por uma palavra só: \"de repente\" vira \"subitamente\".",
+  "exemplos": [
+   {
+    "frase": "Deus, <b>de repente</b>, chamara o farmacêutico",
+    "nota": "\"De repente\" vale \"subitamente\".",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Se cada palavra mantém seu papel próprio, não há locução.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Regência",
+  "formas": [
+   "regência verbal",
+   "regência nominal",
+   "regência"
+  ],
+  "oque": "É a relação entre uma palavra e o termo que a completa. Mostra se é preciso preposição e qual delas.",
+  "reconhecer": "Diga \"quem confia, confia em\". A preposição que aparecer é a que a palavra pede.",
+  "exemplos": [
+   {
+    "frase": "<b>dispunha-se a</b> contar-me a história",
+    "nota": "Quem se dispõe, dispõe-se a algo. O verbo pede \"a\".",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Concordância é outra coisa. Ela trata do singular e plural, do masculino e feminino.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Concordância",
+  "formas": [
+   "concordância verbal",
+   "concordância nominal",
+   "concordância"
+  ],
+  "oque": "É o ajuste entre as palavras. O verbo acompanha o sujeito, e o adjetivo acompanha o nome.",
+  "reconhecer": "Passe o sujeito para o plural e veja quais palavras precisam mudar.",
+  "exemplos": [
+   {
+    "frase": "Os homens <b>voltaram desapontados</b>",
+    "nota": "\"Voltaram\" e \"desapontados\" estão no plural por causa de \"homens\".",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Regência trata da preposição pedida por uma palavra.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Pronome possessivo",
+  "formas": [
+   "pronome possessivo",
+   "pronomes possessivos",
+   "possessivo",
+   "possessivos"
+  ],
+  "oque": "É o pronome que diz de quem é: meu, teu, seu, nosso, vosso e suas variações.",
+  "reconhecer": "Pergunte \"de quem?\". Se a palavra responde, é possessivo.",
+  "exemplos": [
+   {
+    "frase": "se o artista seguir <b>sua</b> vocação real",
+    "nota": "Vocação de quem? Do artista.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "\"Esta vocação\" aponta qual é, mas não diz de quem é. É demonstrativo.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Tempo composto",
+  "formas": [
+   "tempo composto",
+   "tempos compostos"
+  ],
+  "oque": "É o tempo formado por \"ter\" ou \"haver\" + particípio: tinha estudado, tenha feito, teria dito.",
+  "reconhecer": "Veja se há \"ter\" ou \"haver\" antes de uma forma como \"estudado\" ou \"feito\". O tempo do conjunto depende do primeiro verbo.",
+  "exemplos": [
+   {
+    "frase": "A chuva já <b>havia voltado</b> com força",
+    "nota": "\"Havia\" + \"voltado\". Vale o mesmo que \"a chuva já voltara\".",
+    "fonte": "TRT 21, 2023"
+   }
+  ],
+  "confunda": "\"Ser\" + particípio forma a voz passiva: \"foi feito\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Voz reflexiva",
+  "formas": [
+   "voz reflexiva",
+   "reflexiva",
+   "reflexivo"
+  ],
+  "oque": "É a construção em que o sujeito pratica a ação sobre si mesmo.",
+  "reconhecer": "Acrescente \"a si mesmo\". Se o sentido continuar igual, é reflexiva.",
+  "exemplos": [
+   {
+    "frase": "Drummond não <b>incluiu a si mesmo</b>",
+    "nota": "Drummond pratica e recebe a ação de incluir.",
+    "fonte": "TRT 7, 2024"
+   }
+  ],
+  "confunda": "Em \"vendem-se casas\", as casas não vendem a si mesmas. O \"se\" ali é apassivador.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Sujeito indeterminado",
+  "formas": [
+   "sujeito indeterminado",
+   "índice de indeterminação do sujeito",
+   "índice de indeterminação"
+  ],
+  "oque": "É o sujeito que existe, mas que a frase não revela quem é.",
+  "reconhecer": "Pergunte \"quem?\" ao verbo. Se alguém fez a ação e nem a frase nem o texto dizem quem foi, é indeterminado.",
+  "exemplos": [
+   {
+    "frase": "<b>Perguntaram</b> à viúva",
+    "nota": "Alguém perguntou, mas a frase, sozinha, não diz quem.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "No sujeito oculto, a terminação do verbo mostra a pessoa: \"desejamos\" indica \"nós\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Período",
+  "formas": [
+   "período composto",
+   "período simples",
+   "período",
+   "períodos"
+  ],
+  "oque": "É a frase com verbo, da letra maiúscula até o ponto. Pode ter uma ou várias orações.",
+  "reconhecer": "Vá até o ponto final e conte os verbos. Com um verbo, o período é simples. Com mais de um, é composto.",
+  "exemplos": [
+   {
+    "frase": "O povo <b>dá</b>-lhe o nome de Pai de todos, porque o velho Pio o <b>é</b> na verdade",
+    "nota": "Há dois verbos até o ponto. É um período composto por duas orações.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Oração é só o pedaço que tem o verbo. Período é a frase toda.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Crase",
+  "formas": [
+   "crase"
+  ],
+  "oque": "É a união de \"a\" + \"a\", marcada pelo acento grave: à. O primeiro \"a\" é preposição e o segundo costuma ser artigo.",
+  "reconhecer": "Troque a palavra feminina por uma masculina. Se aparecer \"ao\", há crase.",
+  "exemplos": [
+   {
+    "frase": "Perguntaram <b>à</b> viúva",
+    "nota": "Com masculino, \"perguntaram ao viúvo\". Apareceu \"ao\", então há crase.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "Antes de verbo não há crase: \"começou a falar\".",
+  "grupo": "Partes da frase"
+ }
+]
