@@ -376,6 +376,10 @@
   .cd-mn{display:flex;gap:10px;align-items:center;} .cd-mn>i{font-style:normal;font-size:22px;} .cd-mn b{display:block;font-size:14.5px;color:color-mix(in srgb,var(--hc) 80%,#000);} .cd-mn b::before{content:"▸ ";} .cd-grp[open] .cd-mn b::before{content:"▾ ";} .cd-mat small{font-size:11.5px;color:#555;} .cd-mr .des-bar{height:12px;margin:5px 0 0;}
   .cd-row{padding:9px 12px;border-top:1px solid #EDF0F4;} .cd-row:hover{background:#f7f9fc;} .cd-row .rs-t b{font-size:16px;}
   .cd-mn small{display:block;}
+  .rs .rs-k{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px;padding-top:5px;border-top:1px dashed rgba(0,0,0,.14);font-size:12px;color:#5B4390;}
+  .cn-g{border:1px solid var(--border);border-left:5px solid var(--hc);border-radius:8px;margin-top:8px;} .cn-g summary{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;cursor:pointer;font-size:14px;color:#222;} .cn-g summary>span{text-align:right;} .cn-g small{color:var(--gray);font-size:12px;}
+  .cn-q{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 12px;border-top:1px solid #EDF0F4;font-size:13px;color:#222;}
+  @media (max-width:560px){ .cn-q{grid-template-columns:82px minmax(0,1fr);gap:2px 10px;} .cn-q small{grid-column:2;} }
   .mc-tit{font-weight:bold;font-size:13px;color:var(--blue-dark);padding:12px 12px 6px;border-top:1px solid #EDF0F4;} .mc-tit small{font-weight:400;color:var(--gray);margin-left:6px;} .mc-bt{padding:4px 12px 10px;} .mc-err{padding:0 12px 14px;} .mc-err .subtab-btn{margin-top:10px;}
   .cd-n b{display:block;font-size:13.5px;color:#222;} .cd-n small{font-size:11.5px;color:var(--gray);} .cd-nr{font-size:12px;color:var(--gray);} .cd-ev{text-align:right;} .cd-ev small{display:block;}
   .er-pz{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:10px 0 16px;} .er-disco{width:120px;height:120px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06);} .er-pz ul{list-style:none;margin:0;padding:0;font-size:13.5px;color:#222;} .er-pz li{padding:3px 0;} .er-pz li i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;} .er-pz li.z{color:var(--gray);} .er-pz li small,.er-pz li.nt{color:var(--gray);font-size:12px;}
@@ -3291,8 +3295,12 @@ function acCarregarErros(){
   if(acErrosCache!==null || acErrosLoading) return;
   acErrosLoading = true;
   const tipos = {};
-  const pCap = fetch(WEBAPP_URL + '?action=capturas&limite=5000&ak=' + encodeURIComponent(accessKey())).then(r=>r.json()).then(j=>{
-    (j && j.capturas || []).forEach(c=>{ if(!c.codigo) return; if(c.tipo) tipos[c.codigo] = c.tipo; });
+  const pCap = fetch(WEBAPP_URL + '?action=respostas&ak=' + encodeURIComponent(accessKey())).then(r=>r.json()).then(j=>{
+    const ls = (j && j.respostas) || [];
+    ls.forEach(c=>{ if(c[1] && c[10]) tipos[c[1]] = c[10]; });
+    const qs = {}; ls.forEach(c=>{ if(/^Q\d+$/.test(c[1])) qs[c[2]] = c[1]; });   // as primeiras capturas vieram sem o código Q
+    ls.forEach(c=>{ c[1] = qs[c[2]] || c[1]; });
+    cnResp = ls.map(cnLer).filter(Boolean).sort((a,b)=>a.ts<b.ts ? -1 : a.ts>b.ts ? 1 : 0);
   }).catch(()=>{});
   const pDados = fetch('compilado/dados-erros.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   // total de questões de cada caderno (e de cada lei › capítulo nele): base das porcentagens
@@ -3303,6 +3311,54 @@ function acCarregarErros(){
     acErrosLoading = false;
     try{ refreshEstatisticasIfVisible(); }catch(e){}
   });
+}
+// ---------- Taxa de conhecimento: cada resposta vale pelo quanto você sabia quando respondeu ----------
+// Certeza: acerto 1, erro -0,2. Dúvida entre 2, 3 ou 4: acerto 0,8, 0,7 ou 0,6; erro 0, ou -0,1 se riscou a correta.
+// Nada riscado = não sei: acerto 0,5, erro 0. Vale o que estava riscado na hora da resposta (nas anteriores a 29/12/2026,
+// só há como a tesourinha ficou no fim). "Sabe errado" = errou com certeza ou riscou a correta.
+let cnResp = [];
+const CN_FORA = new Set(['Q3214714','Q3170813','Q3302468','Q3627574']);   // desconsiderada e repetidas com outro código
+const CN_DUV = { 2:.8, 3:.7, 4:.6 };
+function cnPontos(ok, n, risc, gab){
+  if(!risc.length) return { p: ok ? .5 : 0, k:'nada' };
+  const vivas = n - risc.length;
+  if(vivas>=2) return ok ? { p: CN_DUV[vivas]||.6, k:'duvida' } : risc.includes(gab) ? { p:-.1, k:'riscou' } : { p:0, k:'duvida' };
+  return ok ? { p:1, k:'certeza' } : { p:-.2, k:'certeza' };
+}
+function cnMateria(filtro, disc){
+  let m = (/· ([A-Z]{2,4})$/.exec(filtro) || /^Caderno: ([A-Z]{2,4})\b/.exec(filtro) || [])[1];
+  if(m==='CIV') m = 'DCI';
+  if(SUBJECTS.includes(m)) return m;
+  if(/^Caderno: Leg PCD/i.test(filtro)) return 'PCD';
+  if(/^Caderno: (Leg |Ass[ée]dio)/i.test(filtro)) return 'LEG';
+  const r = [[/^Estatuto da Pessoa com Defici/,'PCD'],[/^Legislação dos T/,'LEG'],[/^Direito Processual do Trabalho/,'DPT'],[/^Direito Processual Civil/,'DPC'],[/^Direito do Trabalho/,'DT'],[/^Direito Constitucional/,'DCO'],
+    [/^Direito Administrativo/,'DA'],[/^Direito Civil/,'DCI'],[/^Direitos Humanos/,'DH'],[/^Português/,'PORT'],[/^(Matemática|Raciocínio)/,'RLM'],[/Informática/,'INF']].find(x=>x[0].test(disc));
+  return r ? r[1] : '';
+}
+function cnLer(c){
+  const [ts, cod, id, r, gab, n, fim, ini, disc, filtro] = c;
+  if(!cod || CN_FORA.has(cod) || !n || (r!=='a' && r!=='e')) return null;
+  const s = ini || fim, risc = s && s!=='nenhuma' ? s.split(',') : [], ok = r==='a', d = new Date(ts), z = x=>String(x).padStart(2,'0');
+  const v = cnPontos(ok, n, risc, gab), assunto = (disc.split(' › ')[1]||'').replace(/[\s,]+$/,'');
+  return { ts, cod, id, ok, p:v.p, k:v.k, mal:v.p<0, sj:cnMateria(filtro, disc), assunto, week:(DAY_INFO[z(d.getDate())+'/'+z(d.getMonth()+1)+'/'+d.getFullYear()]||{}).week };
+}
+// só a última resposta de cada questão: o que você errou e depois acertou deixa de contar como erro
+function cnUltimas(l){ const m = new Map(); l.forEach(x=>m.set(x.id, x)); return [...m.values()]; }
+function cnTaxa(l){ return l.length ? { n:l.length, p:Math.round(l.reduce((s,x)=>s+x.p,0)/l.length*100), mal:l.filter(x=>x.mal).length } : null; }
+function cnPct(n, t){ const p = n/t*100; return (p>0 && p<1 ? 'menos de 1' : Math.round(p))+'%'; }
+function cnSelo(l){
+  const t = cnTaxa(l); if(!t) return '';
+  return `<span class="rs-k"><span title="Desconta o que você acertou em dúvida ou sem saber. Calculado em ${t.n} questões, desde 03/11">conhecimento: <b>${t.p}%</b></span><span title="Errou com certeza ou riscou a correta: ${t.mal} de ${t.n} questões">sabe errado: <b>${cnPct(t.mal, t.n)}</b></span></span>`;
+}
+const cnAbertas = new Set();
+function cnBloco(){
+  if(!cnResp.length) return '';
+  const ult = cnUltimas(cnResp), g = SUBJECTS.map(sj=>{ const l = ult.filter(x=>x.sj===sj); return { sj, n:l.length, mal:l.filter(x=>x.mal).reverse() }; }).filter(x=>x.mal.length).sort((a,b)=>b.mal.length/b.n-a.mal.length/a.n);
+  if(!g.length) return '';
+  return `<div class="chart-card" style="margin-top:14px"><h3>O que você sabe errado</h3>
+    <div class="chart-sub">Questões que você errou com certeza ou em que riscou a correta, pela última vez que respondeu. Ao acertar uma delas, ela sai da lista.</div>
+    ${g.map(x=>`<details class="cn-g" data-cn="${x.sj}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cnAbertas.has(x.sj)?'open':''}><summary><b>${SUBJ_ICONE[x.sj]||''} ${SUBJECT_NAMES[x.sj]}</b><span><b>${cnPct(x.mal.length, x.n)}</b> <small>${x.mal.length} de ${x.n} questões</small></span></summary>
+      ${x.mal.map(q=>`<div class="cn-q">${/^Q\d+$/.test(q.cod) ? `<a href="https://www.qconcursos.com/questoes-de-concursos/questoes?q=${q.cod}" target="_blank" rel="noopener">${q.cod}</a>` : '<span>sem código</span>'}<span>${escapeHtml(q.assunto)}</span><small>${q.k==='riscou' ? 'riscou a correta' : 'errou com certeza'}</small></div>`).join('')}</details>`).join('')}</div>`;
 }
 // ---------- Histórico dos filtros ----------
 let histCharts = {};
@@ -3410,10 +3466,11 @@ function refreshEstatisticasIfVisible(){ refreshDesempenhoIfVisible(); }
 // ---- Totais de questões (Estatísticas) e Evolução: semana a semana (questões ou horas) e tabela por semana e matéria ----
 function dsCard(tit, val, sub, cor){ return `<div class="week-card"><div class="w-title">${tit}</div><div class="w-time"${cor?` style="color:${cor}"`:''}>${val}</div><div class="w-sub">${sub}</div></div>`; }
 function dsQuestoesHtml(q){
-  const t = q.reduce((a,x)=>({n:a.n+x.n, c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {n:0,c:0,d:0,e:0}), p = t.n ? pctRes(t.c, t.d, t.e) : null, v = k=>p ? p[k]+'%' : '-';
-  return `<div class="week-summary" style="margin-top:14px">
+  const t = q.reduce((a,x)=>({n:a.n+x.n, c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {n:0,c:0,d:0,e:0}), p = t.n ? pctRes(t.c, t.d, t.e) : null, cn = cnTaxa(cnResp), v = k=>p ? p[k]+'%' : '-';
+  return `<div class="week-summary" style="margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
       ${dsCard('Questões feitas', t.n, t.n ? 'acerto total de '+v('a') : 'nenhuma registrada')}
-      ${dsCard('Com certeza', v('c'), t.c+' questões', AC_COR.certeza)}${dsCard('Com dúvida', v('d'), t.d+' questões', '#B7860B')}${dsCard('Erros', v('e'), t.e+' questões', AC_COR.erro)}</div>`;
+      ${dsCard('Com certeza', v('c'), t.c+' questões', AC_COR.certeza)}${dsCard('Com dúvida', v('d'), t.d+' questões', '#B7860B')}${dsCard('Erros', v('e'), t.e+' questões', AC_COR.erro)}${cn ? dsCard('Conhecimento', cn.p+'%', cn.n+' questões, desde 03/11', '#6B4FA0') : ''}</div>
+    ${cn ? '<p class="note">Conhecimento desconta o que você acertou em dúvida ou sem saber e tira pontos do que errou com certeza.</p>' : ''}`;
 }
 function renderDesEvol(box){
   const q = dsQuest(), hs = dsHoras(), semanas = weekNamesInOrder().filter(w=>q.some(x=>x.week===w) || hs.some(x=>x.week===w));
@@ -3422,7 +3479,7 @@ function renderDesEvol(box){
 }
 function dsEvolHtml(q, semanas){
   return `${semanas.length ? `<div class="chart-card" style="margin-top:14px"><div class="ds-ct"><h3>Semana a semana</h3><span class="ed-tools" style="margin:0"><button type="button" data-sm="q" class="${dsSemModo==='q'?'on':''}">Questões</button><button type="button" data-sm="h" class="${dsSemModo==='h'?'on':''}">Horas</button></span></div>
-      <div class="chart-sub">${dsSemModo==='q' ? 'Verde = acertou com certeza, amarelo = acertou com dúvida, vermelho = errou. A linha é o % de acerto.' : 'Horas registradas em cada semana, por matéria (Flashcards e Estudo de Caso à parte).'}</div>
+      <div class="chart-sub">${dsSemModo==='q' ? 'Verde = acertou com certeza, amarelo = acertou com dúvida, vermelho = errou. A linha azul é o % de acerto e a roxa, o conhecimento.' : 'Horas registradas em cada semana, por matéria (Flashcards e Estudo de Caso à parte).'}</div>
       <div style="position:relative;height:330px"><canvas id="ds-sem"></canvas></div></div>
     ${dsTabelaSemanas(q)}`
     : '<div class="chart-empty">Nada registrado ainda.</div>'}`;
@@ -3435,6 +3492,7 @@ function dsEvolGraficos(q, hs, semanas){
     const s = semanas.map(w=>q.filter(x=>x.week===w).reduce((a,x)=>({c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {c:0,d:0,e:0}));
     const ds = [['Certeza','c',AC_COR.certeza],['Dúvida','d',AC_COR.duvida],['Erro','e',AC_COR.erro]].map(([label,k,cor])=>({ type:'bar', label, backgroundColor:cor, stack:'q', yAxisID:'y', data:s.map(x=>x[k]) }));
     ds.push({ type:'line', label:'% de acerto', data:s.map(x=>{ const n = x.c+x.d+x.e; return n ? acPct(x.c+x.d, n) : null; }), borderColor:'#305496', backgroundColor:'#305496', yAxisID:'y2', tension:.25, pointRadius:3, spanGaps:true });
+    if(cnResp.length) ds.push({ type:'line', label:'% de conhecimento', data:semanas.map(w=>{ const t = cnTaxa(cnResp.filter(x=>x.week===w)); return t ? t.p : null; }), borderColor:'#8E5BC0', backgroundColor:'#8E5BC0', yAxisID:'y2', tension:.25, pointRadius:3 });
     dsMake('ds-sem', { data:{ labels:rot, datasets:ds }, options:{ responsive:true, maintainAspectRatio:false, interaction:{mode:'index', intersect:false},
       scales:{ x:{stacked:true}, y:{stacked:true, ticks:{precision:0}, title:{display:true, text:'questões'}}, y2:{position:'right', min:0, max:100, grid:{drawOnChartArea:false}, ticks:{callback:v=>v+'%'}} }, plugins:{ legend:{position:'bottom'} } } });
   } else {
@@ -3484,9 +3542,9 @@ function pctSoma(vs, casas, total){
 // certeza + dúvida = acerto (a) e acerto + erro = 100
 function pctRes(c, d, e){ const n = c+d+e, a = n ? Math.round((c+d)/n*100) : 0, [pc, pd] = pctSoma([c, d], 0, a); return { a, c:pc, d:pd, e: n ? 100-a : 0 }; }
 // Resultado num bloco só: o acerto em destaque; certeza, dúvida e erro na barra e na legenda, sem caixas coloridas
-function resBloco(c, d, e, revisar){
+function resBloco(c, d, e, revisar, selo){
   const n = c+d+e, p = pctRes(c, d, e), it = [['c','certeza',c],['d','dúvida',d],['e',e===1?'erro':'erros',e]];
-  return `<span class="rs"><span class="rs-t"><b>${p.a}%</b> de acerto <small>${c+d} de ${n}</small>${revisar && d+e ? `<span class="rs-r" title="Dúvidas + erros">a revisar: ${d+e} (${p.d+p.e}%)</span>` : ''}</span><span class="rs-b" aria-hidden="true">${it.map(x=>x[2] ? `<i class="rs-${x[0]}" style="flex:${x[2]}"></i>` : '').join('')}</span><span class="rs-l">${it.map(x=>`<span title="${x[2]} de ${n} questões"><i class="rs-${x[0]}"></i>${p[x[0]]}% ${x[1]}<small>${x[2]} ${x[2]===1?'questão':'questões'}</small></span>`).join('')}</span></span>`;
+  return `<span class="rs"><span class="rs-t"><b>${p.a}%</b> de acerto <small>${c+d} de ${n}</small>${revisar && d+e ? `<span class="rs-r" title="Dúvidas + erros">a revisar: ${d+e} (${p.d+p.e}%)</span>` : ''}</span><span class="rs-b" aria-hidden="true">${it.map(x=>x[2] ? `<i class="rs-${x[0]}" style="flex:${x[2]}"></i>` : '').join('')}</span><span class="rs-l">${it.map(x=>`<span title="${x[2]} de ${n} questões"><i class="rs-${x[0]}"></i>${p[x[0]]}% ${x[1]}<small>${x[2]} ${x[2]===1?'questão':'questões'}</small></span>`).join('')}</span>${selo||''}</span>`;
 }
 
 // Questões de cada semana em cada matéria: total e, ao lado, certeza · dúvida · erro
@@ -3598,9 +3656,9 @@ function renderDesMatCad(box){
   const filtrando = O.pct || O.sit==='refeitos' || O.sit==='pendentes';
   const lst = mats.filter(x=>x.cads.length || (!filtrando && (x.t.n || x.h || x.tot)));
   const ped = x=>x.t.n ? (x.t.e+x.t.d)/x.t.n : null; lst.sort((a,b)=>dsPrimeiro(ped(a), ped(b)));   // sempre da que tem mais erros + dúvidas para a que tem menos
-  const erros = erRegs();
+  const erros = erRegs(), cnBase = O.base==='todas' ? cnResp : cnUltimas(cnResp);
   const cab = x=>{ const e = x.ev, t = x.t, d = e.pr1!=null && e.pr2!=null ? difPp(e.pr1,e.pr2) : null;
-    return `<summary class="cd-mat"><span class="cd-mn"><i aria-hidden="true">${SUBJ_ICONE[x.sj]||'📘'}</i><span><b>${SUBJECT_NAMES[x.sj]}</b><small>${e.nResp} de ${e.nTot} cadernos resolvidos</small><small>${x.feitas} de ${x.tot} questões feitas</small></span></span><span class="cd-mr"><small>acerto na 1ª vez: <b>${fmtPct(e.p1==null ? null : e.p1)}</b></small></span>${t.n ? resBloco(t.n-t.e-t.d, t.d, t.e, true) : '<span class="cd-nr">sem questões resolvidas</span>'}<span class="cd-ev">${e.nR && d!==null ? `<span class="dl ${d>=0?'up':'down'}">${d>=0?'▲ +':'▼ '}${d} pp</span><small>${e.nR} refeito${e.nR>1?'s':''}: ${fmtPct(e.pr1)} → ${fmtPct(e.pr2)}</small>` : '<small>nenhum refeito</small>'}</span></summary>`; };
+    return `<summary class="cd-mat"><span class="cd-mn"><i aria-hidden="true">${SUBJ_ICONE[x.sj]||'📘'}</i><span><b>${SUBJECT_NAMES[x.sj]}</b><small>${e.nResp} de ${e.nTot} cadernos resolvidos</small><small>${x.feitas} de ${x.tot} questões feitas</small></span></span><span class="cd-mr"><small>acerto na 1ª vez: <b>${fmtPct(e.p1==null ? null : e.p1)}</b></small></span>${t.n ? resBloco(t.n-t.e-t.d, t.d, t.e, true, cnSelo(cnBase.filter(r=>r.sj===x.sj))) : '<span class="cd-nr">sem questões resolvidas</span>'}<span class="cd-ev">${e.nR && d!==null ? `<span class="dl ${d>=0?'up':'down'}">${d>=0?'▲ +':'▼ '}${d} pp</span><small>${e.nR} refeito${e.nR>1?'s':''}: ${fmtPct(e.pr1)} → ${fmtPct(e.pr2)}</small>` : '<small>nenhum refeito</small>'}</span></summary>`; };
   const corpo = x=>{
     const todosC = mtCads.has(x.sj), meus = erros.filter(e=>e.sj===x.sj), tr = erTrechos(meus,'p');
     return `<div class="mc-tit">Cadernos <small>${x.cads.length ? x.cads.length+' na lista, pela última vez que você resolveu' : 'nenhum com esse critério'}</small></div>${(todosC ? x.cads : x.cads.slice(0,5)).map(linha).join('')}${x.cads.length>5 ? `<div class="mc-bt"><button type="button" class="subtab-btn" data-cads="${x.sj}">${todosC ? 'Mostrar só os 5 primeiros' : 'Ver os '+x.cads.length+' cadernos'}</button></div>` : ''}
@@ -3614,9 +3672,10 @@ function renderDesMatCad(box){
       <label>Tamanho: <select data-cd="acCadTam">${dsOp(O.tam,[['1','qualquer'],['5','5 questões ou mais'],['10','10 ou mais'],['20','20 ou mais']])}</select></label>
       <label>Acerto na última vez: <select data-cd="histPct">${dsOp(O.pct,[['','qualquer'],['100','100%'],['90','acima de 90%'],['80','acima de 80%'],['70','acima de 70%'],['60','acima de 60%'],['lt60','abaixo de 60%']])}</select></label></div>
       <button type="button" class="subtab-btn" id="cdTodas" style="margin:10px 0 4px"></button>
-      <div class="chart-sub">Clique em uma matéria para ver os cadernos dela e onde você mais erra.</div>
-      ${lst.length ? `<div class="cd-hd"><span>Matéria / caderno</span><span>1ª vez / cada vez que resolveu</span><span>Resultado</span><span>Evolução</span></div>${lst.map(x=>`<details class="cd-grp" data-sj="${x.sj}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cdAbertas.has(x.sj) ? 'open' : ''}>${cab(x)}${corpo(x)}</details>`).join('')}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>${erBloco()}`;
+      <div class="chart-sub">Clique em uma matéria para ver os cadernos dela e onde você mais erra.${cnResp.length ? ' Conhecimento e "sabe errado" contam só as respostas desde 03/11, por isso podem não acompanhar o acerto.' : ''}</div>
+      ${lst.length ? `<div class="cd-hd"><span>Matéria / caderno</span><span>1ª vez / cada vez que resolveu</span><span>Resultado</span><span>Evolução</span></div>${lst.map(x=>`<details class="cd-grp" data-sj="${x.sj}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cdAbertas.has(x.sj) ? 'open' : ''}>${cab(x)}${corpo(x)}</details>`).join('')}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>${erBloco()}${cnBloco()}`;
   [['cads',mtCads],['mat',mtTrechos]].forEach(([k,set])=>box.querySelectorAll('[data-'+k+']').forEach(b=>b.addEventListener('click', ()=>{ const sj = b.dataset[k]; if(set.has(sj)) set.delete(sj); else set.add(sj); renderDes(); })));
+  box.querySelectorAll('[data-cn]').forEach(d=>d.addEventListener('toggle', ()=>{ if(d.open) cnAbertas.add(d.dataset.cn); else cnAbertas.delete(d.dataset.cn); }));
   const btr = box.querySelector('[data-tr]'); if(btr) btr.addEventListener('click', ()=>{ mtTodos = !mtTodos; renderDes(); });
   box.querySelectorAll('[data-cd]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.cd, el.value); renderDes(); }));
   const grp = [...box.querySelectorAll('details.cd-grp')], bt = document.getElementById('cdTodas');
