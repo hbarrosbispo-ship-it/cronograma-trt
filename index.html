@@ -377,6 +377,7 @@
   .cd-row{padding:9px 12px;border-top:1px solid #EDF0F4;} .cd-row:hover{background:#f7f9fc;} .cd-row .rs-t b{font-size:16px;}
   .cd-mn small{display:block;}
   .rs .rs-k{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px;padding-top:5px;border-top:1px dashed rgba(0,0,0,.14);font-size:12px;color:#5B4390;}
+  .cn-met summary{cursor:pointer;font-weight:bold;font-size:14px;color:var(--blue-dark);} .cn-met p{font-size:13px;line-height:1.5;color:#333;margin:10px 0;} .cn-met-g{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;} @media (max-width:760px){ .cn-met-g{grid-template-columns:minmax(0,1fr);} }
   .cn-g{border:1px solid var(--border);border-left:5px solid var(--hc);border-radius:8px;margin-top:8px;} .cn-g summary{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;cursor:pointer;font-size:14px;color:#222;} .cn-g summary>span{text-align:right;} .cn-g small{color:var(--gray);font-size:12px;}
   .cn-q{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 12px;border-top:1px solid #EDF0F4;font-size:13px;color:#222;}
   @media (max-width:560px){ .cn-q{grid-template-columns:82px minmax(0,1fr);gap:2px 10px;} .cn-q small{grid-column:2;} }
@@ -3080,7 +3081,7 @@ function errosMakeChart(canvasId, config){
 
 // ---------- Visão geral ----------
 // Concursos em ordem de prova. A visão geral conta sempre para a próxima.
-const CONCURSOS = [{id:'TRT8', nome:'TRT-8 (PA/AP)', orgao:'Tribunal Regional do Trabalho da 8ª Região', cargo:'Analista Judiciário, Área Judiciária (cargo 01)', banca:'FCC', prova:'17/01/2027', formato:'20 gerais (peso 1), 40 específicas (peso 2) e Estudo de Caso', edital:'Edital nº 1, de 01/10/2026', feita:true}].concat(CONCURSOS_FUTUROS);
+const CONCURSOS = [{id:'TRT8', nome:'TRT-8 (PA/AP)', orgao:'Tribunal Regional do Trabalho da 8ª Região', cargo:'Analista Judiciário, Área Judiciária (cargo 01)', banca:'FCC', prova:'17/01/2027', formato:'20 gerais (peso 1), 40 específicas (peso 2) e Estudo de Caso. Na nota da objetiva, cada uma das 60 questões vale o mesmo', edital:'Edital nº 1, de 01/10/2026', feita:true}].concat(CONCURSOS_FUTUROS);
 function provaAtual(){ const h = new Date(), h0 = new Date(h.getFullYear(), h.getMonth(), h.getDate()); return CONCURSOS.find(c=>parseBR(c.prova)>=h0) || CONCURSOS[CONCURSOS.length-1]; }
 const REZENDE = [
   {n:1, lib:'20/10/2026', escrever:'24/10/2026', enviar:'27/10/2026', corr:'09/11/2026'},
@@ -3350,6 +3351,22 @@ function cnSelo(l){
   const t = cnTaxa(l); if(!t || t.n<10) return '';   // com menos de 10 respostas a porcentagem engana
   return `<span class="rs-k"><span title="Desconta o que você acertou em dúvida ou sem saber. Calculado em ${t.n} questões, desde 03/11">conhecimento: <b>${t.p}%</b></span><span title="Errou com certeza ou riscou a correta: ${t.mal} de ${t.n} questões">sabe errado: <b>${cnPct(t.mal, t.n)}</b></span></span>`;
 }
+// explicação da conta, com os números do próprio usuário (Estatísticas)
+let cnMetAberto = false;
+function cnMetodo(){
+  if(!cnResp.length) return '';
+  const N = cnResp.length, v = x=>String(x).replace('.',',').replace('-','−'), so = f=>{ const l = cnResp.filter(f); return { n:l.length, p:Math.round(l.reduce((s,x)=>s+x.p,0)/N*1000)/10 }; };
+  const du = so(x=>x.ok && x.k==='duvida'), na = so(x=>x.ok && x.k==='nada'), er = so(x=>x.p<0), tot = Math.round(cnResp.reduce((s,x)=>s+x.p,0)/N*1000)/10;
+  const ce = { n:cnResp.filter(x=>x.ok && x.k==='certeza').length, p:Math.round((tot-du.p-na.p-er.p)*10)/10 };
+  const lin = [['Acertou com certeza (só a marcada ficou sem riscar)','1'],['Acertou em dúvida entre 2, 3 ou 4 alternativas','0,8 · 0,7 · 0,6'],['Acertou sem riscar nada (não sei)','0,5'],['Errou em dúvida ou sem riscar nada','0'],['Errou em dúvida, mas tinha riscado a correta','−0,1'],['Errou com certeza','−0,2']];
+  const cta = [['Acertos com certeza',ce],['Acertos em dúvida',du],['Acertos sem riscar nada',na],['Sabe errado (certeza ou riscou a correta)',er]];
+  return `<details class="chart-card cn-met" style="margin:0 0 14px" ${cnMetAberto?'open':''}><summary>Como o conhecimento é calculado</summary>
+    <p>Cada resposta vale pelo quanto você sabia <b>na hora em que respondeu</b>, e não só por ter acertado. A soma dos valores, dividida pelo número de respostas, é o conhecimento.</p>
+    <div class="cn-met-g"><table class="ed-tab"><thead><tr><th>Na hora da resposta</th><th>Vale</th></tr></thead><tbody>${lin.map(x=>`<tr><td>${x[0]}</td><td><b>${x[1]}</b></td></tr>`).join('')}</tbody></table>
+    <table class="ed-tab"><thead><tr><th>Sua conta hoje</th><th>Questões</th><th>Soma</th></tr></thead><tbody>${cta.map(x=>`<tr><td>${x[0]}</td><td>${x[1].n}</td><td><b>${v(x[1].p.toFixed(1))}</b></td></tr>`).join('')}<tr><td>Outros erros</td><td>${N-cta.reduce((s,x)=>s+x[1].n,0)}</td><td><b>0</b></td></tr><tr><td><b>Conhecimento</b></td><td><b>${N}</b></td><td><b>${v(tot.toFixed(1))}%</b></td></tr></tbody></table></div>
+    <p><b>Por que é diferente de "Com certeza":</b> "Com certeza" conta só os acertos sem dúvida. O conhecimento soma também uma parte dos acertos em dúvida e desconta o que você sabe errado. Além disso, "Com certeza" usa todas as questões feitas, e o conhecimento só as respostas gravadas desde 03/11.</p>
+    <p><b>Limites:</b> até 29/12/2026 só ficou gravado como a tesourinha estava no fim, então parte das certezas antigas pode ter sido dúvida. Matérias com menos de 10 respostas não mostram a taxa. Método adaptado da taxa de conhecimento do Gerson Aragão.</p></details>`;
+}
 const cnAbertas = new Set();
 function cnBloco(){
   if(!cnResp.length) return '';
@@ -3470,7 +3487,7 @@ function dsQuestoesHtml(q){
   return `<div class="week-summary ws-5" style="margin-top:14px">
       ${dsCard('Questões feitas', t.n, t.n ? 'acerto total de '+v('a') : 'nenhuma registrada')}
       ${dsCard('Com certeza', v('c'), t.c+' questões', AC_COR.certeza)}${dsCard('Com dúvida', v('d'), t.d+' questões', '#B7860B')}${dsCard('Erros', v('e'), t.e+' questões', AC_COR.erro)}${cn ? dsCard('Conhecimento', cn.p+'%', cn.n+' questões, desde 03/11', '#6B4FA0') : acErrosCache===null ? dsCard('Conhecimento', '…', 'carregando', '#6B4FA0') : ''}</div>
-    ${cn || acErrosCache===null ? '<p class="note">Conhecimento desconta o que você acertou em dúvida ou sem saber e tira pontos do que errou com certeza.</p>' : ''}`;
+    ${cnMetodo()}`;
 }
 function renderDesEvol(box){
   const q = dsQuest(), hs = dsHoras(), semanas = weekNamesInOrder().filter(w=>q.some(x=>x.week===w) || hs.some(x=>x.week===w));
@@ -3526,6 +3543,7 @@ function renderDesEstat(box){
     <div class="ds-par" style="margin-top:14px">
     <div class="chart-card"><h3>Horas por dia da semana</h3><div class="chart-sub">Soma das horas em cada dia da semana.</div><div style="position:relative;height:${alt}px"><canvas id="ds-dia"></canvas></div></div>
     <div class="chart-card"><h3>Horas por matéria</h3><div class="chart-sub">Da que mais para a que menos teve horas, com Flashcards e Estudo de Caso à parte.</div><div style="position:relative;height:${alt}px"><canvas id="ds-hmat" style="max-height:none"></canvas></div></div></div>` : ''}`;
+  const met = box.querySelector('.cn-met'); if(met) met.addEventListener('toggle', ()=>{ cnMetAberto = met.open; });
   if(!hs.length) return;
   dsMake('ds-hmat', { type:'bar', data:{ labels:hKeys, datasets:[{ label:'Horas', data:hKeys.map(k=>+(hSoma[k]/60).toFixed(2)), backgroundColor:hKeys.map(k=>SUBJ_COLORS[k]) }] },
     options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} }, scales:{ x:{ title:{display:true, text:'horas'} }, y:{ ticks:{ autoSkip:false, font:{size:11} } } } } });
