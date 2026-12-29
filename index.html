@@ -3446,8 +3446,8 @@ function dsEvolGraficos(q, hs, semanas){
 
 // ---- Estatísticas: horas (totais, por tipo de estudo, por dia da semana e por matéria) e totais de questões ----
 const TIPO_COR = { 'Questões':'#2A9D8F', Leitura:'#305496', Flashcards:'#8E44AD', 'Estudo de Caso':'#F39C12', Videoaula:'#C2578B', Simulado:'#5D6D7E' };
-// as aulas de Estudo de Caso (cursos Rezende e TRTeiros) são lançadas como Estudo de Caso, mas o tempo é de videoaula
-function dsTipo(t){ return t.type==='Videoaula' || /videoaula|assistir aula/i.test(t.desc||'') ? 'Videoaula' : t.type; }
+// só as videoaulas do curso Rezende saem de Estudo de Caso; as aulas do TRTeiros ("assistir aula") ficam nele, a pedido
+function dsTipo(t){ return t.type==='Videoaula' || /videoaula/i.test(t.desc||'') ? 'Videoaula' : t.type; }
 function dsTiposHtml(hs){
   const m = {}; hs.forEach(x=>{ const k = dsTipo(x.t); m[k] = (m[k]||0)+x.min; });
   const ls = Object.keys(m).sort((a,b)=>m[b]-m[a]), ps = pctSoma(ls.map(k=>m[k])); let ac = 0;
