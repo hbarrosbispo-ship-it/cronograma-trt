@@ -18274,6 +18274,46 @@
      "soma": 2
     }
    ]
+  },
+  {
+   "id": "2026-12-29-PORT Tudão 5 Verbos",
+   "titulo": "PORT Verbos: como encaixar dois ou três verbos na correlação, desempates e trocas da banca",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Correlação verbal"
+     },
+     "confere": "471:1ahjbfy",
+     "html": "<p><b>Quando as opções trazem dois ou três verbos para encaixar</b></p><p>O par -sse com -ria resolve a frase que tem uma condição e uma consequência. Nas outras frases, siga estes passos para cada opção:</p><ol><li>Coloque os verbos da opção dentro da frase e leia a frase inteira.</li><li>Olhe só o primeiro verbo de cada locução, porque é ele que mostra o tempo. Em \"<b>venha</b> a reconhecer\", olhe \"venha\". Em \"<b>tivesse</b> contemplado\", olhe \"tivesse\".</li><li>Veja a que grupo cada verbo pertence, usando a lista abaixo.</li><li>Risque a opção que mistura o grupo do presente e do futuro com o grupo do passado, quando os verbos falam da mesma situação.</li><li>Se sobrarem duas opções, use os quatro desempates que vêm depois da lista.</li></ol><ul><li><b class=\"pista\">Grupo do presente e do futuro:</b> faz, faça, fizer, fará. <span class=\"exq\"><b>Exemplo.</b> Os servidores <b>trabalharão</b> melhor se <b>receberem</b> treinamento, mesmo que o prazo <b>seja</b> curto.</span></li><li><b class=\"pista\">Grupo do passado:</b> fez, fazia, fizera, fizesse. <span class=\"exq\"><b>Exemplo.</b> A decisão <b>foi</b> um alívio para quem <b>esperara</b> tanto, ainda que o valor <b>fosse</b> pequeno.</span></li><li><b class=\"pista\">Grupo da hipótese:</b> fizesse com faria. <span class=\"exq\"><b>Exemplo.</b> Os servidores <b>trabalhariam</b> melhor se <b>recebessem</b> treinamento.</span></li></ul><p><b>Quatro desempates</b></p><ul><li><b class=\"pista\">Dois verbos presos ao mesmo \"que\":</b> eles ficam na mesma forma, porque um não é consequência do outro. Isso acontece quando os dois são ligados por \"e\", \"ou\", \"mas\" ou \"não apenas... mas\". Aqui o -sse combina com outro -sse, e não com -ria. <span class=\"exq\"><b>Exemplo.</b> \"É possível que o prazo <b>seja</b> curto e <b>termine</b> logo\" vira \"Era possível que o prazo <b>fosse</b> curto e <b>terminasse</b> logo\".</span></li><li><b class=\"pista\">Verbo principal:</b> é o verbo que não vem depois de \"que\", \"se\", \"caso\" ou \"embora\". Ele não pode terminar em -sse. <span class=\"exq\"><b>Exemplo.</b> Em \"Se houvesse tempo, nós <b>terminaríamos</b>\", o verbo principal é \"terminaríamos\". A forma \"nós terminássemos\" deixaria a frase errada.</span></li><li><b class=\"pista\">Fato que aconteceu de verdade:</b> o verbo termina em -va ou -ia, e não em -sse, porque não há hipótese. <span class=\"exq\"><b>Exemplo.</b> Ela visitou o amigo que <b>admirava</b> desde a infância.</span></li><li><b class=\"pista\">Ordem ou recomendação para quem cumprir uma condição futura:</b> o futuro do subjuntivo combina com o presente do subjuntivo. <span class=\"exq\"><b>Exemplo.</b> Os que <b>chegarem</b> cedo <b>ocupem</b> as primeiras cadeiras.</span></li></ul><p class=\"obs\"><b>Cuidado com o \"nós\".</b> Em muitos verbos, a forma de \"nós\" é igual no presente e no passado. \"Hoje nós <b>conseguimos</b>\" é presente, e \"ontem nós <b>conseguimos</b>\" é passado. Por isso, não risque uma opção do passado só porque essa forma parece presente.</p><p class=\"obs\"><b>A isca de três verbos.</b> A opção pode acertar o par -ria com -sse e pôr \"foi\" no lugar em que a frase pede \"seria\". Em \"Se ela <b>desistisse</b>, <b>seria</b> por cansaço\", a forma \"foi\" estaria errada, porque a desistência é só uma hipótese.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Caso não viesse, ele não terá vencido.</span> <b class=\"ok\">Certo:</b> caso não <b>viesse</b>, não <b>teria</b> vencido.</li><li><span class=\"err\">Só será possível punir nos países que admitissem a pena.</span> <b class=\"ok\">Certo:</b> só <b>será</b> possível nos países que <b>admitirem</b> a pena.</li><li><span class=\"err\">Ninguém imaginaria que o crime possa ter atenuantes.</span> <b class=\"ok\">Certo:</b> ninguém <b>imaginaria</b> que <b>pudesse</b> ter.</li><li><span class=\"err\">Por mais que nos esforcemos, não conseguiríamos.</span> <b class=\"ok\">Certo:</b> por mais que nos <b>esforcemos</b>, não <b>conseguiremos</b>. Ou <b>esforçássemos</b> com <b>conseguiríamos</b>.</li><li><span class=\"err\">Se houvesse acordo, a paz viesse logo.</span> <b class=\"ok\">Certo:</b> a consequência pede -ria. Se <b>houvesse</b> acordo, a paz <b>viria</b>.</li><li><span class=\"err\">Era provável que o réu fosse ouvido e passaria a colaborar.</span> <b class=\"ok\">Certo:</b> era provável que o réu <b>fosse</b> ouvido e <b>passasse</b> a colaborar.</li><li><span class=\"err\">Se houvesse amizade entre eles, a despedida não viesse a comover.</span> <b class=\"ok\">Certo:</b> se <b>houvesse</b> amizade entre eles, a despedida não <b>viria</b> a comover.</li><li><span class=\"err\">O autor teria outro destino, caso ele venha a cometer esse erro.</span> <b class=\"ok\">Certo:</b> o autor <b>teria</b> outro destino, caso ele <b>viesse</b> a cometer esse erro.</li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "O que cada tempo do indicativo expressa"
+     },
+     "confere": "89:1wgpmwp",
+     "html": "<p class=\"obs\"><b>Faria ou fizera.</b> \"Eu <b>aceitaria</b> o convite\" fala de algo que ainda depende de uma condição, mesmo que a condição não esteja escrita na frase. \"Eu <b>aceitara</b> o convite\" conta algo que já tinha acontecido antes de outro fato passado.</p><p class=\"obs\"><b>Outros usos do -ria.</b> Notícia não confirmada (\"o suspeito <b>teria</b> fugido\") e educação (\"<b>poderia</b> ajudar?\").</p>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Verbos: modos, tempos"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Correlação verbal"
+     },
+     "soma": 1
+    }
+   ]
   }
  ],
  "tudao-leg": [
