@@ -13632,6 +13632,84 @@
      "soma": 1
     }
    ]
+  },
+  {
+   "id": "2026-12-29-DA Contratos Licitatórios",
+   "titulo": "DA Contratos Licitatórios: prerrogativas, duração, encargos, alteração, extinção, pagamento, sanções e controle",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Irregularidade e nulidade do contrato"
+     },
+     "html": "<h3 data-inc=\"2\">Prerrogativas da Administração no contrato (Art. 104)</h3><ul><li><b>Modificar</b> unilateralmente, respeitados os direitos do contratado.</li><li><b>Extinguir</b> unilateralmente, nos casos da lei.</li><li><b>Fiscalizar</b> a execução.</li><li><b>Aplicar sanções</b>, com contraditório e ampla defesa.</li><li><b>Ocupar provisoriamente</b> bens e usar pessoal e serviços ligados ao objeto.</li></ul><p><b>Quando cabe a ocupação provisória</b></p><ul><li>Risco à prestação de <b>serviços essenciais</b>.</li><li>Necessidade de <b>apurar faltas</b> do contratado, mesmo após a extinção.</li></ul><p class=\"obs\"><b>Limite.</b> As cláusulas <b>econômico-financeiras</b> e monetárias só mudam com a <b>concordância</b> do contratado.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Administração altera as cláusulas econômico-financeiras sem ouvir o contratado.</span> <b class=\"ok\">Certo:</b> depende de <b>prévia concordância</b> dele.</li><li><span class=\"err\">As sanções contratuais dependem de autorização judicial.</span> <b class=\"ok\">Certo:</b> a <b>própria Administração</b> aplica, garantida a defesa.</li></ul></div><h3 data-inc=\"5\">Duração dos contratos (Arts. 105 a 114)</h3><p><b>Exigências para qualquer prazo</b></p><ul><li><b class=\"pista\">Prazo:</b> o previsto no <b>edital</b>.</li><li><b class=\"pista\">Crédito orçamentário:</b> na contratação e a <b>cada exercício</b>.</li><li><b class=\"pista\">Plano plurianual:</b> só se ultrapassar <b>1 exercício</b> financeiro.</li></ul><p><b>Prazo de cada contrato</b></p><table class=\"esq\"><tbody><tr><td>Contrato</td><td>Prazo máximo</td></tr><tr><td>Serviços e fornecimentos <b>contínuos</b></td><td><b>5 anos</b>, prorrogáveis até <b>10</b></td></tr><tr><td>Alta complexidade tecnológica com defesa nacional, inovação, Forças Armadas, <b>SUS</b></td><td><b>10 anos</b> direto</td></tr><tr><td>Gera receita ou economia, <b>sem</b> investimento</td><td><b>10 anos</b> direto</td></tr><tr><td>Gera receita ou economia, <b>com</b> investimento</td><td><b>35 anos</b> direto</td></tr><tr><td>Sistemas estruturantes de <b>TI</b></td><td><b>15 anos</b></td></tr><tr><td>Fornecimento com <b>serviço associado</b></td><td>Prazo da entrega <b>mais 5 anos</b> de operação e manutenção</td></tr><tr><td>Administração usuária de serviço em <b>monopólio</b></td><td><b>Indeterminado</b></td></tr><tr><td><b>Emergência</b> ou calamidade (Art. 75, VIII)</td><td><b>1 ano</b>, sem prorrogação</td></tr></tbody></table><p class=\"obs\"><b>Cuidado.</b> O investimento que leva aos 35 anos é do <b>contratado</b>, em benfeitorias permanentes que ficam para a Administração. Não é investimento público.</p><p><b>Contínuo x por escopo</b></p><ul><li><b class=\"pista\">Contínuo:</b> a prorrogação <b>não é automática</b>. Exige previsão no edital e atestado de que preço e condições seguem <b>vantajosos</b>.</li><li><b class=\"pista\">Por escopo:</b> a prorrogação é <b>automática</b>, sem aditivo, até concluir o objeto.</li><li><b class=\"pista\">Atraso por culpa do contratado no escopo:</b> ele fica em <b>mora</b>, sujeito a sanções, e a Administração pode extinguir o contrato.</li></ul><p class=\"obs\"><b>Monopólio.</b> O prazo indeterminado ainda exige provar, a <b>cada exercício</b>, o crédito orçamentário.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É vedada a celebração de contrato por prazo indeterminado.</span> <b class=\"ok\">Certo:</b> <b>é possível</b> quando a Administração é usuária de serviço público em <b>monopólio</b>.</li><li><span class=\"err\">O contrato que gera receita pode ter prazo indeterminado, com avaliação anual.</span> <b class=\"ok\">Certo:</b> até <b>10 anos</b> sem investimento e até <b>35</b> com investimento.</li><li><span class=\"err\">O contrato contínuo se prorroga automaticamente se a Administração não se manifestar.</span> <b class=\"ok\">Certo:</b> a prorrogação automática é do contrato <b>por escopo</b>.</li><li><span class=\"err\">O plano plurianual só é exigido quando o contrato ultrapassa dois exercícios.</span> <b class=\"ok\">Certo:</b> quando ultrapassa <b>1</b> exercício.</li><li><span class=\"err\">Os sistemas estruturantes de TI têm prazo de 10 anos, prorrogáveis por igual período.</span> <b class=\"ok\">Certo:</b> máximo de <b>15 anos</b>.</li><li><span class=\"err\">O contrato por escopo não concluído no prazo depende de aditivo para continuar.</span> <b class=\"ok\">Certo:</b> prorroga <b>automaticamente</b>.</li></ul></div><h3 data-inc=\"3\">Responsabilidade do contratado e encargos (Arts. 120 e 121)</h3><p><b>Danos</b></p><ul><li>O contratado responde pelos danos à Administração <b>e a terceiros</b>.</li><li>A fiscalização da Administração <b>não exclui nem reduz</b> essa responsabilidade.</li></ul><p><b>Encargos trabalhistas, previdenciários, fiscais e comerciais</b></p><ul><li><b class=\"pista\">Regra:</b> <b>só o contratado</b> responde.</li><li><b class=\"pista\">Exceção:</b> serviço contínuo com <b>dedicação exclusiva</b> de mão de obra e <b>falha na fiscalização</b> comprovada.</li></ul><p><b>Na exceção, como a Administração responde</b></p><ul><li><b class=\"pista\">Previdenciários:</b> <b>solidária</b>.</li><li><b class=\"pista\">Trabalhistas:</b> <b>subsidiária</b>.</li></ul><p class=\"obs\"><b>Macete.</b> Previ<b>D</b>enciário é soli<b>D</b>ária. Tra<b>B</b>alhista é su<b>B</b>sidiária.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Administração responde subsidiariamente pelos encargos previdenciários e solidariamente pelos trabalhistas.</span> <b class=\"ok\">Certo:</b> é o inverso, <b>solidária</b> nos previdenciários e <b>subsidiária</b> nos trabalhistas.</li><li><span class=\"err\">A Administração responde pelos encargos independentemente de falha na fiscalização.</span> <b class=\"ok\">Certo:</b> a falha precisa ser <b>comprovada</b>.</li><li><span class=\"err\">Os danos a terceiros são de responsabilidade exclusiva da Administração.</span> <b class=\"ok\">Certo:</b> o <b>contratado</b> responde por eles.</li></ul></div><h3 data-inc=\"4\">Alteração unilateral e reequilíbrio (Arts. 124 a 130)</h3><p><b>A Administração altera sozinha</b></p><ul><li><b class=\"pista\">Qualitativa:</b> muda o <b>projeto ou as especificações</b>, para melhor adequação técnica.</li><li><b class=\"pista\">Quantitativa:</b> aumenta ou diminui o <b>objeto</b>, dentro dos limites.</li></ul><p><b>Limites que o contratado é obrigado a aceitar</b></p><ul><li><b class=\"pista\">Obras, serviços e compras:</b> <b>25%</b> para acréscimo <b>ou supressão</b>.</li><li><b class=\"pista\">Reforma de edifício ou equipamento:</b> <b>50%</b>, só para <b>acréscimo</b>.</li><li><b class=\"pista\">Base de cálculo:</b> valor <b>inicial atualizado</b> do contrato.</li></ul><p><b>Consequências</b></p><ul><li>Se os encargos mudarem, o equilíbrio é restabelecido no <b>mesmo termo aditivo</b>.</li><li>Se houve <b>falha de projeto</b> em obra, apura-se a responsabilidade do responsável técnico, com ressarcimento.</li><li>A alteração <b>não pode transfigurar</b> o objeto.</li></ul><p><b>Só por acordo</b></p><ul><li>Substituir a <b>garantia</b>.</li><li>Mudar o <b>regime de execução</b> ou o modo de fornecimento.</li><li>Mudar a <b>forma de pagamento</b>.</li><li>Reequilibrar por força maior, caso fortuito, fato do príncipe ou <b>fato imprevisível</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Em obra nova, o contratado deve aceitar acréscimo de até 50%.</span> <b class=\"ok\">Certo:</b> até <b>25%</b>. Os 50% são da <b>reforma</b>.</li><li><span class=\"err\">O contratado deve aceitar supressões de até 50% do contrato.</span> <b class=\"ok\">Certo:</b> supressão vai até <b>25%</b>, mesmo na reforma.</li><li><span class=\"err\">A mudança do projeto depende da concordância do contratado.</span> <b class=\"ok\">Certo:</b> é alteração <b>unilateral</b>, com reequilíbrio.</li><li><span class=\"err\">A Administração pode alterar o projeto, mas sem aumentar o valor do contrato.</span> <b class=\"ok\">Certo:</b> deve <b>recompor</b> o equilíbrio econômico-financeiro.</li></ul></div><h3 data-inc=\"1\">Extinção ou suspensão a favor do contratado (Art. 137)</h3><p><b>O contratado tem direito à extinção</b></p><ul><li><b class=\"pista\">Pagamento atrasado:</b> mais de <b>2 meses</b>, contados da emissão da <b>nota fiscal</b>.</li><li><b class=\"pista\">Suspensão por ordem escrita:</b> mais de <b>3 meses</b>.</li><li><b class=\"pista\">Suspensões repetidas:</b> somam <b>90 dias úteis</b>.</li><li><b class=\"pista\">Supressão:</b> <b>além do limite</b> de 25%.</li><li><b class=\"pista\">Área, local ou objeto:</b> <b>não liberados</b> no prazo.</li></ul><p class=\"obs\"><b>Opção.</b> Nos três primeiros casos, ele pode escolher <b>suspender</b> a execução até tudo se normalizar, em vez de extinguir.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O contratado pode parar o serviço 10 dias após o vencimento de qualquer parcela.</span> <b class=\"ok\">Certo:</b> só após atraso superior a <b>2 meses</b>.</li><li><span class=\"err\">O contratado só pode rescindir após 4 meses do vencimento da obrigação.</span> <b class=\"ok\">Certo:</b> <b>2 meses</b>, contados da <b>emissão da nota fiscal</b>.</li><li><span class=\"err\">Diante do atraso, o contratado pode aplicar multa à Administração.</span> <b class=\"ok\">Certo:</b> pode pedir a <b>extinção</b> ou optar pela <b>suspensão</b>.</li></ul></div><h3 data-inc=\"1\">Pagamento (Arts. 143 e 145)</h3><ul><li><b class=\"pista\">Discussão sobre parte da execução:</b> a parcela <b>incontroversa</b> é paga no prazo normal.</li><li><b class=\"pista\">Pagamento antecipado:</b> <b>vedado</b>, em regra.</li></ul><p><b>Exceção que permite antecipar</b></p><ul><li>Traz <b>sensível economia</b> ou é <b>indispensável</b> para obter o bem ou o serviço.</li><li>Precisa de <b>justificativa prévia</b> e previsão no <b>edital</b> ou no instrumento da contratação direta.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O pagamento antecipado só cabe em obra pública, até 5% do contrato.</span> <b class=\"ok\">Certo:</b> a lei <b>não fixa percentual</b> nem limita a obras.</li><li><span class=\"err\">Havendo controvérsia, todo o pagamento fica retido.</span> <b class=\"ok\">Certo:</b> a parte <b>incontroversa</b> é liberada no prazo.</li></ul></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Arbitragem e outros meios de resolver"
+     },
+     "html": "<h3 data-inc=\"1\">Sanções administrativas (Art. 156)</h3><ul><li><b class=\"pista\">Advertência:</b> só na inexecução <b>parcial</b>, se não couber pena mais grave.</li><li><b class=\"pista\">Multa:</b> de <b>0,5% a 30%</b> do valor do contrato. <b>Soma</b> com qualquer outra.</li><li><b class=\"pista\">Impedimento de licitar e contratar:</b> até <b>3 anos</b>, só no <b>ente</b> que aplicou.</li><li><b class=\"pista\">Inidoneidade:</b> de <b>3 a 6 anos</b>, em <b>todos</b> os entes.</li></ul><p><b>Declaração de inidoneidade</b></p><ul><li>Exige <b>contraditório</b>, ampla defesa e <b>análise jurídica</b> prévia.</li><li>No Executivo, só <b>ministro ou secretário</b> aplica. Na autarquia e na fundação, a autoridade máxima.</li><li><b>Não depende</b> de crime nem de decisão judicial.</li></ul><p class=\"obs\"><b>Fundamento.</b> É <b>poder disciplinar</b>, pelo vínculo do contrato. Não é poder de polícia.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A inidoneidade depende de condenação criminal prévia.</span> <b class=\"ok\">Certo:</b> é <b>sanção administrativa</b>, independe de crime.</li><li><span class=\"err\">A inidoneidade só pode ser declarada pelo Tribunal de Contas.</span> <b class=\"ok\">Certo:</b> quem declara é a <b>autoridade administrativa</b> competente.</li><li><span class=\"err\">A inidoneidade é medida cautelar aplicada pelo gestor do contrato.</span> <b class=\"ok\">Certo:</b> é <b>sanção</b>, de competência exclusiva de alta autoridade.</li></ul></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Fases da licitação e fase preparatória"
+     },
+     "html": "<h3 data-inc=\"1\">Critérios dos órgãos de controle na fiscalização (Arts. 170 e 171)</h3><p><b>O que orienta a fiscalização</b></p><ul><li><b>Oportunidade</b>.</li><li><b>Materialidade</b>.</li><li><b>Relevância</b>.</li><li><b>Risco</b>.</li></ul><p><b>O que também é considerado</b></p><ul><li>As <b>razões</b> apresentadas pelo órgão responsável.</li><li>Os <b>resultados</b> obtidos com a contratação.</li></ul><ul><li><b class=\"pista\">Suspensão cautelar pelo Tribunal de Contas:</b> decide o mérito em <b>25 dias úteis</b>, prorrogáveis uma vez.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os órgãos de controle podem anular ou aditar os contratos, se demonstrarem as razões.</span> <b class=\"ok\">Certo:</b> <b>não anulam nem aditam</b>. Podem <b>suspender</b> cautelarmente a licitação.</li><li><span class=\"err\">O controle externo pode desconstituir contratos por conveniência e oportunidade.</span> <b class=\"ok\">Certo:</b> <b>não substitui</b> a Administração no mérito.</li></ul></div>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Divulgação do contrato no PNCP"
+     },
+     "html": "<p><b>Contrato urgente</b></p><ul><li><b class=\"pista\">Eficácia:</b> já na <b>assinatura</b>.</li><li><b class=\"pista\">Publicação:</b> continua obrigatória, nos <b>mesmos prazos</b>.</li><li><b class=\"pista\">Se não publicar:</b> <b>nulidade</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O contrato emergencial só tem eficácia após a publicação no PNCP.</span> <b class=\"ok\">Certo:</b> tem eficácia desde a <b>assinatura</b>. Se veio de dispensa, publica-se em <b>10 dias úteis</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Divulgação do contrato no PNCP"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Irregularidade e nulidade do contrato"
+     },
+     "html": "<p><b>O que pesa na decisão</b></p><ul><li>Custo da <b>deterioração</b> ou perda do que já foi executado.</li><li>Custo de fazer <b>nova licitação</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O contrato irregular deve ser anulado, salvo se provado que nova licitação é inviável.</span> <b class=\"ok\">Certo:</b> a lógica é inversa. <b>Continua</b>, salvo se anular for medida de <b>interesse público</b>.</li><li><span class=\"err\">Passados 50% da execução, a lei manda concluir o contrato.</span> <b class=\"ok\">Certo:</b> a lei <b>não fixa percentual</b>, manda avaliar o interesse público.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Irregularidade e nulidade do contrato"
+     },
+     "soma": 1
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Os cinco procedimentos e as diferenças"
+     },
+     "html": "<p class=\"obs\"><b>Na banca.</b> Os procedimentos auxiliares são <b>facultativos</b>. O estudo técnico preliminar <b>não</b> é um deles, pois pertence à fase preparatória.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O registro cadastral é requisito obrigatório para habilitar licitante estrangeiro.</span> <b class=\"ok\">Certo:</b> é <b>facultativo</b>.</li><li><span class=\"err\">A pré-qualificação é etapa obrigatória das compras por registro de preços.</span> <b class=\"ok\">Certo:</b> é <b>facultativa</b> e independe do registro de preços.</li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Os cinco procedimentos e as diferenças"
+     },
+     "soma": 1
+    }
+   ]
   }
  ],
  "tudao-dco": [
