@@ -3521,12 +3521,12 @@ function renderDesEstat(box){
   const hSoma = {}; hs.forEach(x=>{ const k = dsChave(x.t); hSoma[k] = (hSoma[k]||0)+x.min; });
   const hKeys = Object.keys(hSoma).sort((a,b)=>hSoma[b]-hSoma[a]);
   const alt = Math.max(210, hKeys.length*15+45);   // os dois gráficos com a mesma altura
-  box.innerHTML = `${hs.length ? `<div class="week-summary">${dsCard('Horas estudadas', fmtHours(min), dias+' dia'+(dias!==1?'s':'')+' com tempo registrado')}${dsCard('Média por semana', fmtHours(sems?min/sems:0), sems+' semana'+(sems!==1?'s':'')+' com registro')}${dsCard('Média por dia', fmtHours(dias?min/dias:0), 'nos dias com registro')}</div>
-    ${dsTiposHtml(hs)}
+  box.innerHTML = `${hs.length ? `<div class="week-summary">${dsCard('Horas estudadas', fmtHours(min), dias+' dia'+(dias!==1?'s':'')+' com tempo registrado')}${dsCard('Média por semana', fmtHours(sems?min/sems:0), sems+' semana'+(sems!==1?'s':'')+' com registro')}${dsCard('Média por dia', fmtHours(dias?min/dias:0), 'nos dias com registro')}</div>` : ''}
+    ${dsQuestoesHtml(q)}
+    ${hs.length ? `${dsTiposHtml(hs)}
     <div class="ds-par" style="margin-top:14px">
     <div class="chart-card"><h3>Horas por dia da semana</h3><div class="chart-sub">Soma das horas em cada dia da semana.</div><div style="position:relative;height:${alt}px"><canvas id="ds-dia"></canvas></div></div>
-    <div class="chart-card"><h3>Horas por matéria</h3><div class="chart-sub">Da que mais para a que menos teve horas, com Flashcards e Estudo de Caso à parte.</div><div style="position:relative;height:${alt}px"><canvas id="ds-hmat" style="max-height:none"></canvas></div></div></div>` : ''}
-    ${dsQuestoesHtml(q)}`;
+    <div class="chart-card"><h3>Horas por matéria</h3><div class="chart-sub">Da que mais para a que menos teve horas, com Flashcards e Estudo de Caso à parte.</div><div style="position:relative;height:${alt}px"><canvas id="ds-hmat" style="max-height:none"></canvas></div></div></div>` : ''}`;
   if(!hs.length) return;
   dsMake('ds-hmat', { type:'bar', data:{ labels:hKeys, datasets:[{ label:'Horas', data:hKeys.map(k=>+(hSoma[k]/60).toFixed(2)), backgroundColor:hKeys.map(k=>SUBJ_COLORS[k]) }] },
     options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false} }, scales:{ x:{ title:{display:true, text:'horas'} }, y:{ ticks:{ autoSkip:false, font:{size:11} } } } } });
