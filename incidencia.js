@@ -93,7 +93,7 @@
     const pp = pctLista(ls.map(x=>x[1])), pb = pctLista(ls.map(x=>base.get(x[0])||0));
     return `<div class="geral-sec"><h3>Peso de cada matéria na prova (${N} provas da FCC, 2022 a 2025)</h3><div style="overflow-x:auto">
       <table class="ed-tab peso-tab"><thead><tr><th>Matéria</th><th>Nas provas</th><th>Nos seus cadernos</th><th>Questões esperadas no TRT-8</th></tr></thead><tbody>${ls.map((x,i)=>`<tr><td>${selo(x[0])} ${escapeHtml(SUBJECT_NAMES[x[0]]||x[0])}</td><td>${pp[i]}</td><td>${pb[i]||'0%'}</td><td>${virg(W.esperado[x[0]])}</td></tr>`).join('')}</tbody></table></div>
-      <div style="font-size:12px;color:var(--gray);margin-top:8px">Provas de Analista, Área Judiciária, com ${mil(ls.reduce((s,x)=>s+x[1],0))} questões dessas matérias. A do TRT-5 é a de Oficial de Justiça. A última coluna leva a mesma divisão para as 20 gerais e 40 específicas do TRT-8. É uma estimativa, porque o edital não diz quantas questões cada matéria terá.</div></div>`;
+      <div style="font-size:12px;color:var(--gray);margin-top:8px">Provas de Analista, Área Judiciária, com ${mil(ls.reduce((s,x)=>s+x[1],0))} questões dessas matérias. A do TRT-5 é a de Oficial de Justiça. A última coluna leva a mesma divisão para as 20 gerais e 40 específicas do TRT-8. É uma estimativa, porque o edital não diz quantas questões cada matéria terá. Na nota da objetiva, cada uma das 60 questões vale o mesmo, geral ou específica: os pesos 1 e 2 do edital incidem sobre a nota de cada prova, e a de gerais tem metade das questões.</div></div>`;
   }
   function listaHtml(){
     const qs = filtrar(), tot = qs.length, L = new Map(), b = fold(busca);
