@@ -644,7 +644,7 @@ body > .wrap > .tab-bar{display:none}
       <button class="subtab-btn" id="edSubGeral">Visão geral</button>
       <button class="subtab-btn" id="edSubItens">Itens dos editais</button>
     </div>
-    <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="pesoBox"></div><div id="ritmoBox"></div></div>
+    <div id="edital-geral-content" style="display:none;"><div id="geralBox"></div><div id="ritmoBox"></div><div id="pesoBox"></div></div>
     <div id="edital-itens-content" style="display:none;">
       <p class="note">Conteúdo programático de cada edital, item por item. Os itens se atualizam sozinhos: cada um é casado com as leituras do cronograma e com os títulos e sumários dos capítulos da biblioteca (📖 abre o trecho). Conta como estudado quando todas as leituras que o cobrem estão concluídas ou quando você já fez questões sobre o tema (filtro ou caderno concluído); só o que foi feito de fato entra na conta. Clique em um item ou em uma matéria para guardar anotações.</p>
     <div id="editalResumo"></div>
@@ -3104,8 +3104,7 @@ function planoFases(){
   const f = [
     { n:'Fase 1 · Conteúdo novo', a:ini, b:parseBR('26/11/2026'), d:'Leituras e questões de cada PDF' },
     { n:'Fase 2 · Refazer os cadernos anotando o essencial', a:parseBR('27/11/2026'), b:parseBR('03/01/2027'), d:'Cadernos inteiros (os feitos nos últimos 2 meses ficam para o fim), Estudo de Caso às quartas, simulado e Estudo de Caso aos sábados' },
-    { n:'Fase 3 · Cadernos gerais e leitura dos tudões', a:parseBR('04/01/2027'), b:parseBR('13/01/2027'), d:'Cadernos gerais por incidência (04 a 06/01) e um tudão por matéria (DPT e DT por último)' },
-    { n:'Fase 4 · Reta final', a:parseBR('14/01/2027'), b:prova, d:'Cadernos gerais (2ª rodada) na quinta e na sexta; revisão leve de todos os tudões no sábado' }
+    { n:'Fase 3 · Reta final: cadernos gerais e tudões', a:parseBR('04/01/2027'), b:prova, d:'De 04 a 13/01, cadernos gerais por incidência e leitura de um tudão por matéria; 14 e 15/01, 2ª rodada dos cadernos gerais; 16/01, revisão leve de todos os tudões' }
   ];
   return f;
 }
