@@ -3470,8 +3470,8 @@ function dsQuestoesHtml(q){
   const t = q.reduce((a,x)=>({n:a.n+x.n, c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {n:0,c:0,d:0,e:0}), p = t.n ? pctRes(t.c, t.d, t.e) : null, cn = cnTaxa(cnResp), v = k=>p ? p[k]+'%' : '-';
   return `<div class="week-summary ws-5" style="margin-top:14px">
       ${dsCard('Questões feitas', t.n, t.n ? 'acerto total de '+v('a') : 'nenhuma registrada')}
-      ${dsCard('Com certeza', v('c'), t.c+' questões', AC_COR.certeza)}${dsCard('Com dúvida', v('d'), t.d+' questões', '#B7860B')}${dsCard('Erros', v('e'), t.e+' questões', AC_COR.erro)}${cn ? dsCard('Conhecimento', cn.p+'%', cn.n+' questões, desde 03/11', '#6B4FA0') : ''}</div>
-    ${cn ? '<p class="note">Conhecimento desconta o que você acertou em dúvida ou sem saber e tira pontos do que errou com certeza.</p>' : ''}`;
+      ${dsCard('Com certeza', v('c'), t.c+' questões', AC_COR.certeza)}${dsCard('Com dúvida', v('d'), t.d+' questões', '#B7860B')}${dsCard('Erros', v('e'), t.e+' questões', AC_COR.erro)}${cn ? dsCard('Conhecimento', cn.p+'%', cn.n+' questões, desde 03/11', '#6B4FA0') : acErrosCache===null ? dsCard('Conhecimento', '…', 'carregando', '#6B4FA0') : ''}</div>
+    ${cn || acErrosCache===null ? '<p class="note">Conhecimento desconta o que você acertou em dúvida ou sem saber e tira pontos do que errou com certeza.</p>' : ''}`;
 }
 function renderDesEvol(box){
   const q = dsQuest(), hs = dsHoras(), semanas = weekNamesInOrder().filter(w=>q.some(x=>x.week===w) || hs.some(x=>x.week===w));
