@@ -447,6 +447,7 @@
 
   .ds-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;} @media(max-width:820px){ .ds-par{grid-template-columns:minmax(0,1fr);} }
   .week-summary{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0;}
+  .ws-5{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));} .ws-5 .week-card{min-width:0;}
   .week-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);padding:12px 16px;flex:1;min-width:220px;}
   .week-card .w-title{font-size:12px;color:var(--gray);font-weight:bold;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px;}
   .week-card .w-time{font-size:20px;font-weight:bold;color:var(--blue-dark);}
@@ -3347,7 +3348,7 @@ function cnUltimas(l){ const m = new Map(); l.forEach(x=>m.set(x.id, x)); return
 function cnTaxa(l){ return l.length ? { n:l.length, p:Math.round(l.reduce((s,x)=>s+x.p,0)/l.length*100), mal:l.filter(x=>x.mal).length } : null; }
 function cnPct(n, t){ const p = n/t*100; return (p>0 && p<1 ? 'menos de 1' : Math.round(p))+'%'; }
 function cnSelo(l){
-  const t = cnTaxa(l); if(!t) return '';
+  const t = cnTaxa(l); if(!t || t.n<10) return '';   // com menos de 10 respostas a porcentagem engana
   return `<span class="rs-k"><span title="Desconta o que você acertou em dúvida ou sem saber. Calculado em ${t.n} questões, desde 03/11">conhecimento: <b>${t.p}%</b></span><span title="Errou com certeza ou riscou a correta: ${t.mal} de ${t.n} questões">sabe errado: <b>${cnPct(t.mal, t.n)}</b></span></span>`;
 }
 const cnAbertas = new Set();
@@ -3467,7 +3468,7 @@ function refreshEstatisticasIfVisible(){ refreshDesempenhoIfVisible(); }
 function dsCard(tit, val, sub, cor){ return `<div class="week-card"><div class="w-title">${tit}</div><div class="w-time"${cor?` style="color:${cor}"`:''}>${val}</div><div class="w-sub">${sub}</div></div>`; }
 function dsQuestoesHtml(q){
   const t = q.reduce((a,x)=>({n:a.n+x.n, c:a.c+x.c, d:a.d+x.d, e:a.e+x.e}), {n:0,c:0,d:0,e:0}), p = t.n ? pctRes(t.c, t.d, t.e) : null, cn = cnTaxa(cnResp), v = k=>p ? p[k]+'%' : '-';
-  return `<div class="week-summary" style="margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+  return `<div class="week-summary ws-5" style="margin-top:14px">
       ${dsCard('Questões feitas', t.n, t.n ? 'acerto total de '+v('a') : 'nenhuma registrada')}
       ${dsCard('Com certeza', v('c'), t.c+' questões', AC_COR.certeza)}${dsCard('Com dúvida', v('d'), t.d+' questões', '#B7860B')}${dsCard('Erros', v('e'), t.e+' questões', AC_COR.erro)}${cn ? dsCard('Conhecimento', cn.p+'%', cn.n+' questões, desde 03/11', '#6B4FA0') : ''}</div>
     ${cn ? '<p class="note">Conhecimento desconta o que você acertou em dúvida ou sem saber e tira pontos do que errou com certeza.</p>' : ''}`;
