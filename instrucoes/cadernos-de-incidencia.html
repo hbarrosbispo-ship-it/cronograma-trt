@@ -20,9 +20,10 @@ button{font:bold 16px Arial;background:#305496;color:#fff;border:0;border-radius
 1. Antes de montar, me pergunta se quero priorizar as questões dos simulados cortados, TRT-6 (2025) e TRT-20 (2024), e me diz quantas são por matéria. Conta só as que eu ainda não refiz desde 21/12/2026. A lista de questões por caderno está em Downloads\ranking\proposta_revisao\simulados_mapa_questoes_2026-12-21.json (TRT-6: números que começam com 3214; TRT-20: com 3170).
 2. Segue as quantidades por matéria e por rodada que estão no cronograma (05 a 15/01).
 3. Usa só questões que já estão nos meus cadernos. Sem interpretação de texto e sem RLM.
-4. Me mostra a lista por matéria antes de criar os cadernos no QConcursos.
-5. Depois de criar, põe o link de cada caderno na tarefa dele no cronograma.</pre>
-<p>Combinado em 24/12/2026.</p>
+4. Ordem de escolha: primeiro as questões que "sei errado" (errei com certeza ou risquei a correta, na última resposta); depois os assuntos com mais incidência nas provas e menor conhecimento; por último o resto da matéria. Usa os dados do cronograma no dia. Na 2ª rodada, não repete as da 1ª que acertei com certeza.
+5. Me mostra a lista por matéria antes de criar os cadernos no QConcursos.
+6. Depois de criar, põe o link de cada caderno na tarefa dele no cronograma.</pre>
+<p>Combinado em 24/12/2026 e completado em 29/12/2026.</p>
 </main><script>
 const b=document.getElementById('cp'),t=document.getElementById('txt');
 b.onclick=async()=>{try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copiado'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado, use Ctrl+C'}setTimeout(()=>b.textContent='Copiar o texto',2500)};
