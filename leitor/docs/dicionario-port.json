@@ -1319,9 +1319,7 @@
  {
   "termo": "Sujeito indeterminado",
   "formas": [
-   "sujeito indeterminado",
-   "índice de indeterminação do sujeito",
-   "índice de indeterminação"
+   "sujeito indeterminado"
   ],
   "oque": "É o sujeito que existe, mas que a frase não revela quem é.",
   "reconhecer": "Pergunte \"quem?\" ao verbo. Se alguém fez a ação e nem a frase nem o texto dizem quem foi, é indeterminado.",
@@ -1481,6 +1479,114 @@
    }
   ],
   "confunda": "O agente nem sempre é o sujeito. No exemplo, o sujeito é o paciente.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Derivação imprópria",
+  "formas": [
+   "derivação imprópria"
+  ],
+  "oque": "É a mudança de classe de uma palavra que continua escrita do mesmo jeito.",
+  "reconhecer": "Veja a classe comum da palavra. Depois veja se há \"o\", \"a\", \"um\" ou \"este\" antes dela. Se um verbo, um advérbio ou um adjetivo virou nome, há derivação imprópria.",
+  "exemplos": [
+   {
+    "frase": "respeitava <b>o saber</b> das universidades e das academias",
+    "nota": "\"Saber\" costuma ser verbo. Com \"o\" antes, virou substantivo e quer dizer \"o conhecimento\".",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "Se a palavra ganhou um pedaço, como em \"felizmente\", a forma mudou. Não é derivação imprópria.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Objeto pleonástico",
+  "formas": [
+   "objeto direto pleonástico",
+   "objeto indireto pleonástico",
+   "pleonástico",
+   "pleonasmo"
+  ],
+  "oque": "É o objeto repetido. Ele vem antes do verbo, e um pronome o repete para o mesmo verbo.",
+  "reconhecer": "Ache o verbo e veja se o termo do começo e o pronome completam esse mesmo verbo.",
+  "exemplos": [
+   {
+    "frase": "Esta escada, eu <b>a</b> subia",
+    "nota": "\"A\" repete \"esta escada\". Os dois completam o verbo \"subia\".",
+    "fonte": "MANAUSPREV, 2021"
+   }
+  ],
+  "confunda": "Se há dois verbos e cada um tem o seu objeto, não há repetição: \"comprei o livro e o li\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Predicado verbo-nominal",
+  "formas": [
+   "predicado verbo-nominal",
+   "verbo-nominal"
+  ],
+  "oque": "É o predicado que mostra uma ação e também um estado.",
+  "reconhecer": "Encaixe \"e estava\" depois da ação. Se fizer sentido, há ação e estado.",
+  "exemplos": [
+   {
+    "frase": "Os homens voltaram <b>desapontados</b>",
+    "nota": "Os homens voltaram e estavam desapontados. Há uma ação e um estado.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Em \"os homens estavam desapontados\", há só estado. O predicado é nominal.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Pronome interrogativo",
+  "formas": [
+   "pronome interrogativo",
+   "interrogativo"
+  ],
+  "oque": "É o pronome que faz uma pergunta: que, quem, qual, quanto.",
+  "reconhecer": "Veja se a palavra pede uma informação e se outra pessoa poderia responder.",
+  "exemplos": [
+   {
+    "frase": "<b>Quem</b> é Pai de todos?",
+    "nota": "\"Quem\" pede o nome de uma pessoa.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Em \"a pessoa a quem escrevi\", \"quem\" retoma \"pessoa\". É pronome relativo.",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Consequência",
+  "formas": [
+   "consequência"
+  ],
+  "oque": "É o resultado de outro fato.",
+  "reconhecer": "Monte \"o fato de... fez com que...\". A consequência vem depois de \"fez com que\".",
+  "exemplos": [
+   {
+    "frase": "as vocações reais ficam tão ocultas <b>que ninguém pode suspeitar</b>",
+    "nota": "Estarem muito ocultas é a causa. Ninguém suspeitar é o resultado.",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "A causa é o fato que provoca o outro. Ela acontece primeiro.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Índice de indeterminação do sujeito",
+  "formas": [
+   "índice de indeterminação do sujeito",
+   "índice de indeterminação"
+  ],
+  "oque": "É o \"se\" que esconde quem faz a ação. O verbo fica no singular.",
+  "reconhecer": "Tente virar a frase com \"é\" ou \"são\" + particípio. Se não der, o \"se\" é índice de indeterminação.",
+  "exemplos": [
+   {
+    "frase": "não <b>se</b> gosta da arte contemporânea",
+    "nota": "A frase não diz quem não gosta. Não existe \"da arte é gostada\".",
+    "fonte": "AL-RR, 2026"
+   }
+  ],
+  "confunda": "Em \"vendem-se casas\", dá para virar: \"casas são vendidas\". Ali o \"se\" é pronome apassivador.",
   "grupo": "Partes da frase"
  }
 ]
