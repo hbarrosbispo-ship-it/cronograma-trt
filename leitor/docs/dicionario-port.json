@@ -697,7 +697,7 @@
    "apassivador"
   ],
   "oque": "É o \"se\" que deixa a frase na voz passiva.",
-  "reconhecer": "Troque por \"ser\" + particípio. \"Vendem-se casas\" vira \"casas são vendidas\". Se a troca funcionar, o \"se\" é apassivador.",
+  "reconhecer": "Tire o \"se\" e ponha \"alguém\" antes do verbo. \"Vendem-se casas\" quer dizer \"alguém vende casas\". Depois vire a frase: \"casas são vendidas\". Se as duas trocas funcionarem, o \"se\" é apassivador.",
   "exemplos": [
    {
     "frase": "<b>Evitam-se</b> as viciosas repetições",
@@ -1370,6 +1370,117 @@
    }
   ],
   "confunda": "Antes de verbo não há crase: \"começou a falar\".",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Verbo de ligação",
+  "formas": [
+   "verbo de ligação",
+   "verbos de ligação"
+  ],
+  "oque": "É o verbo que liga o sujeito a uma característica, sem mostrar uma ação.",
+  "reconhecer": "Procure ser, estar, ficar, parecer, continuar ou permanecer, seguidos de algo que descreve o sujeito.",
+  "exemplos": [
+   {
+    "frase": "O avião <b>estava</b> atrasado",
+    "nota": "\"Estava\" liga \"o avião\" à característica \"atrasado\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O mesmo verbo pode não ser de ligação. Em \"ele está na sala\", \"está\" mostra o lugar, e não uma característica.",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Verbo impessoal",
+  "formas": [
+   "verbo impessoal",
+   "verbos impessoais",
+   "impessoal",
+   "impessoais"
+  ],
+  "oque": "É o verbo que não tem sujeito. Por isso, fica sempre na forma de \"ele\", no singular.",
+  "reconhecer": "Veja se é \"haver\" com o sentido de existir, \"haver\" ou \"fazer\" indicando tempo, ou um verbo de fenômeno da natureza, como \"chover\".",
+  "exemplos": [
+   {
+    "frase": "<b>há</b> uma hora na vida em que até os VIP escasseiam",
+    "nota": "\"Há\" quer dizer \"existe\". No plural, continuaria igual: \"há horas\".",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Existir\" não é impessoal. Ele combina com o sujeito: \"existem horas\".",
+  "grupo": "Verbos"
+ },
+ {
+  "termo": "Sujeito composto",
+  "formas": [
+   "sujeito composto",
+   "sujeitos compostos"
+  ],
+  "oque": "É o sujeito que tem duas ou mais palavras principais.",
+  "reconhecer": "Pergunte \"quem?\" ou \"o que?\" antes do verbo. Se a resposta somar dois ou mais nomes, o sujeito é composto.",
+  "exemplos": [
+   {
+    "frase": "<b>João Brandão e seu amigo</b> foram convidados",
+    "nota": "Quem foi convidado? João Brandão e o amigo. São dois, e o verbo está no plural.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "\"Os amigos\" está no plural, mas é um nome só. É sujeito simples.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Sujeito oracional",
+  "formas": [
+   "sujeito oracional",
+   "sujeitos oracionais"
+  ],
+  "oque": "É o sujeito que tem um verbo dentro. O verbo que depende dele fica no singular.",
+  "reconhecer": "Troque a resposta por \"isso\". \"Cabe ao juiz decidir\" vira \"isso cabe ao juiz\".",
+  "exemplos": [
+   {
+    "frase": "é preciso <b>expressar-se a qualquer preço</b>",
+    "nota": "O que é preciso? Expressar-se a qualquer preço. A resposta tem o verbo \"expressar\".",
+    "fonte": "TRT 12, 2023"
+   }
+  ],
+  "confunda": "Em \"faltam três provas\", a resposta é um nome, e não uma oração. O verbo vai para o plural.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Pronome recíproco",
+  "formas": [
+   "pronome recíproco",
+   "recíproco"
+  ],
+  "oque": "É o pronome que mostra que um age sobre o outro.",
+  "reconhecer": "Acrescente \"um ao outro\". Se o sentido continuar igual, é recíproco.",
+  "exemplos": [
+   {
+    "frase": "é formado por informações que <b>se</b> complementam",
+    "nota": "Uma informação complementa a outra.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "No reflexivo, cada um age sobre si mesmo: \"ele se feriu\".",
+  "grupo": "Classes de palavras"
+ },
+ {
+  "termo": "Agente e paciente",
+  "formas": [
+   "agente e paciente",
+   "sujeito agente",
+   "sujeito paciente"
+  ],
+  "oque": "Agente é quem faz a ação. Paciente é quem recebe a ação.",
+  "reconhecer": "Pergunte \"quem faz?\" para achar o agente. Pergunte \"quem recebe?\" para achar o paciente.",
+  "exemplos": [
+   {
+    "frase": "<b>João Brandão e seu amigo</b> foram convidados por um garçom solícito",
+    "nota": "O garçom convida, então é o agente. João Brandão e o amigo recebem o convite, então são o paciente.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "O agente nem sempre é o sujeito. No exemplo, o sujeito é o paciente.",
   "grupo": "Partes da frase"
  }
 ]
