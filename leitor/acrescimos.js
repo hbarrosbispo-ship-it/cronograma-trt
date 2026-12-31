@@ -14,8 +14,8 @@
 // fundamentos (sem âncora) põe a base legal (span.fund) no fim da resposta de cada troca da banca, achada pelo texto da linha em
 // op.itens ([[marcaTexto, fundamento], ...]), e deixa a resposta com inicial maiúscula; só acrescenta, então vale também com grifo.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
-// O fundamento (span.fund) fica sempre abreviado na tela (SV 53, S. 331 do TST, p. único); a forma por extenso vai em data-cheio, e a
-// conferência aceita as duas formas. Os pacotes podem continuar trazendo o fundamento por extenso.
+// Súmulas, temas e afins ficam sempre abreviados na tela (SV 53, S. 331 do TST, p. único), no texto e no fundamento (span.fund); a forma
+// por extenso vai em data-cheio e a conferência aceita as duas. Os pacotes podem continuar trazendo tudo por extenso.
 // Pacote com "parcial": true: o trecho que o usuário editou ou grifou fica de fora e os demais entram.
 (function () {
   const URL_BACKEND = 'https://script.google.com/macros/s/AKfycbwrbaghAE1EsQzcvOCsTLn-B6lYzT29bXtrA_hPVM5A0qMlxBl_dfJ4P-zFi6VjdXuVqA/exec';
@@ -25,7 +25,7 @@
 
   function acharTitulo(raiz, a) {
     const alvo = semAc(a.texto), tags = a.tag ? [a.tag.toUpperCase()] : ['H2', 'H3', 'H4'];
-    const hs = [...raiz.querySelectorAll('h2,h3,h4')].filter(h => tags.includes(h.tagName) && semAc(h.textContent).startsWith(alvo));
+    const hs = [...raiz.querySelectorAll('h2,h3,h4')].filter(h => tags.includes(h.tagName) && formas.some(f => semAc(f(h)).startsWith(alvo)));
     return hs.length === 1 ? hs[0] : (hs.length ? 'várias' : null);
   }
   function fimDaSecao(h) {
@@ -38,31 +38,53 @@
   function marcaSecao(h) { const t = semAc(nosDaSecao(h).map(n => n.textContent).join('')).replace(/ /g, ''); return t.length + ':' + hash(t); }
   function nosDaExplicacao(h) { const l = []; for (let n = h.nextSibling; n && !(n.nodeType === 1 && (/^H[2-4]$/.test(n.tagName) || n.matches('.ecq'))); n = n.nextSibling) l.push(n); return l; }
   const marcaTexto = t => { t = semAc(t).replace(/ /g, ''); return t.length + ':' + hash(t); };
-  // Fundamento das trocas: abreviação e volta à forma por extenso (só para a conferência)
+  // Abreviação do Tudão inteiro: ABREV vale em todo lugar; ABREV_CORPO (termo sem número) só fora dos títulos.
   const ABREV = [
-    [/Súmula Vinculante (\d+)( do STF)?/g, 'SV $1'], [/Súmula (?=\d)/g, 'S. '], [/Súmulas (?=\d)/g, 'S. '],
+    [/[Ss]úmulas? [Vv]inculantes? (?:n[º°.o]+ )?(\d+)( do STF)?/g, 'SV $1'], [/[Ss]úmulas? (?:n[º°.o]+ )?(\d)/g, 'S. $1'],
     [/(Tema [\d.]+) de repercussão geral do STF/g, '$1 RG do STF'], [/(Tema [\d.]+) de IRR do TST/g, '$1 IRR do TST'], [/(Tema [\d.]+) dos repetitivos do STJ/g, '$1 rep. do STJ'],
-    [/Informativo (?=\d)/g, 'Info '], [/parágrafo único/g, 'p. único'], [/Regimento Interno/g, 'RI'],
-    [/Resolução (?=[A-Z\d])/g, 'Res. '], [/Convenção (?=\d)/g, 'Conv. '], [/Decreto (?=\d)/g, 'Dec. ']
+    [/Informativo (?:n[º°.o]+ )?(\d)/g, 'Info $1'], [/parágrafo único/g, 'p. único'], [/Regimento Interno/g, 'RI'],
+    [/Resolução (?:n[º°.o]+ )?(\d|[A-Z]{2})/g, 'Res. $1'], [/Convenção (?:n[º°.o]+ )?(\d)/g, 'Conv. $1'],
+    [/Decreto-Lei (?:n[º°.o]+ )?(\d)/g, 'DL $1'], [/Decreto (?:n[º°.o]+ )?(\d)/g, 'Dec. $1'], [/Lei Complementar (?:n[º°.o]+ )?(\d)/g, 'LC $1'], [/Emenda Constitucional (?:n[º°.o]+ )?(\d)/g, 'EC $1']
   ];
-  const abreviar = t => ABREV.reduce((s, [de, para]) => s.replace(de, para), t);
-  function abreviarFundamentos(html) { // devolve o html novo, ou null se nada mudou
-    if (!html.includes('fund')) return null;
+  const ABREV_CORPO = [[/[Ss]úmulas [Vv]inculantes/g, 'SVs'], [/[Ss]úmula [Vv]inculante/g, 'SV'], [/Constituição Federal/g, 'CF'], [/Código de Processo Civil/g, 'CPC'], [/Código Civil/g, 'CC']];
+  const troca = (t, regras) => regras.reduce((s, [de, para]) => s.replace(de, para), t);
+  const abreviar = t => troca(t, ABREV), abreviarCorpo = t => troca(abreviar(t), ABREV_CORPO);
+  const junta = regras => new RegExp(regras.map(r => r[0].source).join('|'), 'g');
+  const RE_TIT = junta(ABREV), RE_CORPO = junta([...ABREV, ...ABREV_CORPO]);
+  // Cada abreviação do texto vira <span class="ab" data-cheio="forma por extenso">; o grifo em volta continua. As questões (div.ecq) ficam
+  // como a banca escreveu, e o Tudão de Português só abrevia o fundamento. Devolve o html novo, ou null se nada mudou.
+  function abreviarTudo(html, slug) {
     const tmp = document.createElement('div'); tmp.innerHTML = html; let n = 0;
     for (const f of tmp.querySelectorAll('span.fund')) {
       if (f.children.length) continue; // grifado pelo usuário: fica como está
       const de = f.textContent, para = abreviar(de);
       if (para !== de) { if (!f.dataset.cheio) f.dataset.cheio = de; f.textContent = para; n++; }
     }
+    if (slug !== 'tudao-port') {
+      const w = document.createTreeWalker(tmp, 4), nos = []; let t; // 4 = só texto
+      while ((t = w.nextNode())) if (!t.parentElement.closest('.fund,.ab,.ecq,nav')) nos.push(t);
+      for (const no of nos) {
+        const tit = no.parentElement.closest('h1,h2,h3,h4'), re = tit ? RE_TIT : RE_CORPO, txt = no.data, fr = document.createDocumentFragment();
+        let i = 0; re.lastIndex = 0;
+        for (const m of txt.matchAll(re)) {
+          const s = document.createElement('span'); s.className = 'ab'; s.dataset.cheio = m[0]; s.textContent = (tit ? abreviar : abreviarCorpo)(m[0]);
+          fr.append(txt.slice(i, m.index), s); i = m.index + m[0].length;
+        }
+        if (i) { fr.append(txt.slice(i)); no.replaceWith(fr); n++; }
+      }
+    }
     return n ? tmp.innerHTML : null;
   }
-  function textoCheio(n) {
-    if (n.nodeType !== 1) return n.textContent;
+  // Texto com as abreviações de volta à forma por extenso; a que o usuário mudou à mão conta como está escrita.
+  function textoCheio(n, sel) {
+    if (n.nodeType !== 1 || !n.matches(sel) && !n.querySelector(sel)) return n.textContent;
     const c = n.cloneNode(true);
-    [c, ...c.querySelectorAll('.fund[data-cheio]')].forEach(f => { if (f.matches('.fund[data-cheio]')) f.textContent = f.dataset.cheio; });
+    [c, ...c.querySelectorAll(sel)].forEach(f => { if (f.matches(sel) && abreviarCorpo(f.dataset.cheio) === f.textContent) f.textContent = f.dataset.cheio; });
     return c.textContent;
   }
-  const bate = (nos, marca) => [n => n.textContent, textoCheio].some(f => marcaTexto(nos.map(f).join('')) === marca);
+  // O pacote pode ter sido conferido com o texto de hoje, só com os fundamentos abreviados ou todo por extenso
+  const formas = [n => n.textContent, n => textoCheio(n, '.ab[data-cheio]'), n => textoCheio(n, '[data-cheio]')];
+  const bate = (nos, marca) => formas.some(f => marcaTexto(nos.map(f).join('')) === marca);
   // grifo do usuário: marca-texto, sublinhado, riscado ou cor (negrito e tamanho de letra não contam)
   const temGrifo = n => n.nodeType === 1 && [n, ...n.querySelectorAll('*')].some(e => e.matches('mark,u,s,font') || /background|color|underline|line-through/i.test(e.getAttribute('style') || ''));
   // Aplica um pacote a um HTML; devolve {html, pulados} ou {erro}. Não grava nada.
@@ -91,8 +113,9 @@
       const base = new Map(op.itens || []), achados = new Set();
       for (const li of tmp.querySelectorAll('ul.trocas>li')) {
         const ok = li.querySelector(':scope>.err+b.ok'); if (!ok) continue;
-        const f = li.querySelector('.fund'), marca = marcaTexto(li.textContent.slice(0, li.textContent.length - (f ? f.textContent.length : 0)));
-        if (base.has(marca)) {
+        const f = li.querySelector('.fund'), semFund = li.cloneNode(true); semFund.querySelectorAll('.fund').forEach(x => x.remove());
+        const marca = formas.map(g => marcaTexto(g(semFund))).find(m => base.has(m));
+        if (marca) {
           achados.add(marca);
           if (!f) { const s = document.createElement('span'); s.className = 'fund'; s.textContent = base.get(marca); li.append(' ', s); }
         }
@@ -193,7 +216,7 @@
       html = r.html; apl.push(p.id); res.feitos.push(p.titulo || p.id);
       [...new Set(r.pulados)].forEach(e => res.falhas.push((p.titulo || p.id) + ': ' + e));
     }
-    const curto = abreviarFundamentos(html); // depois dos pacotes, para valer também para o que eles trouxeram
+    const curto = abreviarTudo(html, slug); // depois dos pacotes, para valer também para o que eles trouxeram
     if (res.feitos.length || curto) {
       await gravar('doc:' + slug, curto || html);
       if (res.feitos.length) await gravar(kApl, JSON.stringify(apl));
@@ -250,5 +273,5 @@
     if (!falhas.length) setTimeout(() => a.remove(), 15000);
   }
 
-  window.TudaoAcrescimos = { pacotes, aplicarPacote, abreviarFundamentos, acharTitulo, marcaSecao, marcaTexto, aplicarPendentes, enviarCopia, sincronizarTudo, aviso };
+  window.TudaoAcrescimos = { pacotes, aplicarPacote, abreviarTudo, acharTitulo, marcaSecao, marcaTexto, aplicarPendentes, enviarCopia, sincronizarTudo, aviso };
 })();
