@@ -8223,6 +8223,28 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPC Mediacao terminei",
+   "titulo": "DPC Mediação (Lei 13.140): decisão do STF sobre advogado no CEJUSC e diferença entre a lei e o CPC na escolha do mediador",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Presença de advogado ou defensor público (Arts. 10 e 26)"
+     },
+     "html": "<p class=\"obs\"><b>STF.</b> É constitucional a regra do CNJ que torna facultativa a representação por advogado ou defensor público nos CEJUSCs (ADI 6.324, julgada em 22/08/2023).</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Mediador extrajudicial e mediador judicial: requisitos e aceitação"
+     },
+     "html": "<p class=\"obs\"><b>Na banca.</b> A questão pode explorar a diferença entre a Lei de Mediação e o CPC. Pela Lei 13.140, o mediador judicial não depende da aceitação prévia das partes (art. 25). Pelo CPC, as partes podem escolher, de comum acordo, o conciliador, o mediador ou a câmara privada (art. 168). Veja qual das duas leis o enunciado manda considerar.</p>"
+    }
+   ]
   }
  ],
  "tudao-dci": [
