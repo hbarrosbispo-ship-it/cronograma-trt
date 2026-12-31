@@ -2601,6 +2601,688 @@
      "soma": 55
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPT-frases-completas",
+   "titulo": "DPT reescrito em frases completas",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quando o CPC se aplica e quais temas entram"
+     },
+     "confere": "538:om2vfq",
+     "html": "<p><b>Requisitos</b></p><ul><li>A CLT deve ser <b>omissa</b>, isto é, não tratar do assunto.</li><li>A regra do CPC deve ser <b>compatível</b> com as normas e os princípios do processo do trabalho.</li></ul><p><b>Como o CPC se aplica</b></p><ul><li>Ele se aplica de forma <b>subsidiária</b>, quando a CLT não trata do tema, <b>e supletiva</b>, para completar o que ela trata em parte (CLT, arts. 769 e 889, e CPC, art. 15).</li><li>A lista de temas do art. 3º da IN 39 é <b>exemplificativa</b>.</li></ul><p><b>O que continua próprio do processo do trabalho</b></p><ul><li>As decisões interlocutórias continuam <b>sem recurso imediato</b>.</li><li>O prazo para recorrer e contra-arrazoar é de <b>8 dias</b>, inclusive no agravo interno e no regimental.</li><li>Os embargos de declaração são a <b>exceção</b> a esse prazo.</li></ul><p class=\"obs\"><b>Onde continuar.</b> Os temas do CPC cobrados na execução (penhora, fraudes e parcelamento) estão no título de liquidação e execução.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "O que vale como precedente na fundamentação"
+     },
+     "confere": "1199:1p8pama",
+     "html": "<p><b>Só são precedentes</b></p><ul><li>O acórdão do <b>STF ou do TST</b> em <b>recursos repetitivos</b>.</li><li>O entendimento firmado em <b>IRDR ou em assunção de competência</b>.</li><li>A decisão do <b>STF</b> em <b>controle concentrado</b> de constitucionalidade.</li><li>A tese prevalecente em <b>TRT</b>, desde que <b>não conflite</b> com súmula ou OJ do TST.</li><li>A decisão do <b>plenário, do órgão especial ou da seção especializada</b> que uniformiza a jurisprudência. Vale a do tribunal a que o juiz está vinculado ou a do TST.</li></ul><p><b>Também contam na fundamentação da decisão</b></p><ul><li>A súmula do STF.</li><li>A súmula e a OJ do TST.</li><li>A súmula de TRT que não conflite com súmula ou OJ do TST.</li><li>Nos três casos, a súmula ou a OJ deve citar de forma explícita os <b>fundamentos determinantes</b> (ratio decidendi).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">São precedentes as teses prevalecentes no TST, fixadas a partir de recursos de pelo menos metade dos TRTs.</span> <b class=\"ok\">Certo:</b> São precedentes as teses prevalecentes em <b>TRT</b>, sem exigência de metade dos tribunais. <span class=\"fund\">Art. 15, I, \"d\", da IN 39 do TST</span></li><li><span class=\"err\">São precedentes as decisões do STF em ações diretas de constitucionalidade.</span> <b class=\"ok\">Certo:</b> São as decisões em <b>controle concentrado</b>. Essa ação não existe: há a ação direta de <b>inconstitucionalidade</b> e a ação <b>declaratória</b> de constitucionalidade. <span class=\"fund\">Art. 15, I, caput, da IN 39 do TST</span></li><li><span class=\"err\">O entendimento firmado em IRDR é precedente, mas o firmado em assunção de competência não é.</span> <b class=\"ok\">Certo:</b> <b>Os dois</b> são precedentes. <span class=\"fund\">Art. 15, I, \"b\", da IN 39 do TST</span></li><li><span class=\"err\">A tese de TRT só precisa respeitar as súmulas do TST, e não as OJs.</span> <b class=\"ok\">Certo:</b> Ela não pode conflitar com <b>súmula nem com OJ</b>. <span class=\"fund\">Art. 15, I, \"d\", da IN 39 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Composição do TST e órgãos que funcionam junto"
+     },
+     "confere": "833:161bil2",
+     "html": "<p><b>Requisitos dos 27 Ministros do TST</b></p><ul><li>O Ministro deve ter mais de <b>35</b> e menos de <b>70 anos</b>.</li><li>Ele deve ser brasileiro, com notável saber jurídico e reputação ilibada.</li><li>O Presidente da República o nomeia, após aprovação pela <b>maioria absoluta do Senado Federal</b>.</li></ul><p><b>De onde vêm os Ministros</b></p><ul><li><b>Um quinto</b> vem da advocacia e do MPT. Eles precisam ter mais de <b>10 anos</b> de atividade ou exercício.</li><li>Os <b>demais</b> são juízes de carreira dos TRTs, <b>indicados pelo próprio TST</b>.</li></ul><p><b>Órgãos que funcionam junto ao TST</b></p><ul><li>A <b>ENAMAT</b> é a escola de formação dos magistrados do trabalho.</li><li>O <b>CSJT</b> faz a supervisão <b>administrativa, orçamentária, financeira e patrimonial</b> da Justiça do Trabalho de 1º e 2º graus.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Conselho Superior do MPT funciona junto ao TST.</span> <b class=\"ok\">Certo:</b> Ele <b>não está</b> entre os órgãos que funcionam junto ao TST. <span class=\"fund\">Art. 111-A, § 2º, da CF</span></li><li><span class=\"err\">Advogados e membros do MPT precisam de 15 anos de atividade para chegar ao TST.</span> <b class=\"ok\">Certo:</b> Eles precisam de mais de <b>10 anos</b>. <span class=\"fund\">Art. 111-A, I, da CF</span></li><li><span class=\"err\">Os Ministros de carreira são indicados por outro órgão.</span> <b class=\"ok\">Certo:</b> Quem indica é o próprio <b>TST</b>. <span class=\"fund\">Art. 111-A, II, da CF</span></li><li><span class=\"err\">O Ministro do TST é aprovado pelo Congresso Nacional.</span> <b class=\"ok\">Certo:</b> Ele é aprovado pelo <b>Senado Federal</b>. <span class=\"fund\">Art. 111-A, caput, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Varas do Trabalho: criação, juiz singular"
+     },
+     "confere": "496:xxfu5r",
+     "html": "<ul><li>As Varas do Trabalho são criadas por <b>lei</b>.</li><li>Onde não houver Vara do Trabalho, a lei pode atribuir a jurisdição trabalhista ao <b>juiz de direito</b>. O recurso da decisão dele vai para o <b>TRT</b>.</li><li>A Vara tem <b>juiz singular</b>. Não existem mais juízes classistas.</li><li>O <b>Presidente do Tribunal Regional</b> designa os distribuidores, entre os funcionários das Varas e do Tribunal da mesma localidade.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O distribuidor é designado pelo juiz mais antigo do Fórum.</span> <b class=\"ok\">Certo:</b> Ele é designado pelo <b>Presidente do Tribunal Regional</b>. <span class=\"fund\">Art. 715 da CLT</span></li><li><span class=\"err\">Só oficiais de justiça podem ser distribuidores.</span> <b class=\"ok\">Certo:</b> Podem ser distribuidores os funcionários das <b>Varas e do Tribunal</b> da mesma localidade. <span class=\"fund\">Art. 715 da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem julga: teses do STF sobre a competência"
+     },
+     "confere": "1223:ifm6h",
+     "html": "<p><b>Vínculo estatutário e contribuição sindical</b></p><ul><li>A Justiça <b>Comum</b> julga as ações de servidor com <b>vínculo estatutário</b>.</li><li>A Justiça <b>Comum</b> julga a ação do <b>celetista</b> que pede ao Poder Público parcela de <b>natureza administrativa</b> (Tema 1143).</li><li>A Justiça <b>Comum</b> julga o recolhimento e o repasse da <b>contribuição sindical de servidor estatutário</b> (Tema 994).</li><li>A Justiça do <b>Trabalho</b> julga as ações sobre <b>segurança, higiene e saúde dos trabalhadores</b> (Súmula 736 do STF).</li></ul><p><b>Abusividade da greve</b></p><ul><li>A Justiça <b>Comum</b> julga a greve de celetistas da <b>administração direta, das autarquias e das fundações</b> (Tema 544).</li><li>A Justiça do <b>Trabalho</b> julga a greve de celetistas das <b>estatais</b>.</li></ul><p><b>Posse e greve na iniciativa privada</b></p><ul><li>A Justiça do <b>Trabalho</b> julga a <b>ação possessória</b> ligada à greve (Súmula Vinculante 23).</li><li>Ela também julga o <b>interdito proibitório</b> quando a greve impede o acesso à agência bancária (Tema 74).</li></ul><p><b>Execução das contribuições previdenciárias (Tema 36 e Súmula 368, I, do TST)</b></p><ul><li>A Justiça do Trabalho só executa essas contribuições se houver <b>condenação em dinheiro ou acordo</b>.</li><li>Se a sentença apenas reconhecer o vínculo, sem condenação nem acordo, ela não executa as contribuições.</li></ul><p class=\"obs\"><b>Transição do Tema 1143.</b> Continua na Justiça do Trabalho o processo que já tinha sentença de mérito na data da decisão do STF.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Justiça do Trabalho julga a greve de celetistas de autarquia, porque o regime é o da CLT.</span> <b class=\"ok\">Certo:</b> A Justiça <b>Comum</b> julga essa greve. A Justiça do Trabalho julga a greve dos celetistas de estatais. <span class=\"fund\">Tema 544 de repercussão geral do STF</span></li><li><span class=\"err\">O interdito proibitório da agência bancária em greve é da Justiça estadual.</span> <b class=\"ok\">Certo:</b> Ele é da Justiça do <b>Trabalho</b>. <span class=\"fund\">Súmula Vinculante 23</span></li><li><span class=\"err\">Reconhecido o vínculo, executam-se as contribuições de todo o período.</span> <b class=\"ok\">Certo:</b> Só se executam as contribuições do <b>objeto da condenação ou do acordo</b>. <span class=\"fund\">Súmula Vinculante 53; Tema 36 de repercussão geral do STF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Execução previdenciária, greve, representação sindical"
+     },
+     "confere": "366:1yjqjwo",
+     "html": "<p><b>O que a Justiça do Trabalho julga</b></p><ul><li>Ela executa <b>de ofício</b> as <b>contribuições previdenciárias</b> das sentenças e dos <b>acordos homologados</b> (inciso VIII e Súmula Vinculante 53).</li><li>Ela julga as ações sobre <b>representação sindical</b> entre sindicatos, entre sindicatos e trabalhadores e entre sindicatos e empregadores (inciso III).</li><li>Ela julga a ação <b>possessória</b> ligada à greve na iniciativa privada (Súmula Vinculante 23).</li></ul><p><b>O que fica na Justiça Comum</b></p><ul><li>Ela julga a ação do <b>servidor celetista</b> que pede parcela de <b>natureza administrativa</b> (Tema 1143).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Relação de trabalho, penalidades administrativas"
+     },
+     "confere": "816:1q9nlss",
+     "html": "<p><b>Regra</b></p><ul><li>A Justiça do Trabalho julga as ações <b>oriundas da relação de trabalho</b>.</li></ul><p><b>Servidor público</b></p><ul><li>A ação do servidor <b>celetista</b> vai para a <b>Justiça do Trabalho</b>.</li><li>A ação do servidor <b>estatutário</b> e a do <b>temporário</b> vão para a Justiça Comum (ADI 3.395).</li><li>A ação de quem foi contratado depois da CF/88 em regime <b>jurídico-administrativo</b> vai para a <b>Justiça Comum</b>, ainda que não tenha feito concurso (ARE 1.179.455).</li><li>A ação de quem ingressou <b>sem concurso antes da CF/88, sob a CLT</b>, vai para a <b>Justiça do Trabalho</b>, se ele pede verbas trabalhistas (ARE 906.491).</li></ul><p><b>Outras ações que vão para a Justiça do Trabalho</b></p><ul><li>A ação de <b>dano moral ou patrimonial</b> da relação de trabalho. Entram o <b>acidente de trabalho</b> e a ação proposta por dependentes ou sucessores (Súmula 392 do TST e Súmula Vinculante 22).</li><li>A ação sobre <b>penalidade administrativa</b> aplicada ao empregador pelos órgãos de <b>fiscalização das relações de trabalho</b>. Exemplo: multa do Auditor Fiscal do Trabalho.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A penalidade aplicada pela Receita Federal por causa de tributo é da Justiça do Trabalho, pelo inciso VII.</span> <b class=\"ok\">Certo:</b> Ela <b>não é</b>. O inciso VII só trata da fiscalização das relações de trabalho. <span class=\"fund\">Art. 114, VII, da CF</span></li><li><span class=\"err\">A penalidade do Ministério do Trabalho é da Justiça Federal.</span> <b class=\"ok\">Certo:</b> Ela é da <b>Justiça do Trabalho</b>. <span class=\"fund\">Art. 114, VII, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contribuições previdenciárias e SAT"
+     },
+     "confere": "485:1h9zvjz",
+     "html": "<p><b>O que se executa de ofício</b></p><ul><li>As contribuições previdenciárias das <b>sentenças condenatórias em dinheiro</b> e dos <b>acordos homologados</b> (Súmula Vinculante 53).</li><li>O <b>SAT</b>, que é a contribuição para o seguro de acidente do trabalho (Súmula 454).</li><li>O recolhimento das <b>contribuições fiscais</b> (Súmula 368, I).</li></ul><p><b>Limites</b></p><ul><li>A execução só alcança parcelas de <b>natureza salarial</b>, que integram o salário de contribuição.</li><li>O <b>reconhecimento de vínculo</b> sem condenação em dinheiro não gera execução.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A execução das contribuições depende de provocação.</span> <b class=\"ok\">Certo:</b> Ela é feita <b>de ofício</b>. <span class=\"fund\">Art. 114, VIII, da CF</span></li><li><span class=\"err\">A execução das contribuições tem limite em salários mínimos.</span> <b class=\"ok\">Certo:</b> <b>Não há</b> esse limite. O que importa é a parcela ter natureza salarial. <span class=\"fund\">Súmula 368, I, do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Greve, possessória e contribuição sindical"
+     },
+     "confere": "438:jrl7dw",
+     "html": "<ul><li>A <b>Justiça do Trabalho</b> julga a ação possessória ligada à greve na <b>iniciativa privada</b> (Súmula Vinculante 23).</li><li>A <b>Justiça Comum</b> julga a ação possessória ligada à greve de <b>servidor estatutário</b>.</li><li>A <b>Justiça do Trabalho</b> julga as ações sobre <b>representação sindical</b> entre sindicatos, entre sindicatos e trabalhadores e entre sindicatos e empregadores.</li><li>A <b>Justiça Comum</b> julga o recolhimento e o repasse da <b>contribuição sindical de servidor estatutário</b> (Tema 994 do STF).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Justiça estadual julga a possessória da greve da iniciativa privada.</span> <b class=\"ok\">Certo:</b> Quem julga é a <b>Justiça do Trabalho</b>. <span class=\"fund\">Súmula Vinculante 23</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Avulsos, portuários, atletas e cartórios"
+     },
+     "confere": "401:1kwkzd3",
+     "html": "<p><b>Todos têm a ação julgada pela Justiça do Trabalho</b></p><ul><li>O trabalhador <b>avulso</b>, nas ações contra os seus tomadores de serviço.</li><li>O trabalhador <b>portuário</b>, nas ações contra o <b>operador portuário</b> ou o <b>OGMO</b>, órgão que administra a mão de obra do porto.</li><li>O <b>atleta profissional</b>, que tem contrato especial regido pela CLT e pela Lei do Desporto.</li><li>O <b>empregado de cartório extrajudicial</b>, que é regido pela CLT.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O avulso é tratado como autônomo para fins de competência.</span> <b class=\"ok\">Certo:</b> Ele <b>não é</b>. A ação dele vai para a Justiça do Trabalho. <span class=\"fund\">Art. 643, caput, da CLT</span></li><li><span class=\"err\">A matéria portuária é da Justiça Federal.</span> <b class=\"ok\">Certo:</b> Ela é da <b>Justiça do Trabalho</b>. <span class=\"fund\">Art. 643, § 3º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Empreitada de operário ou artífice"
+     },
+     "confere": "93:1604itp",
+     "html": "<ul><li>A Vara do Trabalho julga as ações de <b>empreitada em que o empreiteiro seja operário ou artífice</b>, isto é, em que ele próprio execute o serviço.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Exceção de incompetência territorial"
+     },
+     "confere": "969:1syzsjw",
+     "html": "<p><b>Como apresentar</b></p><ul><li>O réu tem <b>5 dias</b>, contados da <b>notificação</b>, para apresentar a exceção. Ele deve apresentá-la <b>antes da audiência</b>.</li><li>A exceção vem em <b>peça que sinalize</b> que se trata de exceção de incompetência.</li><li>Se o réu perder o prazo ou não seguir a forma, ocorre <b>preclusão</b>. A Vara que era incompetente pelo território passa a ser competente.</li></ul><p><b>O que acontece depois</b></p><ul><li>A petição <b>suspende</b> o processo, e a audiência do art. 843 não se realiza até a decisão.</li><li>O juiz intima o reclamante e os litisconsortes, se houver, para se manifestarem em <b>prazo comum de 5 dias</b>.</li><li>Se for necessária prova oral, o juiz marca audiência. Quem apresentou a exceção e suas testemunhas podem ser ouvidos por <b>carta precatória</b>.</li><li>Decidida a exceção, o processo continua no juízo competente.</li></ul><p><b>Recurso da decisão sobre incompetência</b></p><ul><li>Em regra, <b>não cabe recurso imediato</b>.</li><li>Cabe recurso imediato da decisão que <b>encerra o processo na Justiça do Trabalho</b> (terminativa do feito).</li><li>Também cabe da decisão que <b>acolhe a exceção e remete os autos para Vara de outro TRT</b> (Súmula 214, c, do TST).</li></ul><p class=\"obs\"><b>Na FCC.</b> A banca aceita \"citação\" no lugar de notificação como início do prazo.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os 5 dias contam para trás, a partir da audiência.</span> <b class=\"ok\">Certo:</b> O prazo conta da <b>notificação</b>. <span class=\"fund\">Art. 800 da CLT</span></li><li><span class=\"err\">A exceção é apresentada na audiência ou como preliminar de contestação.</span> <b class=\"ok\">Certo:</b> Ela é apresentada <b>antes da audiência</b>, em peça própria. A preliminar é a regra do CPC. <span class=\"fund\">Art. 800 da CLT</span></li><li><span class=\"err\">O prazo da exceção é de 10 dias, 8 dias, 48 horas ou 72 horas.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>5 dias</b>. <span class=\"fund\">Art. 800 da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regra geral de competência territorial"
+     },
+     "confere": "507:1wuco0b",
+     "html": "<p><b>Regra</b></p><ul><li>A ação é proposta no <b>local da prestação dos serviços</b>, ainda que o empregado tenha sido contratado em outro local ou no estrangeiro.</li></ul><p><b>Regras especiais</b></p><ul><li>O <b>agente ou viajante comercial</b> propõe a ação na Vara da localidade da <b>agência ou filial</b> a que está subordinado. Se não houver, propõe na Vara do seu domicílio ou na localidade mais próxima.</li><li>O <b>brasileiro que trabalha em agência ou filial no estrangeiro</b> pode propor a ação no Brasil, se não houver <b>convenção internacional</b> em contrário.</li><li>Se o empregador exerce <b>atividades fora do lugar do contrato</b>, o empregado escolhe entre o foro da <b>celebração do contrato</b> e o da <b>prestação dos serviços</b>.</li></ul><p><b>Ação anulatória</b></p><ul><li>Ela é julgada pelo <b>mesmo juízo</b> em que foi praticado o ato supostamente viciado (OJ 129 da SDI-2).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem julga o conflito de competência"
+     },
+     "confere": "408:1aozbg4",
+     "html": "<ul><li>O <b>TRT</b> julga o conflito entre Varas do mesmo TRT. Julga também o conflito entre Vara e juiz de direito <b>investido</b> na jurisdição trabalhista.</li><li>O <b>TST</b> julga o conflito entre TRTs e o conflito entre Varas de TRTs diferentes.</li><li>O <b>STJ</b> julga o conflito entre Vara do Trabalho e juiz de direito <b>não investido</b> na jurisdição trabalhista. Julga também o conflito entre juízes de tribunais diversos.</li><li>O <b>STF</b> julga o conflito que envolve <b>Tribunal Superior</b>.</li><li>Entre o <b>TRT e a Vara vinculada a ele não há conflito</b> (Súmula 420 do TST). Prevalece a decisão do TRT.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O conflito entre Varas do mesmo TRT vai ao TST.</span> <b class=\"ok\">Certo:</b> Ele é julgado pelo <b>TRT</b>. <span class=\"fund\">Art. 808, \"a\", da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Atribuições do MPT junto à Justiça do Trabalho"
+     },
+     "confere": "954:l1qx2y",
+     "html": "<p><b>Ações que o MPT propõe</b></p><ul><li>Ele propõe <b>ação civil pública</b> para defender interesses <b>coletivos</b>, quando forem desrespeitados direitos sociais garantidos pela Constituição.</li><li>Ele pede a <b>nulidade de cláusula</b> de contrato, acordo coletivo ou convenção coletiva que viole liberdades individuais ou coletivas ou direitos individuais <b>indisponíveis</b>.</li><li>Ele defende os direitos dos <b>menores, incapazes e índios</b> que decorrem das relações de trabalho.</li><li>Ele <b>instaura instância</b> em caso de <b>greve</b>, quando a defesa da ordem jurídica ou o interesse público exigir.</li></ul><p><b>Atuação nos processos</b></p><ul><li>Ele pode se manifestar em <b>qualquer fase</b> do processo, a pedido do juiz ou por iniciativa própria, se houver interesse público.</li><li>Nas sessões dos Tribunais, ele se manifesta verbalmente e tem <b>vista</b> dos processos em julgamento. Também pode pedir requisições e diligências.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Compete ao MPT promover a ação civil pública para defesa de interesses individuais e coletivos.</span> <b class=\"ok\">Certo:</b> O inciso fala só em interesses <b>coletivos</b>. <span class=\"fund\">Art. 83, III, da LC 75/1993</span></li><li><span class=\"err\">Compete ao MPT pedir a nulidade de cláusula que viole direitos individuais disponíveis dos trabalhadores.</span> <b class=\"ok\">Certo:</b> A lei fala em direitos individuais <b>indisponíveis</b>. <span class=\"fund\">Art. 83, IV, da LC 75/1993</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Legitimidade do MPT para recorrer"
+     },
+     "confere": "406:b1drvx",
+     "html": "<p><b>O que o MPT pode fazer</b></p><ul><li>Ele pode recorrer da decisão que reconhece vínculo com estatal <b>sem concurso público</b>, após a CF de 1988, porque a matéria é de ordem pública.</li></ul><p><b>O que o MPT não pode fazer</b></p><ul><li>Ele não pode recorrer para defender interesse <b>patrimonial privado</b>, ainda que de empresa pública ou sociedade de economia mista.</li><li>No parecer como fiscal da lei, ele não pode alegar <b>prescrição</b> em favor de ente público, em matéria patrimonial.</li></ul><p class=\"obs\"><b>Substituição processual.</b> Para pedir diferença de adicional de insalubridade, a legitimidade é do <b>sindicato</b> (OJ 121 da SDI-1).</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Órgãos do MPT, chefia e nomeação"
+     },
+     "confere": "814:apuqzd",
+     "html": "<p><b>Os oito órgãos</b></p><ul><li>Quatro têm a letra P: <b>P</b>rocurador-Geral do Trabalho, Sub<b>p</b>rocuradores-Gerais, <b>P</b>rocuradores Regionais e <b>P</b>rocuradores do Trabalho.</li><li>Quatro têm a letra C: <b>C</b>olégio de Procuradores, <b>C</b>onselho Superior, <b>C</b>âmara de Coordenação e Revisão e <b>C</b>orregedoria.</li></ul><p class=\"obs\"><b>Macete.</b> 4 PC: quatro órgãos com P e quatro com C.</p><p><b>Procurador-Geral do Trabalho (PGT)</b></p><ul><li>O PGT é o <b>Chefe do MPT</b>.</li><li>Ele é nomeado pelo <b>Procurador-Geral da República</b>.</li><li>O nome sai de <b>lista tríplice</b> escolhida pelo <b>Colégio de Procuradores</b>, em voto plurinominal, facultativo e secreto.</li><li>O candidato deve integrar a instituição e ter mais de <b>35 anos</b> de idade e mais de <b>5 anos</b> na carreira.</li><li>Se faltarem candidatos com 5 anos de carreira, pode concorrer quem tiver mais de <b>2 anos</b>.</li><li>O mandato é de <b>2 anos</b>, permitida uma recondução pelo mesmo processo.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O chefe do MPT é o Procurador-Geral da República, nomeado pelo Congresso Nacional.</span> <b class=\"ok\">Certo:</b> O chefe é o <b>Procurador-Geral do Trabalho</b>, nomeado pelo <b>Procurador-Geral da República</b>. <span class=\"fund\">Arts. 87 e 88 da LC 75/1993</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conselho Superior e Corregedoria do MPT"
+     },
+     "confere": "673:k47cq9",
+     "html": "<p><b>Conselho Superior: 10 membros</b></p><ul><li>O Procurador-Geral do Trabalho <b>preside</b> o Conselho.</li><li>O PGT e o Vice-PGT são <b>membros natos</b>, isto é, participam por causa do cargo.</li><li>O <b>Colégio de Procuradores</b> elege 4 <b>Subprocuradores-Gerais</b>.</li><li>Os próprios <b>Subprocuradores-Gerais</b> elegem outros 4 entre si.</li><li>Os eleitos têm mandato de <b>2 anos</b>, permitida uma reeleição.</li></ul><p><b>Corregedoria</b></p><ul><li>Ela fiscaliza as atividades funcionais e a conduta dos membros.</li><li>Ela é dirigida pelo <b>Corregedor-Geral</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Conselho Superior tem quatro Subprocuradores-Gerais e quatro Procuradores Regionais do Trabalho, todos eleitos por seus pares.</span> <b class=\"ok\">Certo:</b> Os oito eleitos são <b>Subprocuradores-Gerais</b>, 4 pelo Colégio e 4 pelos pares. <span class=\"fund\">Art. 95, II e III, da LC 75/1993</span></li><li><span class=\"err\">A Corregedoria é dirigida pelo Procurador-Geral do Trabalho.</span> <b class=\"ok\">Certo:</b> Ela é dirigida pelo <b>Corregedor-Geral</b>. <span class=\"fund\">Art. 104 da LC 75/1993</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Carreira do MPT e onde cada cargo atua"
+     },
+     "confere": "983:qllxzr",
+     "html": "<p><b>Os três cargos, do último ao inicial</b></p><ul><li>O <b>Subprocurador-Geral do Trabalho</b> atua junto ao <b>TST</b> e na Câmara de Coordenação e Revisão.</li><li>O <b>Procurador Regional do Trabalho</b> atua junto aos <b>TRTs</b>.</li><li>O <b>Procurador do Trabalho</b> atua junto aos <b>TRTs</b> e nas causas trabalhistas que envolvam, especialmente, interesses de <b>menores e incapazes</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> O TRT aparece em dois cargos. Não descarte a frase que põe o Procurador do Trabalho junto ao TRT: é o texto da lei.</p><p class=\"obs\"><b>Na banca.</b> A FCC já escreveu que o MPT é formado por agentes do Poder Judiciário. O MP <b>não integra nenhum dos Poderes</b>. A CLT (Art. 736) fala em Poder Executivo, mas essa parte não foi recepcionada pela CF/88.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A carreira é formada por Subprocurador-Geral, Procurador Regional e Promotor do Trabalho.</span> <b class=\"ok\">Certo:</b> O terceiro cargo é o de <b>Procurador do Trabalho</b>. <span class=\"fund\">Art. 86 da LC 75/1993</span></li><li><span class=\"err\">Os Procuradores Regionais atuam nos TRTs e, de forma residual, nas Varas do Trabalho.</span> <b class=\"ok\">Certo:</b> Eles atuam junto aos <b>TRTs</b>. A lei não prevê atuação residual nas Varas. <span class=\"fund\">Art. 110 da LC 75/1993</span></li><li><span class=\"err\">Os Subprocuradores-Gerais oficiam junto ao TRT da 10ª Região, em Brasília.</span> <b class=\"ok\">Certo:</b> Eles oficiam junto ao <b>TST</b>. <span class=\"fund\">Art. 107 da LC 75/1993</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Jus postulandi (CLT, Art. 791"
+     },
+     "confere": "649:1azt49n",
+     "html": "<p>Jus postulandi é o direito de a parte atuar no processo sem advogado.</p><p><b>Alcance</b></p><ul><li>O empregado <b>e o empregador</b> podem atuar <b>pessoalmente</b>, inclusive o empregado e o empregador domésticos.</li><li>Eles podem atuar assim nas Varas e nos TRTs, <b>até o final</b> das instâncias ordinárias.</li><li>No recurso ordinário ao TRT, as duas partes podem <b>recorrer e contrarrazoar</b> sem advogado, seja qual for a vencida.</li></ul><p><b>AMAR: quando é preciso ter advogado</b></p><ul><li>Na <b>A</b>ção rescisória.</li><li>No <b>M</b>andado de segurança.</li><li>Na <b>A</b>ção cautelar.</li><li>Nos <b>R</b>ecursos de competência do TST.</li><li>A <b>homologação de acordo extrajudicial</b> também exige advogado, embora não esteja no macete.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Não há jus postulandi em nenhuma fase recursal.</span> <b class=\"ok\">Certo:</b> Ele alcança o <b>recurso ao TRT</b>. <span class=\"fund\">Súmula 425 do TST</span></li><li><span class=\"err\">O jus postulandi é só do autor, da pessoa física ou do doméstico.</span> <b class=\"ok\">Certo:</b> Ele vale para <b>empregado e empregador</b>. <span class=\"fund\">Art. 791 da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Litigância de má-fé das partes"
+     },
+     "confere": "687:r5ygrd",
+     "html": "<p><b>Condutas (exemplos)</b></p><ul><li><b>Usar o processo</b> para conseguir objetivo ilegal.</li><li>Alterar a <b>verdade dos fatos</b>.</li><li>Resistir sem justificativa ao andamento do processo.</li><li>Agir de modo <b>temerário</b>, isto é, imprudente e sem fundamento.</li><li>Recorrer só para <b>atrasar</b> o processo.</li></ul><p><b>Condenação</b></p><ul><li>O juiz condena <b>de ofício</b> ou a requerimento.</li><li>A multa é <b>superior a 1% e inferior a 10%</b> do valor corrigido da causa.</li><li>Se o valor da causa for irrisório ou inestimável, a multa vai até <b>2 vezes o teto do RGPS</b>.</li><li>Quem litiga de má-fé também paga indenização, honorários e despesas.</li></ul><p><b>Dois ou mais litigantes de má-fé</b></p><ul><li>Em regra, cada um responde <b>na proporção do seu interesse</b>.</li><li>Se eles <b>se uniram para lesar a parte contrária</b>, respondem de forma <b>solidária</b>.</li></ul><p class=\"obs\"><b>Comando da questão.</b> A lei diz inferior a 10%, mas a FCC já tratou 10% como o máximo.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os litisconsortes de má-fé respondem solidariamente em qualquer hipótese.</span> <b class=\"ok\">Certo:</b> Eles só respondem de forma solidária se <b>se uniram</b> para lesar a outra parte. <span class=\"fund\">Art. 793-C, § 1º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cadastro de peritos, tradutores e intérpretes"
+     },
+     "confere": "687:132c1ap",
+     "html": "<p><b>Formação do cadastro</b></p><ul><li>O TRT forma o cadastro por <b>consulta pública</b>, na internet ou em jornais.</li><li>Ele também consulta universidades, conselhos, MPT e Defensoria.</li><li>Ele reavalia o cadastro de forma <b>periódica</b>.</li></ul><p><b>Deveres de informar</b></p><ul><li>Os <b>conselhos profissionais</b> informam as suspensões e outros impedimentos, <b>e também sempre que forem requisitados</b>.</li><li>Quem atuou como <b>assistente técnico</b> informa a especialidade, a unidade, o processo, o período e o contratante.</li></ul><p><b>Impedimento</b></p><ul><li>Não pode ser perito quem foi <b>assistente técnico</b> de qualquer das partes nos <b>3 anos</b> anteriores.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os conselhos têm 30 dias para informar.</span> <b class=\"ok\">Certo:</b> Esse prazo <b>não existe</b>. <span class=\"fund\">Art. 13, § 1º, da Res. CSJT 247/2019</span></li><li><span class=\"err\">A reavaliação do cadastro é feita a cada 2 anos.</span> <b class=\"ok\">Certo:</b> Ela é <b>periódica</b>, sem prazo fixo. <span class=\"fund\">Art. 8º, § 3º, da Res. CSJT 247/2019</span></li><li><span class=\"err\">A vedação a quem foi assistente técnico é de 5 anos.</span> <b class=\"ok\">Certo:</b> A vedação é de <b>3 anos</b>. <span class=\"fund\">Art. 17, II, da Res. CSJT 247/2019</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Honorários de sucumbência (CLT, Art. 791-A"
+     },
+     "confere": "337:rr3h7n",
+     "html": "<ul><li>Quem perde paga honorários ao advogado do vencedor, entre <b>5% e 15%</b>. No CPC, a faixa é de 10% a 20%.</li><li>O advogado que atua em causa própria <b>também recebe</b>.</li><li>Os honorários <b>também são devidos</b> nas ações contra a Fazenda Pública.</li><li>Eles <b>também são devidos</b> quando a parte é assistida ou substituída pelo sindicato.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O limite dos honorários é de 20% ou 30%.</span> <b class=\"ok\">Certo:</b> Eles vão de <b>5% a 15%</b>. <span class=\"fund\">Art. 791-A da CLT</span></li><li><span class=\"err\">Não há honorários em causa própria nem contra a Fazenda Pública.</span> <b class=\"ok\">Certo:</b> <b>Há</b> honorários nos dois casos. <span class=\"fund\">Art. 791-A, caput e § 1º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contagem dos prazos e notificação recebida"
+     },
+     "confere": "850:1njx02c",
+     "html": "<p><b>Contagem</b></p><ul><li>Os prazos são contados em <b>dias úteis</b>. Exclui-se o dia do começo e inclui-se o do vencimento.</li><li>Se a parte toma ciência na <b>sexta</b>, o prazo conta da <b>segunda</b> (Súmula 1).</li><li>Se a parte recebe a notificação no <b>sábado</b>, o prazo <b>começa na segunda</b>, que é o 1º dia útil, e a <b>contagem começa na terça</b> (Súmula 262).</li></ul><p><b>Prorrogação do prazo</b></p><ul><li>O prazo pode ser prorrogado pelo tempo estritamente necessário, quando o <b>juízo entender necessário</b> ou por <b>força maior comprovada</b>.</li><li>Quem aumenta prazos e altera a <b>ordem das provas</b> é o <b>juízo</b>, e não o acordo entre as partes.</li></ul><p><b>Roteiro para fazer a conta</b></p><ul><li>Encontre o dia da <b>ciência</b>, que não se conta, e comece no <b>dia útil seguinte</b>.</li><li>Pule sábado, domingo, feriado e o período de <b>20/12 a 20/01</b>.</li><li>Monte o calendário a partir do dia da semana dado no enunciado. Dezembro tem <b>31 dias</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os prazos são contados em dias corridos.</span> <b class=\"ok\">Certo:</b> Eles são contados em <b>dias úteis</b>. <span class=\"fund\">Art. 775 da CLT</span></li><li><span class=\"err\">Inclui-se o dia do começo e exclui-se o do vencimento.</span> <b class=\"ok\">Certo:</b> <b>Exclui-se</b> o do começo e <b>inclui-se</b> o do vencimento. <span class=\"fund\">Art. 775 da CLT</span></li><li><span class=\"err\">As partes prorrogam o prazo por simples acordo.</span> <b class=\"ok\">Certo:</b> Só o <b>juízo</b> prorroga, quando entender necessário, ou por <b>força maior</b> comprovada. <span class=\"fund\">Art. 775, § 1º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Processo eletrônico: petições, portal"
+     },
+     "confere": "1997:lhp28s",
+     "html": "<p><b>Protocolo de petições</b></p><ul><li>A petição é enviada até as <b>24 horas</b> do último dia do prazo (art. 3º, parágrafo único).</li><li>A defesa escrita pode ser enviada até a <b>audiência</b> (CLT, art. 847, parágrafo único).</li><li>O Judiciário deve manter equipamentos de digitalização e internet à disposição dos interessados (art. 10, § 3º).</li></ul><p><b>Publicação no Diário da Justiça eletrônico (art. 4º)</b></p><ul><li>A data da publicação é o dia útil seguinte ao da <b>disponibilização</b>.</li><li>A contagem do prazo começa no dia útil seguinte ao da <b>publicação</b>.</li><li>Essa publicação substitui qualquer outro meio oficial, salvo quando a lei exige intimação ou vista <b>pessoal</b>.</li></ul><p><b>Intimação pelo portal (art. 5º)</b></p><ul><li>A parte tem até <b>10 dias corridos</b> do envio para consultar a intimação. Se não consultar, ela se considera intimada no fim desse prazo.</li><li>Se a parte consultar em dia não útil, vale o primeiro dia útil seguinte.</li></ul><p><b>Fazenda Pública (arts. 5º, § 6º, 6º e 9º)</b></p><ul><li>A intimação pelo portal vale como intimação <b>pessoal</b>.</li><li>A citação pode ser eletrônica, desde que o citado tenha acesso à <b>íntegra dos autos</b>.</li></ul><p><b>Comunicação entre órgãos (art. 7º)</b></p><ul><li>Dentro do Judiciário e com os demais Poderes, a comunicação é feita de <b>preferência</b> por meio eletrônico.</li><li>Isso inclui as cartas <b>precatórias, rogatórias e de ordem</b>.</li></ul><p><b>Sistema fora do ar por motivo técnico (art. 10, § 2º)</b></p><ul><li>O prazo se prorroga <b>automaticamente</b> para o primeiro dia útil seguinte à solução do problema.</li></ul><p><b>Documentos (art. 11)</b></p><ul><li>O documento juntado com garantia da origem e de quem o assinou é <b>original</b> para todos os efeitos legais.</li><li>Se não for possível digitalizar o documento, por grande volume ou por ser ilegível, a parte o entrega na secretaria em <b>10 dias</b>. O prazo conta da petição que comunica o fato.</li><li>O documento é devolvido à parte após o <b>trânsito em julgado</b>.</li></ul><p><b>Os prazos da lei</b></p><ul><li>A parte tem <b>10 dias</b> para consultar a intimação no portal.</li><li>A parte tem <b>10 dias</b> para entregar o documento que não dá para digitalizar.</li><li>O ato que cria o Diário eletrônico é publicado <b>durante 30 dias</b> no diário oficial em uso (art. 4º, § 5º).</li><li>A lei não traz prazo de <b>15</b> nem de <b>20 dias</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A petição é tempestiva se enviada até as 23h59 do último dia.</span> <b class=\"ok\">Certo:</b> O limite é até as <b>24 horas</b>. <span class=\"fund\">Art. 3º, parágrafo único, da Lei 11.419/2006</span></li><li><span class=\"err\">A prorrogação por falha do sistema depende de portaria da Presidência.</span> <b class=\"ok\">Certo:</b> Ela é <b>automática</b>. <span class=\"fund\">Art. 10, § 2º, da Lei 11.419/2006</span></li><li><span class=\"err\">O advogado deve certificar a autenticidade do documento juntado.</span> <b class=\"ok\">Certo:</b> A lei exige garantia da origem e de quem assinou, <b>sem certificação</b> do advogado. <span class=\"fund\">Art. 11 da Lei 11.419/2006</span></li><li><span class=\"err\">A citação da Fazenda Pública deve ser feita diretamente ao representante legal.</span> <b class=\"ok\">Certo:</b> Ela <b>pode ser eletrônica</b>. <span class=\"fund\">Art. 6º da Lei 11.419/2006</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Processo eletrônico: disponibilização, publicação"
+     },
+     "confere": "956:gcqp8s",
+     "html": "<p><b>Regra da lei, em 3 passos</b></p><ul><li>Primeiro, a decisão é <b>disponibilizada</b> no Diário da Justiça eletrônico.</li><li>Ela é considerada <b>publicada</b> no primeiro dia útil <b>seguinte</b> ao da disponibilização.</li><li>O prazo <b>começa a contar</b> no primeiro dia útil <b>seguinte</b> ao da publicação.</li></ul><p><b>Como a FCC escreve</b></p><ul><li>A banca escreve \"disponibilizada em tal dia, mas com data de\" outro. A data depois do \"com data de\" é a da <b>DISPONIBILIZAÇÃO</b>, e o \"tal dia\" é o da <b>PUBLICAÇÃO</b>.</li><li>A banca também escreve \"disponibilizada A PUBLICAÇÃO no dia W\". Nesse caso, W já é a data da <b>publicação</b>.</li></ul><p class=\"obs\"><b>Exemplo.</b> \"Disponibilizado em 11/11 (sexta), mas com data de 10/11 (quinta)\": disponibilização em 10/11, publicação em 11/11, 1º dia do prazo em 14/11 (segunda).</p><p><b>Dois cuidados</b></p><ul><li>Se o enunciado só diz que a decisão foi disponibilizada em certo dia, sem outra data, siga os <b>3 passos</b> normais.</li><li>Se a ciência foi na sexta, a <b>segunda já é o 1º dia</b> do prazo, se houver expediente (Súmula 1).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A data da disponibilização é a da publicação.</span> <b class=\"ok\">Certo:</b> A publicação ocorre no <b>primeiro dia útil seguinte</b> à disponibilização. <span class=\"fund\">Art. 4º, § 3º, da Lei 11.419/2006</span></li><li><span class=\"err\">Conta-se mais um dia quando o enunciado já dá a data da publicação.</span> <b class=\"ok\">Certo:</b> O prazo começa no <b>primeiro dia útil seguinte à publicação</b>, sem dia a mais. <span class=\"fund\">Art. 4º, § 4º, da Lei 11.419/2006</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Nulidades (CLT, Arts. 794 a 798)"
+     },
+     "confere": "349:fn143z",
+     "html": "<p><b>Quando o juiz declara a nulidade</b></p><ul><li>Deve haver <b>prejuízo manifesto</b>. O simples <b>descumprimento da forma</b> não anula o ato.</li><li>Em regra, a parte precisa alegar a nulidade na <b>primeira vez em que falar</b> no processo. Ela pode alegar <b>oralmente, em audiência</b>, sem petição.</li><li>A incompetência em razão da matéria, que a CLT chama de incompetência de foro, é declarada <b>de ofício</b>.</li></ul><p><b>Quando o juiz não declara a nulidade</b></p><ul><li>Quando ela é alegada por <b>quem lhe deu causa</b>.</li><li>Quando o ato puder ser <b>suprido ou repetido</b>.</li></ul><p><b>Efeito</b></p><ul><li>A nulidade só atinge os atos <b>posteriores que dependem</b> do ato anulado. Os anteriores continuam válidos.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Confissão ficta e instrumento normativo"
+     },
+     "confere": "110:ozrazj",
+     "html": "<ul><li>Confissão ficta é a presunção de que os fatos são verdadeiros porque a parte faltou ou não depôs.</li><li>A prova que já estava nos autos pode ser usada para <b>contrariar a confissão ficta</b>.</li><li>A norma coletiva em cópia não autenticada vale como prova se a outra parte <b>não a impugnar</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Atos em domingo ou feriado e suspensão"
+     },
+     "confere": "859:1ha1wf7",
+     "html": "<p><b>Horários</b></p><ul><li>Os atos processuais são praticados em dias úteis, das 6h às 20h.</li><li>As audiências ocorrem das <b>8h às 18h</b> (Art. 813).</li><li>A penhora pode ser feita em domingo ou feriado, mas só com <b>autorização expressa do juiz</b>. No CPC, essa autorização não é necessária.</li></ul><p><b>Publicidade</b></p><ul><li>Os atos processuais são <b>públicos</b>, salvo se o <b>interesse social</b> determinar o contrário.</li></ul><p><b>Fim do ano</b></p><ul><li>O recesso forense vai de <b>20/12 a 06/01</b>.</li><li>Os prazos ficam suspensos de <b>20/12 a 20/01</b>, inclusive. Para contar prazo, vale o dia 20 de janeiro.</li><li>Nesse período não há <b>audiências nem sessões de julgamento</b>. Os demais atos podem ocorrer.</li></ul><p><b>Suspensão e interrupção</b></p><ul><li>Na <b>suspensão</b>, o prazo continua pelos <b>dias que faltavam</b>.</li><li>Na <b>interrupção</b>, o prazo recomeça do <b>zero</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Nenhum ato pode ocorrer fora dos dias úteis.</span> <b class=\"ok\">Certo:</b> A penhora <b>pode</b>, mediante autorização expressa do juiz. <span class=\"fund\">Art. 770, parágrafo único, da CLT</span></li><li><span class=\"err\">O oficial de justiça decide fazer a penhora em domingo ou feriado.</span> <b class=\"ok\">Certo:</b> Quem autoriza é o <b>juiz</b>. <span class=\"fund\">Art. 770, parágrafo único, da CLT</span></li><li><span class=\"err\">A suspensão de prazos do fim do ano termina em 19 de janeiro.</span> <b class=\"ok\">Certo:</b> Ela termina em <b>20 de janeiro</b>. <span class=\"fund\">Art. 775-A da CLT</span></li><li><span class=\"err\">O período do fim do ano interrompe os prazos.</span> <b class=\"ok\">Certo:</b> Os prazos ficam <b>suspensos</b>. <span class=\"fund\">Art. 775-A da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Custas processuais: quem é isento"
+     },
+     "confere": "842:gmrs13",
+     "html": "<p><b>São isentos</b></p><ul><li>Os beneficiários da <b>justiça gratuita</b>.</li><li>O <b>MPT</b>.</li><li>A <b>União, os Estados, o DF, os Municípios</b> e suas autarquias e fundações públicas que <b>NÃO explorem atividade econômica</b>.</li></ul><p><b>Não são isentos</b></p><ul><li>As entidades <b>fiscalizadoras do exercício profissional</b>. A banca cita a OAB e os conselhos.</li><li>A <b>empresa pública</b> e a <b>sociedade de economia mista</b>.</li></ul><p><b>Cuidado com o ente público isento</b></p><ul><li>Mesmo isento de custas, ele <b>reembolsa as despesas judiciais</b> da parte vencedora.</li></ul><p class=\"obs\"><b>Não confundir.</b> Isenção de custas e isenção de <b>depósito recursal</b> são coisas diferentes. Ver o preparo, em Recursos trabalhistas.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">São isentas as autarquias e fundações que explorem ou não atividade econômica.</span> <b class=\"ok\">Certo:</b> Só são isentas as que <b>não explorem</b> atividade econômica. <span class=\"fund\">Art. 790-A, I, da CLT</span></li><li><span class=\"err\">Apenas os beneficiários da justiça gratuita são isentos.</span> <b class=\"ok\">Certo:</b> O <b>MPT</b> e os <b>entes públicos</b>, com suas autarquias e fundações, também são isentos. <span class=\"fund\">Art. 790-A, I e II, da CLT</span></li><li><span class=\"err\">O empregador doméstico ou a empresa de pequeno porte são isentos de custas.</span> <b class=\"ok\">Certo:</b> Eles só têm o <b>depósito recursal</b> pela metade. <span class=\"fund\">Art. 899, § 9º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Custas: valor, base de cálculo e quem paga"
+     },
+     "confere": "784:c1ijet",
+     "html": "<p><b>Valor no processo de conhecimento</b></p><ul><li>As custas são de <b>2%</b>, com mínimo de <b>R$ 10,64</b> e máximo de <b>4 vezes</b> o teto do RGPS.</li></ul><p><b>Sobre o que incidem os 2%</b></p><ul><li>Se houver acordo ou condenação, incidem sobre o <b>valor do acordo ou da condenação</b>.</li><li>Se o processo for extinto sem mérito ou o pedido for totalmente improcedente, incidem sobre o <b>valor da causa</b>.</li><li>Se a ação declaratória ou constitutiva for procedente, incidem sobre o <b>valor da causa</b>.</li><li>Se o valor for indeterminado, incidem sobre o que o <b>juiz fixar</b>.</li><li>Na ação com vários autores (plúrima), incidem sobre o valor <b>global</b> (Súmula 36).</li></ul><p><b>Quem paga</b></p><ul><li>Em regra, paga o <b>vencido</b>, após o trânsito em julgado. Se ele recorrer, paga dentro do prazo do recurso.</li><li>No <b>acordo</b>, cada parte paga <b>metade</b>, se elas não combinarem outra coisa.</li><li>No <b>dissídio coletivo</b>, as partes vencidas pagam de forma <b>solidária</b>.</li><li>Se o empregado não tem justiça gratuita nem isenção, o <b>sindicato</b> que interveio no processo responde com ele de forma <b>solidária</b>.</li><li>Na <b>execução</b>, quem paga é sempre o <b>executado</b>, ao final.</li><li>Quem venceu na 1ª instância e perdeu na 2ª paga as custas da sentença <b>sem precisar de intimação</b> (Súmula 25, I).</li></ul><p class=\"obs\"><b>Não confundir.</b> Os 2% não são sempre sobre o valor da causa. Havendo condenação ou acordo, a base é o valor deles.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos e termo inicial com aviso prévio indenizado"
+     },
+     "confere": "389:19ivjne",
+     "html": "<p><b>Prazos</b></p><ul><li>O empregado tem <b>2 anos</b>, contados da <b>extinção do contrato</b>, para propor a ação. O prazo vai de data a data e termina no <b>dia de igual número</b>.</li><li>Na ação, ele cobra os últimos <b>5 anos</b>, contados <b>para trás a partir do ajuizamento</b>, e não do fim do contrato (Súmula 308 do TST).</li></ul><p><b>Com aviso prévio, mesmo indenizado</b></p><ul><li>O aviso prévio <b>conta como tempo de serviço</b>.</li><li>Por isso, o <b>fim do aviso projetado</b> é a data de saída na CTPS e o início da prescrição (OJs 82 e 83 da SDI-1).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os 5 anos contam da extinção do contrato.</span> <b class=\"ok\">Certo:</b> Eles contam do <b>ajuizamento</b> da ação, para trás. <span class=\"fund\">Súmula 308, I, do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Petição inicial: pedido certo, determinado"
+     },
+     "confere": "259:1hrfvz6",
+     "html": "<p><b>O que a reclamação escrita deve ter</b></p><ul><li>A indicação do juízo e a qualificação das partes.</li><li>Uma breve exposição dos fatos.</li><li>O pedido <b>certo, determinado e com indicação do valor</b>.</li><li>A data e a assinatura.</li></ul><p><b>Regras sobre o pedido</b></p><ul><li>O pedido que não atende a esses requisitos é extinto <b>sem resolução do mérito</b>.</li><li>O valor pode ser <b>estimado</b>. Observam-se, no que couber, os arts. 291 a 293 do CPC.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Notificação do reclamado, intervalo mínimo"
+     },
+     "confere": "229:1o8gxja",
+     "html": "<ul><li>O reclamado é notificado em <b>48 horas</b>. A audiência é a primeira data livre <b>depois de 5 dias</b>.</li><li>Se não houve esses 5 dias, o reclamado comparece e <b>pede o adiamento</b>.</li><li>Depois que a contestação é oferecida, ainda que eletronicamente, o reclamante só pode desistir da ação <b>com o consentimento do reclamado</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Presença das partes na audiência, preposto"
+     },
+     "confere": "471:6g9qui",
+     "html": "<p><b>Quem substitui o empregador</b></p><ul><li>O empregador pode ser substituído por gerente ou preposto que <b>conheça o fato</b>. O que ele declara obriga o empregador.</li><li>O preposto <b>não precisa</b> ser empregado.</li></ul><p><b>Atraso da parte</b></p><ul><li>A lei <b>não prevê tolerância</b> para o atraso da parte.</li></ul><p><b>Atraso do juiz e da audiência (Art. 815)</b></p><ul><li>Se o <b>juiz</b> não chegar em até <b>15 minutos</b>, os presentes podem se retirar.</li><li>Se a <b>audiência</b> não começar em até <b>30 minutos</b>, sem justificativa, as partes e os advogados podem se retirar.</li><li>Depois desses 30 minutos, a audiência é remarcada para a data <b>mais próxima possível</b>, sem penalidade às partes.</li><li>Nos dois casos, o ocorrido é anotado no livro de registro das audiências.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ausência à audiência: arquivamento, revelia"
+     },
+     "confere": "1179:v8fsyj",
+     "html": "<p><b>Audiência inicial ou una</b></p><ul><li>Se o <b>reclamante</b> falta, a reclamação é <b>arquivada</b>.</li><li>Se o <b>reclamado</b> falta, ele sofre <b>revelia e confissão</b> quanto à matéria de fato.</li><li>Se só o advogado do reclamado comparece, a contestação e os documentos são aceitos.</li></ul><p><b>Custas do reclamante ausente</b></p><ul><li>Ele paga custas de <b>2% do valor da causa</b>, mesmo com justiça gratuita.</li><li>Ele só escapa se comprovar em <b>15 dias</b> um motivo legalmente justificável.</li><li>Enquanto não pagar, ele <b>não pode propor nova ação</b> (Art. 844, §§ 2º e 3º).</li></ul><p><b>Quando a revelia não produz confissão</b></p><ul><li>Quando há vários reclamados e <b>algum contesta</b>.</li><li>Quando a ação trata de direitos <b>indisponíveis</b>.</li><li>Quando a inicial não traz <b>documento indispensável</b> à prova do ato.</li><li>Quando as alegações são <b>inverossímeis</b> ou contrárias à prova dos autos.</li></ul><p><b>Audiência em prosseguimento</b></p><ul><li>O reclamante ou o reclamado pode ser intimado para depor com o aviso expresso de que a falta gera confissão. Se ele faltar, sofre <b>confissão</b>, e não arquivamento.</li></ul><p class=\"obs\"><b>Só o advogado presente.</b> A CLT manda aceitar a contestação e os documentos (Art. 844, § 5º). A Súmula 122 do TST ainda diz que a reclamada ausente é revel, mesmo com o advogado presente, salvo atestado médico que declare a impossibilidade de locomoção. Veja se o comando pede a CLT ou a jurisprudência.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O reclamante que falta à audiência de instrução tem o processo arquivado.</span> <b class=\"ok\">Certo:</b> Ele sofre <b>confissão</b>, se foi intimado para depor com esse aviso. <span class=\"fund\">Súmula 74, I, do TST</span></li><li><span class=\"err\">Se só o advogado do reclamado comparece, a defesa não é recebida.</span> <b class=\"ok\">Certo:</b> A defesa <b>é aceita</b>. <span class=\"fund\">Art. 844, § 5º, da CLT</span></li><li><span class=\"err\">O preposto precisa ser empregado.</span> <b class=\"ok\">Certo:</b> Ele <b>não precisa</b> ser empregado. <span class=\"fund\">Art. 843, § 3º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Defesa do reclamado: contestação, exceção"
+     },
+     "confere": "248:xklupg",
+     "html": "<ul><li>A <b>contestação</b> pode ser <b>escrita, pelo PJe, até a audiência</b> ou <b>oral, em 20 minutos</b>. O próprio reclamado pode fazê-la, sem advogado.</li><li>A <b>exceção de incompetência territorial</b> é apresentada em <b>5 dias da notificação</b>, antes da audiência e em peça própria.</li><li>A <b>reconvenção</b>, que é o pedido do réu contra o autor, é cabível no <b>prazo da contestação</b>. Ela gera honorários de sucumbência.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Objeto da prova e ônus de provar o término"
+     },
+     "confere": "265:1msmmpv",
+     "html": "<ul><li>Precisa de prova o fato <b>determinado, controverso e não notório</b>, que seja pertinente e relevante.</li><li>Não precisam de prova os fatos <b>notórios, confessados, incontroversos</b> e os que têm presunção legal.</li><li>Se o empregador nega a prestação de serviço e a despedida, é <b>ele</b> quem deve provar o término do contrato. Presume-se que a relação de emprego continua.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Testemunhas: contradita, amizade íntima"
+     },
+     "confere": "357:1pxrw3b",
+     "html": "<ul><li>A parte faz a <b>contradita</b>, que é a impugnação da testemunha, depois da qualificação e antes do compromisso.</li><li>O <b>amigo íntimo, o inimigo e o parente até o 3º grau civil não prestam compromisso</b>. Eles depõem como informantes.</li><li>A testemunha que altera a verdade ou omite fatos essenciais paga multa <b>superior a 1% e inferior a 10%</b> do valor corrigido da causa. O juiz pode aplicá-la <b>de ofício</b>.</li></ul><p class=\"obs\"><b>Graus.</b> Tio e sobrinho entram (3º). Primo (4º) presta compromisso, se não houver outro motivo. Contagem em Direito Civil, Parentesco.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Honorários do perito e do assistente técnico"
+     },
+     "confere": "715:52fzy",
+     "html": "<p><b>Perito do juízo</b></p><ul><li>Paga os honorários quem <b>perde no objeto da perícia</b>, mesmo que tenha vencido em outros pedidos.</li><li>O juiz fixa o valor, dentro do <b>limite máximo do CSJT</b> (§ 1º).</li><li>O juízo <b>pode</b> parcelar os honorários (§ 2º).</li><li>O juízo <b>não pode</b> exigir adiantamento (§ 3º). Se exigir, cabe mandado de segurança (OJ 98 da SDI-2).</li><li>Se quem perdeu na perícia tem justiça gratuita, paga a <b>União</b> (Súmula 457 e ADI 5766).</li></ul><p><b>Assistente técnico</b></p><ul><li>A parte pode indicar um assistente técnico, se quiser. <b>Paga quem indicou</b>, ainda que vença na perícia (Súmula 341).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os honorários do perito se dividem pela sucumbência parcial na ação.</span> <b class=\"ok\">Certo:</b> Paga quem <b>perde no objeto da perícia</b>. <span class=\"fund\">Art. 790-B da CLT</span></li><li><span class=\"err\">A parte vencida paga o assistente técnico da vencedora.</span> <b class=\"ok\">Certo:</b> Paga <b>quem indicou</b> o assistente. <span class=\"fund\">Súmula 341 do TST</span></li><li><span class=\"err\">Não cabe assistente técnico, pela celeridade.</span> <b class=\"ok\">Certo:</b> A parte <b>pode</b> indicar assistente técnico. <span class=\"fund\">Art. 3º, parágrafo único, da Lei 5.584/1970</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Tutela provisória e mandado de segurança"
+     },
+     "confere": "177:m7fnuc",
+     "html": "<ul><li>Se a tutela provisória é concedida <b>na sentença</b>, cabe <b>recurso ordinário</b>. A parte pode pedir efeito suspensivo.</li><li>Se ela é concedida ou negada <b>antes da sentença</b>, cabe <b>mandado de segurança</b>.</li><li>Quando a sentença é proferida, o mandado de segurança <b>perde o objeto</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Procedimento sumaríssimo: cabimento"
+     },
+     "confere": "891:1ifpx3v",
+     "html": "<p><b>Cabimento</b></p><ul><li>O rito vale para a ação individual de até <b>40 salários mínimos</b> na data do <b>ajuizamento</b>.</li><li>A Administração direta, autárquica e fundacional <b>fica fora do rito</b>, mesmo como <b>ré subsidiária</b>.</li><li>A sociedade de economia mista, o empregador doméstico e a empresa em recuperação judicial <b>podem ser réus</b> nesse rito.</li></ul><p><b>Requisitos e andamento</b></p><ul><li>O pedido deve ser <b>certo ou determinado</b>, com indicação do valor.</li><li><b>Não há citação por edital</b>. Se o reclamado está em local incerto, o rito não cabe.</li><li>A reclamação é apreciada em até <b>15 dias</b>, em <b>audiência única</b>. As partes são intimadas da sentença na própria audiência.</li><li>O juiz pode limitar ou excluir as provas excessivas, impertinentes ou protelatórias.</li></ul><p><b>Testemunhas</b></p><ul><li>Cada parte pode levar até <b>2</b> testemunhas. No rito ordinário são 3, e no inquérito são 6.</li><li>O juiz só intima a testemunha que foi <b>comprovadamente convidada</b> e faltou.</li><li>Se ela for intimada e não vier, cabe <b>condução coercitiva</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O valor da causa é aferido na data da sentença.</span> <b class=\"ok\">Certo:</b> Ele é aferido no <b>ajuizamento</b>. <span class=\"fund\">Art. 852-A da CLT</span></li><li><span class=\"err\">A reclamação no sumaríssimo é apreciada em 45 dias.</span> <b class=\"ok\">Certo:</b> Ela é apreciada em até <b>15 dias</b>. <span class=\"fund\">Art. 852-B, III, da CLT</span></li><li><span class=\"err\">A Fazenda Pública cabe no sumaríssimo quando se discute vínculo.</span> <b class=\"ok\">Certo:</b> <b>Não há</b> essa exceção. <span class=\"fund\">Art. 852-A, parágrafo único, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Petição conjunta, advogados e quem pode usar"
+     },
+     "confere": "274:1g6mmlc",
+     "html": "<ul><li>O processo começa por <b>petição conjunta</b> do empregado e do empregador.</li><li>As partes precisam de <b>advogado</b>. Não há jus postulandi.</li><li>O advogado <b>não pode ser o mesmo</b> para as duas partes, nem mesmo o do sindicato.</li><li>O advogado do sindicato da categoria <b>pode</b> assistir o trabalhador.</li><li>A lei <b>não exige</b> salário mínimo nem diploma do empregado. Isso só é exigido na arbitragem do art. 507-A e no caso do hipersuficiente (art. 444, parágrafo único).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Prazo e multa das verbas rescisórias continuam"
+     },
+     "confere": "416:v0b4c",
+     "html": "<ul><li>O acordo extrajudicial <b>não altera</b> o prazo de 10 dias para pagar as verbas rescisórias (art. 477, § 6º). Ele conta do término do contrato.</li><li>O acordo também <b>não afasta</b> a multa por atraso (art. 477, § 8º). Ela é paga ao empregado, no valor do seu salário.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Distribuir a petição do acordo suspende ou interrompe o prazo de pagamento.</span> <b class=\"ok\">Certo:</b> A petição <b>não altera</b> o prazo. <span class=\"fund\">Art. 855-C da CLT; Art. 477, § 6º, da CLT</span></li><li><span class=\"err\">As partes podem aumentar o prazo de 10 dias.</span> <b class=\"ok\">Certo:</b> Elas <b>não podem</b>. <span class=\"fund\">Art. 855-C da CLT; Art. 477, § 6º, da CLT</span></li><li><span class=\"err\">A multa por atraso cai pela metade no acordo extrajudicial.</span> <b class=\"ok\">Certo:</b> A multa <b>continua inteira</b>. <span class=\"fund\">Art. 855-C da CLT; Art. 477, § 8º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Análise pelo juiz, recusa de homologação"
+     },
+     "confere": "862:1bgzzrr",
+     "html": "<p><b>Análise do acordo</b></p><ul><li>O juiz analisa o acordo em <b>15 dias da distribuição</b>.</li><li>Ele marca audiência <b>se entender necessário</b>.</li><li>Ele decide por <b>sentença</b>. Homologar é <b>faculdade do juiz</b>.</li></ul><p><b>Se o juiz recusa a homologação</b></p><table class=\"esq\"><tbody><tr><td></td><td>Acordo no processo judicial (art. 831)</td><td>Acordo extrajudicial (art. 855-B)</td></tr><tr><td>O juiz é obrigado a homologar?</td><td>Não</td><td>Não</td></tr><tr><td>Natureza da recusa</td><td>Decisão <b>interlocutória</b></td><td><b>Sentença</b> sem resolução do mérito</td></tr><tr><td>O que acontece depois</td><td>O processo <b>continua</b> até a sentença</td><td>O procedimento <b>termina</b></td></tr><tr><td>Recurso contra a recusa</td><td><b>Não cabe</b> de imediato</td><td><b>Recurso ordinário</b> em 8 dias</td></tr></tbody></table><ul><li><b>Não cabe</b> mandado de segurança contra a recusa (Súmula 418 do TST).</li></ul><p><b>Se o juiz homologa</b></p><ul><li>As partes <b>não podem recorrer</b>. Só a <b>União</b> pode, quanto às contribuições devidas a ela.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Recusada a homologação do acordo extrajudicial, nada pode ser feito pelas partes.</span> <b class=\"ok\">Certo:</b> Cabe <b>recurso ordinário</b>, porque a recusa é sentença. <span class=\"fund\">Art. 895, I, da CLT</span></li><li><span class=\"err\">As partes podem impetrar mandado de segurança contra a recusa, por violação de direito líquido e certo.</span> <b class=\"ok\">Certo:</b> <b>Não cabe</b>. Homologar é <b>faculdade</b> do juiz, e as partes não têm direito líquido e certo. <span class=\"fund\">Súmula 418 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Efeito sobre a prescrição (Art. 855-E)"
+     },
+     "confere": "670:knrv3n",
+     "html": "<ul><li>A petição de homologação de acordo <b>suspende</b> a prescrição, só quanto aos <b>direitos nela especificados</b> (art. 855-E).</li><li>O prazo suspenso <b>volta a correr</b> no <b>dia útil seguinte ao trânsito em julgado</b> da decisão que <b>negar</b> a homologação.</li><li>A reclamação trabalhista <b>interrompe</b> a prescrição, só quanto aos <b>pedidos idênticos</b>. Isso vale mesmo em juízo incompetente ou se o processo for extinto sem resolução do mérito (art. 11, § 3º).</li></ul><p class=\"obs\"><b>Macete.</b> Homologa<b>SÃO</b> <b>S</b>uspende (o erro de grafia é proposital, só para lembrar). Petição <b>IN</b>icial <b>IN</b>terrompe.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A petição de acordo interrompe a prescrição.</span> <b class=\"ok\">Certo:</b> Ela <b>suspende</b>. Quem interrompe é o ajuizamento da reclamação (art. 11, § 3º). <span class=\"fund\">Art. 855-E da CLT; Art. 11, § 3º, da CLT</span></li><li><span class=\"err\">Negada a homologação, o prazo \"terá início\".</span> <b class=\"ok\">Certo:</b> O prazo <b>volta a correr</b> de onde parou. <span class=\"fund\">Art. 855-E, parágrafo único, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Inquérito para apuração de falta grave"
+     },
+     "confere": "764:1wu7yhg",
+     "html": "<p><b>Cabimento</b></p><ul><li>O inquérito é necessário para despedir o <b>estável decenal</b> e o <b>dirigente sindical</b> (art. 543, § 3º). Ele não se aplica a toda estabilidade provisória.</li><li>O empregador o propõe por reclamação <b>escrita</b>.</li></ul><p><b>Prazo</b></p><ul><li>O empregador tem <b>30 dias</b> da suspensão do empregado para propor o inquérito. O prazo é de decadência.</li><li>No abandono de emprego, o prazo conta do momento em que o empregado <b>quis voltar</b> ao serviço.</li></ul><p><b>Testemunhas</b></p><ul><li>Cada parte pode levar até <b>6</b> testemunhas. No rito ordinário são 3, e no sumaríssimo são 2.</li></ul><p><b>Suspensão do empregado e resultado</b></p><ul><li>O empregador <b>pode</b> suspender o empregado, mas não é obrigado. A suspensão dura <b>até a decisão final</b>.</li><li>A despedida só se efetiva <b>depois do inquérito</b>.</li><li>Se a falta grave não for provada, o empregado é <b>readmitido</b> e recebe os salários de todo o período da suspensão.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo do inquérito é de prescrição.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>decadência</b>. <span class=\"fund\">Súmula 62 do TST; Súmula 403 do STF</span></li><li><span class=\"err\">O prazo do inquérito é de 15, 60 ou 90 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>30 dias</b>. <span class=\"fund\">Art. 853 da CLT</span></li><li><span class=\"err\">O inquérito exige comunicação ao sindicato.</span> <b class=\"ok\">Certo:</b> Ele <b>não exige</b>. <span class=\"fund\">Art. 853 da CLT</span></li><li><span class=\"err\">A suspensão do empregado dura só até o ajuizamento do inquérito.</span> <b class=\"ok\">Certo:</b> Ela pode durar até a <b>decisão final</b>. <span class=\"fund\">Art. 494, parágrafo único, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Dissídio coletivo econômico: comum acordo"
+     },
+     "confere": "1108:vjeo2",
+     "html": "<p><b>Quando cabe o dissídio de natureza econômica</b></p><ul><li>Uma parte se recusa à negociação ou à arbitragem <b>e</b> as duas ajuízam o dissídio de <b>comum acordo</b>. A exigência é constitucional (Tema 841).</li><li>O tribunal deve respeitar as disposições mínimas da lei e as que foram convencionadas antes.</li></ul><p><b>Dissídio de natureza jurídica</b></p><ul><li>Ele serve para interpretar norma coletiva que já existe. A CF não exige comum acordo para ele.</li><li>Ele <b>não serve</b> para interpretar norma de caráter genérico, como artigo da CLT.</li></ul><p><b>Quem instaura o dissídio</b></p><ul><li>Instauram as associações sindicais. Na falta de sindicato, instaura a <b>federação</b> e, depois, a <b>confederação</b>.</li><li>É obrigatória a <b>assembleia geral dos trabalhadores</b> (OJ 29 da SDC).</li><li>Se o dissídio for contra uma só empresa, os trabalhadores <b>dela</b> devem autorizar (OJ 19 da SDC).</li><li>A assembleia exige <b>2/3 dos associados</b> interessados na 1ª convocação e <b>2/3 dos presentes</b> na 2ª (CLT, art. 859).</li></ul><p class=\"obs\"><b>Recusa arbitrária em negociar.</b> O TST chegou a fixar que ela vale como comum acordo tácito (IRDR 1), mas <b>suspendeu os efeitos da tese em 27/05/2026</b> e abriu incidente para superá-la.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A greve é condição para ajuizar o dissídio coletivo.</span> <b class=\"ok\">Certo:</b> A condição é o <b>comum acordo</b>. <span class=\"fund\">Art. 114, § 2º, da CF; Tema 841 de repercussão geral do STF</span></li><li><span class=\"err\">O reajuste depende de prova da capacidade financeira da empresa.</span> <b class=\"ok\">Certo:</b> O reajuste <b>não depende</b> dessa prova. <span class=\"fund\">Art. 114, § 2º, da CF</span></li><li><span class=\"err\">O TRT não pode decidir sobre reajuste salarial.</span> <b class=\"ok\">Certo:</b> Ele <b>pode</b>, respeitadas as disposições mínimas. <span class=\"fund\">Art. 114, § 2º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazo para instaurar o dissídio coletivo"
+     },
+     "confere": "143:k9hh63",
+     "html": "<ul><li>Se já existe convenção, acordo ou sentença normativa em vigor, o dissídio deve ser instaurado nos <b>60 dias anteriores</b> ao fim da vigência.</li><li>Se esse prazo for cumprido, a nova norma vale <b>a partir do dia em que a anterior termina</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sentença normativa: extensão, cumprimento e revisão"
+     },
+     "confere": "1529:1kwjq84",
+     "html": "<p><b>Extensão a toda a categoria (Arts. 869 a 871)</b></p><ul><li>O tribunal que decidiu pode estender a decisão <b>de ofício</b>. Também podem pedir a Procuradoria do Trabalho, os empregadores ou o sindicato deles e os sindicatos de empregados.</li><li>A extensão alcança a mesma categoria profissional, na <b>jurisdição do tribunal</b>.</li><li>Ela depende da concordância de <b>3/4 dos empregadores e 3/4 dos empregados</b>, ou dos sindicatos deles.</li><li>Os interessados têm de <b>30 a 60 dias</b> para se manifestar.</li><li>O tribunal marca a data em que a extensão começa a valer.</li></ul><p class=\"obs\"><b>Só parte dos empregados de uma empresa no dissídio.</b> O tribunal pode, na própria decisão, estender as condições aos demais empregados da empresa da mesma profissão. A vigência não pode passar de 4 anos (Art. 868).</p><p><b>Ação de cumprimento (Art. 872)</b></p><ul><li>Ela serve para exigir o que a norma coletiva já reconheceu.</li><li>Ela é proposta pelos empregados ou pelo <b>sindicato</b>, que não precisa de autorização dos associados.</li><li>Ela também cabe para cumprir <b>acordo ou convenção coletiva</b> (Súmula 286).</li><li>Ela é proposta na <b>Vara do Trabalho</b>, com <b>certidão</b> da decisão.</li><li>Nela não se rediscute matéria de fato ou de direito já decidida na sentença normativa.</li></ul><p><b>Trânsito em julgado da sentença normativa</b></p><ul><li>Ele <b>não é necessário</b> para propor a ação de cumprimento (Súmula 246).</li><li>Ele <b>é necessário</b> para começar a prescrição. O prazo só corre a partir dele (Súmula 350).</li></ul><p><b>Se a sentença normativa for reformada</b></p><ul><li>A coisa julgada da ação de cumprimento é <b>atípica</b>, porque depende da sentença normativa. Por isso, a execução se extingue (OJ 277 da SDI-1).</li><li>O executado se defende por <b>exceção de pré-executividade</b> ou <b>mandado de segurança</b>, e não por ação rescisória (Súmula 397).</li></ul><p><b>Revisão (Arts. 873 a 875)</b></p><ul><li>Ela cabe depois de <b>mais de 1 ano</b> de vigência, se as circunstâncias mudaram e a condição ficou injusta ou inaplicável.</li><li>Podem pedir a revisão o tribunal que decidiu, a Procuradoria do Trabalho, as associações sindicais ou os empregadores interessados.</li><li>Os demais interessados são ouvidos em <b>30 dias</b>.</li><li>Quem julga é o <b>mesmo tribunal que decidiu</b>, ouvida a Procuradoria.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem promove a execução, juízo competente"
+     },
+     "confere": "576:116vmq6",
+     "html": "<ul><li>A execução é promovida <b>pelas partes</b>. O juiz só age <b>de ofício</b> quando elas <b>não têm advogado</b>.</li><li>É competente o <b>juiz que conciliou ou julgou originariamente</b> o caso.</li><li>O executado é citado para <b>pagar em 48 horas ou garantir a execução</b>, sob pena de penhora.</li><li>Quanto à contribuição previdenciária, o devedor <b>pode pagar de imediato</b> a parte que entende devida. As diferenças ainda podem ser cobradas.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A execução é de ofício pela natureza alimentar do crédito.</span> <b class=\"ok\">Certo:</b> Ela só é de ofício quando a parte está <b>sem advogado</b>. <span class=\"fund\">Art. 878 da CLT</span></li><li><span class=\"err\">A execução de ofício é totalmente proibida.</span> <b class=\"ok\">Certo:</b> Ela <b>cabe</b>, se a parte está sem advogado. <span class=\"fund\">Art. 878 da CLT</span></li><li><span class=\"err\">O prazo para pagar ou garantir a execução é de 5 dias ou 72 horas.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>48 horas</b>. <span class=\"fund\">Art. 880 da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Liquidação da sentença e impugnação dos cálculos"
+     },
+     "confere": "819:61nq7b",
+     "html": "<p>Liquidar é calcular o valor da sentença que não trouxe quantia certa.</p><p><b>Como se liquida</b></p><ul><li>A liquidação é feita por cálculo, por arbitramento ou por artigos.</li><li>Ela abrange também as <b>contribuições previdenciárias</b>.</li><li>Ela não pode modificar a sentença nem discutir a causa principal.</li></ul><p><b>Passo a passo</b></p><ul><li>Primeiro, as partes são <b>intimadas para apresentar o cálculo</b>, inclusive o da contribuição previdenciária.</li><li>Pronta a conta, o juízo <b>deve</b> abrir prazo <b>comum de 8 dias</b> para as partes impugnarem. A impugnação indica os itens e os valores, sob pena de <b>preclusão</b>.</li><li>A <b>União</b> se manifesta sobre os cálculos em <b>10 dias</b>.</li></ul><p class=\"obs\"><b>Não confundir.</b> A impugnação à sentença de liquidação (art. 884, § 3º) é outra. Ela é feita em 5 dias, com o juízo garantido.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo das partes para impugnar os cálculos é sucessivo.</span> <b class=\"ok\">Certo:</b> O prazo é <b>comum</b>. <span class=\"fund\">Art. 879, § 2º, da CLT</span></li><li><span class=\"err\">O prazo das partes é de 5 ou 10 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>8 dias</b>. O de 10 dias é o da União. <span class=\"fund\">Art. 879, §§ 2º e 3º, da CLT</span></li><li><span class=\"err\">Abrir o prazo para impugnação é faculdade do juiz.</span> <b class=\"ok\">Certo:</b> É <b>dever</b> do juiz. <span class=\"fund\">Art. 879, § 2º, da CLT</span></li><li><span class=\"err\">O juiz remete o processo direto à contadoria.</span> <b class=\"ok\">Certo:</b> Antes, ele <b>intima as partes</b> para apresentar cálculos. <span class=\"fund\">Art. 879, § 1º-B, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Garantia do juízo, protesto e BNDT"
+     },
+     "confere": "371:sqre81",
+     "html": "<p><b>Formas de garantir a execução</b></p><ul><li><b>Depósito</b> do valor atualizado, com as despesas.</li><li><b>Seguro-garantia judicial</b>.</li><li><b>Nomeação de bens à penhora</b>, na ordem do art. 835 do CPC.</li></ul><p><b>Protesto, órgãos de proteção ao crédito e BNDT</b></p><ul><li>O BNDT é o Banco Nacional de Devedores Trabalhistas.</li><li>O devedor só pode ter o nome inscrito ou a decisão protestada depois de <b>45 dias da citação</b>, se não garantir o juízo.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O protesto e o BNDT esperam 30 dias.</span> <b class=\"ok\">Certo:</b> Eles esperam <b>45 dias</b>. <span class=\"fund\">Art. 883-A da CLT</span></li><li><span class=\"err\">O prazo de 45 dias conta de outro marco.</span> <b class=\"ok\">Certo:</b> Ele conta da <b>citação</b> do executado. <span class=\"fund\">Art. 883-A da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Seguro garantia judicial e fiança bancária"
+     },
+     "confere": "2021:1f1vg15",
+     "html": "<p><b>Para que serve</b></p><ul><li>O seguro garante a <b>execução</b> trabalhista.</li><li>Ele também substitui o <b>depósito recursal</b>, que é um dos requisitos do recurso.</li><li>As mesmas regras valem para a <b>fiança bancária</b>.</li></ul><p><b>Valor segurado</b></p><ul><li>Na execução, o seguro cobre o débito executado, com encargos e honorários, mais no mínimo <b>30%</b>.</li><li>No depósito recursal, ele cobre o valor da condenação, mais no mínimo <b>30%</b>.</li></ul><p><b>Requisitos da apólice</b></p><ul><li>A seguradora deve ser idônea e <b>autorizada a funcionar no Brasil</b>.</li><li>A vigência mínima é de <b>3 anos</b>, com renovação automática.</li><li>O seguro continua valendo mesmo que o prêmio não seja pago.</li><li>A apólice não pode ter cláusula de <b>desobrigação</b> por ato exclusivo do tomador ou da seguradora.</li><li>A apólice também não pode ter cláusula de <b>rescisão</b>, ainda que bilateral.</li></ul><p><b>Apresentação e conferência</b></p><ul><li>A parte junta a apólice, o registro na SUSEP e a certidão de regularidade da seguradora.</li><li>O <b>juízo</b> compara a apólice com o registro no site da <b>SUSEP</b>.</li><li>O prazo para apresentar é o mesmo do ato que a apólice garante.</li></ul><p><b>Apólice irregular</b></p><ul><li>Na execução, os embargos não são conhecidos e os bens podem ser penhorados livremente.</li><li>No recurso, ocorre a <b>deserção</b>, isto é, o recurso não é aceito por falta de preparo.</li><li>Quem usa a mesma apólice em mais de um processo, ou apólice falsa ou adulterada, também paga multa por <b>litigância de má-fé</b>.</li></ul><p><b>Quem pode substituir o depósito recursal</b></p><ul><li>Pode quem tem depósito a fazer, inteiro ou pela metade. Fazem pela metade o doméstico, a entidade sem fins lucrativos, o MEI, a ME e a EPP.</li><li>O <b>isento</b> não tem o que substituir. São isentos o beneficiário da justiça gratuita, a entidade filantrópica e a empresa em recuperação judicial.</li></ul><p class=\"obs\"><b>Na banca.</b> A expressão \"depósito legalmente exigível\" avisa que os isentos ficam de fora.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O valor do seguro na execução é o do pedido reclamado, acrescido de no mínimo 35%.</span> <b class=\"ok\">Certo:</b> O valor é o do <b>débito executado</b>, acrescido de no mínimo <b>30%</b>. <span class=\"fund\">Art. 3º, I, do Ato Conjunto TST.CSJT.CGJT 1/2019</span></li><li><span class=\"err\">A apólice com cláusula de desobrigação ou de rescisão só pode ser usada para substituir depósito recursal.</span> <b class=\"ok\">Certo:</b> Essas cláusulas são <b>proibidas nos dois casos</b>. <span class=\"fund\">Art. 3º, § 1º, do Ato Conjunto TST.CSJT.CGJT 1/2019</span></li><li><span class=\"err\">A mesma apólice garante mais de um processo, desde que a parte indique os números e as varas.</span> <b class=\"ok\">Certo:</b> Ela <b>não pode</b> garantir mais de um processo, e o uso gera multa por litigância de má-fé. <span class=\"fund\">Art. 6º, parágrafo único, do Ato Conjunto TST.CSJT.CGJT 1/2019</span></li><li><span class=\"err\">A apólice perde a validade a partir do pedido de renovação da empresa tomadora.</span> <b class=\"ok\">Certo:</b> Ela <b>continua válida</b> enquanto houver o risco ou até ser substituída por outra garantia aceita. <span class=\"fund\">Art. 4º do Ato Conjunto TST.CSJT.CGJT 1/2019</span></li><li><span class=\"err\">A entidade filantrópica e a empresa em recuperação judicial substituem o depósito por seguro.</span> <b class=\"ok\">Certo:</b> Elas são <b>isentas</b> do depósito. <span class=\"fund\">Art. 899, § 10, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regras do CPC na execução trabalhista"
+     },
+     "confere": "1715:1h2k6sg",
+     "html": "<p><b>Medidas que podem ser somadas ao BNDT (IN 39, Art. 17)</b></p><ul><li>A <b>hipoteca judiciária</b>, que grava os bens do devedor como garantia da sentença (CPC, art. 495).</li><li>O <b>protesto</b> da decisão judicial (CPC, art. 517).</li><li>A inclusão do executado em <b>cadastros de inadimplentes</b> (CPC, art. 782, §§ 3º a 5º).</li></ul><p><b>Fraude contra credores e fraude à execução</b></p><ul><li>A fraude <b>contra credores</b> é reconhecida em <b>ação autônoma</b>, que anula a venda ou o ônus real. O bem volta a responder pela execução (CPC, art. 790, VI).</li><li>Há fraude <b>à execução</b> quando o devedor vende ou grava o bem e <b>já corria ação</b> capaz de levá-lo à insolvência (CPC, art. 792, IV).</li></ul><p class=\"obs\"><b>Como separar.</b> Falou em ação autônoma, é contra credores. Falou em ação já em curso contra o devedor, é à execução.</p><p><b>Intimação da penhora (CPC, Art. 841)</b></p><ul><li>O executado é intimado <b>imediatamente</b> depois de formalizada a penhora.</li><li>Em regra, a intimação é feita ao <b>advogado</b> dele ou à sociedade de advogados.</li><li>Se ele não tem advogado nos autos, é intimado pessoalmente, de preferência por <b>via postal</b>.</li></ul><p><b>Parcelamento da dívida (CPC, Art. 916)</b></p><ul><li>O executado pede o parcelamento no prazo para embargos e <b>reconhece o crédito</b>.</li><li>Ele deposita <b>30%</b> do valor em execução, mais custas e honorários de advogado.</li><li>Ele paga o restante em até <b>6 parcelas mensais</b>, com correção monetária e juros de <b>1% ao mês</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> O § 7º do art. 916 afasta o parcelamento no cumprimento da sentença. Uma leitura é que ele vale sem restrição no título extrajudicial e, no título judicial, depende da concordância do credor.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O executado deposita 35% e parcela o restante em até 6 vezes.</span> <b class=\"ok\">Certo:</b> O depósito é de <b>30%</b>. <span class=\"fund\">Art. 916 do CPC; Art. 3º, XXI, da IN 39 do TST</span></li><li><span class=\"err\">Respondem pela execução os bens cuja alienação foi anulada por fraude à execução reconhecida em ação autônoma.</span> <b class=\"ok\">Certo:</b> A ação autônoma reconhece a fraude <b>contra credores</b>. <span class=\"fund\">Art. 790, VI, do CPC</span></li><li><span class=\"err\">Alienar o bem quando já corria ação capaz de levar o devedor à insolvência é fraude contra credores.</span> <b class=\"ok\">Certo:</b> É fraude <b>à execução</b>. <span class=\"fund\">Art. 792, IV, do CPC</span></li><li><span class=\"err\">O executado é intimado da penhora pessoalmente, de preferência por oficial de justiça.</span> <b class=\"ok\">Certo:</b> A intimação vai ao <b>advogado</b>. Sem advogado, ela é pessoal, de preferência por <b>via postal</b>. <span class=\"fund\">Art. 841, §§ 1º e 2º, do CPC</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos à execução e impugnação"
+     },
+     "confere": "967:1438j0r",
+     "html": "<p>Os embargos à execução são a defesa do executado. Eles não são recurso.</p><p><b>Prazo</b></p><ul><li>O <b>executado</b> tem <b>5 dias</b> para embargar. O prazo conta da <b>garantia da execução</b> ou da penhora dos bens.</li><li>O <b>exequente</b> tem <b>igual prazo</b> para impugnar.</li><li>A sentença de liquidação só pode ser impugnada <b>nos embargos à penhora</b>. O exequente tem o mesmo direito e o mesmo prazo.</li></ul><p><b>O que o executado pode alegar</b></p><ul><li>O <b>cumprimento</b> da decisão ou do acordo.</li><li>A <b>quitação</b> da dívida.</li><li>A <b>prescrição</b> da dívida.</li></ul><p><b>Testemunhas</b></p><ul><li>O juiz ouve as testemunhas indicadas <b>se julgar necessário</b>, em audiência dentro de <b>5 dias</b>.</li></ul><p><b>Quem não precisa garantir a execução</b></p><ul><li>A <b>entidade filantrópica</b> e quem compõe ou compôs a <b>diretoria</b> dela, mesmo que só parte da dívida esteja penhorada.</li><li>A <b>Fazenda Pública</b>, porque os bens dela são impenhoráveis e ela paga por precatório ou RPV (DL 779/1969).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo dos embargos ou da impugnação é de 8 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>5 dias</b>. <span class=\"fund\">Art. 884 da CLT</span></li><li><span class=\"err\">O prazo dos embargos conta da juntada do mandado de penhora.</span> <b class=\"ok\">Certo:</b> Ele conta da <b>garantia</b> da execução ou da penhora. <span class=\"fund\">Art. 884 da CLT</span></li><li><span class=\"err\">A filantrópica garante 50% ou complementa a penhora.</span> <b class=\"ok\">Certo:</b> Ela é <b>dispensada</b> da garantia. <span class=\"fund\">Art. 884, § 6º, da CLT</span></li><li><span class=\"err\">A União deposita o total, 20% ou metade da dívida.</span> <b class=\"ok\">Certo:</b> Ela é <b>dispensada</b> da garantia. <span class=\"fund\">Art. 910 do CPC</span></li><li><span class=\"err\">O juiz deve sempre ouvir as testemunhas, ou elas não cabem na execução.</span> <b class=\"ok\">Certo:</b> Ele ouve as testemunhas <b>se julgar necessário</b>. <span class=\"fund\">Art. 884, § 2º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Avaliação, arrematação, adjudicação e remição"
+     },
+     "confere": "1233:yhwih7",
+     "html": "<p><b>Números do art. 888 da CLT</b></p><ul><li>A <b>avaliação</b> é feita em <b>10 dias</b>.</li><li>O <b>edital</b> é publicado com <b>20 dias</b> de antecedência.</li><li>O <b>sinal</b> é de <b>20%</b> do lance.</li><li>O arrematante paga o <b>restante</b> em <b>24 horas</b>.</li></ul><p><b>Arrematação</b></p><ul><li>O edital é afixado na sede do juízo ou tribunal e publicado no jornal local, se houver.</li><li>O bem é vendido pelo <b>maior lance</b>. O <b>exequente tem preferência</b> para adjudicar, isto é, para ficar com o bem.</li><li>Se o arrematante ou o fiador não pagar em 24 horas, ele <b>perde o sinal</b> em benefício da execução, e os bens <b>voltam à praça</b>. Não há cobrança de perdas e danos.</li><li><b>Não cabe</b> ação rescisória contra a decisão que homologa a adjudicação ou a arrematação (Súmula 399, I, do TST).</li></ul><p><b>Prazos do oficial de justiça</b></p><ul><li>Ele tem <b>9 dias</b> para cumprir os atos em geral. Depois disso, o mandado passa a outro oficial.</li><li>Ele tem <b>10 dias</b> para a avaliação.</li></ul><p><b>Remição: o executado paga a dívida e salva o bem</b></p><ul><li>Ele pode pagar <b>a qualquer tempo</b>, antes de os bens serem adjudicados ou alienados.</li><li>Ele paga a dívida atualizada, com juros, custas e honorários.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O sinal é de 25%.</span> <b class=\"ok\">Certo:</b> O sinal é de <b>20%</b>. <span class=\"fund\">Art. 888, § 2º, da CLT</span></li><li><span class=\"err\">O restante é pago em 48 horas.</span> <b class=\"ok\">Certo:</b> Ele é pago em <b>24 horas</b>. <span class=\"fund\">Art. 888, § 4º, da CLT</span></li><li><span class=\"err\">O sinal volta, no todo ou em parte, ao arrematante que não paga.</span> <b class=\"ok\">Certo:</b> Ele <b>perde</b> o sinal em benefício da execução. <span class=\"fund\">Art. 888, § 4º, da CLT</span></li><li><span class=\"err\">A penhora é liberada se o arrematante não paga.</span> <b class=\"ok\">Certo:</b> Os bens <b>voltam à praça</b>. <span class=\"fund\">Art. 888, § 4º, da CLT</span></li><li><span class=\"err\">A remição só cabe em 15 dias após a penhora.</span> <b class=\"ok\">Certo:</b> Ela cabe a qualquer tempo, <b>antes de os bens serem adjudicados ou alienados</b>. <span class=\"fund\">Art. 826 do CPC</span></li><li><span class=\"err\">O oficial tem 15 dias para cumprir o mandado.</span> <b class=\"ok\">Certo:</b> Ele tem <b>9 dias</b>, e 10 para a avaliação. <span class=\"fund\">Art. 721, §§ 2º e 3º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos de terceiro do cônjuge na execução"
+     },
+     "confere": "528:gywj15",
+     "html": "<ul><li>O <b>cônjuge ou companheiro</b> que defende sua <b>metade</b> (meação) sobre o bem penhorado é <b>terceiro</b>. Por isso, ele usa embargos de terceiro.</li><li>Na execução, ele tem até <b>5 dias depois</b> da adjudicação, da alienação por iniciativa particular ou da arrematação.</li><li>Os embargos devem ser apresentados sempre <b>antes da assinatura da carta</b>.</li><li>Na execução por carta precatória, os embargos vão ao juízo <b>deprecado</b>, que cumpre a carta. Eles só vão ao deprecante se ele indicou o bem ou se a carta já foi devolvida (Súmula 419).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O cônjuge defende a meação por agravo de petição ou embargos à execução.</span> <b class=\"ok\">Certo:</b> Ele a defende por <b>embargos de terceiro</b>. <span class=\"fund\">Art. 674, § 2º, I, do CPC</span></li><li><span class=\"err\">O prazo dos embargos de terceiro é de 8, 10 ou 15 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>5 dias</b>. <span class=\"fund\">Art. 675 do CPC</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prescrição intercorrente (CLT, Art. 11-A)"
+     },
+     "confere": "645:157m2xp",
+     "html": "<p>Prescrição intercorrente é a que ocorre dentro do processo, porque o credor deixou de agir.</p><ul><li>O prazo é de <b>2 anos</b>.</li><li>Ele começa quando o <b>exequente deixa de cumprir determinação judicial</b> na execução. O dia do começo não entra na conta.</li><li>Ela pode ser declarada a requerimento ou <b>de ofício</b>, em <b>qualquer grau de jurisdição</b>.</li><li>Ela não depende da inclusão dos sócios na execução.</li></ul><p class=\"obs\"><b>STF.</b> A Súmula 327 já admitia a prescrição intercorrente no Direito do Trabalho.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo é de 1, 3, 4 ou 5 anos, ou de 180 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>2 anos</b>. <span class=\"fund\">Art. 11-A da CLT</span></li><li><span class=\"err\">O prazo conta do trânsito em julgado, do início da execução ou do despacho.</span> <b class=\"ok\">Certo:</b> Ele conta de quando o exequente <b>deixa de cumprir</b> determinação judicial. <span class=\"fund\">Art. 11-A, § 1º, da CLT</span></li><li><span class=\"err\">A declaração depende sempre de requerimento.</span> <b class=\"ok\">Certo:</b> O juiz também declara <b>de ofício</b>. <span class=\"fund\">Art. 11-A, § 2º, da CLT</span></li><li><span class=\"err\">Ela não pode ser declarada em Tribunal Superior.</span> <b class=\"ok\">Certo:</b> Ela pode ser declarada em <b>qualquer grau</b>. <span class=\"fund\">Art. 11-A, § 2º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Recursos trabalhistas (CLT, Arts. 893"
+     },
+     "confere": "2677:1pr43iv",
+     "html": "<p><b>Quadro geral: qual recurso cabe em cada caso</b></p><table class=\"esq\"><tbody><tr><td>Recurso ou defesa</td><td>Cabe contra</td><td>Prazo</td></tr><tr><td><b>Recurso ordinário</b></td><td>Decisão terminativa ou definitiva da <b>Vara</b> ou do <b>TRT em competência originária</b></td><td>8 dias úteis</td></tr><tr><td><b>Recurso de revista</b></td><td>Acórdão do <b>TRT em recurso ordinário</b>, em <b>dissídio individual</b></td><td>8 dias úteis</td></tr><tr><td><b>Agravo de petição</b></td><td>Decisão na <b>execução</b></td><td>8 dias úteis</td></tr><tr><td><b>Agravo de instrumento</b></td><td>Despacho que <b>nega seguimento</b> a recurso</td><td>8 dias úteis</td></tr><tr><td><b>Recurso adesivo</b></td><td>Decisão em que as duas partes perderam em parte, quando a outra já recorreu</td><td>8 dias úteis, o das contrarrazões</td></tr><tr><td><b>Embargos de declaração</b></td><td>Omissão, contradição, obscuridade ou manifesto equívoco</td><td><b>5 dias úteis</b></td></tr><tr><td><b>Embargos à execução</b></td><td>A própria execução. São <b>defesa</b> do executado, e não recurso</td><td><b>5 dias</b> da garantia</td></tr></tbody></table><p class=\"obs\"><b>Cuidado com a palavra.</b> No recurso ordinário, a lei diz decisões \"definitivas\", não \"decisivas\". No recurso de revista, a divergência deve ser \"atual\", e não \"recente\".</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regras gerais: rol, interlocutórias e prazos"
+     },
+     "confere": "1280:1kte994",
+     "html": "<p><b>Recursos e prazos</b></p><ul><li>Os recursos da CLT são os embargos, o recurso ordinário, o recurso de revista e o agravo.</li><li><b>Não existem</b> no processo do trabalho a apelação, o agravo retido, os embargos infringentes para turma recursal nem o recurso especial ao STJ.</li><li>O prazo geral é de <b>8 dias úteis</b>. Nos embargos de declaração, são <b>5 dias</b>.</li><li>Os litisconsortes com advogados distintos <b>não</b> têm prazo em dobro (OJ 310). O prazo é comum, de 8 dias úteis.</li></ul><p><b>Decisões interlocutórias</b></p><ul><li>A decisão interlocutória resolve uma questão sem encerrar o processo. Em regra, ela <b>não tem recurso imediato</b>. A parte a discute no recurso contra a <b>decisão definitiva</b>.</li><li>A decisão que <b>não homologa acordo</b> no processo não admite recurso nem mandado de segurança (Súmula 418). A parte volta ao tema no recurso ordinário contra a sentença.</li><li>A decisão sobre a <b>desconsideração da personalidade jurídica</b> na fase de conhecimento também <b>não tem recurso imediato</b>. O processo fica suspenso, mas cabe tutela de urgência cautelar.</li><li>O Tribunal analisa a preliminar e o mérito do recurso <b>no mesmo julgamento</b>.</li></ul><p><b>Quando a interlocutória tem recurso imediato (Súmula 214)</b></p><ul><li>Quando a decisão de TRT contraria <b>súmula ou OJ do TST</b>.</li><li>Quando a decisão pode ser atacada por <b>recurso para o mesmo tribunal</b>.</li><li>Quando o juiz acolhe a <b>incompetência territorial</b> e remete os autos a <b>TRT distinto</b>. Cabe <b>recurso ordinário</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Cabe agravo de instrumento contra decisão interlocutória.</span> <b class=\"ok\">Certo:</b> <b>Não há</b> recurso imediato. <span class=\"fund\">Art. 893, § 1º, da CLT; Súmula 214 do TST</span></li><li><span class=\"err\">Os prazos dos recursos são em dias corridos ou sucessivos.</span> <b class=\"ok\">Certo:</b> Eles são em <b>dias úteis</b> e comuns. <span class=\"fund\">Art. 775 da CLT</span></li><li><span class=\"err\">Litisconsortes com advogados distintos têm prazo em dobro.</span> <b class=\"ok\">Certo:</b> Eles <b>não têm</b> prazo em dobro. <span class=\"fund\">OJ 310 da SDI-1 do TST</span></li><li><span class=\"err\">Cabe mandado de segurança contra a recusa de homologar acordo.</span> <b class=\"ok\">Certo:</b> <b>Não cabe</b>. <span class=\"fund\">Súmula 418 do TST</span></li><li><span class=\"err\">A apreciação prévia da interlocutória pelo Tribunal é requisito para o recurso prosseguir.</span> <b class=\"ok\">Certo:</b> A lei <b>não exige</b> isso. <span class=\"fund\">Art. 893, § 1º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recurso ordinário (CLT, Art. 895"
+     },
+     "confere": "484:1v326n1",
+     "html": "<ul><li>Cabe recurso ordinário das decisões <b>definitivas ou terminativas da Vara</b>, em <b>8 dias úteis</b>. Exemplo: sentença de parcial procedência. Ele é julgado pelo TRT.</li><li>Cabe recurso ordinário <b>ao TST</b> das decisões definitivas ou terminativas dos <b>TRTs em competência originária</b>.</li><li>São exemplos de competência originária do TRT a ação rescisória (Súmula 158), o mandado de segurança (Súmula 201) e o <b>dissídio coletivo</b>, inclusive de greve.</li></ul><p class=\"obs\"><b>Pressupostos de preparo.</b> ver o tópico de custas e depósito recursal.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Contra acórdão de TRT em ação rescisória ou dissídio coletivo cabe recurso de revista ou embargos.</span> <b class=\"ok\">Certo:</b> Cabe <b>recurso ordinário</b> ao TST. <span class=\"fund\">Art. 895, II, da CLT; Súmula 158 do TST</span></li><li><span class=\"err\">O prazo do recurso ordinário é de 5, 10 ou 15 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>8 dias</b>. <span class=\"fund\">Art. 895, I e II, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recursos no procedimento sumaríssimo"
+     },
+     "confere": "1111:vyxejw",
+     "html": "<p><b>O rito</b></p><ul><li>Ele vale para a ação individual de até <b>40 salários mínimos</b> na data do <b>ajuizamento</b> (Art. 852-A, CLT).</li><li>A Administração Pública direta, autárquica e fundacional <b>fica de fora</b>.</li><li>Nele não há citação por edital, e os prazos continuam em <b>dias úteis</b>.</li></ul><p><b>Recurso ordinário</b></p><ul><li>O recurso é <b>distribuído imediatamente</b>.</li><li>O relator o libera em até <b>10 dias</b>.</li><li>Ele vai à pauta <b>sem revisor</b>.</li></ul><p><b>Recurso de revista, conforme o comando da questão</b></p><table class=\"esq\"><tbody><tr><td>Hipótese</td><td>Pela CLT (art. 896, § 9º)</td><td>Pela jurisprudência do TST (Súmula 442)</td></tr><tr><td><b>Violação direta da CF</b></td><td>Cabe</td><td>Cabe</td></tr><tr><td><b>Contrariedade a súmula do TST</b></td><td>Cabe</td><td>Cabe</td></tr><tr><td><b>Contrariedade a Súmula Vinculante</b></td><td><b>Cabe</b></td><td>A súmula <b>não menciona</b></td></tr><tr><td><b>Contrariedade a OJ</b></td><td>Não está na lista</td><td><b>Não se admite</b></td></tr></tbody></table><ul><li>O recurso de revista do sumaríssimo também passa pelo exame de <b>transcendência</b>.</li></ul><p class=\"obs\"><b>Comando da questão.</b> No recurso de revista do sumaríssimo, veja se a questão quer a CLT ou a jurisprudência do TST, porque a resposta muda. A banca pode dar como certa qualquer das duas redações.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">No sumaríssimo, o recurso de revista é incabível.</span> <b class=\"ok\">Certo:</b> Ele <b>cabe</b>, em hipóteses restritas. <span class=\"fund\">Art. 896, § 9º, da CLT</span></li><li><span class=\"err\">No sumaríssimo, o recurso de revista só cabe por violação da CF.</span> <b class=\"ok\">Certo:</b> Ele também cabe por contrariedade a <b>súmula do TST</b>. <span class=\"fund\">Art. 896, § 9º, da CLT</span></li><li><span class=\"err\">Cabe recurso de revista por contrariedade a OJ no sumaríssimo.</span> <b class=\"ok\">Certo:</b> <b>Não cabe</b>. <span class=\"fund\">Súmula 442 do TST</span></li><li><span class=\"err\">O relator tem 5 dias e o revisor os 5 seguintes.</span> <b class=\"ok\">Certo:</b> O relator tem <b>10 dias</b>, e <b>não há revisor</b>. <span class=\"fund\">Art. 895, § 1º, II, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recurso de revista: cabimento, execução"
+     },
+     "confere": "2092:jxxt32",
+     "html": "<p><b>Quando cabe, em cada situação</b></p><table class=\"esq\"><tbody><tr><td>Situação</td><td>O recurso de revista cabe por</td></tr><tr><td><b>Rito ordinário</b></td><td>Violação literal de <b>lei federal</b> ou direta da <b>CF</b>, <b>divergência jurisprudencial</b>, contrariedade a súmula ou OJ do TST e a Súmula Vinculante</td></tr><tr><td><b>Rito sumaríssimo</b></td><td>Violação direta da <b>CF</b>, contrariedade a <b>súmula do TST</b> e a <b>Súmula Vinculante</b></td></tr><tr><td><b>Execução de sentença</b>, inclusive embargos de terceiro</td><td>Só por <b>ofensa direta e literal à CF</b> (Art. 896, § 2º, CLT)</td></tr><tr><td><b>Execução fiscal</b> e controvérsia da execução sobre a <b>CNDT</b></td><td>Violação de <b>lei federal</b>, <b>divergência jurisprudencial</b> e ofensa à <b>CF</b></td></tr></tbody></table><p><b>Divergência jurisprudencial</b></p><ul><li>Ela ocorre quando TRTs interpretam de modo diferente uma <b>lei federal</b>. Também vale para lei estadual, norma coletiva ou regulamento de empresa que se aplique além da área de um TRT.</li><li>A divergência deve ser <b>atual</b>. Ela não é atual se já foi superada por súmula do TST ou do STF ou por jurisprudência repetida e conhecida do TST.</li></ul><p><b>Interposição</b></p><ul><li>O recurso ataca acórdão do TRT em <b>recurso ordinário</b>, em <b>dissídio individual</b>. Ele <b>não cabe</b> em dissídio coletivo.</li><li>Ele é apresentado ao <b>Presidente do TRT</b>, que pode admiti-lo ou negá-lo.</li><li>Ele tem efeito <b>apenas devolutivo</b>, ou seja, não suspende a decisão.</li><li>Se alegar violação, a parte deve <b>indicar expressamente</b> o dispositivo violado (Súmula 221).</li><li>Se alegar que o TRT não respondeu a um ponto, a parte transcreve o trecho dos embargos de declaração e o da decisão que os rejeitou.</li></ul><p><b>Quando não cabe ou não é conhecido</b></p><ul><li>Não cabe recurso de revista contra acórdão do TRT em <b>agravo de instrumento</b> (Súmula 218).</li><li>Se a decisão tem <b>vários fundamentos</b>, a jurisprudência transcrita deve abranger todos. Se não abranger, o recurso não é conhecido (Súmula 23).</li></ul><p><b>O que fazer depois da admissibilidade</b></p><ul><li>Se o recurso de revista for <b>negado</b>, cabe agravo de instrumento em 8 dias.</li><li>Se ele for <b>admitido em parte</b>, a parte negada também é atacada por <b>agravo de instrumento</b>.</li><li>Se houver <b>omissão</b> na admissibilidade ou no julgamento, cabem <b>embargos de declaração</b>, sob pena de preclusão (IN 40 e Súmula 184).</li></ul><p><b>Transcendência: só o TST examina, e não o Presidente do TRT</b></p><ul><li><b class=\"pista\">Econômica:</b> a causa tem <b>valor elevado</b>.</li><li><b class=\"pista\">Política:</b> a decisão desrespeita a <b>jurisprudência sumulada</b> do TST ou do STF.</li><li><b class=\"pista\">Social:</b> o reclamante pede <b>direito social garantido na Constituição</b>.</li><li><b class=\"pista\">Jurídica:</b> há <b>questão nova</b> sobre a interpretação da legislação trabalhista.</li></ul><p><b>Se não houver transcendência</b></p><ul><li>O relator pode negar seguimento sozinho. Cabe <b>agravo</b> ao colegiado.</li><li>Se o colegiado mantiver o voto, o acórdão é <b>irrecorrível no TST</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O recurso de revista tem efeito suspensivo.</span> <b class=\"ok\">Certo:</b> Ele só tem efeito <b>devolutivo</b>. <span class=\"fund\">Art. 896, § 1º, da CLT</span></li><li><span class=\"err\">Na execução, cabe recurso de revista por violação de lei federal.</span> <b class=\"ok\">Certo:</b> Ele só cabe por ofensa direta à <b>CF</b>. <span class=\"fund\">Art. 896, § 2º, da CLT; Súmula 266 do TST</span></li><li><span class=\"err\">A questão nova sobre a legislação trabalhista é transcendência política ou social.</span> <b class=\"ok\">Certo:</b> Ela é transcendência <b>jurídica</b>. A política é o desrespeito à <b>jurisprudência</b> do TST ou do STF. A social é o pedido de <b>direito social</b> garantido na CF. <span class=\"fund\">Art. 896-A, § 1º, II, III e IV, da CLT</span></li><li><span class=\"err\">A decisão do relator sobre transcendência é irrecorrível.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo</b> ao colegiado. <span class=\"fund\">Art. 896-A, § 2º, da CLT</span></li><li><span class=\"err\">Cabe agravo de instrumento para suprir omissão.</span> <b class=\"ok\">Certo:</b> Cabem <b>embargos de declaração</b>. <span class=\"fund\">Art. 897-A da CLT; Art. 1º, § 1º, da IN 40 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Admissibilidade do recurso de revista: qual recurso"
+     },
+     "confere": "727:8s5yxq",
+     "html": "<p><b>O recurso depende do que o TRT decidiu</b></p><ul><li>Se ele <b>deixou de examinar um tema</b>, cabem <b>embargos de declaração</b>, sob pena de preclusão.</li><li>Se ele <b>continuou omisso depois dos embargos</b>, a decisão é nula, e a recusa equivale a negar o recurso. Cabe <b>agravo de instrumento</b>.</li><li>Se ele <b>admitiu só uma parte</b>, cabe <b>agravo de instrumento</b> contra a parte negada, sob pena de preclusão.</li><li>Se ele <b>negou porque o acórdão segue precedente do TST</b>, cabe <b>agravo interno</b>. O precedente é recurso repetitivo, IRDR ou assunção de competência.</li><li>Se ele <b>negou uma parte por precedente e outra por motivo diferente</b>, cabem os <b>dois agravos, ao mesmo tempo</b>. O interno é julgado primeiro.</li></ul><p><b>Depósito recursal</b></p><ul><li>O agravo de instrumento exige depósito, em regra. O agravo interno <b>não exige</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Contra a admissão parcial cabe agravo interno.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo de instrumento</b>. <span class=\"fund\">Art. 1º da IN 40 do TST</span></li><li><span class=\"err\">Contra a negativa fundada em precedente qualificado cabe agravo de instrumento.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo interno</b>. <span class=\"fund\">Art. 1º-A da IN 40 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos no TST e embargos de declaração"
+     },
+     "confere": "607:17joknq",
+     "html": "<p><b>Embargos no TST (8 dias)</b></p><ul><li>Em <b>dissídio coletivo</b>, eles cabem contra decisão <b>não unânime</b> em causa que ultrapasse a área de um só TRT.</li><li>Em <b>dissídio individual</b>, eles cabem por <b>divergência</b> entre Turmas do TST. Também cabem se a Turma divergir da SDI, de súmula ou OJ do TST ou de Súmula Vinculante.</li></ul><p><b>Embargos de declaração (5 dias): quando cabem</b></p><ul><li>Cabem por <b>omissão</b>, por <b>contradição</b> e por <b>manifesto equívoco</b> no exame dos pressupostos <b>extrínsecos</b> do recurso, como prazo e preparo (CLT, art. 897-A).</li><li>A <b>obscuridade</b> não está no texto da CLT. Ela vem do CPC (art. 1.022), que se aplica de forma subsidiária.</li><li>O <b>erro material</b> pode ser corrigido até <b>de ofício</b>.</li></ul><p><b>Embargos de declaração: efeitos</b></p><ul><li>Eles podem <b>modificar</b> a decisão na omissão, na contradição e no manifesto equívoco.</li><li>Eles <b>interrompem</b> o prazo dos demais recursos, para qualquer das partes.</li><li>Eles <b>não interrompem</b> o prazo se forem intempestivos, sem assinatura ou com representação irregular.</li></ul><p class=\"obs\"><b>Cuidado.</b> O manifesto equívoco não é sobre quaisquer pressupostos recursais, só os extrínsecos.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Cabem embargos no TST contra decisão unânime em dissídio coletivo.</span> <b class=\"ok\">Certo:</b> Eles só cabem contra decisão <b>não unânime</b>. <span class=\"fund\">Art. 894, I, \"a\", da CLT</span></li><li><span class=\"err\">Os embargos de declaração suspendem o prazo dos outros recursos.</span> <b class=\"ok\">Certo:</b> Eles <b>interrompem</b> o prazo. <span class=\"fund\">Art. 897-A, § 3º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Agravo de petição e agravo de instrumento"
+     },
+     "confere": "662:1nvncpe",
+     "html": "<p><b>Agravo de petição (8 dias)</b></p><ul><li>Cabe das decisões do juiz na <b>execução</b>.</li><li>São exemplos o indeferimento de penhora, a declaração de prescrição intercorrente e o julgamento de <b>embargos de terceiro</b>.</li><li>Cabe também da decisão sobre a <b>desconsideração da personalidade jurídica</b> na execução, sem necessidade de garantir o juízo.</li><li>A parte deve <b>delimitar, com justificativa, as matérias e os valores</b> que impugna. O que não for impugnado pode ser executado de imediato.</li><li>O efeito é <b>devolutivo</b>.</li></ul><p><b>Agravo de instrumento (8 dias)</b></p><ul><li>Cabe do despacho que <b>nega seguimento</b> a recurso, inclusive por deserção ou por estar fora do prazo.</li><li>Ele é julgado pelo tribunal que julgaria o recurso negado.</li><li>Ele exige depósito de <b>50%</b> do valor do depósito do recurso que se quer destrancar.</li><li>O efeito é <b>devolutivo</b>. Se ele ataca o despacho que negou o agravo de petição, <b>não suspende</b> a execução.</li><li>Na Justiça do Trabalho, ele <b>não serve</b> para atacar decisão interlocutória.</li></ul><p class=\"obs\"><b>Macete.</b> Negou segui<b>MENTO</b>, agravo de instru<b>MENTO</b>. Execu<b>ÇÃO</b>, agravo de peti<b>ÇÃO</b>.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo dos agravos é de 5 ou 10 dias.</span> <b class=\"ok\">Certo:</b> O prazo é de <b>8 dias</b>. <span class=\"fund\">Art. 897 da CLT</span></li><li><span class=\"err\">Contra o despacho que nega o agravo de petição cabe recurso ordinário.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo de instrumento</b>. <span class=\"fund\">Art. 897, \"b\", da CLT</span></li><li><span class=\"err\">O agravo de instrumento suspende a execução.</span> <b class=\"ok\">Certo:</b> Ele <b>não suspende</b>. <span class=\"fund\">Art. 897, § 2º, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recurso adesivo (S. 283 do TST)"
+     },
+     "confere": "396:1bmybdz",
+     "html": "<p>O recurso adesivo é o de quem não recorreu no prazo e recorre quando a outra parte recorre.</p><ul><li>Ele é compatível com o processo do trabalho e cabe em quatro casos (ERRA): <b>E</b>mbargos, <b>R</b>ecurso ordinário, <b>R</b>ecurso de revista e <b>A</b>gravo de petição.</li><li>O prazo é de <b>8 dias</b>, o mesmo das contrarrazões.</li><li>O assunto dele <b>não precisa</b> ter relação com o do recurso da outra parte.</li><li>Ele exige custas e depósito recursal, como o recurso principal.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O recurso adesivo é incabível no processo do trabalho.</span> <b class=\"ok\">Certo:</b> Ele é <b>compatível</b> com o processo do trabalho. <span class=\"fund\">Súmula 283 do TST</span></li><li><span class=\"err\">O recurso adesivo só cabe com recurso ordinário e agravo de petição.</span> <b class=\"ok\">Certo:</b> Ele cabe também com <b>embargos e recurso de revista</b>. <span class=\"fund\">Súmula 283 do TST</span></li><li><span class=\"err\">A matéria do adesivo deve ter relação com a do recurso principal.</span> <b class=\"ok\">Certo:</b> Ela <b>não precisa</b> ter relação. <span class=\"fund\">Súmula 283 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Preparo: custas, depósito recursal e deserção"
+     },
+     "confere": "2242:3vdtbx",
+     "html": "<p>Preparo é o pagamento das custas e do depósito recursal. Deserção é a perda do recurso por falta de preparo.</p><p><b>Isentos de custas</b></p><ul><li>Os <b>beneficiários da justiça gratuita</b>.</li><li>O <b>MPT</b>.</li><li>A <b>União, os Estados, o DF, os Municípios</b> e suas autarquias e fundações públicas que <b>não explorem atividade econômica</b>.</li><li>A <b>massa falida</b>.</li></ul><p><b>Isentos de depósito recursal</b></p><ul><li>Os <b>beneficiários da justiça gratuita</b>.</li><li>As <b>entidades filantrópicas</b>.</li><li>As empresas em <b>recuperação judicial</b>, que ainda assim pagam as custas.</li><li>A <b>massa falida</b>.</li></ul><p><b>Quem paga metade do depósito recursal (as custas são integrais)</b></p><ul><li>As entidades <b>sem fins lucrativos</b>.</li><li>Os empregadores <b>domésticos</b>.</li><li>Os <b>microempreendedores individuais, as microempresas e as empresas de pequeno porte</b>.</li></ul><p class=\"obs\"><b>Macete.</b> <b>M</b> de <b>M</b>etade: <b>M</b>EI, <b>M</b>E e EPP, do<b>M</b>éstico, se<b>M</b> fins lucrativos.</p><p><b>Massa falida e liquidação extrajudicial (Súmula 86 do TST)</b></p><ul><li>O recurso da <b>massa falida não é deserto</b> por falta de custas ou de depósito.</li><li>A <b>empresa em liquidação extrajudicial não tem</b> esse privilégio.</li></ul><p><b>Valor e prazo</b></p><ul><li>As custas são de <b>2%</b>. A parte paga e comprova no prazo do recurso.</li><li>O depósito é feito e comprovado <b>até o fim do prazo</b>, ainda que o recurso seja protocolado antes (Súmula 245).</li><li>Ele é devido a cada novo recurso, até atingir o <b>valor da condenação</b>.</li><li>Ele pode ser substituído por <b>fiança bancária ou seguro garantia judicial</b>, também quando é pago pela metade.</li><li>No agravo de instrumento, ele é de <b>50%</b> do depósito do recurso negado. Quem já é isento, como a filantrópica, continua isento.</li></ul><p><b>Deserção (OJ 140 da SDI-1)</b></p><ul><li>Se a parte recolheu valor <b>INSUFICIENTE</b> de custas ou de depósito, ela tem <b>5 dias</b> para completar.</li><li>Se ela <b>não recolheu nada</b>, <b>não há prazo</b>, e o recurso é deserto.</li></ul><p><b>Condenação solidária</b></p><ul><li>O depósito feito por uma empresa aproveita às outras, <b>salvo se ela pede sua exclusão do processo</b> (Súmula 128, III).</li><li>As custas pagas por uma aproveitam às demais <b>mesmo nesse caso</b> (IRR Tema 267).</li></ul><p><b>O que não é exigido para recorrer</b></p><ul><li>A parte não precisa pagar antes a multa por <b>litigância de má-fé</b> (OJ 409).</li></ul><p class=\"obs\"><b>Na FCC.</b> Já tratou condomínio residencial como entidade sem fins lucrativos (depósito pela metade).</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A empresa em recuperação judicial ou a filantrópica paga metade do depósito.</span> <b class=\"ok\">Certo:</b> As duas são <b>isentas</b> do depósito. <span class=\"fund\">Art. 899, § 10, da CLT</span></li><li><span class=\"err\">O doméstico é isento do depósito.</span> <b class=\"ok\">Certo:</b> Ele paga <b>metade</b> do depósito. <span class=\"fund\">Art. 899, § 9º, da CLT</span></li><li><span class=\"err\">O doméstico paga metade das custas.</span> <b class=\"ok\">Certo:</b> Ele paga custas <b>integrais</b>. <span class=\"fund\">Art. 789 da CLT; Art. 790-A da CLT</span></li><li><span class=\"err\">A liquidação extrajudicial se equipara à massa falida.</span> <b class=\"ok\">Certo:</b> Ela <b>não se equipara</b>. <span class=\"fund\">Súmula 86 do TST</span></li><li><span class=\"err\">Há prazo de 5 dias quando nada foi recolhido.</span> <b class=\"ok\">Certo:</b> Esse prazo só existe quando o recolhimento foi <b>insuficiente</b>. <span class=\"fund\">OJ 140 da SDI-1 do TST</span></li><li><span class=\"err\">Exige-se o depósito da multa por má-fé para recorrer.</span> <b class=\"ok\">Certo:</b> Esse depósito <b>não é exigido</b>. <span class=\"fund\">OJ 409 da SDI-1 do TST</span></li><li><span class=\"err\">O depósito reduzido não pode ser trocado por seguro garantia.</span> <b class=\"ok\">Certo:</b> Ele <b>pode</b> ser trocado. <span class=\"fund\">Art. 899, § 11, da CLT</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Depósito recursal: rescisória e agravo"
+     },
+     "confere": "319:zf1082",
+     "html": "<ul><li>O recurso ordinário em <b>ação rescisória</b> só exige depósito se o pedido foi julgado <b>procedente</b> e houve condenação em <b>dinheiro</b>.</li><li>O agravo de instrumento <b>não exige depósito</b> quando serve para destrancar recurso de revista contra decisão contrária a súmula ou OJ do TST.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Na rescisória, o depósito é sempre exigido no recurso ordinário.</span> <b class=\"ok\">Certo:</b> Ele só é exigido com <b>procedência e condenação em dinheiro</b>. <span class=\"fund\">Súmula 99 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos da Fazenda Pública e rito sumário"
+     },
+     "confere": "520:bycvy5",
+     "html": "<p><b>Prazos da Fazenda Pública</b></p><ul><li>Ela tem prazo em <b>quádruplo</b> para contestar.</li><li>Ela tem prazo em <b>dobro</b> para recorrer, em qualquer recurso, inclusive nos embargos de declaração.</li><li>Têm esses prazos a União, os Estados, o DF, os Municípios, as autarquias e as fundações de direito público.</li><li>A <b>sociedade de economia mista não tem</b>. Ela recorre em <b>8 dias</b>.</li></ul><p><b>Rito sumário ou de alçada (obrigatório)</b></p><ul><li>Ele vale para as causas de até <b>2 salários mínimos</b>.</li><li>Nele <b>não cabe recurso</b>, salvo sobre <b>matéria constitucional</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A sociedade de economia mista tem 16 dias para recorrer.</span> <b class=\"ok\">Certo:</b> Ela tem <b>8 dias</b>, sem dobro. <span class=\"fund\">Art. 1º, III, do DL 779/1969</span></li><li><span class=\"err\">Há reexame necessário em causa de alçada.</span> <b class=\"ok\">Certo:</b> <b>Não há</b> reexame necessário nessa causa. <span class=\"fund\">Art. 2º, § 4º, da Lei 5.584/1970</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Recursos repetitivos no TST (IN 38/2015)"
+     },
+     "confere": "840:15ome9r",
+     "html": "<p><b>Quando o tema é afetado (CLT, Art. 896-C)</b></p><p>Afetar é escolher alguns recursos para fixar a tese que valerá para todos os casos iguais.</p><ul><li>Isso ocorre quando há vários recursos de revista com a <b>mesma questão de direito</b>.</li><li>O pedido é feito por um dos Ministros da <b>Seção Especializada</b>.</li><li>A decisão é tomada por maioria <b>simples</b>. O julgamento ocorre na própria Seção ou no <b>Pleno</b>.</li><li>Nos TRTs, ficam suspensos os recursos em casos idênticos.</li><li>Os TRTs têm <b>15 dias</b> para prestar informações, e o MPT tem <b>15 dias</b> para se manifestar.</li><li>Os interessados podem ser admitidos no processo, inclusive como <b>assistentes simples</b>.</li><li>Se a questão for constitucional, a decisão do Pleno <b>não impede</b> o recurso extraordinário.</li></ul><p><b>Julgamento</b></p><ul><li>O relator pode marcar <b>audiência pública</b> para ouvir especialistas e pode admitir <b>amici curiae</b>.</li><li><b>Não cabe</b> sustentação oral específica sobre a proposta de afetação.</li><li>O julgamento deve ocorrer em até <b>1 ano</b>. Depois disso, terminam a afetação e a suspensão.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo de 1 ano pode ser prorrogado.</span> <b class=\"ok\">Certo:</b> Vencido o prazo, <b>terminam</b> a afetação e a suspensão. <span class=\"fund\">Art. 11, § 1º, da IN 38 do TST</span></li><li><span class=\"err\">Há sustentação oral de 10 minutos contra a afetação.</span> <b class=\"ok\">Certo:</b> <b>Não cabe</b> sustentação oral sobre a proposta. <span class=\"fund\">Art. 2º, § 4º, da IN 38 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Edição, revisão e cancelamento de súmula do TST"
+     },
+     "confere": "1019:1gd7wuu",
+     "html": "<p><b>Quem pode propor</b></p><ul><li>A Comissão de Jurisprudência e de Precedentes Normativos.</li><li>Qualquer <b>órgão julgador</b> do Tribunal.</li><li>A Procuradoria-Geral do Trabalho, o Conselho Federal da OAB, a <b>confederação sindical nacional</b> e a <b>central sindical</b>.</li><li><b>Qualquer Ministro</b>, em processos novos. O julgamento pode ficar suspenso.</li></ul><p><b>Caminho da proposta</b></p><ul><li>Se a Turma ou a Seção acolher a proposta, ela vai para a <b>Comissão</b>, que dá parecer em <b>30 dias</b>.</li><li>A <b>Comissão</b> decide se faz audiência pública. Nesse caso, o prazo do parecer corre do fim das audiências.</li><li>O Pleno decide em sessão <b>pública</b>, divulgada com no mínimo <b>20 dias</b> de antecedência.</li></ul><p><b>Quóruns do Tribunal Pleno</b></p><ul><li>O Pleno funciona com no mínimo <b>14 Ministros</b>.</li><li>O reconhecimento prévio de relevante interesse público exige <b>2/3</b> dos votos.</li><li>A aprovação do texto exige <b>maioria absoluta</b>.</li></ul><p class=\"obs\"><b>Peso na prova.</b> Não é comum cair. A FCC cobrou no TRT-15 de 2025, com edital que previa \"Instruções Normativas e Atos em Geral do TST\".</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A audiência pública fica a critério do Presidente do Tribunal.</span> <b class=\"ok\">Certo:</b> Ela fica a critério da <b>Comissão</b>. <span class=\"fund\">Art. 174, § 1º, do RI do TST</span></li><li><span class=\"err\">Acolhida a proposta, o processo vai para a SDI.</span> <b class=\"ok\">Certo:</b> Ele vai para a <b>Comissão de Jurisprudência</b>. <span class=\"fund\">Art. 173, § 2º, do RI do TST</span></li><li><span class=\"err\">A súmula é aprovada por maioria simples.</span> <b class=\"ok\">Certo:</b> Ela é aprovada por <b>maioria absoluta</b> do Pleno. <span class=\"fund\">Art. 174, § 3º, do RI do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Acordo homologado: irrecorrível, só ação rescisória"
+     },
+     "confere": "293:353uuf",
+     "html": "<ul><li>O termo de conciliação vale como <b>decisão irrecorrível</b> para as partes. Só a Previdência pode recorrer, quanto às contribuições devidas a ela.</li><li>O acordo transita em julgado na <b>data da homologação</b>.</li><li>As partes só podem desfazê-lo por <b>ação rescisória</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Cabe recurso ordinário, embargos de declaração ou embargos à execução contra o acordo.</span> <b class=\"ok\">Certo:</b> Para as partes, só cabe <b>ação rescisória</b>. <span class=\"fund\">Art. 831, parágrafo único, da CLT; Súmula 259 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ação rescisória: prazo decadencial"
+     },
+     "confere": "930:fufx5k",
+     "html": "<p><b>Quando começa o prazo de 2 anos</b></p><ul><li>Em regra, ele começa no dia <b>seguinte</b> ao trânsito em julgado da última decisão, <b>de mérito ou não</b>.</li><li>Se o recurso foi <b>parcial</b>, o prazo conta do trânsito de cada decisão. Isso não vale se o recurso trata de preliminar ou prejudicial que possa derrubar toda a decisão.</li><li>No <b>acordo homologado</b>, ele conta da homologação.</li><li>Na <b>colusão</b>, que é a fraude combinada entre as partes, o prazo do MP que não atuou no processo conta da <b>ciência da fraude</b>.</li></ul><p><b>O que não adia o início do prazo</b></p><ul><li>O recurso fora do prazo ou incabível, salvo se houver dúvida razoável.</li><li>A exceção de incompetência, se não foi apresentado o recurso próprio.</li></ul><p><b>Outros pontos</b></p><ul><li>Se o prazo termina em feriado, férias forenses ou fim de semana, ele passa para o primeiro dia útil.</li><li>Se o TST afastar a decadência, ele pode julgar logo o mérito. A causa deve ser só de direito e estar pronta para julgamento.</li><li>O MP pode propor a rescisória <b>mesmo que não tenha sido parte</b>. As hipóteses do art. 967, III, do CPC são <b>exemplificativas</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo conta do dia do trânsito em julgado da última decisão de mérito.</span> <b class=\"ok\">Certo:</b> Ele conta do <b>dia seguinte</b> ao trânsito da última decisão, <b>de mérito ou não</b>. <span class=\"fund\">Súmula 100, I, do TST</span></li><li><span class=\"err\">O MP só propõe rescisória se não foi ouvido ou se houve colusão.</span> <b class=\"ok\">Certo:</b> A lista de hipóteses é <b>exemplificativa</b>. <span class=\"fund\">Súmula 407 do TST</span></li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dpc": [
