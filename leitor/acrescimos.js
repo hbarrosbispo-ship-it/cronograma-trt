@@ -210,7 +210,11 @@
     let html = htmlAtual === undefined ? await ler('doc:' + slug) : htmlAtual;
     if (!html) return res; // Tudão nunca aberto neste navegador: fica para quando for aberto
     for (const p of novos) {
-      const r = aplicarPacote(html, p);
+      let r = aplicarPacote(html, p);
+      if (r.erro || r.pulados.length) { // Tudão aberto pela primeira vez: o pacote pode ter sido conferido com o texto já abreviado
+        const c = abreviarTudo(html, slug), r2 = c && aplicarPacote(c, p);
+        if (r2 && !r2.erro && (r.erro || r2.pulados.length < r.pulados.length)) r = r2;
+      }
       if (r.erro) { res.falhas.push((p.titulo || p.id) + ': ' + r.erro); continue; }
       await gravar('backup-' + p.id + ':doc:' + slug, html);
       html = r.html; apl.push(p.id); res.feitos.push(p.titulo || p.id);

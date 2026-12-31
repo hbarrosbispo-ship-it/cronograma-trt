@@ -3283,6 +3283,22 @@
      "html": "<p><b>Quando começa o prazo de 2 anos</b></p><ul><li>Em regra, ele começa no dia <b>seguinte</b> ao trânsito em julgado da última decisão, <b>de mérito ou não</b>.</li><li>Se o recurso foi <b>parcial</b>, o prazo conta do trânsito de cada decisão. Isso não vale se o recurso trata de preliminar ou prejudicial que possa derrubar toda a decisão.</li><li>No <b>acordo homologado</b>, ele conta da homologação.</li><li>Na <b>colusão</b>, que é a fraude combinada entre as partes, o prazo do MP que não atuou no processo conta da <b>ciência da fraude</b>.</li></ul><p><b>O que não adia o início do prazo</b></p><ul><li>O recurso fora do prazo ou incabível, salvo se houver dúvida razoável.</li><li>A exceção de incompetência, se não foi apresentado o recurso próprio.</li></ul><p><b>Outros pontos</b></p><ul><li>Se o prazo termina em feriado, férias forenses ou fim de semana, ele passa para o primeiro dia útil.</li><li>Se o TST afastar a decadência, ele pode julgar logo o mérito. A causa deve ser só de direito e estar pronta para julgamento.</li><li>O MP pode propor a rescisória <b>mesmo que não tenha sido parte</b>. As hipóteses do art. 967, III, do CPC são <b>exemplificativas</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O prazo conta do dia do trânsito em julgado da última decisão de mérito.</span> <b class=\"ok\">Certo:</b> Ele conta do <b>dia seguinte</b> ao trânsito da última decisão, <b>de mérito ou não</b>. <span class=\"fund\">Súmula 100, I, do TST</span></li><li><span class=\"err\">O MP só propõe rescisória se não foi ouvido ou se houve colusão.</span> <b class=\"ok\">Certo:</b> A lista de hipóteses é <b>exemplificativa</b>. <span class=\"fund\">Súmula 407 do TST</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPT Correcoes da conferencia",
+   "titulo": "DPT: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contribuições previdenciárias e SAT: limites da execução de ofício (CF, Art. 114, VIII, SV 53 e S. 368 e 454 do TST)"
+     },
+     "confere": "201:k1inde",
+     "html": "<ul><li>As contribuições previdenciárias das <b>sentenças condenatórias em dinheiro</b> e dos <b>acordos homologados</b> (<span class=\"ab\" data-cheio=\"Súmula Vinculante 53\">SV 53</span>).</li><li>O <b>SAT</b>, que é a contribuição para o seguro de acidente do trabalho (<span class=\"ab\" data-cheio=\"Súmula 4\">S. 4</span>54).</li></ul><p class=\"obs\"><b>Cuidado.</b> A Justiça do Trabalho também determina o recolhimento das contribuições fiscais (S. 368, I), mas a execução de ofício é só das previdenciárias.</p>",
+     "flex": true
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -9285,6 +9301,52 @@
      "soma": 7
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPC Correcoes da conferencia",
+   "titulo": "DPC: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Foro nas causas da União, de Estado e do DF (CPC, Arts. 51 e 52)"
+     },
+     "confere": "167:zmuw0j",
+     "html": "<ul><li>o domicílio do <b>autor</b>;</li><li>o local do <b>ato ou do fato</b> que deu origem à causa;</li><li>o local de <b>situação da coisa</b>;</li><li>a <b>sede do ente</b>, que é o Distrito Federal quando a ré é a União e a capital do ente quando o réu é o Estado ou o DF.</li></ul><p class=\"obs\"><b>STF.</b> Contra Estado ou o DF, o foro do domicílio do autor só vale dentro do território do próprio ente (ADIs 5.492 e 5.737).</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Bens impenhoráveis (CPC, Arts. 833 e 834, e Tema 961 do STF)"
+     },
+     "confere": "257:n3zymj",
+     "html": "<ul><li>A impenhorabilidade não vale para a dívida do <b>próprio bem</b>, inclusive a contraída para comprá-lo.</li><li>A proteção dos salários (inciso IV) e a da poupança (inciso X) não valem contra dívida de <b>alimentos de qualquer origem</b>.</li><li>Os salários também podem ser penhorados na parte que passar de <b>50 salários mínimos por mês</b>.</li><li>Em caráter <b>excepcional</b>, o salário também pode ser penhorado por dívida <b>não alimentar</b> (Tema 1230 do STJ). Os outros meios de execução devem ter falhado, e a penhora não pode comprometer a subsistência digna do devedor e da família. Quem prova esse prejuízo é o <b>devedor</b>.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Competência do Juizado Especial Cível e renúncia ao excedente (Lei 9.099/1995, Art. 3º)"
+     },
+     "confere": "115:2qax7r",
+     "html": "<ul><li>As causas de até <b>40 salários mínimos</b>.</li><li>A ação de <b>despejo para uso próprio</b>.</li><li>A ação <b>possessória sobre imóvel</b> de valor até 40 salários mínimos.</li><li>As causas do <b>art. 275, II, do CPC de 1973</b>, qualquer que seja o valor, como acidente de veículo e cobrança de condomínio.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Intervenção de terceiros e litisconsórcio (Lei 9.099/1995, Art. 10)"
+     },
+     "confere": "134:kvyvb0",
+     "html": "<ul><li>O Juizado <b>não admite</b> nenhuma forma de intervenção de terceiros, nem a assistência. A exceção é o <b>incidente de desconsideração da personalidade jurídica</b> (CPC, art. 1.062).</li><li>O Juizado <b>admite</b> o litisconsórcio, ou seja, mais de um autor ou mais de um réu.</li></ul>",
+     "flex": true
+    }
+   ]
   }
  ],
  "tudao-dci": [
@@ -14146,6 +14208,22 @@
      },
      "confere": "349:1bzniya",
      "html": "<ul><li>Se o cônjuge concorre com <b>ascendentes</b> do morto, ele herda em qualquer regime. O regime só importa quando ele concorre com descendentes.</li><li>Se ele concorre com descendentes, recebe parte igual à de cada um que herda por cabeça. Se for pai ou mãe de todos eles, recebe no mínimo <b>1/4</b>.</li><li>Se o casal estava separado de fato há mais de <b>2 anos</b>, ele não herda. A exceção é provar que a convivência se tornou impossível sem culpa dele.</li><li>O <b>companheiro</b> segue a mesma regra do cônjuge (STF).</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DCI Correcoes da conferencia",
+   "titulo": "DCI: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Falência: ordem dos créditos (Lei 11.101/2005, Art. 83)"
+     },
+     "confere": "493:46aee8",
+     "html": "<ul><li>1º, os créditos <b>trabalhistas</b>, até <b>150 salários mínimos por credor</b>, e os de acidente de trabalho.</li><li>2º, os créditos com <b>garantia real</b>, como a hipoteca, até o valor do bem dado em garantia.</li><li>3º, os créditos <b>tributários</b>, exceto as multas e os extraconcursais.</li><li>4º, os créditos <b>quirografários</b>, que não têm garantia nem preferência. Entra aqui a parte do crédito trabalhista que passar de 150 salários mínimos.</li><li>5º, as multas, inclusive as tributárias.</li><li>6º, os créditos subordinados, como os dos sócios.</li><li>7º, os juros vencidos depois da decretação da falência.</li></ul><p class=\"obs\"><b>Extraconcursais.</b> Eles são pagos antes de todos estes. São exemplos as dívidas assumidas depois da falência ou durante a recuperação judicial (Art. 84).</p>",
+     "flex": true
     }
    ]
   }
@@ -19162,6 +19240,92 @@
      },
      "confere": "1447:qxo0bq",
      "html": "<p>A lista do art. 611-B é <b>exclusiva</b>. A norma coletiva não pode suprimir nem reduzir estes direitos.</p><ul><li><b class=\"pista\">Salário:</b> o salário mínimo e o valor <b>nominal</b> do 13º.</li><li><b class=\"pista\">Adicionais:</b> o noturno, o de hora extra de no mínimo 50% e os de penosidade, insalubridade e periculosidade.</li><li><b class=\"pista\">Proteção social:</b> o FGTS, o seguro-desemprego e o seguro contra acidentes.</li><li><b class=\"pista\">Descanso:</b> o repouso semanal, os dias de férias e o terço constitucional.</li><li><b class=\"pista\">Mulher e família:</b> a licença-maternidade de no mínimo <b>120 dias</b>, a licença-paternidade e o <b>local de guarda dos filhos</b> na amamentação (Art. 400).</li><li><b class=\"pista\">Aviso prévio:</b> o proporcional, de no mínimo <b>30 dias</b>.</li><li><b class=\"pista\">Saúde, higiene e segurança:</b> as normas previstas em lei ou em norma regulamentadora.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A norma coletiva pode reduzir o adicional de insalubridade.</span> <b class=\"ok\">Certo:</b> Ela negocia o <b>enquadramento do grau</b>, e não o adicional. <span class=\"fund\">Art. 611-A, XII, da CLT; Art. 611-B, XVIII, da CLT</span></li><li><span class=\"err\">É ilícito qualquer ajuste sobre o 13º.</span> <b class=\"ok\">Certo:</b> Ilícito é suprimir ou reduzir o <b>valor nominal</b>. <span class=\"fund\">Art. 611-B, V, da CLT</span></li><li><span class=\"err\">A norma coletiva prevalece sobre a lei quando dispuser sobre os locais destinados à guarda dos filhos das empregadas durante a amamentação.</span> <b class=\"ok\">Certo:</b> Esse direito é <b>protegido</b>. Ele não pode ser suprimido nem reduzido. <span class=\"fund\">Art. 611-B, XXX, da CLT</span></li><li><span class=\"err\">O acordo pode igualar a remuneração do trabalho noturno à do diurno, se for por prazo curto.</span> <b class=\"ok\">Certo:</b> Isso é <b>ilícito</b>, mesmo por prazo determinado. <span class=\"fund\">Art. 611-B, VI, da CLT</span></li><li><span class=\"err\">O acordo pode reduzir o percentual dos depósitos do FGTS por 12 meses.</span> <b class=\"ok\">Certo:</b> Isso é <b>ilícito</b>, mesmo por prazo determinado. <span class=\"fund\">Art. 611-B, III, da CLT</span></li><li><span class=\"err\">O 13º pode ser reduzido para 80% da remuneração em troca de folgas compensatórias.</span> <b class=\"ok\">Certo:</b> A compensação <b>não salva</b> a cláusula. <span class=\"fund\">Art. 611-B, V, da CLT</span></li><li><span class=\"err\">O acordo pode prever repouso remunerado a cada duas semanas de trabalho.</span> <b class=\"ok\">Certo:</b> O repouso <b>semanal</b> remunerado é protegido. <span class=\"fund\">Art. 611-B, IX, da CLT</span></li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DT Correcoes da conferencia",
+   "titulo": "DT: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Jornada normal, tempo à disposição e tolerância do ponto (CLT, Arts. 4º e 58, § 1º; S. 366 do TST)"
+     },
+     "confere": "197:1l0540m",
+     "html": "<ul><li>A variação de até <b>5 minutos por marcação</b>, com limite de <b>10 minutos por dia</b>, não é descontada nem paga como hora extra.</li><li>Se a variação passar de 10 minutos por dia, conta como extra <b>todo o tempo</b> excedente, e não só o que passou do limite.</li></ul><p class=\"obs\"><b>Súmula cancelada.</b> A S. 366 do TST, que dizia isso, foi cancelada em 30/06/2025. A tolerância de 5 e 10 minutos continua no art. 58, § 1º, da CLT.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Turnos ininterruptos de revezamento (CF, Art. 7º, XIV; S. 360 e 423 do TST)"
+     },
+     "confere": "309:4ivf7n",
+     "html": "<ul><li>São turnos que se alternam para a empresa não parar. O empregado ora trabalha de dia, ora à noite.</li><li>A jornada é de <b>6 horas</b>, salvo negociação coletiva.</li><li>Se a negociação coletiva fixar jornada de <b>até 8 horas</b>, a 7ª e a 8ª <b>não são extras</b>.</li><li>O intervalo para refeição e o repouso semanal <b>não descaracterizam</b> o turno de 6 horas. O empregado tem direito ao repouso semanal (<span class=\"ab\" data-cheio=\"Súmula 3\">S. 3</span>60).</li></ul><p class=\"obs\"><b>Súmula cancelada.</b> A S. 423 do TST, que dizia isso, foi cancelada em 30/06/2025. A jornada maior por negociação coletiva se apoia no art. 7º, XIV, da CF.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Intervalo intrajornada (CLT, Art. 71)"
+     },
+     "confere": "484:3i838n",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Contratado para 6 horas que faz 1 hora extra diária tem 15 minutos.</span> <b class=\"ok\">Certo:</b> Se ele trabalha mais de 6 horas, o intervalo é de <b>1 hora</b>. <span class=\"fund\">Art. 71, caput, da CLT</span></li><li><span class=\"err\">Até 6 horas, o intervalo é sempre de 15 minutos.</span> <b class=\"ok\">Certo:</b> Até <b>4 horas</b>, não há intervalo. <span class=\"fund\">Art. 71, § 1º, da CLT</span></li><li><span class=\"err\">O intervalo pode ser reduzido por acordo individual escrito.</span> <b class=\"ok\">Certo:</b> Ele só pode ser reduzido por <b>ato do Ministério</b> ou <b>norma coletiva</b>. <span class=\"fund\">Art. 71, § 3º, da CLT; Art. 611-A, III, da CLT</span></li><li><span class=\"err\">Paga-se a hora inteira, com reflexos.</span> <b class=\"ok\">Certo:</b> Paga-se só o período <b>suprimido</b>, sem reflexos. <span class=\"fund\">Art. 71, § 4º, da CLT</span></li></ul></div>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Correção, opção retroativa, contas paradas e estabilidade (Arts. 13, 14 e 21; S. 98 do TST)"
+     },
+     "confere": "180:1tm7mgn",
+     "html": "<ul><li>Os depósitos são corrigidos pelos parâmetros da <b>poupança</b> e rendem juros de <b>3% ao ano</b>.</li><li>A remuneração deve garantir, no mínimo, a inflação medida pelo <b>IPCA</b> (STF, ADI 5090). Isso vale desde 17/06/2024, sem recompor perdas passadas.</li><li>Se a conta fica mais de <b>5 anos</b> sem depósito, o saldo vai para o <b>patrimônio do fundo</b>. O titular pode pedir a reposição <b>a qualquer tempo</b>.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Licença-maternidade da gestante e do adotante (CLT, Arts. 392 e 392-A)"
+     },
+     "confere": "255:1aa67rx",
+     "html": "<ul><li>A licença é de <b>120 dias</b>, sem prejuízo do emprego e do salário.</li><li>O afastamento começa entre o <b>28º dia antes do parto</b> e o dia do parto, com atestado médico.</li><li>No <b>parto antecipado</b>, são os mesmos <b>120 dias</b>.</li><li>Se a mãe ou o bebê ficar internado por <b>mais de 2 semanas</b> por causa do parto, a licença pode ir até 120 dias <b>depois da alta</b>, descontado o repouso anterior ao parto (Art. 392, § 7º).</li><li>Durante a gravidez, a empregada é dispensada do horário para, no mínimo, <b>6 consultas</b> e os exames complementares.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Licença-maternidade da gestante e do adotante (CLT, Arts. 392 e 392-A)"
+     },
+     "confere": "542:1tiv4to",
+     "html": "<ul><li>Até 31/12/2026, ela é de <b>5 dias</b>. Depois, passa a <b>10 dias</b> em 2027, <b>15</b> em 2028 e <b>20</b> em 2029. Os 20 dias dependem da meta fiscal.</li><li>O empregado avisa o empregador <b>30 dias</b> antes.</li><li>Ele tem garantia de emprego do início da licença até <b>1 mês</b> após o término.</li><li>Se a mãe ou o bebê ficar internado por causa do parto, a licença é <b>prorrogada</b> pelo mesmo período.</li><li>Se a mãe ou o pai morrer, o empregado que assumir os cuidados do filho goza a licença ou o tempo restante. Vale o que for mais favorável (Art. 392-B).</li><li>Se não há mãe no registro ou se só o pai adota, a licença-paternidade é <b>igual à maternidade</b>, com a mesma estabilidade (Art. 392-D).</li><li>As férias podem ser gozadas logo após a licença, com aviso de <b>30 dias</b> (Art. 134, § 4º).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Faltas justificadas (CLT, Arts. 320 e 473)"
+     },
+     "confere": "186:rxpptt",
+     "html": "<table class=\"esq\"><tbody><tr><td>Motivo</td><td>Falta permitida</td></tr><tr><td>Casamento</td><td><b>3 dias</b></td></tr><tr><td>Falecimento de familiar</td><td><b>2 dias</b></td></tr><tr><td>Professor, nos dois casos acima</td><td><b>9 dias</b></td></tr><tr><td>Nascimento de filho, adoção ou guarda</td><td><b>5 dias</b> até 31/12/2026 e <b>10 dias</b> em 2027</td></tr><tr><td>Doação de sangue</td><td><b>1 dia</b> a cada 12 meses</td></tr><tr><td>Consulta de filho até 6 anos</td><td><b>1 dia</b> por ano</td></tr><tr><td>Comparecer a juízo</td><td>Tempo necessário</td></tr></tbody></table>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Dispositivo, inquisitivo e extrapetição (CLT, Arts. 39, 852-D e 878)"
+     },
+     "confere": "286:o1gfnc",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Pelo princípio dispositivo, o processo avança por impulso oficial.</span> <b class=\"ok\">Certo:</b> Esse é o princípio <b>inquisitivo</b>. No dispositivo, a parte provoca a jurisdição. <span class=\"fund\">Art. 2º do CPC</span></li><li><span class=\"err\">Pelo princípio inquisitivo, o juiz só age se a parte provocar.</span> <b class=\"ok\">Certo:</b> Esse é o princípio <b>dispositivo</b>. No inquisitivo, há impulso oficial. <span class=\"fund\">Art. 2º do CPC</span></li></ul></div>",
+     "flex": true
     }
    ]
   }
@@ -26992,6 +27156,82 @@
      "html": "<h2 data-inc=\"30\">Proteção de dados pessoais (Lei 13.709/2018, a LGPD)</h2><h3 data-inc=\"4\">Fundamentos, alcance e exclusões da lei (Arts. 2º a 4º)</h3><p><b>Fundamentos da proteção de dados</b></p><ul><li>A lei respeita a <b>privacidade</b> e protege a intimidade, a honra e a imagem.</li><li>A <b>autodeterminação informativa</b> é o controle da pessoa sobre os próprios dados.</li><li>A lei preserva a liberdade de expressão, de informação, de comunicação e de opinião.</li><li>São fundamentos econômicos o desenvolvimento econômico e tecnológico, a inovação, a <b>livre iniciativa</b>, a <b>livre concorrência</b> e a <b>defesa do consumidor</b>.</li><li>Também são fundamentos os direitos humanos, o livre desenvolvimento da personalidade, a dignidade e a cidadania.</li></ul><p><b>Quando a lei se aplica</b></p><ul><li>Ela vale para o tratamento feito por <b>pessoa natural ou jurídica</b>, de direito público ou privado, em qualquer meio.</li><li>O país da sede e o país onde estão os dados não importam. Basta <b>uma</b> das três ligações com o Brasil listadas a seguir.</li><li>A lei se aplica se o tratamento for realizado no <b>território nacional</b>.</li><li>A lei se aplica se o tratamento servir para <b>oferecer bens ou serviços</b> no Brasil ou usar dados de pessoas que <b>estão no Brasil</b>.</li><li>A lei se aplica se os dados forem <b>coletados no Brasil</b>, ou seja, o titular estava aqui no momento da coleta.</li></ul><p><b>Quando a lei não se aplica</b></p><ul><li>A lei não se aplica à pessoa natural que trata dados para fins <b>exclusivamente particulares e não econômicos</b>.</li><li>A lei não se aplica ao tratamento com fim exclusivamente <b>jornalístico e artístico</b>.</li><li>A lei não se aplica ao tratamento com fim exclusivamente <b>acadêmico</b>, mas aqui continuam valendo os arts. 7º e 11, que tratam das hipóteses de tratamento.</li><li>A lei não se aplica ao tratamento com fim exclusivo de <b>segurança pública</b>, defesa nacional, segurança do Estado e investigação e repressão de infrações penais.</li><li>A lei não se aplica aos dados que <b>vêm de fora</b> e não são compartilhados com agentes brasileiros nem transferidos a um terceiro país, se o país de origem der proteção adequada.</li></ul><p class=\"obs\"><b>Na banca.</b> A palavra que decide é <b>exclusivamente</b>. Se houver outra finalidade junto, a lei volta a valer.</p><p class=\"obs\"><b>Macete.</b> AJA SEDE FI reúne artístico, jornalístico, acadêmico, segurança pública e do Estado, defesa nacional, fora do território nacional e investigação penal. Some a pessoa natural com fim particular e não econômico.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A lei se aplica a qualquer operação de tratamento realizada somente por pessoa jurídica.</span> <b class=\"ok\">Certo:</b> Ela se aplica também ao tratamento feito por <b>pessoa natural</b>. <span class=\"fund\">Art. 3º, caput, da Lei 13.709/2018</span></li><li><span class=\"err\">A lei não se aplica ao tratamento realizado por pessoa natural, ainda que para fins econômicos.</span> <b class=\"ok\">Certo:</b> A pessoa natural só fica fora da lei se o fim for particular e <b>não econômico</b>. <span class=\"fund\">Art. 4º, I, da Lei 13.709/2018</span></li><li><span class=\"err\">A lei não se aplica ao tratamento realizado para fins exclusivamente acadêmicos.</span> <b class=\"ok\">Certo:</b> A exclusão <b>não é total</b>, porque os arts. 7º e 11 continuam valendo. <span class=\"fund\">Art. 4º, II, b, da Lei 13.709/2018</span></li><li><span class=\"err\">A lei se aplica ao tratamento realizado para fins exclusivos de segurança pública.</span> <b class=\"ok\">Certo:</b> Esse tratamento fica <b>fora</b> da lei e segue legislação específica. <span class=\"fund\">Art. 4º, III, a, e § 1º, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"5\">Quem é quem: titular, controlador, operador e encarregado (Arts. 5º e 41)</h3><p><b>Palavras-chave para lembrar sempre</b></p><ul><li><b class=\"pista\">CONTROLADOR DECIDE:</b> a ele competem as decisões sobre o tratamento dos dados pessoais.</li><li><b class=\"pista\">OPERADOR REALIZA:</b> ele faz o tratamento em nome do controlador.</li><li><b class=\"pista\">ENCARREGADO COMUNICA:</b> ele é o canal de comunicação entre o controlador, os titulares e a ANPD.</li></ul><p><b>Titular e agentes de tratamento</b></p><ul><li>O <b>titular</b> é a pessoa a quem os dados se referem. Ele é sempre pessoa <b>natural</b>.</li><li>O controlador e o operador podem ser pessoa natural ou jurídica, de direito público ou privado.</li><li>Os <b>agentes de tratamento</b> são só dois, o controlador e o operador. O encarregado <b>não</b> é agente de tratamento.</li></ul><p><b>Encarregado</b></p><ul><li>O dever de indicar o encarregado é do <b>controlador</b>.</li><li>A identidade e o contato do encarregado são <b>divulgados publicamente</b>, de forma clara e objetiva, de preferência no site do controlador.</li><li>Ele recebe as reclamações dos titulares e as comunicações da ANPD e toma as providências.</li><li>Ele orienta os funcionários e os contratados sobre as práticas de proteção de dados.</li><li>A ANPD pode <b>dispensar</b> a indicação, conforme a natureza e o porte da entidade ou o volume de operações.</li></ul><p class=\"obs\"><b>Cuidado.</b> A definição do art. 5º, VIII, diz que o encarregado é indicado pelo controlador e operador. O art. 41, que cria o dever de indicar, fala só no controlador.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O controlador é responsável apenas pela execução do tratamento e não responde pelas decisões.</span> <b class=\"ok\">Certo:</b> O controlador é quem <b>decide</b> sobre o tratamento. Quem o realiza em nome dele é o operador. <span class=\"fund\">Art. 5º, VI e VII, da Lei 13.709/2018</span></li><li><span class=\"err\">As decisões sobre o tratamento de dados pessoais competem ao titular.</span> <b class=\"ok\">Certo:</b> Elas competem ao <b>controlador</b>. O titular é a pessoa a quem os dados se referem. <span class=\"fund\">Art. 5º, V e VI, da Lei 13.709/2018</span></li><li><span class=\"err\">O encarregado é agente de tratamento.</span> <b class=\"ok\">Certo:</b> Os agentes de tratamento são só o <b>controlador e o operador</b>. <span class=\"fund\">Art. 5º, IX, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"8\">Conceitos que a banca troca: dado sensível, anonimização, bloqueio e outros (Art. 5º)</h3><p><b>Tipos de dado</b></p><ul><li>O <b>dado pessoal</b> é a informação sobre pessoa natural <b>identificada ou identificável</b>, como o nome e o endereço.</li><li>O <b>dado sensível</b> é o dado pessoal que está na lista da lei, vista logo abaixo.</li><li>O <b>dado anonimizado</b> é o dado de um titular que <b>não pode ser identificado</b> pelos meios técnicos razoáveis e disponíveis.</li></ul><p><b>O que é dado sensível</b></p><ul><li>Origem racial ou étnica.</li><li>Convicção religiosa e opinião política.</li><li>Filiação a sindicato ou a organização religiosa, filosófica ou política.</li><li>Dado sobre saúde ou vida sexual.</li><li>Dado genético ou biométrico.</li></ul><p><b>O que se faz com o dado</b></p><ul><li>Na <b>anonimização</b>, o dado perde a possibilidade de <b>associação</b>, direta ou indireta, a um indivíduo.</li><li>No <b>bloqueio</b>, o tratamento fica <b>suspenso por um tempo</b> e o dado, ou o banco de dados, fica guardado.</li><li>Na <b>eliminação</b>, o dado é <b>excluído</b> do banco de dados, qualquer que seja o procedimento usado.</li></ul><p><b>Consentimento e relatório de impacto</b></p><ul><li>O <b>consentimento</b> é a manifestação <b>livre, informada e inequívoca</b> pela qual o titular concorda com o tratamento para uma <b>finalidade determinada</b>.</li><li>O <b>relatório de impacto</b> à proteção de dados pessoais é um documento do <b>controlador</b>. Ele descreve os tratamentos que podem gerar <b>riscos</b> às liberdades civis e aos direitos fundamentais e as medidas para <b>reduzir</b> esses riscos.</li></ul><p class=\"obs\"><b>Na banca.</b> Interrupção, desvinculação, desqualificação, dado intangível e dado não classificável não são conceitos do art. 5º. São nomes postos nas alternativas para confundir.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A anonimização é o meio técnico pelo qual um dado é rastreado a um indivíduo.</span> <b class=\"ok\">Certo:</b> É o contrário. O dado <b>não se associa mais</b> a um indivíduo. <span class=\"fund\">Art. 5º, XI, da Lei 13.709/2018</span></li><li><span class=\"err\">A suspensão temporária de qualquer operação de tratamento, mediante guarda do dado, é denominada interrupção.</span> <b class=\"ok\">Certo:</b> O nome legal é <b>bloqueio</b>. <span class=\"fund\">Art. 5º, XIII, da Lei 13.709/2018</span></li><li><span class=\"err\">A anonimização é a manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento.</span> <b class=\"ok\">Certo:</b> Esse é o conceito de <b>consentimento</b>. <span class=\"fund\">Art. 5º, XII, da Lei 13.709/2018</span></li><li><span class=\"err\">Os dados pessoais sensíveis restringem-se aos relativos a crianças e adolescentes.</span> <b class=\"ok\">Certo:</b> O dado é sensível pelo <b>tipo de informação</b>, como saúde, religião ou biometria, e não pela idade do titular. <span class=\"fund\">Art. 5º, II, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"2\">Boa-fé e os dez princípios do tratamento (Art. 6º)</h3><p>Todo tratamento deve observar a <b>boa-fé</b> e dez princípios. A palavra em negrito identifica cada um.</p><p><b>Princípios sobre o uso do dado</b></p><ul><li><b class=\"pista\">Finalidade:</b> o tratamento tem <b>propósitos</b> legítimos, específicos, explícitos e informados ao titular.</li><li><b class=\"pista\">Adequação:</b> o tratamento é <b>compatível</b> com as finalidades informadas ao titular.</li><li><b class=\"pista\">Necessidade:</b> o tratamento se limita ao <b>mínimo necessário</b> para a finalidade.</li><li><b class=\"pista\">Não discriminação:</b> o tratamento não pode ter fins <b>discriminatórios</b> ilícitos ou abusivos.</li></ul><p><b>Garantias do titular</b></p><ul><li><b class=\"pista\">Livre acesso:</b> o titular tem <b>consulta</b> facilitada e gratuita sobre a forma e a duração do tratamento e sobre a integralidade dos seus dados.</li><li><b class=\"pista\">Qualidade dos dados:</b> os dados são exatos, claros, relevantes e <b>atualizados</b>.</li><li><b class=\"pista\">Transparência:</b> o titular recebe <b>informações</b> claras, precisas e facilmente acessíveis sobre o tratamento e os agentes, respeitados os segredos comercial e industrial.</li></ul><p><b>Deveres do agente</b></p><ul><li><b class=\"pista\">Segurança:</b> ele usa medidas técnicas e administrativas para <b>proteger</b> os dados de acessos não autorizados, perda ou destruição.</li><li><b class=\"pista\">Prevenção:</b> ele age antes, para <b>evitar danos</b>.</li><li><b class=\"pista\">Responsabilização e prestação de contas:</b> ele <b>demonstra</b> que adotou medidas eficazes e que cumpre as normas.</li></ul><p class=\"obs\"><b>Macete.</b> Fan não discrimina! Livra responsabilidade e traz presentes de qualidade. São finalidade, adequação, necessidade, não discriminação, livre acesso, responsabilização, transparência, prevenção, segurança e qualidade.</p><p class=\"obs\"><b>Na banca.</b> Juiz natural, eventualidade e duplo grau de jurisdição são princípios do processo, não da LGPD.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A adequação é a realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular.</span> <b class=\"ok\">Certo:</b> Esse é o princípio da <b>finalidade</b>. Adequação é compatibilidade com a finalidade informada. <span class=\"fund\">Art. 6º, I e II, da Lei 13.709/2018</span></li><li><span class=\"err\">A transparência é a garantia de exatidão, clareza, relevância e atualização dos dados.</span> <b class=\"ok\">Certo:</b> Esse é o princípio da <b>qualidade dos dados</b>. <span class=\"fund\">Art. 6º, V e VI, da Lei 13.709/2018</span></li><li><span class=\"err\">A necessidade é a garantia de consulta facilitada e gratuita sobre a forma e a duração do tratamento.</span> <b class=\"ok\">Certo:</b> Esse é o princípio do <b>livre acesso</b>. <span class=\"fund\">Art. 6º, III e IV, da Lei 13.709/2018</span></li><li><span class=\"err\">O livre acesso é a compatibilidade do tratamento com as finalidades informadas ao titular.</span> <b class=\"ok\">Certo:</b> Esse é o princípio da <b>adequação</b>. <span class=\"fund\">Art. 6º, II e IV, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"5\">Hipóteses que autorizam o tratamento de dados (Art. 7º)</h3><p>O tratamento só pode ocorrer nas hipóteses da lei. O <b>consentimento é uma delas</b>, não a única.</p><p><b>Hipóteses sem consentimento ligadas à lei e ao poder público</b></p><ul><li>O controlador pode tratar o dado para cumprir <b>obrigação legal ou regulatória</b>.</li><li>A <b>administração pública</b> pode tratar o dado para executar <b>políticas públicas</b> previstas em leis, regulamentos, contratos ou convênios.</li><li>O <b>órgão de pesquisa</b> pode tratar o dado para realizar estudos, com anonimização <b>sempre que possível</b>.</li><li>O dado pode ser tratado para o exercício regular de um direito em processo <b>judicial, administrativo ou arbitral</b>.</li></ul><p><b>Outras hipóteses sem consentimento</b></p><ul><li>O dado pode ser tratado para executar um <b>contrato</b> do qual o titular é parte, a pedido dele.</li><li>O dado pode ser tratado para proteger a <b>vida</b> ou a incolumidade física do titular ou de terceiro.</li><li>O dado pode ser tratado para a <b>tutela da saúde</b>, mas só por profissionais de saúde, serviços de saúde ou autoridade sanitária.</li><li>O dado pode ser tratado por <b>interesse legítimo</b> do controlador ou de terceiro, salvo se prevalecerem os direitos fundamentais do titular.</li><li>O dado pode ser tratado para a <b>proteção do crédito</b>.</li></ul><p><b>Dado público e compartilhamento</b></p><ul><li>O consentimento é <b>dispensado</b> para os dados que o <b>próprio titular tornou manifestamente públicos</b>. Os direitos dele e os princípios da lei continuam valendo.</li><li>O controlador que obteve o consentimento e quer <b>compartilhar</b> os dados com outro controlador precisa de <b>novo consentimento específico</b>, salvo se a lei o dispensar.</li><li>A dispensa do consentimento não libera o agente das demais obrigações da lei.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O tratamento deve ser realizado somente com o consentimento do titular, única base legal prevista.</span> <b class=\"ok\">Certo:</b> O consentimento é <b>uma</b> das hipóteses. Há outras nove. <span class=\"fund\">Art. 7º, I a X, da Lei 13.709/2018</span></li><li><span class=\"err\">O consentimento é necessário ainda que os dados tenham sido tornados manifestamente públicos pelo titular.</span> <b class=\"ok\">Certo:</b> Nesse caso, o consentimento é <b>dispensado</b>. <span class=\"fund\">Art. 7º, § 4º, da Lei 13.709/2018</span></li><li><span class=\"err\">É necessário consentimento para o exercício regular de direito em processo judicial, administrativo ou arbitral.</span> <b class=\"ok\">Certo:</b> Essa hipótese <b>não exige</b> consentimento. <span class=\"fund\">Art. 7º, VI, da Lei 13.709/2018</span></li><li><span class=\"err\">Quem já consentiu com o primeiro tratamento não precisa consentir com o compartilhamento com outro controlador.</span> <b class=\"ok\">Certo:</b> O compartilhamento exige consentimento <b>específico</b>, salvo se a lei o dispensar. <span class=\"fund\">Art. 7º, § 5º, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"3\">Consentimento: forma, prova, revogação e nulidade (Arts. 8º e 9º)</h3><p><b>Como o consentimento é dado</b></p><ul><li>Ele é dado <b>por escrito ou por outro meio</b> que demonstre a vontade do titular. A forma escrita <b>não é obrigatória</b>.</li><li>Se for por escrito, ele fica em <b>cláusula destacada</b> das demais.</li><li>Ele se refere a <b>finalidades determinadas</b>. A autorização genérica é <b>nula</b>.</li><li>O <b>controlador</b> tem o ônus de provar que obteve o consentimento de acordo com a lei.</li></ul><p><b>Revogação e mudança de finalidade</b></p><ul><li>O titular pode revogar o consentimento <b>a qualquer momento</b>, por manifestação expressa e procedimento <b>gratuito e facilitado</b>.</li><li>Os tratamentos feitos antes da revogação continuam válidos enquanto o titular não pedir a eliminação dos dados.</li><li>Se a finalidade mudar e não for compatível com o consentimento original, o controlador <b>informa antes</b> o titular, que pode revogar o consentimento.</li></ul><p><b>Nulidade</b></p><ul><li>O consentimento é <b>nulo</b> se as informações dadas ao titular forem <b>enganosas ou abusivas</b>.</li><li>Ele também é nulo se as informações não forem apresentadas <b>antes</b>, com transparência, de forma clara e inequívoca.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O consentimento é irrevogável, uma vez concedido pelo titular.</span> <b class=\"ok\">Certo:</b> Ele pode ser revogado <b>a qualquer momento</b>. <span class=\"fund\">Art. 8º, § 5º, da Lei 13.709/2018</span></li><li><span class=\"err\">O consentimento pode referir-se a finalidades determinadas ou genéricas.</span> <b class=\"ok\">Certo:</b> Ele só vale para finalidades <b>determinadas</b>. A autorização genérica é nula. <span class=\"fund\">Art. 8º, § 4º, da Lei 13.709/2018</span></li><li><span class=\"err\">Cabe ao titular o ônus de provar que o consentimento foi concedido conforme a lei.</span> <b class=\"ok\">Certo:</b> Esse ônus é do <b>controlador</b>. <span class=\"fund\">Art. 8º, § 2º, da Lei 13.709/2018</span></li><li><span class=\"err\">O consentimento obtido com informação enganosa é ilícito, subsidiário ou complementar.</span> <b class=\"ok\">Certo:</b> Ele é <b>nulo</b>. <span class=\"fund\">Art. 9º, § 1º, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"4\">Tratamento de dados sensíveis (Art. 11)</h3><p><b>Com consentimento</b></p><ul><li>O titular ou o responsável legal consente de forma <b>específica e destacada</b>, para finalidades específicas.</li></ul><p><b>Sem consentimento, se o tratamento for indispensável</b></p><ul><li>O controlador pode tratar o dado sensível para cumprir <b>obrigação legal ou regulatória</b>.</li><li>A administração pública pode compartilhar o dado sensível para executar <b>políticas públicas</b> previstas em <b>leis ou regulamentos</b>.</li><li>O <b>órgão de pesquisa</b> pode tratar o dado sensível para realizar estudos, com anonimização <b>sempre que possível</b>.</li><li>O dado sensível pode ser tratado para o exercício regular de um direito, inclusive em contrato e em processo judicial, administrativo ou arbitral.</li><li>O dado sensível pode ser tratado para proteger a <b>vida</b> ou a incolumidade física do titular ou de terceiro.</li><li>O dado sensível pode ser tratado para a <b>tutela da saúde</b>, mas só por profissionais de saúde, serviços de saúde ou autoridade sanitária.</li><li>O dado sensível pode ser tratado para prevenir <b>fraude</b> e garantir a segurança do titular na identificação em sistemas eletrônicos.</li></ul><p><b>Vantagem econômica e plano de saúde</b></p><ul><li>A ANPD <b>pode vedar ou regulamentar</b> o compartilhamento de dados sensíveis entre controladores com objetivo de vantagem econômica.</li><li>A operadora de plano de saúde <b>não pode</b> usar dados de saúde para selecionar riscos ao contratar ou excluir beneficiários.</li></ul><p><b>Alcance da regra</b></p><ul><li>O art. 11 vale para qualquer tratamento que <b>revele</b> dado sensível e possa <b>causar dano</b> ao titular.</li></ul><p class=\"obs\"><b>Cuidado.</b> O interesse legítimo e a proteção do crédito autorizam tratar o dado pessoal comum (art. 7º). Eles não estão na lista do dado sensível.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O tratamento de dados sensíveis somente poderá ocorrer quando o titular ou o responsável legal consentir.</span> <b class=\"ok\">Certo:</b> Ele também pode ocorrer <b>sem consentimento</b>, nas hipóteses indispensáveis que a lei lista. <span class=\"fund\">Art. 11, I e II, da Lei 13.709/2018</span></li><li><span class=\"err\">Dispensa-se o consentimento para pesquisa, desde que haja anonimização dos dados.</span> <b class=\"ok\">Certo:</b> A anonimização é garantida <b>sempre que possível</b>. Ela não é condição. <span class=\"fund\">Art. 11, II, c, da Lei 13.709/2018</span></li><li><span class=\"err\">Dispensa-se o consentimento quando a finalidade envolver motivo de saúde pública.</span> <b class=\"ok\">Certo:</b> A dispensa é só para a tutela da saúde <b>feita por profissionais de saúde, serviços de saúde ou autoridade sanitária</b>. <span class=\"fund\">Art. 11, II, f, da Lei 13.709/2018</span></li><li><span class=\"err\">Dados sensíveis somente podem ser tratados depois de anonimizados.</span> <b class=\"ok\">Certo:</b> A lei <b>não exige</b> anonimização prévia para tratar dado sensível. <span class=\"fund\">Art. 11, I e II, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"2\">Dados de crianças e adolescentes (Art. 14)</h3><p><b>Regra</b></p><ul><li>O tratamento deve atender ao <b>melhor interesse</b> da criança e do adolescente.</li><li>O tratamento de dados de <b>criança</b> exige consentimento <b>específico e em destaque</b> de <b>pelo menos um dos pais</b> ou do responsável legal.</li></ul><p><b>Coleta sem consentimento</b></p><ul><li>Ela é permitida para <b>contatar os pais</b> ou o responsável legal. O dado é usado <b>uma única vez</b> e <b>não pode ser armazenado</b>.</li><li>Ela também é permitida para a <b>proteção</b> da criança.</li><li>Mesmo nesses dois casos, o dado <b>nunca é repassado a terceiro</b> sem o consentimento de um dos pais ou do responsável.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O consentimento deve ser dado por ambos os pais ou pelo responsável legal.</span> <b class=\"ok\">Certo:</b> Basta o consentimento de <b>um</b> dos pais ou do responsável legal. <span class=\"fund\">Art. 14, § 1º, da Lei 13.709/2018</span></li><li><span class=\"err\">O consentimento pode ser genérico ou específico.</span> <b class=\"ok\">Certo:</b> Ele deve ser <b>específico e em destaque</b>. <span class=\"fund\">Art. 14, § 1º, da Lei 13.709/2018</span></li><li><span class=\"err\">Os dados coletados para contatar os pais podem ficar armazenados para essa finalidade.</span> <b class=\"ok\">Certo:</b> Eles são usados uma única vez e <b>sem armazenamento</b>. <span class=\"fund\">Art. 14, § 3º, da Lei 13.709/2018</span></li><li><span class=\"err\">Os dados coletados para a proteção da criança podem ser repassados a terceiros sem consentimento.</span> <b class=\"ok\">Certo:</b> O repasse a terceiro <b>sempre exige</b> o consentimento de um dos pais ou do responsável legal. <span class=\"fund\">Art. 14, § 3º, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"3\">Direitos do titular e inversão do ônus da prova (Arts. 18 e 42)</h3><p>O titular exerce estes direitos perante o <b>controlador</b>, a qualquer momento e mediante requisição.</p><p><b>Saber</b></p><ul><li>Ele pode confirmar se existe tratamento e <b>acessar</b> os seus dados.</li><li>Ele pode saber com quais entidades públicas e privadas o controlador <b>compartilhou</b> os dados.</li><li>Ele pode ser informado de que tem a opção de <b>não consentir</b> e das consequências da negativa.</li></ul><p><b>Mudar</b></p><ul><li>Ele pode <b>corrigir</b> dados incompletos, inexatos ou desatualizados.</li><li>Ele pode pedir a <b>anonimização, o bloqueio ou a eliminação</b> dos dados desnecessários, excessivos ou tratados em desacordo com a lei.</li><li>Ele pode levar os dados a outro fornecedor, o que se chama <b>portabilidade</b>. Ela exige requisição expressa e respeita os segredos comercial e industrial.</li><li>Ele pode <b>revogar</b> o consentimento.</li><li>Ele pode pedir a eliminação dos dados tratados com o seu consentimento, salvo quando a lei autoriza conservá-los.</li></ul><p><b>Prova no processo civil</b></p><ul><li>O juiz <b>pode inverter o ônus da prova</b> a favor do titular se a alegação for verossímil, se houver hipossuficiência para produzir a prova ou se a prova for excessivamente onerosa para ele.</li></ul><p class=\"obs\"><b>Na banca.</b> A FCC aceitou o item escrito só como \"anonimização de dados\" entre os direitos do titular, mesmo sem dizer que os dados precisam ser desnecessários, excessivos ou irregulares.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É vedada a inversão do ônus da prova a favor do titular dos dados.</span> <b class=\"ok\">Certo:</b> O juiz <b>pode</b> inverter o ônus da prova a favor do titular. <span class=\"fund\">Art. 42, § 2º, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"2\">Fim do tratamento e transferência internacional (Arts. 16 e 33)</h3><p><b>Fim do tratamento</b></p><ul><li>Terminado o tratamento, os dados são <b>eliminados</b>.</li></ul><p><b>Quando os dados podem ser conservados</b></p><ul><li>O controlador pode conservar os dados para cumprir <b>obrigação legal ou regulatória</b>.</li><li>O <b>órgão de pesquisa</b> pode conservar os dados para estudo, com anonimização sempre que possível.</li><li>Os dados podem ser conservados para <b>transferência a terceiro</b>, respeitados os requisitos da lei.</li><li>O controlador pode conservar os dados para <b>uso exclusivo</b> dele, se estiverem <b>anonimizados</b> e sem acesso de terceiro.</li></ul><p><b>Transferência internacional</b></p><ul><li>Ela é <b>permitida</b>, mas só nos casos que a lei lista.</li><li>Um caso é o do país ou organismo internacional com <b>grau de proteção adequado</b>.</li><li>Outro caso é o do titular que dá consentimento <b>específico e em destaque</b>, depois de informado de que a operação é internacional.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A transferência internacional de dados pessoais é proibida, independentemente das condições.</span> <b class=\"ok\">Certo:</b> Ela é <b>permitida nos casos previstos</b> na lei. <span class=\"fund\">Art. 33 da Lei 13.709/2018</span></li><li><span class=\"err\">É sempre vedado conservar os dados depois do término do tratamento.</span> <b class=\"ok\">Certo:</b> A lei <b>autoriza</b> conservá-los em quatro casos. <span class=\"fund\">Art. 16, I a IV, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"3\">Sanções administrativas aplicadas pela ANPD (Art. 52)</h3><p><b>Sanções mais leves e multas</b></p><ul><li>A <b>advertência</b> indica o prazo para as medidas corretivas.</li><li>A <b>multa simples</b> é de até <b>2%</b> do faturamento no Brasil no último exercício, sem os tributos. O teto é de <b>R$ 50 milhões por infração</b>.</li><li>A <b>multa diária</b> respeita o mesmo teto.</li></ul><p><b>Sanções sobre os dados</b></p><ul><li>A infração é <b>publicizada</b> depois de apurada e confirmada.</li><li>Os dados são <b>bloqueados</b> até a regularização.</li><li>Os dados são <b>eliminados</b>.</li></ul><p><b>Sanções sobre a atividade</b></p><ul><li>O funcionamento do banco de dados é suspenso <b>em parte</b> por até <b>6 meses</b>, prorrogáveis por <b>igual período</b>.</li><li>A atividade de tratamento é suspensa por até <b>6 meses</b>, prorrogáveis por <b>igual período</b>.</li><li>As atividades de tratamento são <b>proibidas</b>, em parte ou no todo.</li></ul><p><b>Como as sanções são aplicadas</b></p><ul><li>Antes da sanção há <b>procedimento administrativo</b> com ampla defesa.</li><li>As sanções são aplicadas de forma gradativa, <b>isolada ou cumulativa</b>.</li><li>A <b>condição econômica</b> do infrator é um dos critérios.</li><li>As duas suspensões e a proibição só cabem <b>depois</b> de imposta, no mesmo caso, multa, publicização, bloqueio ou eliminação. A advertência não basta.</li><li>Os <b>órgãos públicos</b> podem sofrer todas as sanções, <b>menos as multas</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A multa é de até 10% do faturamento anual da empresa.</span> <b class=\"ok\">Certo:</b> Ela é de até <b>2%</b> do faturamento no Brasil. <span class=\"fund\">Art. 52, II, da Lei 13.709/2018</span></li><li><span class=\"err\">As multas estão limitadas, no total, a R$ 50 milhões, consideradas todas as infrações.</span> <b class=\"ok\">Certo:</b> O teto de R$ 50 milhões vale <b>por infração</b>. <span class=\"fund\">Art. 52, II e III, da Lei 13.709/2018</span></li><li><span class=\"err\">A suspensão da atividade de tratamento dura no máximo 6 meses e é improrrogável.</span> <b class=\"ok\">Certo:</b> Ela é <b>prorrogável por igual período</b>. <span class=\"fund\">Art. 52, X e XI, da Lei 13.709/2018</span></li><li><span class=\"err\">A suspensão da atividade de tratamento dura até 1 ano, prorrogável por até 6 meses.</span> <b class=\"ok\">Certo:</b> Ela dura até <b>6 meses</b>, prorrogáveis por igual período. <span class=\"fund\">Art. 52, XI, da Lei 13.709/2018</span></li><li><span class=\"err\">A condição econômica do infrator não é critério para a aplicação das multas.</span> <b class=\"ok\">Certo:</b> Ela <b>é</b> um dos critérios. <span class=\"fund\">Art. 52, § 1º, IV, da Lei 13.709/2018</span></li><li><span class=\"err\">A multa e o bloqueio só podem ser aplicados depois de uma suspensão ou proibição.</span> <b class=\"ok\">Certo:</b> É o contrário. A <b>suspensão e a proibição</b> é que dependem de sanção anterior. <span class=\"fund\">Art. 52, § 6º, I, da Lei 13.709/2018</span></li></ul></div><h3 data-inc=\"1\">ANPD: natureza, Conselho Diretor e cargos (Arts. 55-A a 55-I)</h3><p><b>Natureza</b></p><ul><li>A ANPD é <b>autarquia de natureza especial</b>, vinculada ao Ministério da Justiça e Segurança Pública.</li><li>Ela tem autonomia funcional, técnica, decisória, administrativa e financeira, patrimônio próprio e sede no DF.</li></ul><p><b>Conselho Diretor</b></p><ul><li>Ele tem <b>5 diretores</b>, incluído o Diretor-Presidente, com mandato de <b>4 anos</b>.</li><li>O Presidente da República escolhe e nomeia os diretores, depois da aprovação do <b>Senado Federal</b>.</li><li>O diretor deve ser brasileiro, com reputação ilibada, nível superior e elevado conceito na sua especialidade.</li><li>O diretor <b>só perde o cargo</b> por renúncia, condenação judicial transitada em julgado ou demissão em PAD.</li></ul><p><b>Cargos em comissão e funções de confiança</b></p><ul><li>O <b>Conselho Diretor</b> indica os ocupantes, e o <b>Diretor-Presidente</b> os nomeia ou designa. O Senado não participa.</li></ul><p class=\"obs\"><b>Cuidado.</b> Comentários antigos trazem a redação anterior, que chamava a ANPD de autoridade e não citava o vínculo com o Ministério da Justiça. O nome atual é Agência Nacional de Proteção de Dados.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os membros do Conselho Diretor são nomeados após aprovação pelo Congresso Nacional.</span> <b class=\"ok\">Certo:</b> A aprovação é do <b>Senado Federal</b>. <span class=\"fund\">Art. 55-D, § 1º, da Lei 13.709/2018</span></li><li><span class=\"err\">O mandato dos membros do Conselho Diretor é de um ano, permitida uma recondução.</span> <b class=\"ok\">Certo:</b> O mandato é de <b>4 anos</b>. <span class=\"fund\">Art. 55-D, § 3º, da Lei 13.709/2018</span></li><li><span class=\"err\">A ANPD tem natureza de secretaria especial.</span> <b class=\"ok\">Certo:</b> Ela é <b>autarquia de natureza especial</b>. <span class=\"fund\">Art. 55-A da Lei 13.709/2018</span></li><li><span class=\"err\">Os ocupantes dos cargos em comissão da ANPD são indicados pelo Presidente da República, após aprovação do Senado.</span> <b class=\"ok\">Certo:</b> O <b>Conselho Diretor</b> indica, e o Diretor-Presidente nomeia ou designa. <span class=\"fund\">Art. 55-I da Lei 13.709/2018</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DA Correcoes da conferencia",
+   "titulo": "DA: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Representação, indisponibilidade e ação de improbidade (Arts. 14, 16, 17 e 17-B)"
+     },
+     "confere": "169:6fws5h",
+     "html": "<ul><li>O acordo pode ser celebrado pelo <b>MP</b> ou pelo <b>ente público lesado</b> (STF, ADIs 7.042 e 7.043). Os dois também podem propor a ação.</li><li>O acordo exige o ressarcimento integral do dano e a devolução da vantagem obtida.</li><li>Ele sempre depende de ouvir o <b>ente lesado</b> e de <b>homologação judicial</b>.</li><li>Se o acordo do MP for <b>anterior à ação</b>, o órgão competente do MP deve aprová-lo em até <b>60 dias</b>.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Publicidade: transparência, sigilo e eficácia dos atos (CF, Art. 37)"
+     },
+     "confere": "302:1646717",
+     "html": "<ul><li>A publicidade serve para que o povo possa <b>controlar</b> a Administração. Por isso, a regra é a divulgação ampla.</li><li>A publicação é requisito de <b>eficácia</b> do ato, ou seja, faz o ato produzir efeitos. Ela não é requisito de formação nem de validade.</li><li>É <b>legítimo</b> divulgar na internet os nomes e a remuneração dos servidores.</li><li>O contrato é divulgado no <b>PNCP</b>, e essa divulgação é condição de <b>eficácia</b> (Lei 14.133, art. 94).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Proibições e penalidades (Arts. 117 e 127 a 132)"
+     },
+     "confere": "182:1y178ek",
+     "html": "<ul><li>Ela se aplica na <b>reincidência</b> em falta punida com advertência.</li><li>Ela também se aplica à <b>violação das demais proibições</b> que não sejam punidas com demissão (Art. 130).</li><li>Ela pode ser trocada por <b>multa de 50%</b> por dia de remuneração, com o servidor trabalhando.</li><li>O servidor que recusa a inspeção médica é suspenso por até <b>15 dias</b>.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Dispensa de licitação (Art. 75)"
+     },
+     "confere": "484:bgrtka",
+     "html": "<ul><li>A licitação feita há <b>menos de 1 ano</b> ficou deserta ou sem proposta válida. A contratação deve manter <b>todas as condições</b> do edital.</li><li>O país passa por crise: guerra, estado de defesa ou de sítio, intervenção federal, grave perturbação da ordem, <b>emergência ou calamidade</b>.</li><li>Na emergência, só se contrata o necessário, com conclusão em até <b>1 ano</b>. Não cabe prorrogar. A empresa não pode ser recontratada pela <b>mesma emergência</b> se o total passar de 1 ano (STF, ADI 6.890).</li><li>A contratação pode comprometer a <b>segurança nacional</b>, nos casos fixados pelo Ministro da <b>Defesa</b>.</li><li>A <b>União</b> intervém no domínio econômico para regular preços ou normalizar o abastecimento.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle externo dos contratos administrativos (CF, Art. 71, § 1º)"
+     },
+     "confere": "243:1hkitzu",
+     "html": "<ul><li>O <b>Tribunal de Contas</b> susta o <b>ato</b> administrativo, se o órgão não corrigir a ilegalidade no prazo.</li><li>O <b>Congresso Nacional</b> susta diretamente o <b>contrato</b> e pede as medidas cabíveis ao Executivo.</li><li>No caso do contrato, se o Congresso <b>ou</b> o Executivo não tomar as medidas em <b>90 dias</b>, o Tribunal de Contas <b>decide</b> (Art. 71, § 2º).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Diploma falso na investidura e proteção da confiança"
+     },
+     "confere": "181:1ha555e",
+     "html": "<ul><li>A decadência de 5 anos <b>não protege</b> esse servidor, porque houve <b>má-fé</b> (Lei 9.784, art. 54).</li><li>A <b>posse é anulada</b>.</li><li>Os atos que ele praticou sem outros vícios <b>são mantidos</b>, pela proteção da confiança e pela teoria da aparência.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Criação, extinção e organização: lei ou decreto (CF, Arts. 84, VI, e 88)"
+     },
+     "confere": "371:188g464",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O órgão pode ser criado sem lei, se não houver aumento de despesa.</span> <b class=\"ok\">Certo:</b> Criar e extinguir órgão <b>exige lei</b>, mesmo sem aumento de despesa. <span class=\"fund\">Art. 48, XI, da CF</span></li><li><span class=\"err\">A estruturação interna dos órgãos só pode ser feita por lei.</span> <b class=\"ok\">Certo:</b> Ela pode ser feita por <b>decreto</b>, se não aumentar despesa nem criar ou extinguir órgão. <span class=\"fund\">Art. 84, VI, \"a\", da CF</span></li><li><span class=\"err\">O cargo ocupado pode ser extinto por decreto.</span> <b class=\"ok\">Certo:</b> Só o cargo <b>vago</b> pode ser extinto por decreto. <span class=\"fund\">Art. 84, VI, \"b\", da CF</span></li></ul></div>",
+     "flex": true
+    }
+   ]
   }
  ],
  "tudao-dco": [
@@ -31363,6 +31603,82 @@
      "soma": 2
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DCO Correcoes da conferencia",
+   "titulo": "DCO: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Acumulação de cargos e de proventos (Art. 37, XVI, XVII e § 10)"
+     },
+     "confere": "149:h4yl",
+     "html": "<ul><li><b>Dois</b> cargos de <b>professor</b>.</li><li>Um cargo de <b>professor</b> com outro de <b>qualquer natureza</b> (EC 138/2025).</li><li><b>Dois</b> cargos ou empregos privativos de <b>profissionais de saúde</b>, com profissões regulamentadas.</li></ul><p class=\"obs\"><b>Antes.</b> A redação antiga exigia que o outro cargo fosse técnico ou científico. Questão antiga traz essa exigência.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Perda e suspensão dos direitos políticos (Art. 15)"
+     },
+     "confere": "280:19ve4bw",
+     "html": "<ul><li>Cancelamento da naturalização por sentença <b>transitada em julgado</b>.</li><li>Incapacidade civil <b>absoluta</b>.</li><li><b>Condenação criminal</b> transitada em julgado, enquanto durarem os efeitos dela.</li><li><b>Prisão provisória</b>, durante o período de recolhimento (EC 142/2026).</li><li><b>Recusa</b> de cumprir obrigação a todos imposta ou a prestação alternativa.</li><li><b>Improbidade administrativa</b>.</li></ul><p class=\"obs\"><b>Lei nova.</b> A EC 142 é de 03/12/2026. Antes dela, o preso provisório mantinha os direitos políticos.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Direitos dos trabalhadores urbanos e rurais (Art. 7º)"
+     },
+     "confere": "79:qyg6m3",
+     "html": "<p class=\"obs\"><b>Cuidado.</b> Jornada e repouso seguem a redação da EC 141/2026. Antes dela, a jornada era de até <b>44 horas</b> semanais, com <b>um</b> repouso semanal, de preferência aos domingos. Questões antigas usam essa regra.</p>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Leitura contraposta do STF e do STJ (Arts. 102 e 105)"
+     },
+     "confere": "1162:vtp32k",
+     "html": "<table class=\"esq\"><tbody><tr><td>Tema</td><td>STF (Art. 102)</td><td>STJ (Art. 105)</td></tr><tr><td>ADI</td><td>Julga desde o início: lei ou ato normativo <b>federal ou estadual</b></td><td>Não julga; só controle incidental</td></tr><tr><td>Estado estrangeiro ou organismo internacional</td><td>Julga desde o início: contra <b>União, Estado, DF ou Território</b></td><td>Julga o recurso ordinário: contra <b>Município ou pessoa residente ou domiciliada no País</b></td></tr><tr><td>CNJ, CNMP e magistratura</td><td>Ações contra CNJ e CNMP; interesse de <b>todos</b> os magistrados ou de <b>mais da metade</b> do tribunal de origem</td><td>Não julga</td></tr><tr><td>MS e HD, conforme o autor do ato</td><td>Presidente, PGR, Mesas da Câmara e do Senado, TCU e o próprio STF</td><td>Ministro de Estado, Comandantes das Forças e o próprio STJ</td></tr><tr><td>HC, conforme quem está preso ou ameaçado (paciente)</td><td>Presidente, Vice-Presidente, membro do Congresso, Ministro do STF, PGR, Ministro de Estado, Comandante, membro de Tribunal Superior ou do TCU, chefe de missão diplomática permanente</td><td>Governador, membro de TJ, TRF, TRT, TRE ou TCE</td></tr><tr><td>HC, conforme quem prendeu ou ameaça (coator)</td><td>Tribunal Superior</td><td>Ministro de Estado, Comandante, Governador e tribunal sujeito ao STJ</td></tr><tr><td>Conflito com lei federal</td><td><b>Lei</b> local contra lei federal: recurso extraordinário</td><td><b>Ato</b> de governo local contra lei federal: recurso especial</td></tr><tr><td>Conflitos</td><td>Entre STJ e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal</td><td>Entre tribunais (ressalvado o STF) e conflitos de <b>atribuições</b> entre autoridades administrativas e judiciárias da União</td></tr><tr><td>Sentença estrangeira</td><td>Não</td><td>Homologação e exequatur às cartas rogatórias</td></tr></tbody></table>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Mandado de segurança, habeas data e habeas corpus: STF ou STJ (Arts. 102, I, d e i; 105, I, b e c)"
+     },
+     "confere": "460:9nj5xy",
+     "html": "<ul><li>O <b>STF</b> julga o habeas corpus quando o <b>paciente</b> é o Presidente, o Vice-Presidente, membro do Congresso Nacional, Ministro do STF, o PGR, Ministro de Estado, Comandante do Exército, da Marinha ou da Aeronáutica, membro dos Tribunais Superiores ou do TCU, ou chefe de <b>missão diplomática permanente</b>.</li><li>O <b>STF</b> também julga quando o <b>coator</b> é <b>Tribunal Superior</b>.</li><li>O <b>STJ</b> julga quando o <b>coator ou o paciente</b> é Governador ou membro de TRT, TRF, TRE, TJ ou TCE.</li><li>O <b>STJ</b> também julga quando o <b>coator</b> é <b>Ministro de Estado ou Comandante</b> das Forças, ressalvada a competência da Justiça Eleitoral.</li><li>O <b>TJ</b> julga quando o coator é Secretário de Estado.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência da Justiça do Trabalho (Art. 114; SV 23 e 53)"
+     },
+     "confere": "75:cqe68f",
+     "html": "<ul><li>Ela <b>não julga crimes</b>. A Justiça Federal julga os crimes contra a organização do trabalho.</li><li>Ela <b>não julga</b> a ação do servidor <b>estatutário</b>. Quem julga é a Justiça Comum (ADI 3.395).</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Custeio da seguridade social (Art. 195 e Lei 8.212/1991)"
+     },
+     "confere": "306:1p98rzi",
+     "html": "<ul><li>As <b>empresas</b> contribuem sobre a folha de salários, sobre a <b>receita ou o faturamento</b> e sobre o lucro.</li><li>O <b>empregado</b> contribui com alíquotas <b>progressivas</b>, até o <b>teto</b> do salário de contribuição.</li><li>O <b>segurado especial</b> contribui sobre o que recebe com a <b>comercialização</b> da produção.</li><li>A receita de loterias e apostas (<b>concursos de prognósticos</b>) também financia a seguridade.</li></ul><p class=\"obs\"><b>Reforma tributária.</b> A contribuição sobre a receita ou o faturamento deixa de existir em 2027 (EC 132/2023).</p>",
+     "flex": true
+    }
+   ]
   }
  ],
  "tudao-port": [
@@ -35315,6 +35631,22 @@
      "html": "<ul><li>Lockout é a paralisação feita pelo <b>empregador</b>, para impedir a negociação ou dificultar o atendimento dos pedidos dos empregados.</li><li>Ele é <b>proibido</b>. Os empregados recebem os salários do período.</li></ul><p class=\"obs\"><b>Cuidado.</b> Parar por força maior, falência ou razão econômica não é lockout.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O lockout é permitido se comunicado com 72 horas de antecedência.</span> <b class=\"ok\">Certo:</b> Ele é <b>proibido</b>. O aviso de 72 horas é regra da greve. <span class=\"fund\">Art. 17 da Lei 7.783/1989</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DCT Correcoes da conferencia",
+   "titulo": "DCT: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Efeitos no contrato de trabalho (Arts. 7º, 9º e 14, e S. 316 do STF)"
+     },
+     "confere": "498:9c2s14",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O empregador pode contratar substitutos para manter os serviços essenciais à retomada das atividades.</span> <b class=\"ok\">Certo:</b> A regra é a <b>proibição</b>. Ele só pode se não houver acordo ou se a greve for abusiva. <span class=\"fund\" data-cheio=\"Art. 7º, parágrafo único, da Lei 7.783/1989; Art. 9º, parágrafo único, da Lei 7.783/1989\">Art. 7º, p. único, da Lei 7.783/1989; Art. 9º, p. único, da Lei 7.783/1989</span></li><li><span class=\"err\">Se o acordo que encerrou a greve nada diz, os salários do período são devidos.</span> <b class=\"ok\">Certo:</b> Eles <b>não são devidos</b>, porque o contrato ficou suspenso. <span class=\"fund\">Art. 7º da Lei 7.783/1989</span></li><li><span class=\"err\">Em qualquer hipótese a empresa pode descontar os dias parados.</span> <b class=\"ok\">Certo:</b> Ela <b>não pode</b> se deu causa à greve. <span class=\"fund\">Art. 7º da Lei 7.783/1989; por analogia, Tema 531 RG do STF (servidor público)</span></li></ul></div>",
+     "flex": true
+    }
+   ]
   }
  ],
  "tudao-pcd": [
@@ -35822,6 +36154,22 @@
      },
      "confere": "1007:d5ssu2",
      "html": "<p><b>Educação: a palavra que decide é \"compulsório\" (= obrigatório)</b></p><ul><li>O ensino <b>primário</b> é gratuito <b>e compulsório</b>.</li><li>O ensino <b>secundário</b> é acessível em igualdade de condições. O texto <b>não</b> diz que ele é compulsório.</li><li>O ensino <b>superior</b> é acessível <b>sem</b> discriminação. O texto não diz que ele é gratuito.</li></ul><p class=\"obs\"><b>Macete.</b> Apareceu \"compulsório\" ou \"obrigatório\" junto de \"secundário\", \"superior\" ou \"técnico\"? Desconfie. Na DUDH e no PIDESC a obrigatoriedade também é só do ensino elementar ou primário.</p><p><b>Outros pontos</b></p><ul><li>A Convenção tem força de <b>norma constitucional</b>. Por isso, a lei que restringe o conceito de pessoa com deficiência é <b>inconstitucional</b> (STF, ADI 7.028).</li><li>Se a família não tem condições de cuidar da criança, ela vai primeiro para <b>outros parentes</b>. Se não for possível, fica em ambiente familiar <b>na comunidade</b>.</li><li>Os membros do Comitê têm mandato de <b>4 anos</b>, com <b>uma</b> reeleição. O Comitê apresenta relatório a cada <b>2 anos</b>.</li><li>Os edifícios abertos ao público têm sinalização em <b>braille</b> e em formatos de fácil leitura.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As crianças não serão excluídas do ensino primário ou secundário gratuitos e compulsórios.</span> <b class=\"ok\">Certo:</b> Só o <b>primário</b> é gratuito e compulsório. <span class=\"fund\">Art. 24 da Convenção sobre os Direitos das Pessoas com Deficiência</span></li><li><span class=\"err\">O Comitê apresenta relatório todo ano.</span> <b class=\"ok\">Certo:</b> Ele apresenta a cada <b>dois anos</b>. <span class=\"fund\">Art. 39 da Convenção sobre os Direitos das Pessoas com Deficiência</span></li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-PCD Correcoes da conferencia",
+   "titulo": "PCD: correções da conferência de 31/12",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Percentuais e números que mais caem (Lei 13.146/2015, Decretos 5.296/2004 e 3.691/2000)"
+     },
+     "confere": "196:1imuedo",
+     "html": "<ul><li>Os <b>programas públicos de habitação</b> reservam no mínimo <b>3%</b> das unidades.</li><li>Os <b>hotéis e pousadas já existentes</b> têm <b>10%</b> dos dormitórios acessíveis, no mínimo 1. Fica dispensado o que comprovar <b>impossibilidade técnica</b> por risco estrutural, com laudo renovado a cada <b>5 anos</b> (Art. 45, § 3º).</li><li>O <b>concurso público federal</b> reserva <b>até 20%</b> das vagas (Lei 8.112, art. 5º, § 2º).</li></ul>",
+     "flex": true
     }
    ]
   }
