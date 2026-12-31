@@ -35213,6 +35213,94 @@
      "soma": 7
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DCT-frases-completas",
+   "titulo": "Direito Coletivo reescrito em frases completas",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem pode fazer greve e o que vem antes dela"
+     },
+     "confere": "849:180iwri",
+     "html": "<ul><li>Greve é a suspensão <b>coletiva</b>, temporária e pacífica, total ou parcial, do trabalho.</li><li>Os <b>trabalhadores</b> decidem quando fazer greve e quais interesses vão defender.</li><li>O empregado em <b>cargo de confiança pode</b> aderir à greve.</li><li>O <b>militar</b> não pode fazer greve <b>nem se sindicalizar</b>.</li><li>Antes da greve, a negociação deve ter <b>fracassado</b> ou a arbitragem deve ser impossível. A arbitragem é facultativa.</li></ul><p class=\"obs\"><b>Cuidado.</b> O direito está na CF, mas não é absoluto. A lei define os serviços essenciais e pune os abusos.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O militar pode se sindicalizar, só não pode fazer greve.</span> <b class=\"ok\">Certo:</b> As <b>duas</b> coisas são proibidas. <span class=\"fund\">Art. 142, § 3º, IV, da CF</span></li><li><span class=\"err\">Empregado de direção ou gerência não pode aderir à greve.</span> <b class=\"ok\">Certo:</b> Ele <b>pode</b> aderir. <span class=\"fund\">Art. 9º da CF; Art. 1º da Lei 7.783/1989</span></li><li><span class=\"err\">A liberdade sindical dispensa a tentativa de solução pacífica antes da greve.</span> <b class=\"ok\">Certo:</b> A greve só pode começar depois de a negociação <b>fracassar</b>. <span class=\"fund\">Art. 3º da Lei 7.783/1989</span></li><li><span class=\"err\">Por ser garantia constitucional, a greve não depende de exigência alguma.</span> <b class=\"ok\">Certo:</b> Ela deve seguir as <b>exigências da lei</b>. <span class=\"fund\">Art. 1º, parágrafo único, da Lei 7.783/1989</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Deflagração e aviso da greve"
+     },
+     "confere": "1146:ct64pw",
+     "html": "<p><b>Quem decide</b></p><ul><li>A greve é decidida em <b>assembleia geral</b>, convocada pelo <b>sindicato</b>.</li><li>O <b>estatuto</b> do sindicato fixa as formalidades e o quórum, tanto para começar quanto para encerrar a greve.</li><li>Se não há sindicato, os próprios trabalhadores fazem a assembleia e formam uma <b>comissão de negociação</b>.</li></ul><p><b>Aviso antes da paralisação</b></p><ul><li>Na atividade <b>comum</b>, o aviso é de <b>48 horas</b> e vai para os <b>empregadores</b> ou o sindicato deles (art. 3º).</li><li>No serviço <b>essencial</b>, o aviso é de <b>72 horas</b> e vai para os <b>empregadores e os usuários</b> (art. 13).</li><li>A lei não exige aviso ao Ministério do Trabalho em nenhum dos casos.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">No serviço essencial, basta comunicar a empresa com 72 horas.</span> <b class=\"ok\">Certo:</b> É preciso comunicar também os <b>usuários</b>. <span class=\"fund\">Art. 13 da Lei 7.783/1989</span></li><li><span class=\"err\">O Ministério do Trabalho define as formalidades e o quórum da deliberação.</span> <b class=\"ok\">Certo:</b> Quem define é o <b>estatuto</b> do sindicato. <span class=\"fund\">Art. 4º, § 1º, da Lei 7.783/1989</span></li><li><span class=\"err\">Qualquer grupo de trabalhadores pode deflagrar a greve, bastando o consenso entre eles.</span> <b class=\"ok\">Certo:</b> É preciso decidir em <b>assembleia</b>, mesmo sem sindicato. <span class=\"fund\">Art. 4º, § 2º, da Lei 7.783/1989</span></li><li><span class=\"err\">Em serviço essencial, o aviso é de 48 horas.</span> <b class=\"ok\">Certo:</b> O aviso é de <b>72 horas</b>. As 48 horas valem para a atividade comum. <span class=\"fund\">Art. 3º, parágrafo único, da Lei 7.783/1989; Art. 13 da Lei 7.783/1989</span></li><li><span class=\"err\">Em serviço essencial, o sindicato avisa também o Ministério do Trabalho.</span> <b class=\"ok\">Certo:</b> O aviso vai só para <b>empregadores e usuários</b>. <span class=\"fund\">Art. 13 da Lei 7.783/1989</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos do grevista e condutas vedadas"
+     },
+     "confere": "325:1vwruq6",
+     "html": "<p><b>O que os grevistas podem fazer</b></p><ul><li>Usar meios <b>pacíficos</b> para convencer os outros trabalhadores a aderir.</li><li>Arrecadar fundos.</li><li>Divulgar livremente o movimento.</li></ul><p><b>O que é proibido</b></p><ul><li>Empregados e empregadores não podem violar nem constranger direitos e garantias fundamentais.</li><li>A <b>empresa</b> não pode forçar o empregado a trabalhar nem atrapalhar a divulgação da greve.</li><li>Os <b>grevistas</b> não podem impedir o acesso ao trabalho, ameaçar nem causar dano a pessoas ou bens.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Efeitos no contrato de trabalho"
+     },
+     "confere": "1094:4h07v1",
+     "html": "<ul><li>Durante a greve, o contrato fica <b>suspenso</b>.</li><li>O empregador não pode rescindir o contrato durante a greve, salvo se houver <b>abuso</b> do direito de greve.</li><li>A simples adesão à greve <b>não é falta grave</b> (Súmula 316 do STF).</li></ul><p><b>Salário dos dias parados</b></p><ul><li>Em regra, ele <b>não é devido</b>, porque o contrato está suspenso.</li><li>O acordo, a convenção, o laudo arbitral ou a decisão judicial podem prever o pagamento.</li><li>Se o <b>empregador causou a greve</b>, como no atraso de salários, ele <b>não pode</b> descontar os dias.</li></ul><p><b>Contratação de substitutos (Arts. 7º e 9º)</b></p><ul><li>Em regra, o empregador <b>não pode</b> contratar substitutos.</li><li>O sindicato ou a comissão deve manter equipes para evitar <b>prejuízo irreparável</b> e permitir a retomada do trabalho. Isso é feito por <b>acordo</b> com o empregador.</li><li>Se <b>não houver acordo</b>, o empregador pode contratar <b>diretamente</b> esses serviços enquanto durar a greve.</li><li>Ele também pode contratar substitutos se a greve for <b>abusiva</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O empregador pode contratar substitutos para manter os serviços essenciais à retomada das atividades.</span> <b class=\"ok\">Certo:</b> A regra é a <b>proibição</b>. Ele só pode se não houver acordo ou se a greve for abusiva. <span class=\"fund\">Art. 7º, parágrafo único, da Lei 7.783/1989; Art. 9º, parágrafo único, da Lei 7.783/1989</span></li><li><span class=\"err\">Se o acordo que encerrou a greve nada diz, os salários do período são devidos.</span> <b class=\"ok\">Certo:</b> Eles <b>não são devidos</b>, porque o contrato ficou suspenso. <span class=\"fund\">Art. 7º da Lei 7.783/1989</span></li><li><span class=\"err\">Em qualquer hipótese a empresa pode descontar os dias parados.</span> <b class=\"ok\">Certo:</b> Ela <b>não pode</b> se deu causa à greve. <span class=\"fund\">Art. 7º da Lei 7.783/1989; Tema 531 de repercussão geral do STF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Serviços essenciais: atendimento mínimo"
+     },
+     "confere": "1815:14aqq5r",
+     "html": "<p><b>O que deve ser mantido</b></p><ul><li>Sindicatos, empregadores e trabalhadores devem garantir, <b>de comum acordo</b>, os serviços indispensáveis à população.</li><li>São indispensáveis os que atendem necessidades inadiáveis. Sem eles, a <b>sobrevivência, a saúde ou a segurança</b> da população fica em perigo iminente.</li><li>A lei <b>não fixa percentual</b> mínimo de funcionamento.</li><li>Se as partes não cumprirem o dever, o <b>Poder Público</b> assegura os serviços.</li></ul><p><b>Lista completa dos serviços essenciais (Art. 10)</b></p><ul><li><b class=\"pista\">Casa:</b> água, energia elétrica, gás e combustíveis, esgoto e lixo.</li><li><b class=\"pista\">Saúde e alimento:</b> assistência médica e hospitalar, medicamentos e alimentos.</li><li><b class=\"pista\">Transporte:</b> transporte coletivo, tráfego e navegação aérea e <b>atividades portuárias</b>.</li><li><b class=\"pista\">Comunicação e dados:</b> <b>telecomunicações</b> e processamento de dados ligados a serviços essenciais.</li><li><b class=\"pista\">Banco:</b> só a <b>compensação bancária</b>.</li><li><b class=\"pista\">Perícia médica:</b> a do RGPS, a da assistência social, a da <b>pessoa com deficiência</b> e outras indispensáveis do Perito Médico Federal.</li><li><b class=\"pista\">Os menos lembrados:</b> serviços <b>funerários</b> e guarda de substâncias radioativas ou materiais nucleares.</li></ul><p class=\"obs\"><b>Na banca.</b> A lei não traz número. Os 30% em atividade, com rodízio, são costume. A FCC já aceitou a expressão genérica \"percentual mínimo de empregados em atividade\".</p><p class=\"obs\"><b>Cuidado.</b> Na emergência, o Estado pode contratar pessoal extraordinário sem concurso para manter o serviço essencial.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A lei fixa o percentual mínimo da frota em greve de ônibus.</span> <b class=\"ok\">Certo:</b> A lei <b>não fixa</b> percentual. <span class=\"fund\">Art. 11 da Lei 7.783/1989</span></li><li><span class=\"err\">São inadiáveis as necessidades que, não atendidas, trazem prejuízo financeiro às empresas e à população.</span> <b class=\"ok\">Certo:</b> São as que põem em perigo iminente a <b>sobrevivência, a saúde ou a segurança</b>. <span class=\"fund\">Art. 11, parágrafo único, da Lei 7.783/1989</span></li><li><span class=\"err\">Sindicatos, empregadores e trabalhadores devem garantir ao menos 70% dos serviços indispensáveis.</span> <b class=\"ok\">Certo:</b> A lei <b>não fixa percentual</b>. <span class=\"fund\">Art. 11 da Lei 7.783/1989</span></li><li><span class=\"err\">O Poder Público deve manter pelo menos 50% do serviço durante a greve.</span> <b class=\"ok\">Certo:</b> Ele assegura os serviços indispensáveis se as partes <b>não cumprirem</b> o dever, sem percentual. <span class=\"fund\">Art. 12 da Lei 7.783/1989</span></li><li><span class=\"err\">A empresa deve pedir ao Poder Público pessoal substituto.</span> <b class=\"ok\">Certo:</b> A lei <b>não prevê</b> esse dever. <span class=\"fund\">Art. 12 da Lei 7.783/1989</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Greve abusiva"
+     },
+     "confere": "936:bab46o",
+     "html": "<p><b>A greve é abusiva</b></p><ul><li>Se descumpre as regras da lei, como o aviso prévio.</li><li>Se continua depois de acordo, convenção ou decisão da Justiça do Trabalho.</li><li>Se os trabalhadores não tentaram antes, <b>direta e pacificamente</b>, resolver o conflito (OJ 11 da SDC do TST).</li><li>Se, em serviço essencial, não atende às necessidades inadiáveis da população (OJ 38 da SDC do TST).</li></ul><p><b>A greve não é abusiva, mesmo com norma coletiva em vigor</b></p><ul><li>Se exige o <b>cumprimento</b> de cláusula ou condição da norma.</li><li>Se ocorre um <b>fato novo</b> ou imprevisto que muda muito a relação de trabalho.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A greve só é abusiva se houver violência, bloqueio do acesso ou descumprimento de decisão judicial.</span> <b class=\"ok\">Certo:</b> Basta <b>descumprir a lei</b>, como faltar o aviso prévio. <span class=\"fund\">Art. 14 da Lei 7.783/1989</span></li><li><span class=\"err\">A paralisação total de serviço essencial é válida se depois houver negociação em juízo.</span> <b class=\"ok\">Certo:</b> Ela é <b>abusiva</b>. A negociação posterior não corrige o abuso. <span class=\"fund\">OJ 38 da SDC do TST</span></li><li><span class=\"err\">É abusiva a greve que, com norma coletiva em vigor, só exige o cumprimento de cláusula.</span> <b class=\"ok\">Certo:</b> Ela <b>não é abusiva</b>. <span class=\"fund\">Art. 14, parágrafo único, I, da Lei 7.783/1989</span></li><li><span class=\"err\">A falta de negociação pelo empregador dispensa o aviso prévio.</span> <b class=\"ok\">Certo:</b> O aviso é <b>sempre</b> exigido. <span class=\"fund\">Art. 3º, parágrafo único, da Lei 7.783/1989</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Responsabilidade pelos atos praticados na greve"
+     },
+     "confere": "140:k283ir",
+     "html": "<ul><li>Os ilícitos e os crimes cometidos na greve são apurados pela lei <b>trabalhista, civil ou penal</b>, conforme o caso.</li><li>Se há indício de crime, o Ministério Público deve requisitar o inquérito <b>de ofício</b> e oferecer denúncia.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem julga a greve"
+     },
+     "confere": "249:1mx6r6s",
+     "html": "<p><b>Se a greve é abusiva</b></p><ul><li>A Justiça <b>Comum</b> julga a greve dos <b>celetistas da administração direta, das autarquias e das fundações públicas</b> (Tema 544 de repercussão geral do STF).</li><li>A Justiça do <b>Trabalho</b> julga a greve dos celetistas das <b>estatais</b>.</li></ul><p><b>Ações sobre a posse do local de trabalho</b></p><ul><li>A Justiça do <b>Trabalho</b> julga a ação possessória por causa de greve na iniciativa privada (Súmula Vinculante 23).</li><li>Ela também julga o interdito proibitório para garantir o acesso a <b>agência bancária</b> (Tema 74 de repercussão geral do STF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Lockout"
+     },
+     "confere": "343:j0ln9s",
+     "html": "<ul><li>Lockout é a paralisação feita pelo <b>empregador</b>, para impedir a negociação ou dificultar o atendimento dos pedidos dos empregados.</li><li>Ele é <b>proibido</b>. Os empregados recebem os salários do período.</li></ul><p class=\"obs\"><b>Cuidado.</b> Parar por força maior, falência ou razão econômica não é lockout.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O lockout é permitido se comunicado com 72 horas de antecedência.</span> <b class=\"ok\">Certo:</b> Ele é <b>proibido</b>. O aviso de 72 horas é regra da greve. <span class=\"fund\">Art. 17 da Lei 7.783/1989</span></li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-pcd": [
