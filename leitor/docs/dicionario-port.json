@@ -1588,5 +1588,113 @@
   ],
   "confunda": "Em \"vendem-se casas\", dá para virar: \"casas são vendidas\". Ali o \"se\" é pronome apassivador.",
   "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Oração explicativa",
+  "formas": [
+   "explicativa",
+   "explicativas"
+  ],
+  "oque": "É a oração adjetiva que fala do grupo todo. Vem com vírgula.",
+  "reconhecer": "Leia o nome anterior com a palavra \"todos\". Se o sentido for esse, e houver vírgula antes do \"que\", é explicativa.",
+  "exemplos": [
+   {
+    "frase": "ela prepara-lhe um “filtro de amor”, <b>que tanto Tristão como Isolda bebem</b>",
+    "nota": "A oração dá mais uma informação sobre o filtro. Há vírgula antes do \"que\".",
+    "fonte": "TRT 22, 2022"
+   }
+  ],
+  "confunda": "A restritiva não tem vírgula e fala só de uma parte do grupo.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Oração restritiva",
+  "formas": [
+   "restritiva",
+   "restritivas"
+  ],
+  "oque": "É a oração adjetiva que fala só de uma parte do grupo. Não tem vírgula.",
+  "reconhecer": "Leia o nome anterior com \"só alguns\". Se o sentido for esse, e não houver vírgula antes do \"que\", é restritiva.",
+  "exemplos": [
+   {
+    "frase": "é formado por informações <b>que se complementam</b>",
+    "nota": "Não são todas as informações. São só as que se complementam.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "A explicativa tem vírgula e fala do grupo todo.",
+  "grupo": "Orações e conjunções"
+ },
+ {
+  "termo": "Elipse",
+  "formas": [
+   "elipse",
+   "supressão de um verbo"
+  ],
+  "oque": "É a omissão de uma palavra que dá para entender pela frase.",
+  "reconhecer": "Ponha a palavra de volta. Se a frase ficar completa com o mesmo sentido, há elipse.",
+  "exemplos": [
+   {
+    "frase": "uma equipe de pintores pinta um apartamento em 4 dias e outra<b>,</b> em 6 dias",
+    "nota": "A vírgula está no lugar de \"pinta\": outra pinta em 6 dias.",
+    "fonte": "TRT 9, 2022"
+   }
+  ],
+  "confunda": "Na enumeração, a vírgula separa itens do mesmo tipo e não substitui um verbo.",
+  "grupo": "Partes da frase"
+ },
+ {
+  "termo": "Proparoxítona",
+  "formas": [
+   "proparoxítonas",
+   "proparoxítona"
+  ],
+  "oque": "É a palavra em que a sílaba mais forte é a antepenúltima.",
+  "reconhecer": "Conte as sílabas de trás para a frente. Se a terceira for a forte, é proparoxítona.",
+  "exemplos": [
+   {
+    "frase": "não prejudique o interesse <b>público</b> à informação",
+    "nota": "pú-bli-co. A sílaba forte é \"pú\", a terceira de trás para a frente.",
+    "fonte": "TRT 11, 2024"
+   }
+  ],
+  "confunda": "\"Memória\" parece ter essa forma, mas é paroxítona: me-mó-ria.",
+  "grupo": "Acentuação"
+ },
+ {
+  "termo": "Paroxítona",
+  "formas": [
+   "paroxítonas",
+   "paroxítona"
+  ],
+  "oque": "É a palavra em que a sílaba mais forte é a penúltima.",
+  "reconhecer": "Conte as sílabas de trás para a frente. Se a segunda for a forte, é paroxítona.",
+  "exemplos": [
+   {
+    "frase": "Lembram-se da <b>história</b> de Tristão e Isolda?",
+    "nota": "his-tó-ria. A sílaba forte é \"tó\", a segunda de trás para a frente.",
+    "fonte": "TRT 22, 2022"
+   }
+  ],
+  "confunda": "Nem toda paroxítona tem acento: \"mesa\" e \"carta\" não têm.",
+  "grupo": "Acentuação"
+ },
+ {
+  "termo": "Oxítona",
+  "formas": [
+   "oxítonas",
+   "oxítona"
+  ],
+  "oque": "É a palavra em que a sílaba mais forte é a última.",
+  "reconhecer": "Diga a palavra como se chamasse alguém de longe. Se você esticar o fim, é oxítona.",
+  "exemplos": [
+   {
+    "frase": "Ele <b>também</b> vai com o doutor.",
+    "nota": "tam-bém. A sílaba forte é \"bém\", a última.",
+    "fonte": "TRT 4, 2022"
+   }
+  ],
+  "confunda": "Nem toda oxítona tem acento: \"papel\" e \"cantor\" não têm.",
+  "grupo": "Acentuação"
  }
 ]
