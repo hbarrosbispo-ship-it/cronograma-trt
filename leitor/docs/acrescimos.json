@@ -23976,6 +23976,1082 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DCO-frases-completas",
+   "titulo": "DCO inteiro reescrito em frases completas, com as competências do STF e do STJ corrigidas",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Critérios de origem, conteúdo"
+     },
+     "confere": "470:1s6chg0",
+     "html": "<p><b>Origem: quem fez a Constituição</b></p><ul><li>A Constituição <b>promulgada ou democrática</b> é feita por representantes eleitos pelo povo.</li><li>A Constituição <b>outorgada</b> é imposta pelo governante, sem participação do povo.</li><li>A Constituição <b>cesarista</b> é elaborada por um ditador e depois submetida a referendo ou plebiscito.</li><li>A Constituição <b>pactuada</b> nasce de um acordo entre o governante e grupos sociais.</li></ul><p><b>Conteúdo: o que é considerado constitucional</b></p><ul><li>No sentido <b>formal</b>, é constitucional tudo o que está no texto da Constituição, qualquer que seja o assunto.</li><li>No sentido <b>material</b>, só são constitucionais as normas essenciais à organização do Estado e aos direitos fundamentais.</li></ul><p><b>Forma: como ela se apresenta</b></p><ul><li>A Constituição <b>escrita</b> está reunida em um documento. A <b>não escrita</b> se baseia em costumes e na jurisprudência.</li></ul><p><b>Extensão: o tamanho do texto</b></p><ul><li>A Constituição <b>sintética</b> traz só o essencial. A <b>analítica</b> é ampla e trata de muitos assuntos em detalhes.</li></ul><p><b>Finalidade: para que ela serve</b></p><ul><li>A Constituição <b>garantia</b> protege as liberdades contra o Estado. A <b>dirigente</b> fixa programas e metas para o Estado cumprir.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Modo de elaboração"
+     },
+     "confere": "133:1d4yj9e",
+     "html": "<ul><li>A Constituição <b>dogmática</b> é elaborada por um órgão constituinte, que sistematiza as ideias e os princípios dominantes naquele momento histórico.</li><li>A Constituição <b>histórica</b> se forma aos poucos, por um processo lento e contínuo.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Estabilidade ou alterabilidade"
+     },
+     "confere": "237:v9hl0k",
+     "html": "<p>Este critério pergunta se a Constituição pode ser alterada e com que grau de dificuldade.</p><ul><li>A Constituição <b>imutável</b> não pode ser alterada.</li><li>A Constituição <b>fixa</b> só pode ser alterada pelo poder constituinte originário.</li><li>A Constituição <b>rígida</b> só pode ser alterada por um processo mais difícil que o das leis comuns.</li><li>A Constituição <b>super-rígida</b> tem uma parte imutável e uma parte rígida.</li><li>A Constituição <b>flexível</b> é alterada pelo mesmo processo das leis comuns.</li><li>A Constituição <b>semirrígida</b> tem uma parte rígida e uma parte flexível, como a brasileira de 1824.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Como se classifica a Constituição de 1988"
+     },
+     "confere": "427:1ff6ye4",
+     "html": "<ul><li>Quanto à origem, a Constituição de 1988 é <b>promulgada</b>.</li><li>Quanto à forma, ela é <b>escrita</b>.</li><li>Quanto ao conteúdo, ela é <b>formal</b>.</li><li>Quanto à estabilidade, ela é <b>rígida</b>. Alguns autores a chamam de super-rígida, por causa das cláusulas pétreas.</li><li>Quanto à extensão, ela é <b>analítica</b>.</li><li>Quanto à elaboração, ela é <b>dogmática</b>.</li><li>Ela também é classificada como garantia, eclética e nominal. Há quem a chame de dirigente e normativa.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Constituição de 1988 foi outorgada.</span> <b class=\"ok\">Certo:</b> A Constituição de 1988 foi <b>promulgada</b>, por representantes eleitos do povo. <span class=\"fund\">Preâmbulo da CF</span></li><li><span class=\"err\">A Constituição de 1988 é semirrígida.</span> <b class=\"ok\">Certo:</b> A Constituição de 1988 é <b>rígida</b>, porque só muda por um processo mais difícil que o das leis comuns. <span class=\"fund\">Art. 60 da CF</span></li><li><span class=\"err\">A Constituição de 1988 é sintética.</span> <b class=\"ok\">Certo:</b> A Constituição de 1988 é <b>analítica</b>, porque trata de muitos assuntos em detalhes. <span class=\"fund\">Doutrina</span></li><li><span class=\"err\">A Constituição de 1988 é histórica.</span> <b class=\"ok\">Certo:</b> A Constituição de 1988 é <b>dogmática</b>, porque foi elaborada por um órgão constituinte. <span class=\"fund\">Doutrina</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Normas de eficácia plena, contida e limitada"
+     },
+     "confere": "1242:hx0de7",
+     "html": "<p><b>Eficácia plena: a norma não precisa de nada</b></p><ul><li>A norma de eficácia plena produz <b>todos os seus efeitos</b> desde que a Constituição entra em vigor. A aplicabilidade dela é direta, imediata e integral.</li><li>Ela não depende de lei para produzir efeitos, e a lei posterior não pode restringir o seu alcance.</li></ul><p class=\"obs\"><b>Exemplos.</b> Ninguém poderá ser compelido a associar-se ou a permanecer associado (art. 5º, XX), inadmissibilidade das provas ilícitas (art. 5º, LVI), habeas corpus (art. 5º, LXVIII) e contribuição fixada pela assembleia geral (art. 8º, IV).</p><p><b>Eficácia contida: a norma pode ser restringida</b></p><ul><li>A norma de eficácia contida também produz efeitos desde logo, mas <b>a lei pode restringir</b> o seu alcance no futuro. Ela também é chamada de controlada ou restringível.</li><li>A aplicabilidade dela é direta e imediata, mas não integral.</li><li>Enquanto a lei restritiva não existe, a norma produz efeitos de forma plena.</li></ul><p class=\"obs\"><b>Exemplo.</b> É livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações que a lei estabelecer (art. 5º, XIII).</p><p><b>Eficácia limitada: a norma precisa de lei</b></p><ul><li>A norma de eficácia limitada <b>depende de lei</b> para produzir os efeitos para os quais foi criada. A aplicabilidade dela é indireta, mediata e reduzida.</li><li>Mesmo sem a lei, ela já tem <b>eficácia jurídica imediata</b>: é vinculante e torna inconstitucionais as normas posteriores contrárias a ela.</li><li>Por isso, é errado dizer que a norma limitada não tem força jurídica ou que não gera efeito algum.</li></ul><p class=\"obs\"><b>Exemplo.</b> O Estado promoverá, na forma da lei, a defesa do consumidor (art. 5º, XXXII). Sem o Código de Defesa do Consumidor, a norma não se aplicaria por si só.</p><p><b>Pistas no texto da norma (regra geral)</b></p><ul><li>A expressão \"<b>salvo disposição em lei</b>\" costuma indicar norma contida.</li><li>As expressões \"<b>a lei disporá</b>\", \"<b>nos termos da lei</b>\" e \"<b>lei complementar</b>\" costumam indicar norma limitada.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Direito de greve do servidor público e da iniciativa privada"
+     },
+     "confere": "115:qfgyw2",
+     "html": "<ul><li>O direito de greve dos <b>servidores públicos</b> está em norma de eficácia <b>limitada</b>, porque deve ser exercido nos termos de lei específica (art. 37, VII).</li><li>O direito de greve dos trabalhadores da <b>iniciativa privada</b> está em norma de eficácia <b>contida</b> (art. 9º).</li></ul>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Normas limitadas institutivas e programáticas (Art. 18, § 2º)As normas"
+     },
+     "html": "<h4 data-inc=\"1\">Normas limitadas institutivas e programáticas (Art. 18, § 2º)</h4><p>As normas de eficácia limitada se dividem em dois tipos.</p><ul><li>As normas <b>institutivas ou organizativas</b> organizam a estrutura do Estado, como a criação de órgãos e entidades.</li><li>As normas <b>programáticas</b> traçam diretrizes para o poder público, sem dar comandos diretos e imediatos.</li></ul><p class=\"obs\"><b>Exemplos.</b> Organizativa é a criação, transformação em Estado ou reintegração de Territórios em lei complementar (art. 18, § 2º). Programática é erradicar a pobreza (art. 3º, III).</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A greve do servidor público está em norma de eficácia contida.</span> <b class=\"ok\">Certo:</b> A greve do servidor público está em norma de eficácia <b>limitada</b>, porque depende de lei. <span class=\"fund\">Art. 37, VII, da CF</span></li><li><span class=\"err\">A greve dos trabalhadores da iniciativa privada está em norma de eficácia limitada.</span> <b class=\"ok\">Certo:</b> A greve da iniciativa privada está em norma de eficácia <b>contida</b>. <span class=\"fund\">Art. 9º da CF</span></li><li><span class=\"err\">A greve do servidor público depende de lei complementar.</span> <b class=\"ok\">Certo:</b> A greve do servidor depende de <b>lei específica</b>. <span class=\"fund\">Art. 37, VII, da CF</span></li><li><span class=\"err\">É programática a norma que só manda regulamentar um instituto.</span> <b class=\"ok\">Certo:</b> Essa norma é <b>institutiva</b>. A programática traça diretrizes para o poder público. <span class=\"fund\">Doutrina (José Afonso da Silva)</span></li></ul></div>"
+    },
+    {
+     "tipo": "tirar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Normas limitadas institutivas e programáticas (Art. 18, § 2º)As normas"
+     },
+     "confere": "646:fsv45u"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Fundamentos, Poderes e objetivos fundamentais"
+     },
+     "confere": "618:yi9obg",
+     "html": "<p><b>Os cinco fundamentos da República (SoCiDiVaPlu)</b></p><ul><li><b>So</b>berania.</li><li><b>Ci</b>dadania.</li><li><b>Di</b>gnidade da pessoa humana.</li><li><b>Va</b>lores sociais do trabalho e da livre iniciativa.</li><li><b>Plu</b>ralismo político.</li></ul><p><b>Os Poderes da União</b></p><ul><li>São Poderes da União o Legislativo, o Executivo e o Judiciário, <b>independentes e harmônicos</b> entre si.</li></ul><p><b>Os objetivos fundamentais começam com verbo</b></p><ul><li><b>Construir</b> uma sociedade livre, justa e solidária.</li><li><b>Garantir</b> o desenvolvimento nacional.</li><li><b>Erradicar</b> a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.</li><li><b>Promover</b> o bem de todos, sem preconceitos nem discriminação.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O pluralismo político é princípio das relações internacionais.</span> <b class=\"ok\">Certo:</b> O pluralismo político é <b>fundamento</b> da República. <span class=\"fund\">Art. 1º, V, da CF</span></li><li><span class=\"err\">Os Poderes são dependentes entre si e incluem o Ministério Público.</span> <b class=\"ok\">Certo:</b> Os Poderes são <b>independentes</b> e harmônicos, e são só três: Legislativo, Executivo e Judiciário. <span class=\"fund\">Art. 2º da CF</span></li><li><span class=\"err\">A soberania é princípio das relações internacionais.</span> <b class=\"ok\">Certo:</b> A soberania é <b>fundamento</b> da República. O princípio das relações internacionais é a independência nacional. <span class=\"fund\">Art. 1º, I, da CF; Art. 4º, I, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Relações internacionais e integração"
+     },
+     "confere": "574:173qgmr",
+     "html": "<p><b>Princípios que regem o Brasil nas relações internacionais</b></p><ul><li><b class=\"pista\">Sobre os Estados:</b> independência nacional, autodeterminação dos povos, <b>não intervenção</b> e igualdade entre os Estados.</li><li><b class=\"pista\">Sobre a paz:</b> defesa da paz e solução pacífica dos conflitos.</li><li><b class=\"pista\">Sobre as pessoas e os povos:</b> <b>prevalência dos direitos humanos</b>, cooperação entre os povos para o progresso da humanidade e concessão de <b>asilo político</b>.</li><li><b class=\"pista\">Sobre o repúdio:</b> o Brasil repudia o <b>terrorismo</b> e o <b>racismo</b>.</li></ul><p><b>Integração dos povos da América Latina</b></p><ul><li>O Brasil deve buscar a integração <b>econômica, política, social e cultural</b> dos povos da América Latina.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Brasil buscará a integração econômica, regional, social e cultural dos povos da América Latina.</span> <b class=\"ok\">Certo:</b> A integração é <b>econômica, política, social e cultural</b>. A lista não traz a palavra \"regional\". <span class=\"fund\">Art. 4º, parágrafo único, da CF</span></li><li><span class=\"err\">A intervenção é princípio das relações internacionais do Brasil.</span> <b class=\"ok\">Certo:</b> O princípio é a <b>não intervenção</b>. <span class=\"fund\">Art. 4º, IV, da CF</span></li><li><span class=\"err\">A Constituição proíbe a concessão de asilo político.</span> <b class=\"ok\">Certo:</b> A <b>concessão de asilo político</b> é princípio das relações internacionais do Brasil. <span class=\"fund\">Art. 4º, X, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Liberdade religiosa e escusa"
+     },
+     "confere": "245:134ooq6",
+     "html": "<ul><li>A Constituição assegura a <b>assistência religiosa</b> nas entidades civis e militares de <b>internação coletiva</b>. O fato de o Estado ser laico não afasta esse direito.</li><li>Escusa de consciência é a recusa de cumprir uma obrigação por motivo de crença ou de convicção. Em regra, ela <b>não</b> tira direitos de ninguém.</li><li>A pessoa só perde direitos se invocar a crença para não cumprir obrigação legal a todos imposta <b>e</b> também recusar a <b>prestação alternativa</b> fixada em lei.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Intimidade, imagem e inviolabilidade"
+     },
+     "confere": "240:1mamzqi",
+     "html": "<p><b>Intimidade, vida privada, honra e imagem</b></p><ul><li>Quem viola a intimidade, a vida privada, a honra ou a imagem deve indenizar o dano <b>material ou moral</b>.</li><li>O uso comercial da imagem de alguém sem autorização gera indenização <b>sem prova do prejuízo</b> (Súmula 403 do STJ).</li></ul><p><b>Quando se pode entrar na casa sem consentimento do morador</b></p><ul><li><b>A qualquer hora</b>, em caso de flagrante delito ou desastre, ou para prestar socorro.</li><li><b>Só durante o dia</b>, para cumprir ordem judicial.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Liberdade de profissão e de reunião"
+     },
+     "confere": "175:71d9tx",
+     "html": "<ul><li>O exercício de qualquer trabalho ou profissão é livre, desde que a pessoa atenda às <b>qualificações</b> que a lei estabelecer.</li><li>Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público. A reunião <b>não depende de autorização</b>.</li><li>A reunião exige só <b>prévio aviso</b> à autoridade competente e não pode frustrar outra já convocada para o mesmo local.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Liberdade de associação"
+     },
+     "confere": "229:1oq4o47",
+     "html": "<ul><li>A associação é livre para fins <b>lícitos</b>. A de caráter paramilitar é proibida.</li><li>Criar uma associação <b>não depende de autorização</b>, e o Estado não pode interferir no funcionamento dela.</li><li>Para <b>suspender</b> as atividades de uma associação, basta uma decisão judicial.</li><li>Para <b>dissolver</b> a associação à força, é preciso decisão judicial com <b>trânsito em julgado</b>.</li><li>A associação só representa os filiados, em juízo ou fora dele, se for <b>expressamente autorizada</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Propriedade, requisição, inventos"
+     },
+     "confere": "387:jmmqkt",
+     "html": "<ul><li>Na <b>desapropriação</b>, a indenização é justa, <b>prévia</b> e em dinheiro, salvo as exceções da Constituição.</li><li>Na <b>requisição</b> por iminente perigo público, a autoridade usa o bem particular, e a indenização é <b>posterior e só se houver dano</b>.</li><li>A <b>pequena propriedade rural</b> trabalhada pela família não pode ser penhorada por dívida da própria atividade produtiva.</li><li>O autor de <b>invento industrial</b> tem privilégio <b>temporário</b> para usá-lo.</li><li>Na <b>herança de bens de estrangeiro</b> situados no País, aplica-se a lei brasileira em benefício do cônjuge ou dos filhos brasileiros. A exceção é quando a lei pessoal do falecido lhes for <b>mais favorável</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Tribunal de exceção e júri"
+     },
+     "confere": "120:ohn5py",
+     "html": "<ul><li>A Constituição <b>proíbe</b> juízo ou tribunal de exceção, isto é, criado depois do fato para julgar um caso determinado.</li></ul><p><b>O que a Constituição garante ao júri</b></p><ul><li>A <b>plenitude de defesa</b>.</li><li>O <b>sigilo das votações</b>.</li><li>A <b>soberania dos veredictos</b>.</li><li>A competência para julgar os crimes <b>dolosos contra a vida</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Crimes inafiançáveis e limites da pena"
+     },
+     "confere": "324:1r338uo",
+     "html": "<p><b>Crimes com tratamento mais grave</b></p><ul><li>O <b>racismo</b> é crime inafiançável e <b>imprescritível</b>, punido com reclusão.</li><li>A tortura, o tráfico, o terrorismo e os crimes hediondos (<b>3TH</b>) são inafiançáveis e <b>não admitem graça nem anistia</b>.</li><li>Pelos crimes 3TH respondem os mandantes, os executores e também quem <b>podia evitar o crime e se omitiu</b>.</li></ul><p><b>Limites da pena</b></p><ul><li>A pena não passa da pessoa do condenado. Mas a obrigação de reparar o dano e o perdimento de bens podem alcançar os sucessores, <b>até o limite do patrimônio transferido</b>.</li><li>A pena de morte só é admitida em caso de <b>guerra declarada</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Extradição de brasileiro nato"
+     },
+     "confere": "156:22p8u3",
+     "html": "<ul><li>O brasileiro <b>nato nunca</b> é extraditado.</li><li>O brasileiro <b>naturalizado</b> pode ser extraditado por <b>crime comum</b>, se o crime foi praticado <b>antes</b> da naturalização.</li><li>O brasileiro <b>naturalizado</b> pode ser extraditado por envolvimento em <b>tráfico de drogas</b>, praticado em <b>qualquer época</b>.</li><li>O <b>estrangeiro</b> não pode ser extraditado por crime político ou de opinião.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Garantias do processo e prisão civil"
+     },
+     "confere": "211:dg7lx6",
+     "html": "<ul><li>O contraditório e a ampla defesa valem no processo <b>judicial e também no administrativo</b>.</li><li>A falta de advogado no processo disciplinar <b>não ofende</b> a Constituição (Súmula Vinculante 5).</li><li>A prisão civil do <b>depositário infiel</b> é <b>ilícita</b> (Súmula Vinculante 25).</li><li>A prisão civil do <b>devedor de alimentos</b> continua permitida.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Mandado de segurança individual, coletivo"
+     },
+     "confere": "727:vsd1p4",
+     "html": "<p><b>Petição e certidões</b></p><ul><li>O direito de petição e a obtenção de certidões <b>não dependem do pagamento de taxas</b>.</li></ul><p><b>Mandado de segurança</b></p><ul><li>O mandado de segurança protege direito <b>líquido e certo</b> que não esteja amparado por habeas corpus nem por habeas data.</li><li>Ele cabe contra ato de autoridade pública <b>ou de agente de pessoa jurídica</b> que exerça atribuições do poder público.</li></ul><p><b>Quem pode impetrar o mandado de segurança coletivo</b></p><ul><li>O <b>partido político</b> com representação no Congresso Nacional.</li><li>O <b>sindicato e a entidade de classe</b> legalmente constituídos.</li><li>A <b>associação</b> legalmente constituída e em funcionamento há pelo menos <b>1 ano</b>.</li><li>As pessoas físicas <b>não</b> podem impetrar o mandado de segurança coletivo.</li><li>A entidade <b>não precisa</b> de autorização especial dos associados (Súmula 629 do STF).</li></ul><p class=\"obs\"><b>Cuidado.</b> A letra da CF cita os três juntos antes do prazo de 1 ano. Para o STF, o prazo é só da associação (RE 198.919).</p><p><b>Qual remédio usar</b></p><ul><li>Se a administração nega uma <b>certidão</b>, cabe <b>mandado de segurança</b>, porque a pessoa já conhece a informação e só quer o documento.</li><li>Se a administração nega <b>informação sobre a própria pessoa</b>, cabe <b>habeas data</b>.</li><li>Se a informação é de interesse particular mas não pessoal, ou de interesse coletivo ou geral, cabe <b>mandado de segurança</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Habeas data, mandado de injunção"
+     },
+     "confere": "376:6uzwp4",
+     "html": "<p><b>Habeas data</b></p><ul><li>O habeas data serve para a pessoa <b>conhecer ou retificar</b> informações sobre ela mesma em registros públicos.</li><li>O autor precisa provar que houve <b>recusa prévia</b> da administração (Súmula 2 do STJ).</li><li>O habeas data <b>não serve</b> para obter vista de processo administrativo.</li></ul><p><b>Mandado de injunção</b></p><ul><li>O mandado de injunção cabe quando a <b>falta de norma regulamentadora</b> impede o exercício de um direito previsto na Constituição.</li></ul><p><b>Quem julga o mandado de segurança e o habeas data</b></p><ul><li>O <b>STF</b> julga os atos de <b>2 Mesas</b> (Senado e Câmara), <b>2 Tribunais</b> (STF e TCU) e <b>2 pessoas</b> (Presidente da República e PGR).</li><li>O <b>STJ</b> julga os atos de <b>Ministro de Estado</b>, dos Comandantes das Forças e do próprio STJ.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Ação popular: legitimidade"
+     },
+     "confere": "205:1c7yxug",
+     "html": "<ul><li>Só o <b>cidadão</b> pode propor a ação popular.</li><li>Não podem propor a <b>pessoa jurídica</b> (Súmula 365 do STF) nem o estrangeiro que não é cidadão.</li><li>A ação popular protege o patrimônio público, a moralidade administrativa, o meio ambiente e o patrimônio histórico e cultural.</li><li>O autor <b>não paga custas nem ônus da sucumbência</b>, salvo se comprovada a <b>má-fé</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Duração razoável do processo"
+     },
+     "confere": "98:1mox6l",
+     "html": "<ul><li>A duração razoável do processo é garantida no âmbito judicial <b>e também no administrativo</b>.</li><li>A proteção dos dados pessoais é direito fundamental, <b>inclusive nos meios digitais</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Rol dos direitos sociais"
+     },
+     "confere": "294:dimjdm",
+     "html": "<p><b>EDU MORA ALI - SAÚ TRABALHA LA - ASSIS PRO SEG PRE-SO</b></p><ul><li><b>EDU</b>cação, <b>MORA</b>dia e <b>ALI</b>mentação.</li><li><b>SAÚ</b>de, <b>TRABALH</b>o e <b>LA</b>zer.</li><li>Transporte (o TRA de TRABALHA também lembra dele).</li><li><b>ASSIS</b>tência aos desamparados e <b>PRO</b>teção à maternidade e à infância.</li><li><b>SEG</b>urança e <b>PRE</b>vidência <b>SO</b>cial.</li></ul><p><b>O que a banca inclui, mas não está no rol dos direitos sociais</b></p><ul><li>Direitos políticos.</li><li>Nacionalidade.</li><li>Meio ambiente.</li><li>Infraestrutura.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Renda básica familiar"
+     },
+     "confere": "144:rdmgwm",
+     "html": "<ul><li>Todo brasileiro em situação de <b>vulnerabilidade social</b> tem direito a uma renda básica familiar.</li><li>O poder público garante essa renda por programa <b>permanente</b> de transferência de renda.</li><li>As normas e os requisitos de acesso ficam em <b>lei</b>, observada a legislação fiscal e orçamentária.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Direitos dos trabalhadores urbanos e rurais"
+     },
+     "confere": "2193:1goql17",
+     "html": "<p><b>Emprego e desemprego</b></p><ul><li>O seguro-desemprego só é devido no desemprego <b>involuntário</b>.</li><li>O FGTS é direito do trabalhador urbano e do rural.</li><li>O aviso prévio é proporcional ao tempo de serviço e dura <b>no mínimo</b> 30 dias.</li></ul><p><b>Salário e remuneração</b></p><ul><li>O salário mínimo deve atender às necessidades vitais básicas do <b>trabalhador e da família</b> dele. Ele não pode ser usado como índice para nenhum outro fim.</li><li>O piso salarial é proporcional à <b>extensão e à complexidade</b> do trabalho.</li><li>O 13º salário tem por base a remuneração integral ou o valor da aposentadoria.</li><li>O trabalho noturno tem remuneração <b>superior</b> à do diurno.</li><li>A participação nos lucros ou resultados (PLR) é <b>desvinculada</b> da remuneração. A participação do trabalhador na gestão da empresa é <b>excepcional</b>.</li><li>O salário-família é pago pelo dependente do trabalhador de <b>baixa renda</b>.</li></ul><p><b>Jornada, descanso, férias e licenças</b></p><ul><li>A jornada é de até 8 horas por dia e 40 horas por semana.</li><li>Nos turnos ininterruptos de revezamento, a jornada é de <b>6 horas</b>, salvo negociação coletiva.</li><li>A hora extra é paga com acréscimo de <b>no mínimo</b> 50%.</li><li>O repouso semanal remunerado é de <b>2 dias</b>, um deles preferencialmente aos domingos.</li><li>As férias anuais são pagas com pelo menos <b>1/3 a mais</b> do que o salário normal.</li><li>A licença à gestante dura <b>120 dias</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> Jornada e repouso seguem a redação da EC 141/2026. Questões antigas usam a anterior.</p><p><b>Exceções da EC 141/2026 (Art. 7º, §§ 2º e 3º)</b></p><ul><li>A norma coletiva pode criar regime de compensação com <b>média de 2 dias</b> de repouso no mês, garantido <b>ao menos 1</b> por semana.</li><li>A lei pode prever regimes diferenciados, dentro dos limites do art. 7º.</li><li>O empregado com diploma superior e salário a partir de 2,5 vezes o teto do RGPS fica fora das regras de duração e controle da jornada. A norma coletiva ou o empregador podem prever o contrário. Essa exceção <b>não</b> vale para empregado público (EC, art. 8º).</li></ul><p><b>Transição da EC 141/2026</b></p><ul><li>O repouso de 2 dias vale desde <b>16/12/2026</b>.</li><li>A jornada semanal é de <b>42 horas</b> desde 16/12/2026 e passa a <b>40 horas</b> em 16/12/2027.</li><li>Até lá, a norma coletiva pode ampliar a jornada diária para distribuir as 42 horas.</li><li>A mudança <b>não reduz o salário</b>, inclusive nos contratos em vigor e nos pisos.</li><li>As cláusulas coletivas incompatíveis com a emenda perderam efeito 2 meses após a publicação.</li><li>Os contratos administrativos com mão de obra devem ser adaptados por aditamento em até <b>1 ano</b> da publicação.</li></ul><p><b>Saúde, segurança e família</b></p><ul><li>Os riscos do trabalho devem ser reduzidos por normas de <b>saúde, higiene e segurança</b>.</li><li>As atividades <b>penosas, insalubres ou perigosas</b> dão direito a adicional, na forma da lei.</li><li>O empregador paga o seguro contra acidentes de trabalho, e isso <b>não exclui</b> a indenização que ele deve se agir com dolo ou culpa.</li><li>Os filhos e dependentes têm creche e pré-escola gratuitas do nascimento até <b>5 anos</b>.</li></ul><p><b>Prescrição dos créditos trabalhistas</b></p><ul><li>O trabalhador pode cobrar os créditos dos últimos <b>5 anos</b>, desde que ajuíze a ação em até <b>2 anos</b> após o fim do contrato.</li><li>O prazo é <b>igual</b> para o trabalhador urbano e para o rural.</li></ul><p><b>Igualdade de direitos e proteção do menor e da mulher</b></p><ul><li>O trabalhador <b>avulso</b> tem os mesmos direitos do trabalhador com vínculo permanente. A Constituição não fala em trabalhador temporário nesse ponto.</li><li>O menor de 18 anos não pode fazer trabalho <b>noturno, perigoso ou insalubre</b>.</li><li>O menor de 16 anos não pode trabalhar, salvo como <b>aprendiz</b>, a partir dos <b>14</b> anos.</li><li>O mercado de trabalho da mulher é protegido por <b>incentivos específicos</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Direitos dos trabalhadores domésticos"
+     },
+     "confere": "263:ffonfg",
+     "html": "<p><b>Direitos que dependem das condições estabelecidas em lei</b></p><ul><li>Proteção contra a <b>despedida</b> arbitrária e <b>seguro-desemprego</b>.</li><li><b>FGTS</b>.</li><li><b>Adicional noturno</b> e <b>salário-família</b>.</li><li><b>Creche</b> e <b>seguro contra acidentes</b> de trabalho.</li></ul><p><b>Direitos assegurados diretamente pela Constituição (entre outros)</b></p><ul><li><b>13º salário</b>, <b>hora extra</b> e <b>redução dos riscos</b> do trabalho.</li></ul><p><b>Direitos que a Constituição não estendeu aos domésticos</b></p><ul><li>O adicional de <b>penosidade, insalubridade e periculosidade</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Liberdade e organização sindical"
+     },
+     "confere": "657:26poxw",
+     "html": "<p><b>Organização do sindicato</b></p><ul><li>A fundação de sindicato <b>não depende de autorização</b> do Estado. A lei só pode exigir o <b>registro</b> no órgão competente.</li><li>O poder público <b>não pode</b> interferir nem intervir na organização sindical.</li><li>Só pode haver <b>um sindicato</b> por categoria na mesma base territorial, que <b>nunca é menor</b> que um Município. Essa regra se chama unicidade sindical.</li><li>O Brasil <b>não ratificou</b> a Convenção 87 da OIT, que prevê a pluralidade sindical.</li></ul><p><b>Atuação do sindicato</b></p><ul><li>O sindicato defende os direitos <b>coletivos e individuais</b> da categoria, <b>inclusive</b> em juízo e na via administrativa.</li><li>A participação do sindicato na negociação coletiva é <b>obrigatória</b>.</li></ul><p><b>Direitos do trabalhador e do filiado</b></p><ul><li>Ninguém é obrigado a filiar-se nem a permanecer filiado a sindicato.</li><li>O <b>aposentado filiado</b> pode votar e ser votado.</li><li>O empregado candidato a cargo de direção sindical tem estabilidade desde o registro da candidatura até <b>1 ano</b> após o mandato, inclusive como suplente. Ele só pode ser dispensado por falta grave.</li></ul><p><b>Diferença entre associação e sindicato ao representar</b></p><ul><li>A <b>associação</b> precisa de <b>autorização expressa</b> dos filiados.</li><li>O <b>sindicato não precisa</b> de autorização para defender os interesses da categoria.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Representante dos empregados na empresa"
+     },
+     "confere": "116:3i1tex",
+     "html": "<ul><li>A empresa com mais de <b>200 empregados</b> deve ter <b>um</b> representante eleito pelos empregados.</li><li>Ele serve <b>só</b> para promover o entendimento direto dos empregados com os empregadores.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Brasileiros natos (Art. 12, I)"
+     },
+     "confere": "305:hk3rqi",
+     "html": "<ul><li>É nato quem <b>nasce no Brasil</b>, mesmo que os pais sejam estrangeiros. A exceção é quando os pais estão a serviço <b>do país deles</b>.</li><li>É nato quem nasce no exterior e tem pai ou mãe brasileiros <b>a serviço do Brasil</b>.</li><li>É nato quem nasce no exterior, filho de pai ou mãe brasileiros, se for <b>registrado</b> em repartição brasileira competente.</li><li>Sem esse registro, a pessoa também é nata se vier <b>residir no Brasil</b> e optar pela nacionalidade brasileira, a qualquer tempo, depois da maioridade.</li><li>A regra do registro vale também para o filho <b>adotado</b> no exterior por brasileiro (STF, Tema 1.253).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Brasileiros naturalizados (Art. 12, II)"
+     },
+     "confere": "178:upf9n7",
+     "html": "<p><b>Quem vem de país de língua portuguesa</b></p><ul><li>Precisa de <b>1 ano</b> ininterrupto de residência no Brasil e <b>idoneidade moral</b>.</li></ul><p><b>Quem vem de qualquer outro país</b></p><ul><li>Precisa de mais de <b>15 anos</b> ininterruptos de residência no Brasil, não ter condenação penal e <b>requerer</b> a naturalização.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Cargos privativos de brasileiro nato"
+     },
+     "confere": "190:attm4e",
+     "html": "<p>Só o brasileiro nato pode ocupar estes cargos.</p><ul><li><b>M</b>inistro do STF.</li><li><b>P</b>residente e Vice-Presidente da República, <b>P</b>residente da Câmara e <b>P</b>residente do Senado (o P3).</li><li>Carreira <b>D</b>iplomática.</li><li><b>O</b>ficial das Forças Armadas.</li><li><b>M</b>inistro da Defesa.</li></ul><p class=\"obs\"><b>Fora da lista.</b> O Ministro do <b>STJ</b> pode ser brasileiro naturalizado.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Perda e reaquisição da nacionalidade"
+     },
+     "confere": "375:152smf3",
+     "html": "<p><b>Quando o brasileiro perde a nacionalidade</b></p><ul><li>A pessoa perde a nacionalidade se a naturalização for cancelada por <b>sentença judicial</b>, em caso de fraude no processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático.</li><li>A pessoa também perde a nacionalidade se fizer <b>pedido expresso</b>, <b>salvo se</b> o pedido a deixar apátrida, isto é, sem nenhuma nacionalidade.</li></ul><p><b>Quando não perde</b></p><ul><li>Quem apenas <b>adquire outra nacionalidade</b> não perde a brasileira.</li></ul><p><b>Reaquisição</b></p><ul><li>Quem renunciou à nacionalidade <b>pode readquirir</b> a nacionalidade brasileira originária.</li></ul><p class=\"obs\"><b>Vale para o nato.</b> Também o brasileiro nato perde por pedido expresso (EC 131/2023). A perda do pai não atinge os filhos.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Soberania popular e formas de exercício"
+     },
+     "confere": "115:1c6nkz6",
+     "html": "<ul><li>O povo exerce a soberania pelo sufrágio <b>universal</b> e pelo voto <b>direto e secreto</b>, com valor igual para todos.</li><li>Ele também a exerce por plebiscito, referendo e iniciativa popular.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Alistamento eleitoral e voto"
+     },
+     "confere": "108:1pibo2z",
+     "html": "<ul><li>O alistamento e o voto são <b>obrigatórios</b> para os maiores de <b>18 anos</b>.</li><li>O alistamento e o voto são <b>facultativos</b> para os <b>analfabetos</b>, os maiores de <b>70 anos</b> e os maiores de <b>16 e menores de 18 anos</b>.</li><li><b>Não podem</b> alistar-se os estrangeiros nem os conscritos, isto é, quem está no serviço militar obrigatório.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Condições de elegibilidade e idades"
+     },
+     "confere": "217:btmz95",
+     "html": "<p><b>Condições para ser candidato</b></p><ul><li>Ter nacionalidade brasileira e estar no pleno exercício dos direitos políticos.</li><li>Ter alistamento eleitoral.</li><li>Ter domicílio eleitoral na <b>circunscrição</b> em que vai concorrer.</li><li>Ter filiação <b>partidária</b>.</li><li>Ter a idade mínima do cargo.</li></ul><p><b>Idades mínimas</b></p><ul><li><b class=\"pista\">35 anos:</b> Presidente e Vice-Presidente da República e Senador.</li><li><b class=\"pista\">30 anos:</b> Governador e Vice-Governador.</li><li><b class=\"pista\">21 anos:</b> Deputados, Prefeito, Vice-Prefeito e juiz de paz.</li><li><b class=\"pista\">18 anos:</b> Vereador.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Inelegibilidades: absoluta"
+     },
+     "confere": "520:nw7rnz",
+     "html": "<p><b>Quem não pode se candidatar a nenhum cargo</b></p><ul><li>São inelegíveis os <b>inalistáveis e os analfabetos</b>. O analfabeto pode votar, mas não pode ser votado.</li></ul><p><b>Chefe do Executivo</b></p><ul><li>O Presidente, o Governador e o Prefeito podem ser reeleitos para <b>um só</b> período seguinte.</li><li>Para concorrer a <b>outro cargo</b>, eles precisam renunciar ao mandato até <b>6 meses</b> antes da eleição.</li></ul><p><b>Inelegibilidade reflexa, que atinge a família</b></p><ul><li>São inelegíveis, no território do titular, o cônjuge e os parentes do chefe do Executivo até o <b>2º grau</b> ou por adoção.</li><li>A exceção é o parente que já tem mandato e disputa a <b>reeleição</b>.</li><li>O fim do casamento durante o mandato <b>não afasta</b> a inelegibilidade (Súmula Vinculante 18).</li><li>Se o casamento acabou pela <b>morte</b> do cônjuge, essa súmula <b>não se aplica</b>.</li></ul><p class=\"obs\"><b>Graus.</b> No 2º entram pais, filhos, avós, netos, irmãos, sogros e cunhados. Tio e sobrinho ficam fora (3º). Contagem em Direito Civil, Parentesco.</p><p class=\"obs\"><b>Não confundir.</b> Nepotismo é que vai ao 3º grau.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Elegibilidade do militar alistável"
+     },
+     "confere": "105:8r1lo2",
+     "html": "<ul><li>O militar com <b>menos de 10 anos</b> de serviço precisa <b>afastar-se</b> da atividade para se candidatar.</li><li>O militar com <b>mais de 10 anos</b> de serviço é <b>agregado</b> pela autoridade superior. Se for eleito, ele passa para a inatividade no ato da <b>diplomação</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Ação de impugnação de mandato eletivo"
+     },
+     "confere": "168:1bmsocu",
+     "html": "<ul><li>A ação é proposta na <b>Justiça Eleitoral</b>, no prazo de <b>15 dias</b> contados da <b>diplomação</b>.</li><li>Ela cabe quando há prova de abuso do poder econômico, corrupção ou fraude.</li><li>O processo corre em <b>segredo de justiça</b>.</li><li>O autor responde se a ação for temerária ou de manifesta má-fé.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Consultas populares municipais"
+     },
+     "confere": "147:1p52mo4",
+     "html": "<ul><li>A consulta popular trata de <b>questões locais</b> aprovadas pela Câmara Municipal.</li><li>Ela é feita junto com a eleição <b>municipal</b>.</li><li>A Câmara encaminha as questões à Justiça Eleitoral até <b>90 dias</b> antes da eleição.</li><li>Os candidatos podem se manifestar sobre as questões na campanha, mas <b>sem usar</b> a propaganda gratuita no rádio e na TV.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Perda e suspensão dos direitos políticos"
+     },
+     "confere": "306:1fb50tw",
+     "html": "<ul><li>A <b>cassação</b> de direitos políticos é <b>proibida</b>. A Constituição só admite a perda ou a suspensão.</li></ul><p><b>Casos de perda ou suspensão</b></p><ul><li>Cancelamento da naturalização por sentença <b>transitada em julgado</b>.</li><li>Incapacidade civil <b>absoluta</b>.</li><li><b>Condenação criminal</b> transitada em julgado, enquanto durarem os efeitos dela. O preso provisório mantém os direitos políticos.</li><li><b>Recusa</b> de cumprir obrigação a todos imposta ou a prestação alternativa.</li><li><b>Improbidade administrativa</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Princípio da anualidade eleitoral"
+     },
+     "confere": "67:9izl4u",
+     "html": "<ul><li>A lei que altera o processo eleitoral entra em vigor <b>na data da publicação</b>.</li><li>Mesmo em vigor, ela <b>não se aplica</b> à eleição que ocorra até <b>1 ano</b> da data de sua vigência.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Partidos políticos (Art. 17)"
+     },
+     "confere": "1237:1qylkz6",
+     "html": "<p><b>Liberdade e limites</b></p><ul><li>É livre criar, fundir, incorporar e extinguir partidos políticos.</li><li>Os partidos devem respeitar a soberania nacional, o regime democrático, o pluripartidarismo e os direitos fundamentais.</li><li>O partido <b>não pode</b> receber recursos de entidade ou governo estrangeiros nem subordinar-se a eles.</li><li>O eleito pelo sistema proporcional que deixa o partido <b>perde o mandato</b>, salvo se houver <b>anuência do partido</b> ou justa causa.</li></ul><p><b>Mulheres</b></p><ul><li>O partido aplica no mínimo <b>5% do fundo partidário</b> em programas de <b>participação política</b> das mulheres.</li><li>O partido destina no mínimo <b>30%</b> dos recursos de campanha às <b>candidatas</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O aviso prévio é de no máximo 30 dias.</span> <b class=\"ok\">Certo:</b> O aviso prévio é de <b>no mínimo</b> 30 dias. <span class=\"fund\">Art. 7º, XXI, da CF</span></li><li><span class=\"err\">O acréscimo da hora extra é de no máximo 50%.</span> <b class=\"ok\">Certo:</b> O acréscimo é de <b>no mínimo</b> 50%. <span class=\"fund\">Art. 7º, XVI, da CF</span></li><li><span class=\"err\">O seguro-desemprego é devido no desemprego voluntário.</span> <b class=\"ok\">Certo:</b> O seguro-desemprego só é devido no desemprego <b>involuntário</b>. <span class=\"fund\">Art. 7º, II, da CF</span></li><li><span class=\"err\">A Constituição garante igualdade de direitos entre o trabalhador permanente e o temporário.</span> <b class=\"ok\">Certo:</b> A igualdade é entre o permanente e o <b>avulso</b>. <span class=\"fund\">Art. 7º, XXXIV, da CF</span></li><li><span class=\"err\">A creche e a pré-escola gratuitas vão até os 6 anos.</span> <b class=\"ok\">Certo:</b> A creche e a pré-escola gratuitas vão até os <b>5 anos</b>. <span class=\"fund\">Art. 7º, XXV, da CF</span></li><li><span class=\"err\">A base territorial do sindicato não pode ser superior a um Município.</span> <b class=\"ok\">Certo:</b> A base territorial <b>não pode ser inferior</b> a um Município. O Município é o mínimo. <span class=\"fund\">Art. 8º, II, da CF</span></li><li><span class=\"err\">O mandato eletivo pode ser impugnado a partir da posse.</span> <b class=\"ok\">Certo:</b> O prazo de 15 dias conta da <b>diplomação</b>. <span class=\"fund\">Art. 14, § 10, da CF</span></li><li><span class=\"err\">O processo de impugnação de mandato é público.</span> <b class=\"ok\">Certo:</b> O processo corre em <b>segredo de justiça</b>. <span class=\"fund\">Art. 14, § 11, da CF</span></li><li><span class=\"err\">O cancelamento da naturalização por decisão administrativa causa a perda dos direitos políticos.</span> <b class=\"ok\">Certo:</b> O cancelamento só tem esse efeito por <b>sentença transitada em julgado</b>. <span class=\"fund\">Art. 15, I, da CF</span></li><li><span class=\"err\">A incapacidade civil relativa suspende os direitos políticos.</span> <b class=\"ok\">Certo:</b> Só a incapacidade civil <b>absoluta</b> produz esse efeito. <span class=\"fund\">Art. 15, II, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_explicacao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Repartição de competências: exclusiva"
+     },
+     "confere": "779:19z6e3i",
+     "html": "<p><b>Primeiro, separe legislar de prestar serviço</b></p><ul><li>Quando a questão fala em <b>legislar</b>, a competência só pode ser <b>privativa</b> (art. 22) ou <b>concorrente</b> (art. 24).</li><li>Quando a questão fala em <b>prestar serviço ou administrar</b>, a competência só pode ser <b>exclusiva</b> (art. 21) ou <b>comum</b> (art. 23).</li></ul><p class=\"obs\"><b>Dica.</b> A prova embaralha esses termos para confundir. Leia os artigos na ordem 21, 23, 22, 24 para comparar.</p><table class=\"esq\"><tbody><tr><td>Tipo</td><td>Onde</td><td>Natureza</td><td>Quem</td><td>Pista na questão</td></tr><tr><td><b>Exclusiva</b></td><td>Art. 21</td><td>Administrativa (serviços)</td><td>Só a <b>União</b></td><td>Verbos de comando: manter, declarar, decretar, organizar, explorar, executar</td></tr><tr><td><b>Comum</b></td><td>Art. 23</td><td>Administrativa (serviços)</td><td>União, Estados, DF <b>e Municípios</b></td><td>Verbos protetivos: zelar, cuidar, proteger, preservar, combater, fomentar</td></tr><tr><td><b>Privativa</b></td><td>Art. 22</td><td><b>Legislativa</b></td><td><b>União</b> (lei complementar pode delegar aos Estados questões específicas)</td><td>\"Legislar sobre...\"</td></tr><tr><td><b>Concorrente</b></td><td>Art. 24</td><td><b>Legislativa</b></td><td>União, Estados e DF, <b>sem Municípios</b></td><td>\"Legislar concorrentemente sobre...\"</td></tr></tbody></table><p><b>Para lembrar quem tem Município</b></p><ul><li>A competência co<b>MUM</b> inclui o <b>MUN</b>icípio.</li><li>A competência co<b>N</b>corrente <b>N</b>ão inclui o Município.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência exclusiva da União para serviços"
+     },
+     "confere": "1371:1ob444d",
+     "html": "<p><b>Duas competências que a banca troca</b></p><ul><li>Decretar o estado de sítio, o estado de defesa e a intervenção federal é competência <b>exclusiva</b> da União (art. 21, V).</li><li>Fomentar a produção agropecuária e organizar o abastecimento alimentar é competência <b>comum</b> (art. 23, VIII).</li></ul><p><b>Quem explora cada serviço e de que forma</b></p><table class=\"esq\"><tbody><tr><td>Ente</td><td>Concessão</td><td>Permissão</td><td>Autorização</td><td>Serviços</td></tr><tr><td><b>UNIÃO</b> (Art. 21, XI e XII)</td><td>Sim</td><td>Sim</td><td><b>Sim</b></td><td>Telecomunicações, radiodifusão, energia elétrica, navegação aérea, transportes interestaduais, portos</td></tr><tr><td><b>MUNICÍPIO</b> (Art. 30, V)</td><td>Sim</td><td><b>Sim</b></td><td>Não</td><td>Interesse local, incluído o transporte coletivo</td></tr><tr><td><b>ESTADO</b> (Art. 25, § 2º)</td><td><b>Sim</b></td><td>Não</td><td>Não</td><td>Gás canalizado, vedada medida provisória para regulamentar</td></tr></tbody></table><p><b>Outras competências exclusivas da União já cobradas</b></p><ul><li>Manter relações com Estados estrangeiros <b>e participar</b> de organizações internacionais (I), declarar a guerra e celebrar a paz (II).</li><li>Autorizar e fiscalizar a <b>produção e o comércio</b> de material bélico (VI).</li><li>Manter o <b>serviço postal</b> e o correio aéreo nacional (X).</li><li>Organizar e manter o <b>Judiciário</b> e o <b>MP do DF e dos Territórios</b> e a <b>Defensoria Pública dos Territórios</b> (XIII).</li><li>Fazer a classificação indicativa de diversões públicas e de programas de rádio e TV (XVI).</li><li>Organizar, manter e <b>executar</b> a inspeção do trabalho (XXIV).</li></ul><p><b>Calamidade, cidade e energia nuclear</b></p><ul><li>A União planeja e promove a defesa permanente contra as calamidades públicas, <b>especialmente</b> as secas e as inundações (XVIII).</li><li>A União fixa as diretrizes do desenvolvimento urbano, <b>inclusive</b> habitação, saneamento básico e transportes urbanos (XX).</li><li>A atividade nuclear só é admitida para <b>fins pacíficos</b> e com aprovação do <b>Congresso Nacional</b> (XXIII).</li><li>A responsabilidade civil por dano nuclear <b>não depende de culpa</b> (XXIII).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência legislativa privativa da União: CAPACETE"
+     },
+     "confere": "1369:q2jkmn",
+     "html": "<p><b>CAPACETE DE PM: ramos do Direito que só a União legisla (Art. 22, I e II)</b></p><ul><li><b>C</b>ivil</li><li><b>A</b>grário</li><li><b>P</b>enal</li><li><b>A</b>eronáutico</li><li><b>C</b>omercial</li><li><b>E</b>leitoral</li><li><b>T</b>rabalho</li><li><b>E</b>spacial</li><li><b>DE</b>sapropriação (inciso II; é o \"DE\" do mnemônico)</li><li><b>P</b>rocessual</li><li><b>M</b>arítimo</li></ul><p><b>Macete da letra final do ramo do Direito</b></p><ul><li>Se o nome termina em <b>L</b>, a competência é <b>privativa</b>: civil, comercial, penal, processual, eleitoral, espacial.</li><li>Se o nome termina em <b>O</b> e tem até 8 letras, a competência é <b>privativa</b>: agrário, marítimo, trabalho. O <b>aeronáutico</b> também é privativo.</li><li>Se o nome termina em <b>O</b> e tem mais de 8 letras, a competência é <b>concorrente</b>: tributário, financeiro, orçamento, econômico, urbanístico, penitenciário.</li><li>A seg<b>UUU</b>ridade social é privativa da <b>UUU</b>nião (art. 22, XXIII).</li></ul><p><b>Outros assuntos que só a União legisla</b></p><ul><li>Sistema monetário e de medidas, títulos e garantias dos metais (VI).</li><li><b>Trânsito e transporte</b> (XI). Lei estadual sobre trânsito é inconstitucional.</li><li>Nacionalidade, cidadania e naturalização (XIII) e <b>populações indígenas</b> (XIV).</li><li><b>Sistemas de consórcios e sorteios</b> (XX).</li><li>Normas gerais de organização, efetivos e <b>material bélico</b> das polícias militares e dos corpos de bombeiros militares (XXI).</li><li><b>Propaganda comercial</b> (XXIX).</li><li>Proteção e tratamento de <b>dados pessoais</b> (XXX).</li></ul><p><b>Delegação aos Estados (parágrafo único)</b></p><ul><li>A União pode autorizar os Estados, por <b>lei complementar</b>, a legislar sobre questões específicas dessas matérias. Nesse caso, a competência dos Estados é <b>delegada</b>, e não suplementar.</li></ul><p><b>Leis estaduais que o STF considera inconstitucionais</b></p><ul><li>A lei estadual que concede <b>porte de arma a Procuradores do Estado</b> é inconstitucional. Ela invade a competência da União sobre direito penal e material bélico (ADI 6985). O Estado não pode alegar auto-organização nem competência suplementar.</li><li>A lei estadual que <b>cria crime e pena</b> é inconstitucional, porque direito penal é privativo da União. Exemplo: proibir garupa em moto, com pena de reclusão.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência comum: com Município"
+     },
+     "confere": "771:1uahiqv",
+     "html": "<ul><li>A competência comum é <b>administrativa</b> e pertence a todos os entes: União, Estados, Distrito Federal e Municípios.</li><li>Os verbos dos incisos costumam indicar <b>proteção</b>.</li></ul><p><b>O que cabe a todos os entes</b></p><ul><li><b>Zelar</b> pela guarda da Constituição, das leis e das instituições democráticas e <b>conservar</b> o patrimônio público (I).</li><li><b>Cuidar</b> da saúde e da assistência pública e da proteção e garantia das pessoas com deficiência (II).</li><li><b>Proteger</b> documentos, obras e bens de valor histórico, artístico e cultural, monumentos, paisagens naturais notáveis e sítios arqueológicos (III).</li><li><b>Proporcionar</b> os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação (V).</li><li><b>Preservar</b> as florestas, a fauna e a flora (VII).</li><li><b>Fomentar</b> a produção agropecuária e <b>organizar</b> o abastecimento alimentar (VIII).</li><li><b>Combater</b> as causas da pobreza e os fatores de marginalização (X).</li><li><b>Estabelecer e implantar</b> política de <b>educação para a segurança do trânsito</b> (XII).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência legislativa concorrente: PUFETO"
+     },
+     "confere": "1883:1u1u0ln",
+     "html": "<p><b>PUFETO: ramos do Direito que a União, os Estados e o DF legislam (Art. 24, I e II)</b></p><ul><li><b>P</b>enitenciário</li><li><b>U</b>rbanístico</li><li><b>F</b>inanceiro</li><li><b>E</b>conômico</li><li><b>T</b>ributário</li><li><b>O</b>rçamento</li></ul><p class=\"obs\"><b>Ideia-chave.</b> Prisão, cidade e dinheiro.</p><p><b>Outros assuntos concorrentes</b></p><ul><li><b>Juntas comerciais</b> (III) e <b>custas dos serviços forenses</b> (IV).</li><li><b>Produção e consumo</b> (V).</li><li>Patrimônio <b>histórico, cultural, artístico, turístico e paisagístico</b> (VII).</li><li><b>Responsabilidade por dano</b> ao meio ambiente, ao consumidor e a bens de valor artístico, estético, histórico, turístico e paisagístico (VIII).</li><li>Educação, cultura, ensino, desporto, ciência, tecnologia, pesquisa, desenvolvimento e inovação (IX).</li><li>Juizado de pequenas causas (X) e <b>procedimentos</b> em matéria processual (XI).</li><li>Previdên<b>CCC</b>ia social, que é <b>CCC</b>oncorrente, e proteção e defesa da saúde (XII).</li><li>Proteção e integração social das pessoas com deficiência (XIV).</li></ul><p class=\"obs\"><b>Macete.</b> A palavra \"proteção\" costuma indicar concorrente.</p><p><b>Privativa e concorrente, lado a lado</b></p><table class=\"esq\"><tbody><tr><td>Privativa da União (Art. 22)</td><td>Concorrente (Art. 24)</td></tr><tr><td>Direito <b>penal</b></td><td>Direito <b>penitenciário</b></td></tr><tr><td>Direito <b>processual</b></td><td><b>Procedimentos</b> em matéria processual; juizado de pequenas causas</td></tr><tr><td>Direito comercial; <b>propaganda comercial</b></td><td><b>Juntas comerciais</b></td></tr><tr><td><b>Seguridade</b> social</td><td><b>Previdência</b> social, proteção e defesa da saúde</td></tr><tr><td><b>Informática</b></td><td>Educação, ciência, tecnologia, pesquisa e inovação</td></tr><tr><td>Material bélico das <b>polícias militares</b></td><td>Organização das <b>polícias civis</b></td></tr><tr><td><b>Consórcios e sorteios</b></td><td>Produção e consumo</td></tr></tbody></table><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Legislar sobre trânsito e transporte é competência concorrente.</span> <b class=\"ok\">Certo:</b> Essa competência é <b>privativa</b> da União. A educação para a segurança do trânsito é que é comum. <span class=\"fund\">Art. 22, XI, da CF; Art. 23, XII, da CF</span></li><li><span class=\"err\">Proporcionar os meios de acesso à cultura e à educação é competência concorrente.</span> <b class=\"ok\">Certo:</b> Essa competência é <b>comum</b>. Legislar sobre educação e cultura é que é concorrente. <span class=\"fund\">Art. 23, V, da CF; Art. 24, IX, da CF</span></li><li><span class=\"err\">Preservar as florestas, a fauna e a flora é competência concorrente.</span> <b class=\"ok\">Certo:</b> Essa competência é <b>comum</b>. Legislar sobre florestas, fauna e patrimônio histórico é que é concorrente. <span class=\"fund\">Art. 23, VII, da CF; Art. 24, VI e VII, da CF</span></li><li><span class=\"err\">Inspeção do trabalho, defesa contra calamidades públicas e radiodifusão são de competência comum.</span> <b class=\"ok\">Certo:</b> Essas três competências são <b>exclusivas</b> da União. <span class=\"fund\">Art. 21, XII, XVIII e XXIV, da CF</span></li></ul></div><p class=\"obs\"><b>Cuidado com o macete do verbo no infinitivo.</b> A FCC às vezes transforma o verbo em substantivo (\"o estabelecimento de política...\"), e o macete pode falhar.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Normas gerais, competência suplementar"
+     },
+     "confere": "799:1ajkbgm",
+     "html": "<p>Na competência concorrente, a União e os Estados legislam sobre o mesmo assunto, cada um com o seu papel.</p><ul><li>A <b>União</b> só edita <b>normas gerais</b> (§ 1º).</li><li>Os <b>Estados</b> fazem as <b>normas específicas</b>, pela competência suplementar. A competência da União <b>não exclui</b> a deles (§ 2º).</li><li>Se <b>não houver lei federal</b> sobre normas gerais, os Estados legislam de forma <b>plena</b>, para atender às suas peculiaridades (§ 3º).</li><li>Se a lei federal sobre normas gerais vier depois (<b>SU</b>perveniência), ela <b>SU</b>spende a eficácia da lei estadual, <b>só no que for contrário</b> a ela (§ 4º). A lei estadual <b>não é revogada</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A lei federal superveniente revoga a lei estadual.</span> <b class=\"ok\">Certo:</b> A lei federal <b>suspende a eficácia</b> da lei estadual, no que for contrário. <span class=\"fund\">Art. 24, § 4º, da CF</span></li><li><span class=\"err\">A lei federal superveniente suspende a lei estadual inteira, até no que não for contrário.</span> <b class=\"ok\">Certo:</b> Ela suspende <b>só no que for contrário</b>. <span class=\"fund\">Art. 24, § 4º, da CF</span></li><li><span class=\"err\">Sem lei federal, os Estados não podem legislar ou precisam esperar um prazo razoável.</span> <b class=\"ok\">Certo:</b> Sem lei federal, os Estados têm competência <b>plena</b>, sem prazo de espera. <span class=\"fund\">Art. 24, § 3º, da CF</span></li><li><span class=\"err\">Na competência concorrente, a União não se limita a editar normas gerais.</span> <b class=\"ok\">Certo:</b> A União <b>se limita</b> a editar normas gerais. <span class=\"fund\">Art. 24, § 1º, da CF</span></li><li><span class=\"err\">A competência da União para normas gerais exclui a competência suplementar dos Estados.</span> <b class=\"ok\">Certo:</b> Ela <b>não exclui</b> a competência suplementar. <span class=\"fund\">Art. 24, § 2º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência do Município: horário do comércio"
+     },
+     "confere": "111:1up62in",
+     "html": "<ul><li>O <b>Município</b> fixa o horário de funcionamento do <b>estabelecimento comercial</b> (Súmula Vinculante 38).</li><li>A <b>União</b> fixa o horário de funcionamento da <b>agência bancária</b> (Súmula 19 do STJ).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Competência privativa da União para legislar sobre direito do trabalho"
+     },
+     "confere": "164:1vmuge2",
+     "html": "<ul><li>Só a União legisla sobre direito do trabalho, porque a competência é <b>privativa</b>.</li><li>Por isso, é <b>inconstitucional</b> a lei estadual que regulamenta o Programa Jovem Aprendiz, já que ela trata de relações de trabalho (ADI 7.148).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Intervenção federal para garantir"
+     },
+     "confere": "220:wzzcux",
+     "html": "<ul><li>A União pode intervir nos Estados e no DF para garantir o livre exercício de <b>qualquer dos Poderes</b> nas unidades da Federação.</li><li>Se o Poder coagido ou impedido for o <b>Legislativo ou o Executivo</b>, a intervenção depende de <b>solicitação</b> desse Poder.</li><li>Se a coação for contra o <b>Judiciário</b>, a intervenção depende de <b>requisição do STF</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Validade do concurso e limite de idade"
+     },
+     "confere": "262:1jhksc8",
+     "html": "<ul><li>O concurso vale por <b>até dois anos</b> e pode ser prorrogado <b>uma vez, por igual período</b>.</li><li>O <b>limite de idade</b> para inscrição é válido quando está previsto em <b>lei</b> e é <b>justificado pela natureza das atribuições</b> do cargo. Exemplo: carreira policial militar.</li><li>O <b>exame psicotécnico</b> só pode ser exigido se houver previsão em <b>lei</b> (Súmula Vinculante 44).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Funções de confiança e cargos em comissão"
+     },
+     "confere": "377:17ioen5",
+     "html": "<ul><li>A <b>função de confiança</b> só pode ser exercida por quem já ocupa <b>cargo efetivo</b>.</li><li>O <b>cargo em comissão</b> pode ser ocupado por pessoa de fora. A lei fixa os casos, as condições e o <b>percentual mínimo</b> reservado a servidores de carreira.</li><li>Os dois servem <b>apenas</b> para atribuições de direção, chefia e assessoramento.</li></ul><p><b>O que o STF exige para criar cargo em comissão</b></p><ul><li>O cargo não pode servir para atividades <b>burocráticas, técnicas ou operacionais</b>.</li><li>Deve haver <b>relação de confiança</b> entre a autoridade que nomeia e o nomeado.</li><li>O número de cargos em comissão deve ser <b>proporcional</b> ao número de cargos efetivos.</li><li>As atribuições devem estar descritas na <b>própria lei</b> que cria o cargo.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Livre associação sindical do servidor"
+     },
+     "confere": "76:n0i1ni",
+     "html": "<ul><li>O servidor público civil tem direito à <b>livre associação sindical</b>, <b>mesmo que ainda não seja estável</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Remuneração: efeito cascata"
+     },
+     "confere": "485:3hfcxv",
+     "html": "<ul><li>Um acréscimo salarial <b>não pode ser usado como base</b> para calcular outro acréscimo posterior. Essa é a proibição do <b>efeito cascata</b>.</li><li>O Judiciário <b>não pode</b> aumentar vencimentos de servidores com base em <b>isonomia</b>, porque não tem função legislativa (Súmula Vinculante 37).</li><li>As gratificações e outras vantagens <b>não são calculadas</b> sobre o <b>abono</b> pago para atingir o salário mínimo (Súmula Vinculante 15).</li><li>É <b>inconstitucional</b> vincular o reajuste de servidores estaduais ou municipais a <b>índices federais</b> de correção (Súmula Vinculante 42).</li><li>É <b>inconstitucional</b> permitir que o servidor passe, sem concurso, a um cargo de <b>outra carreira</b> (Súmula Vinculante 43).</li><li>O auxílio-alimentaç<b>ÃO</b> <b>N</b>ÃO se estende aos servidores inativos (Súmula 680 do STF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Acumulação de cargos e de proventos"
+     },
+     "confere": "411:1p5k4lf",
+     "html": "<p><b>Regra</b></p><ul><li>É <b>proibido</b> acumular cargos públicos remunerados.</li><li>A proibição alcança também <b>empregos e funções</b> em autarquias, fundações, empresas públicas, sociedades de economia mista, subsidiárias e controladas.</li></ul><p><b>Exceções, sempre com compatibilidade de horários</b></p><ul><li><b>Dois</b> cargos de <b>professor</b>.</li><li>Um cargo de <b>professor</b> com outro <b>técnico ou científico</b>.</li><li><b>Dois</b> cargos ou empregos privativos de <b>profissionais de saúde</b>, com profissões regulamentadas.</li></ul><p><b>Aposentadoria do regime próprio junto com remuneração de cargo</b></p><ul><li>Em regra, o aposentado <b>não pode</b> receber os proventos junto com a remuneração de cargo, emprego ou função pública.</li><li>Ele pode receber os dois se o cargo for <b>acumulável</b> na atividade, <b>eletivo</b> ou <b>em comissão</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Improbidade administrativa (Art. 37, § 4º)"
+     },
+     "confere": "643:1k79z7w",
+     "html": "<p>A Constituição prevê quatro consequências para o ato de improbidade.</p><ul><li><b>Suspensão</b> dos direitos políticos.</li><li><b>Perda</b> da função pública.</li><li><b>Indisponibilidade</b> dos bens.</li><li><b>Ressarcimento</b> ao erário.</li></ul><p>A lei define a forma e a gradação dessas medidas. Elas <b>não impedem</b> a ação penal pelo mesmo fato.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A improbidade gera a perda dos direitos políticos e a suspensão da função pública.</span> <b class=\"ok\">Certo:</b> É o inverso: há <b>suspensão dos direitos políticos</b> e <b>perda da função pública</b>. <span class=\"fund\">Art. 37, § 4º, da CF</span></li><li><span class=\"err\">A proibição de acumular não alcança empresas públicas e sociedades de economia mista.</span> <b class=\"ok\">Certo:</b> A proibição <b>alcança</b> essas entidades. <span class=\"fund\">Art. 37, XVII, da CF</span></li><li><span class=\"err\">As funções de confiança se destinam apenas à chefia ou apenas ao assessoramento.</span> <b class=\"ok\">Certo:</b> Elas se destinam a <b>direção, chefia e assessoramento</b>. <span class=\"fund\">Art. 37, V, da CF</span></li><li><span class=\"err\">Nem por lei pode haver limite de idade em concurso público.</span> <b class=\"ok\">Certo:</b> A lei <b>pode</b> fixar o limite, quando a natureza do cargo o justificar. <span class=\"fund\">Art. 39, § 3º, da CF; Súmula 683 do STF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Extinção de entidades da Administração indireta"
+     },
+     "confere": "279:cbgbk",
+     "html": "<ul><li>A extinção de entidade da Administração indireta precisa de autorização <b>por lei</b>. A Constituição não exige outra condição.</li><li>A dispensa de empregados públicos sem estabilidade <b>não depende</b> de negociação coletiva prévia.</li><li>As decisões judiciais que condicionam a dispensa a essa negociação são <b>nulas</b>, porque violam a separação dos Poderes e a legalidade.</li><li>O STF decidiu isso em <b>ADPF</b>, ação usada contra o conjunto de decisões judiciais (ADPF 486).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Servidor no exercício de mandato eletivo"
+     },
+     "confere": "430:acy23g",
+     "html": "<table class=\"esq\"><tbody><tr><td>Mandato</td><td>O que acontece com o cargo</td><td>Remuneração</td></tr><tr><td><b>Federal, estadual ou distrital</b></td><td>O servidor é <b>afastado</b> do cargo, emprego ou função</td><td>Recebe a do mandato</td></tr><tr><td><b>Prefeito</b></td><td>O servidor é <b>afastado</b>, mesmo havendo compatibilidade de horários</td><td><b>Pode optar</b> entre as duas</td></tr><tr><td><b>Vereador, com</b> compatibilidade de horários</td><td>O servidor <b>continua</b> no cargo</td><td><b>Acumula</b> as vantagens do cargo com a remuneração do mandato</td></tr><tr><td><b>Vereador, sem</b> compatibilidade de horários</td><td>O servidor é <b>afastado</b></td><td><b>Pode optar</b> entre as duas</td></tr></tbody></table><p><b>Durante o afastamento</b></p><ul><li>O tempo de serviço conta para todos os efeitos, <b>exceto</b> para promoção por merecimento.</li><li>O servidor segurado de regime próprio (RPPS) <b>continua filiado</b> ao regime do ente de origem.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Padrões de vencimento: PERERECONA"
+     },
+     "confere": "209:1hkf0mw",
+     "html": "<p><b>A lei fixa os vencimentos conforme três critérios</b></p><ul><li>A <b>natureza, o grau de responsabilidade e a complexidade</b> dos cargos de cada carreira.</li><li>Os <b>requisitos para a investidura</b>.</li><li>As <b>peculiaridades</b> dos cargos.</li></ul><p><b>O que a banca inclui, mas não é critério do art. 39, § 1º</b></p><ul><li>Isonomia de vencimentos.</li><li>Plano de carreira.</li><li>Lei vigente na investidura.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Economia com despesas correntes"
+     },
+     "confere": "202:glivm7",
+     "html": "<ul><li>A <b>lei de cada ente</b> disciplina o uso do dinheiro economizado com <b>despesas correntes</b> em cada órgão.</li><li>Esse dinheiro vai para programas de qualidade, produtividade, treinamento, modernização e reaparelhamento. Ele pode ser pago <b>inclusive como adicional ou prêmio de produtividade</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Vedação de incorporar vantagens"
+     },
+     "confere": "133:xns2oj",
+     "html": "<ul><li>É <b>proibido incorporar</b> à remuneração do cargo efetivo as vantagens <b>temporárias</b> e as ligadas ao exercício de <b>função de confiança</b> ou de <b>cargo em comissão</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Devolução de valores recebidos indevidamente"
+     },
+     "confere": "661:od8jiv",
+     "html": "<p><b>O servidor não devolve</b></p><ul><li>Quando a <b>Administração</b> pagou por <b>interpretação errada da lei</b> e depois mudou a decisão (STJ, REsp 1.244.182/PB, Tema 531).</li><li>Quando recebeu por decisão judicial ainda não definitiva, reformada depois por <b>mudança na jurisprudência</b> (posição do STF).</li><li>Quando recebeu por sentença <b>transitada em julgado</b>, rescindida depois (STJ, AgRg no AREsp 463.279/RJ).</li></ul><p><b>Há devolução</b></p><ul><li>Quando a Administração pagou por <b>erro operacional ou de cálculo</b>, que não envolve interpretação da lei. O servidor só escapa da devolução <b>se comprovar boa-fé objetiva</b> (STJ, REsp 1.769.306/AL, Tema 1009).</li><li>Quando o servidor recebeu por decisão judicial <b>não definitiva</b>, reformada depois (STJ, EAREsp 58.820/AL).</li><li>Quando o <b>herdeiro</b> recebeu os proventos do aposentado depois da morte dele (STJ, AgRg no REsp 1.387.971/DF).</li></ul><p class=\"obs\"><b>Cuidado.</b> Por causa da ressalva da boa-fé, o erro operacional <b>não</b> está \"sempre\" sujeito à devolução.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Idades mínimas de aposentadoria"
+     },
+     "confere": "835:t58w49",
+     "html": "<p><b>Quadro das idades</b></p><table class=\"esq\"><tbody><tr><td>Regra</td><td>Homem</td><td>Mulher</td></tr><tr><td><b>RGPS e RPPS, regra geral</b></td><td><b>65</b></td><td><b>62</b></td></tr><tr><td><b>RGPS e RPPS, magistério</b></td><td><b>60</b></td><td><b>57</b></td></tr><tr><td><b>RGPS, trabalhador rural</b></td><td><b>60</b></td><td><b>55</b></td></tr><tr><td><b>RPPS, compulsória</b></td><td><b>70</b>, ou <b>75</b> na forma de lei complementar</td><td><b>70</b>, ou <b>75</b> na forma de lei complementar</td></tr></tbody></table><p><b>O que vale só para o regime próprio (RPPS)</b></p><ul><li>As idades de 65 e 62 anos valem para a <b>União</b>. Os Estados, o DF e os Municípios fixam a idade por <b>emenda</b> às suas Constituições e Leis Orgânicas.</li><li>Na aposentadoria compulsória, os proventos são <b>proporcionais</b> ao tempo de contribuição.</li><li>O professor da educação infantil e do ensino fundamental e médio tem redução de <b>5 anos</b> na idade.</li><li>O tempo de contribuição e os demais requisitos da aposentadoria voluntária ficam em <b>lei complementar</b> do ente.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Aposentadoria por incapacidade permanente"
+     },
+     "confere": "162:12av6b9",
+     "html": "<ul><li>O servidor se aposenta por incapacidade permanente quando <b>não pode ser readaptado</b> para outro cargo.</li><li>A incapacidade é avaliada em relação ao cargo em que ele está <b>investido</b>.</li><li>São <b>obrigatórias avaliações periódicas</b>, para verificar se as condições que geraram a aposentadoria continuam. A lei do ente disciplina essas avaliações.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Idade e tempo diferenciados por lei complementar"
+     },
+     "confere": "285:b4fkka",
+     "html": "<p><b>A lei complementar de cada ente pode fixar idade e tempo de contribuição diferentes para</b></p><ul><li>Servidores <b>com deficiência</b>, depois de avaliação <b>biopsicossocial</b>.</li><li><b>Agente penitenciário, agente socioeducativo e policial</b>.</li><li>Servidores com <b>exposição a agentes químicos, físicos e biológicos</b>. A exposição não pode ser presumida pela categoria profissional ou pela ocupação.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Abono de permanência"
+     },
+     "confere": "652:1ae2jg3",
+     "html": "<ul><li>Tem direito ao abono o servidor que já cumpriu os requisitos da aposentadoria voluntária e <b>continua trabalhando</b>.</li><li>O valor do abono é, <b>no máximo</b>, igual ao da contribuição previdenciária do servidor.</li><li>O servidor recebe o abono até completar a idade da aposentadoria <b>compulsória</b>.</li><li>A lei de cada ente regulamenta o abono.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As vantagens de função de confiança podem ser incorporadas à remuneração do cargo efetivo.</span> <b class=\"ok\">Certo:</b> Essa incorporação é <b>proibida</b>. <span class=\"fund\">Art. 39, § 9º, da CF</span></li><li><span class=\"err\">O abono de permanência é, no mínimo, igual ao valor da contribuição previdenciária.</span> <b class=\"ok\">Certo:</b> O abono é, <b>no máximo</b>, igual ao valor da contribuição. <span class=\"fund\">Art. 40, § 19, da CF</span></li><li><span class=\"err\">O servidor incapaz é aposentado mesmo quando pode ser readaptado.</span> <b class=\"ok\">Certo:</b> Só se aposenta por incapacidade quem <b>não pode</b> ser readaptado. <span class=\"fund\">Art. 40, § 1º, I, da CF</span></li><li><span class=\"err\">O aposentado por incapacidade não passa por avaliações, ou passa por uma só após cinco anos.</span> <b class=\"ok\">Certo:</b> As avaliações são <b>periódicas</b> e obrigatórias. <span class=\"fund\">Art. 40, § 1º, I, da CF</span></li><li><span class=\"err\">Os Estados não podem fixar idade e tempo diferenciados para atividades insalubres.</span> <b class=\"ok\">Certo:</b> Os Estados <b>podem</b>, por lei complementar. <span class=\"fund\">Art. 40, § 4º-C, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Aquisição e perda da estabilidade"
+     },
+     "confere": "232:9o93m7",
+     "html": "<ul><li>O servidor nomeado para cargo efetivo por concurso adquire estabilidade após <b>três anos</b> de efetivo exercício.</li></ul><p><b>O servidor estável só perde o cargo em três casos</b></p><ul><li>Por <b>sentença judicial transitada em julgado</b>.</li><li>Por <b>processo administrativo</b> em que tenha ampla defesa.</li><li>Por <b>avaliação periódica de desempenho</b>, na forma de lei complementar, também com ampla defesa.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Reintegração, recondução e disponibilidade"
+     },
+     "confere": "825:1y7uwx6",
+     "html": "<p><b>Quando a sentença invalida a demissão do servidor estável</b></p><ul><li>O servidor demitido volta ao cargo. Isso é a <b>reintegração</b>.</li><li>O servidor que ocupava a vaga, se for estável, volta ao cargo de origem <b>sem direito a indenização</b>. Isso é a <b>recondução</b>.</li><li>Em vez da recondução, esse ocupante pode ser aproveitado em outro cargo ou posto em disponibilidade.</li></ul><p><b>Disponibilidade</b></p><ul><li>O servidor estável também fica em disponibilidade se o cargo dele for <b>extinto</b> ou declarado <b>desnecessário</b>.</li><li>Nesse período, ele recebe remuneração <b>proporcional</b> ao tempo de serviço.</li><li>A disponibilidade dura até que ele seja <b>aproveitado</b> em outro cargo.</li></ul><p class=\"obs\"><b>Macete.</b> Reintegração é o retorno do inocente. Recondução é o retorno ao cargo de origem.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O servidor adquire estabilidade após cinco anos, ou após dois anos.</span> <b class=\"ok\">Certo:</b> O servidor adquire estabilidade após <b>três anos</b>. <span class=\"fund\">Art. 41, caput, da CF</span></li><li><span class=\"err\">O servidor estável pode perder o cargo por sentença ainda não transitada em julgado.</span> <b class=\"ok\">Certo:</b> A perda por decisão judicial exige o <b>trânsito em julgado</b>. <span class=\"fund\">Art. 41, § 1º, I, da CF</span></li><li><span class=\"err\">Na disponibilidade, o servidor não recebe remuneração, ou recebe remuneração integral.</span> <b class=\"ok\">Certo:</b> A remuneração é <b>proporcional</b> ao tempo de serviço. <span class=\"fund\">Art. 41, § 3º, da CF</span></li><li><span class=\"err\">A disponibilidade cabe só na extinção do cargo, ou só na declaração de desnecessidade.</span> <b class=\"ok\">Certo:</b> Ela cabe <b>nas duas</b> hipóteses. <span class=\"fund\">Art. 41, § 3º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Matérias de lei com sanção e competência exclusiva"
+     },
+     "confere": "1279:4157tf",
+     "html": "<p><b>Art. 48: o Congresso precisa da sanção do Presidente</b></p><ul><li>O Congresso dispõe, por <b>lei</b>, sobre as matérias de competência da União.</li><li>A sanção <b>não</b> é exigida para as matérias dos arts. 49, 51 e 52.</li></ul><p><b>Matérias do art. 48</b></p><ul><li>Sistema tributário, arrecadação e distribuição de rendas.</li><li>Fixação e modificação do <b>efetivo das Forças Armadas</b>.</li><li>Limites do território nacional, espaço aéreo e marítimo e bens da União.</li><li>Concessão de <b>anistia</b>.</li><li>Organização administrativa, judiciária, do Ministério Público e da Defensoria Pública <b>da União e dos Territórios</b>.</li></ul><p><b>Art. 49: o Congresso decide sozinho, sem sanção</b></p><ul><li>O Congresso exerce essa competência por <b>decreto legislativo</b>, promulgado pelo Presidente do Senado.</li><li>O Congresso <b>fiscaliza e controla</b> os atos do Poder Executivo, inclusive os da administração indireta, diretamente ou por qualquer de suas Casas (inciso X).</li><li>O Congresso escolhe <b>2/3 dos membros do TCU</b> (inciso XIII). O Presidente escolhe o outro 1/3, com aprovação do Senado.</li><li>O Congresso <b>autoriza referendo e convoca plebiscito</b> (inciso XV).</li><li>O Congresso <b>julga</b> todos os anos as contas do Presidente (inciso IX). O TCU apenas <b>aprecia</b> essas contas, por parecer prévio.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Convocar plebiscito e escolher 2/3 dos membros do TCU são matérias do art. 48, com sanção.</span> <b class=\"ok\">Certo:</b> As duas são do <b>art. 49</b>, sem sanção. Um item trocado torna a lista inteira errada. <span class=\"fund\">Art. 49, XIII e XV, da CF</span></li><li><span class=\"err\">O art. 48 diz quem tem a iniciativa do projeto de lei.</span> <b class=\"ok\">Certo:</b> O art. 48 diz quem <b>dispõe sobre a matéria</b>. A iniciativa está no art. 61. <span class=\"fund\">Arts. 48 e 61 da CF</span></li></ul></div><p class=\"obs\"><b>Dica.</b> Item com verbo no infinitivo (convocar, escolher, autorizar) costuma ser do art. 49. Item que envolve matéria financeira costuma ser do art. 48.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência privativa da Câmara e do Senado"
+     },
+     "confere": "628:rziq15",
+     "html": "<ul><li>A Câmara e o Senado exercem a sua competência privativa por <b>resolução</b>, sem sanção do Presidente.</li><li>A competência exclusiva do Congresso (art. 49) é que é exercida por <b>decreto legislativo</b>.</li></ul><p><b>O que só a Câmara faz</b></p><ul><li>A Câmara autoriza, por <b>2/3 de seus membros</b>, a instauração de processo contra o Presidente, o Vice-Presidente e os Ministros de Estado.</li><li>Depois da autorização, o <b>Senado</b> julga o Presidente por <b>crime de responsabilidade</b>, e o <b>STF</b> o julga por <b>infração penal comum</b>.</li><li>A Câmara <b>toma</b> as contas do Presidente quando ele não as apresenta em <b>60 dias</b>.</li></ul><p><b>O que só o Senado faz</b></p><ul><li>O Senado aprova antes a escolha dos chefes de missão diplomática permanente, por voto secreto e em <b>sessão secreta</b>.</li><li>O Senado aprova, por <b>maioria absoluta</b> e voto secreto, a exoneração de ofício do Procurador-Geral da República antes do fim do mandato.</li><li>O Senado avalia periodicamente a funcionalidade do Sistema Tributário Nacional.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Emenda à Constituição: proposta"
+     },
+     "confere": "1205:1gk2kwl",
+     "html": "<p><b>Quem pode propor</b></p><ul><li><b>No mínimo 1/3</b> dos membros da Câmara <b>ou</b> do Senado.</li><li>O <b>Presidente da República</b>.</li><li><b>Mais da metade das Assembleias Legislativas</b>, cada uma pela maioria relativa de seus membros.</li></ul><p><b>Como é votada e promulgada</b></p><ul><li>A proposta é votada em <b>dois turnos</b> em cada Casa e precisa de <b>3/5 dos votos</b> dos membros nos dois turnos.</li><li>As <b>Mesas</b> da Câmara e do Senado promulgam a emenda. <b>Não há sanção</b> do Presidente.</li></ul><p><b>Quando não pode haver emenda</b></p><ul><li>A Constituição não pode ser emendada durante <b>intervenção federal, estado de defesa ou estado de sítio</b>. O Congresso continua funcionando nesses períodos.</li><li>A matéria de proposta rejeitada ou prejudicada <b>não pode</b> voltar na <b>mesma sessão legislativa</b>.</li></ul><p><b>Cláusulas pétreas: o que a emenda não pode abolir</b></p><ul><li>A <b>forma federativa</b> de Estado.</li><li>O <b>voto</b> direto, secreto, universal e periódico. O voto obrigatório <b>não</b> é cláusula pétrea.</li><li>A <b>separação dos Poderes</b>.</li><li>Os <b>direitos e garantias individuais</b>, e não só os do art. 5º.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A proposta de emenda exige, no máximo, 1/3 dos membros da Casa.</span> <b class=\"ok\">Certo:</b> A proposta exige <b>no mínimo</b> 1/3. <span class=\"fund\">Art. 60, I, da CF</span></li><li><span class=\"err\">Basta 1/3 das Assembleias Legislativas para propor emenda.</span> <b class=\"ok\">Certo:</b> É preciso <b>mais da metade</b> das Assembleias. <span class=\"fund\">Art. 60, III, da CF</span></li><li><span class=\"err\">A emenda é aprovada por maioria absoluta.</span> <b class=\"ok\">Certo:</b> A emenda é aprovada por <b>3/5</b> dos votos. <span class=\"fund\">Art. 60, § 2º, da CF</span></li><li><span class=\"err\">A emenda é votada em turno único.</span> <b class=\"ok\">Certo:</b> A emenda é votada em <b>dois turnos</b> em cada Casa. <span class=\"fund\">Art. 60, § 2º, da CF</span></li><li><span class=\"err\">A emenda vai à sanção do Presidente, ou é promulgada por ele.</span> <b class=\"ok\">Certo:</b> <b>Não há sanção</b>. As Mesas da Câmara e do Senado promulgam. <span class=\"fund\">Art. 60, § 3º, da CF</span></li><li><span class=\"err\">A matéria rejeitada pode voltar na mesma sessão legislativa por proposta da maioria absoluta.</span> <b class=\"ok\">Certo:</b> A matéria da emenda <b>não volta</b> na mesma sessão. A exceção da maioria absoluta vale só para projeto de lei (art. 67). <span class=\"fund\">Art. 60, § 5º, da CF; Art. 67 da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Iniciativa das leis e iniciativa popular"
+     },
+     "confere": "1305:1p1nwr7",
+     "html": "<p><b>Quem pode apresentar projeto de lei</b></p><ul><li>Qualquer <b>membro ou comissão</b> da Câmara, do Senado ou do Congresso.</li><li>O <b>Presidente da República</b>.</li><li>O <b>STF</b> e os <b>Tribunais Superiores</b>.</li><li>O <b>Procurador-Geral da República</b>.</li><li>Os <b>cidadãos</b>.</li></ul><p><b>Projetos que só o Presidente pode apresentar (art. 61, § 1º)</b></p><ul><li><b>Criação</b> de cargos, funções ou empregos públicos na administração direta e autárquica e aumento da <b>remuneração</b> deles.</li><li>Regime jurídico, provimento, estabilidade e <b>aposentadoria</b> dos servidores públicos da União e dos Territórios.</li><li><b>Organização</b> do MP e da Defensoria Pública da União e normas gerais para os dos Estados, do DF e dos Territórios.</li><li>Se outra pessoa apresentar esse projeto, há vício de iniciativa. A <b>sanção não corrige</b> o vício, e a lei é formalmente inconstitucional.</li></ul><p><b>Iniciativa popular de lei federal (§ 2º), macete 1-5-3</b></p><ul><li>O projeto é apresentado à <b>Câmara dos Deputados</b>.</li><li>Ele precisa da assinatura de <b>1%</b> do eleitorado nacional, distribuído por no mínimo <b>5</b> Estados, com pelo menos <b>0,3%</b> dos eleitores de cada um.</li><li>A conta é feita sobre os <b>eleitores</b>, e não sobre os cidadãos em geral.</li><li>O projeto popular <b>não pode</b> tratar de tema de iniciativa <b>privativa do Presidente</b>, como cargos públicos ou aposentadoria de servidor da União.</li></ul><p><b>Iniciativa popular de lei municipal</b></p><ul><li>O projeto precisa da manifestação de <b>5%</b> do eleitorado (art. 29, XIII).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O projeto popular que cumpre os percentuais (1%, 5 Estados, 0,3%) é sempre admissível.</span> <b class=\"ok\">Certo:</b> Ele <b>não é</b> admissível se o tema for privativo do Presidente. <span class=\"fund\">Art. 61, §§ 1º e 2º, da CF</span></li><li><span class=\"err\">O projeto de iniciativa popular é apresentado ao Congresso Nacional.</span> <b class=\"ok\">Certo:</b> Ele é apresentado à <b>Câmara dos Deputados</b>. <span class=\"fund\">Art. 61, § 2º, da CF</span></li><li><span class=\"err\">O projeto popular sobre cargos públicos é inadmissível porque há um rol fechado de matérias da iniciativa popular.</span> <b class=\"ok\">Certo:</b> Ele é inadmissível porque a matéria é de <b>iniciativa privativa</b> do Presidente. <span class=\"fund\">Art. 61, § 1º, da CF</span></li></ul></div><p class=\"obs\"><b>Confira o porquê.</b> A alternativa pode acertar a conclusão e errar o fundamento.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Onde começa a tramitação"
+     },
+     "confere": "392:10bdo87",
+     "html": "<p><b>Projetos que começam sempre na Câmara</b></p><ul><li>Os projetos do <b>Presidente da República</b>, do <b>STF</b> e dos <b>Tribunais Superiores</b> (art. 64).</li><li>Os projetos de <b>iniciativa popular</b> (art. 61, § 2º).</li><li>As <b>medidas provisórias</b> (art. 62, § 8º).</li></ul><p><b>Projetos que começam no Senado</b></p><ul><li>Os projetos de <b>senador</b> ou de <b>comissão do Senado</b> (arts. 61 e 64).</li></ul><p><b>Urgência</b></p><ul><li>O <b>Presidente</b> pode pedir urgência para os projetos de <b>sua</b> iniciativa (§ 1º).</li></ul><p class=\"obs\"><b>Pegadinha de prova.</b> Projeto de iniciativa do Presidente ou do STF começando no Senado está sempre errado.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Medida provisória (Art. 62)"
+     },
+     "confere": "1733:no5ni9",
+     "html": "<p><b>Regra geral</b></p><ul><li>O Presidente pode editar medida provisória em caso de <b>relevância e urgência</b>.</li><li>A medida provisória tem <b>força de lei</b> desde a edição e deve ser submetida <b>de imediato</b> ao Congresso.</li><li>Uma <b>comissão mista</b> dá parecer. Depois, cada Casa vota em sessão separada, e a votação começa na <b>Câmara</b>.</li></ul><p><b>Matérias que a medida provisória não pode tratar (§ 1º)</b></p><ul><li>Nacionalidade, cidadania, direitos políticos, partidos políticos e <b>direito eleitoral</b>.</li><li><b>Direito penal, processual penal e processual civil</b>. Direito civil e direitos individuais não estão na proibição.</li><li>Organização do Poder Judiciário e do <b>Ministério Público</b>, a carreira e a garantia de seus membros.</li><li>Planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares. A exceção é o <b>crédito extraordinário</b> (art. 167, § 3º).</li><li>Detenção ou sequestro de bens, de poupança popular ou de qualquer outro ativo financeiro.</li><li>Matéria reservada a <b>lei complementar</b>, porque a medida provisória equivale a lei ordinária.</li><li>Matéria de projeto de lei já aprovado pelo Congresso e que aguarda sanção ou veto.</li></ul><p><b>Medida provisória que cria ou aumenta imposto (§ 2º)</b></p><ul><li>Ela só produz efeitos no exercício seguinte se for convertida em lei <b>até o último dia</b> do exercício em que foi editada.</li><li>Essa regra <b>não vale</b> para II, IE, IPI, IOF e o imposto extraordinário de guerra.</li></ul><p><b>Prazos</b></p><ul><li>A medida provisória vale por <b>60 dias</b>, prorrogáveis <b>uma vez</b> por igual período.</li><li>Se não for convertida em lei, ela perde a eficácia <b>desde a edição</b>. O Congresso disciplina os efeitos já produzidos por <b>decreto legislativo</b>.</li><li>Se não for apreciada em <b>45 dias</b>, ela entra em <b>regime de urgência</b> em cada Casa.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A medida provisória entra em regime de urgência após 30 dias.</span> <b class=\"ok\">Certo:</b> Ela entra em regime de urgência após <b>45 dias</b>. <span class=\"fund\">Art. 62, § 6º, da CF</span></li><li><span class=\"err\">O prazo de 60 dias da medida provisória é improrrogável.</span> <b class=\"ok\">Certo:</b> O prazo pode ser prorrogado <b>uma vez</b>, por igual período. <span class=\"fund\">Art. 62, § 7º, da CF</span></li><li><span class=\"err\">A medida provisória não convertida perde a eficácia desde a rejeição.</span> <b class=\"ok\">Certo:</b> Ela perde a eficácia desde a <b>edição</b>. <span class=\"fund\">Art. 62, § 3º, da CF</span></li><li><span class=\"err\">A regra do exercício seguinte vale para quaisquer impostos criados por medida provisória.</span> <b class=\"ok\">Certo:</b> Ela <b>não vale</b> para II, IE, IPI, IOF e o imposto extraordinário de guerra. <span class=\"fund\">Art. 62, § 2º, da CF</span></li><li><span class=\"err\">A medida provisória sobre imposto deve ser convertida até 30 dias antes do fim do exercício.</span> <b class=\"ok\">Certo:</b> Ela deve ser convertida até o <b>último dia</b> do exercício. <span class=\"fund\">Art. 62, § 2º, da CF</span></li><li><span class=\"err\">A votação da medida provisória começa no Senado.</span> <b class=\"ok\">Certo:</b> A votação começa na <b>Câmara</b>. <span class=\"fund\">Art. 62, § 8º, da CF</span></li><li><span class=\"err\">A medida provisória não pode tratar de direito civil.</span> <b class=\"ok\">Certo:</b> Ela <b>pode</b>. O que é proibido é tratar de direito processual civil. <span class=\"fund\">Art. 62, § 1º, I, \"b\", da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Aumento de despesa, revisão e nova proposta"
+     },
+     "confere": "823:1iwxzi6",
+     "html": "<p><b>Aumento de despesa por emenda parlamentar (Art. 63)</b></p><ul><li>Os parlamentares <b>não podem</b> aumentar a despesa nos projetos de <b>iniciativa exclusiva do Presidente</b>.</li><li>Eles também não podem aumentar a despesa nos projetos sobre organização dos <b>serviços administrativos</b> da Câmara, do Senado, dos tribunais federais e do Ministério Público.</li></ul><p><b>O que acontece na Casa revisora (Art. 65)</b></p><ul><li>A Casa revisora vota o projeto em <b>um só turno</b>.</li><li>Se ela <b>aprovar</b>, o projeto vai à <b>sanção ou à promulgação</b>.</li><li>Se ela <b>rejeitar</b>, o projeto é <b>arquivado</b>.</li><li>Se ela <b>emendar</b>, o projeto volta à <b>Casa iniciadora</b>.</li></ul><p><b>Projeto de lei rejeitado (Art. 67)</b></p><ul><li>A matéria só pode voltar em novo projeto, na <b>mesma sessão legislativa</b>, por proposta da <b>maioria absoluta</b> dos membros de qualquer das Casas.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A matéria de emenda à Constituição rejeitada pode voltar na mesma sessão legislativa.</span> <b class=\"ok\">Certo:</b> Ela <b>não pode</b> voltar na mesma sessão legislativa. <span class=\"fund\">Art. 60, § 5º, da CF</span></li><li><span class=\"err\">A matéria de projeto de lei rejeitado não pode voltar na mesma sessão legislativa.</span> <b class=\"ok\">Certo:</b> Ela <b>pode</b> voltar, por proposta da <b>maioria absoluta</b> dos membros de qualquer das Casas. <span class=\"fund\">Art. 67 da CF</span></li><li><span class=\"err\">A medida provisória rejeitada pode ser reeditada na mesma sessão legislativa.</span> <b class=\"ok\">Certo:</b> A reedição na mesma sessão legislativa é <b>proibida</b>. <span class=\"fund\">Art. 62, § 10, da CF</span></li><li><span class=\"err\">A Casa revisora vota o projeto de lei em dois turnos.</span> <b class=\"ok\">Certo:</b> Ela vota em <b>um só turno</b>. <span class=\"fund\">Art. 65 da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Sanção, veto e promulgação"
+     },
+     "confere": "873:dh8pp9",
+     "html": "<p><b>Envio à sanção</b></p><ul><li>A Casa em que a votação foi <b>concluída</b> envia o projeto ao Presidente. Não é a Casa que iniciou a votação.</li></ul><p><b>Veto</b></p><ul><li>O veto é <b>jurídico</b> quando o Presidente considera o projeto inconstitucional.</li><li>O veto é <b>político</b> quando o Presidente considera o projeto contrário ao <b>interesse público</b>.</li><li>O Presidente tem <b>15 dias úteis</b> para vetar, contados do recebimento do projeto. Esse prazo é em dias úteis, e não corridos.</li><li>O Presidente comunica os motivos do veto ao Presidente do Senado em <b>48 horas</b>.</li><li>O veto parcial só pode atingir o <b>texto integral</b> de artigo, parágrafo, inciso ou alínea. O Presidente não pode vetar só uma palavra.</li></ul><p><b>Apreciação do veto pelo Congresso</b></p><ul><li>O Congresso aprecia o veto em <b>sessão conjunta</b>, em até <b>30 dias</b> do recebimento.</li><li>Se o prazo termina sem votação, o veto <b>tranca a pauta</b> da sessão conjunta até ser votado.</li><li>O veto só é rejeitado pelo voto da <b>maioria absoluta</b> dos Deputados e dos Senadores.</li></ul><p><b>Quem promulga a lei se o veto for rejeitado</b></p><ul><li>O projeto volta primeiro ao <b>Presidente da República</b>.</li><li>Se ele não promulgar em <b>48 horas</b>, a tarefa passa ao <b>Presidente do Senado</b>.</li><li>Se este também não promulgar em 48 horas, a tarefa passa ao <b>Vice-Presidente do Senado</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Cada Casa aprecia o veto separadamente.</span> <b class=\"ok\">Certo:</b> O veto é apreciado em <b>sessão conjunta</b>. <span class=\"fund\">Art. 66, § 4º, da CF</span></li><li><span class=\"err\">O veto é derrubado pelo voto de 2/3 dos parlamentares.</span> <b class=\"ok\">Certo:</b> O veto é derrubado por <b>maioria absoluta</b>. <span class=\"fund\">Art. 66, § 4º, da CF</span></li><li><span class=\"err\">Rejeitado o veto, a lei é promulgada logo pelas Mesas, pelo Presidente do Congresso ou pelo do Senado.</span> <b class=\"ok\">Certo:</b> O projeto volta primeiro ao <b>Presidente da República</b>, para promulgação. <span class=\"fund\">Art. 66, § 5º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Eleição do Presidente e do Vice-Presidente"
+     },
+     "confere": "689:1myaeys",
+     "html": "<ul><li>Quem vota no Presidente vota também no <b>Vice-Presidente</b> registrado com ele. A chapa é eleita junta.</li><li>É eleito no 1º turno o candidato que tiver a <b>maioria absoluta</b> dos votos, <b>sem contar</b> os em branco e os nulos.</li><li>Se ninguém alcançar a maioria absoluta, há nova eleição em <b>até 20 dias</b> após a proclamação do resultado.</li><li>Só os <b>dois mais votados</b> disputam o 2º turno. Vence quem tiver a maioria dos votos válidos.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os votos em branco e os nulos entram no cálculo da maioria absoluta.</span> <b class=\"ok\">Certo:</b> Eles <b>não</b> entram no cálculo. <span class=\"fund\">Art. 77, § 2º, da CF</span></li><li><span class=\"err\">No segundo turno, concorrem novamente todos os candidatos.</span> <b class=\"ok\">Certo:</b> Concorrem só os <b>dois mais votados</b>. <span class=\"fund\">Art. 77, § 3º, da CF</span></li><li><span class=\"err\">A nova eleição ocorre em até trinta dias após a proclamação do resultado.</span> <b class=\"ok\">Certo:</b> A nova eleição ocorre em até <b>20 dias</b>. <span class=\"fund\">Art. 77, § 3º, da CF</span></li><li><span class=\"err\">A eleição do Presidente não importa a do Vice com ele registrado.</span> <b class=\"ok\">Certo:</b> A eleição do Presidente <b>importa</b> a do Vice. <span class=\"fund\">Art. 77, § 1º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competências delegáveis: PEC ou DEI PRO PAM"
+     },
+     "confere": "1440:ee6uw2",
+     "html": "<p>O Presidente só pode delegar <b>três</b> das atribuições do art. 84, e só para <b>três</b> autoridades. A lista é taxativa.</p><p><b>PEC: o que pode ser delegado</b></p><ul><li><b>P</b>rover cargos públicos federais (inciso XXV, primeira parte).</li><li><b>E</b>ditar decretos autônomos (inciso VI).</li><li><b>C</b>onceder indulto e comutar penas (inciso XII).</li></ul><p><b>PAM: para quem pode ser delegado</b></p><ul><li><b>P</b>rocurador-Geral da República.</li><li><b>A</b>dvogado-Geral da União.</li><li><b>M</b>inistros de Estado.</li><li>Quem recebe a delegação deve respeitar os limites fixados nela.</li></ul><p class=\"obs\"><b>Macete.</b> DEI PRO PAM junta tudo. O que se delega: <b>D</b>ecretos autônomos, <b>I</b>ndulto e comutação, <b>PRO</b>ver cargos. Para quem: <b>PAM</b>.</p><p><b>Competência privativa e competência exclusiva</b></p><ul><li>A competência <b>exclusiva</b> não pode ser delegada. O art. 68, § 1º, por exemplo, proíbe delegar os atos de competência exclusiva do Congresso.</li><li>A competência <b>privativa</b> pode ser delegada, mas só <b>quando e como a Constituição autoriza</b>.</li><li>Todas as atribuições do art. 84 são privativas, mas só <b>três</b> podem ser delegadas.</li><li>A competência da Câmara e do Senado também é privativa e, mesmo assim, <b>não</b> pode ser delegada (art. 68, § 1º).</li></ul><p class=\"obs\"><b>Cuidado.</b> A frase \"tudo que é privativo admite delegação\" ajuda a lembrar, mas não resolve questão do art. 84. Confira se a atribuição está no PEC.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As atribuições privativas do Presidente da República não são passíveis de delegação.</span> <b class=\"ok\">Certo:</b> <b>Três</b> delas são: editar decreto autônomo, conceder indulto e comutar penas, e prover cargos. <span class=\"fund\">Art. 84, parágrafo único, da CF</span></li><li><span class=\"err\">O indulto só pode ser delegado ao Advogado-Geral da União.</span> <b class=\"ok\">Certo:</b> O indulto também pode ser delegado aos <b>Ministros de Estado</b> e ao <b>Procurador-Geral da República</b>. <span class=\"fund\">Art. 84, parágrafo único, da CF</span></li><li><span class=\"err\">Só a comutação de penas pode ser delegada, o indulto não.</span> <b class=\"ok\">Certo:</b> <b>Os dois</b> podem ser delegados. <span class=\"fund\">Art. 84, parágrafo único, da CF</span></li><li><span class=\"err\">O Presidente pode delegar a celebração de tratados, as condecorações e a nomeação de magistrados.</span> <b class=\"ok\">Certo:</b> Essas atribuições <b>não</b> podem ser delegadas, porque estão fora do PEC. <span class=\"fund\">Art. 84, parágrafo único, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Decreto autônomo: cargos vagos"
+     },
+     "confere": "1162:1cqestl",
+     "html": "<p><b>Quando basta decreto e quando é preciso lei</b></p><ul><li><b>Órgãos e Ministérios</b> só podem ser criados e extintos por <b>lei</b>.</li><li><b>Cargos e funções</b> são criados por <b>lei</b>. Se estiverem ocupados, também só podem ser extintos por <b>lei</b>.</li><li>Cargos e funções <b>vagos</b> podem ser extintos por <b>decreto autônomo</b> do Presidente.</li><li>O decreto autônomo também pode tratar da <b>organização e do funcionamento</b> da administração federal. Ele não pode <b>aumentar despesa</b> nem <b>criar ou extinguir órgãos</b>.</li><li>Só o <b>Presidente da República</b> pode apresentar projeto de lei sobre criação e extinção de Ministérios e órgãos.</li></ul><p class=\"obs\"><b>Macete.</b> Se o cargo tiver vago, o Presidente passa a peixeira por decreto autônomo.</p><p class=\"obs\"><b>Exemplo.</b> É válido o decreto que manda priorizar o desembaraço alfandegário de medicamentos contra emergência sanitária. Trata só do funcionamento da administração.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Fica criado, por decreto, o Ministério da Juventude.</span> <b class=\"ok\">Certo:</b> Criar Ministério exige <b>lei</b>. <span class=\"fund\">Art. 88 da CF; Art. 48, XI, da CF</span></li><li><span class=\"err\">Os órgãos podem ser extintos por ato do Chefe do Executivo, e os cargos vagos somente por lei.</span> <b class=\"ok\">Certo:</b> É o contrário. O órgão é extinto por <b>lei</b>, e o cargo vago pode ser extinto por <b>decreto</b>. <span class=\"fund\">Art. 84, VI, \"b\", da CF; Art. 48, XI, da CF</span></li><li><span class=\"err\">Só podem ser extintos por ato do Executivo os cargos vagos há mais de cinco anos.</span> <b class=\"ok\">Certo:</b> Basta o cargo estar <b>vago</b>. A Constituição não exige tempo mínimo. <span class=\"fund\">Art. 84, VI, \"b\", da CF</span></li><li><span class=\"err\">Cargos e órgãos podem ser extintos por resolução ou portaria, pois não há aumento de despesa.</span> <b class=\"ok\">Certo:</b> O cargo vago é extinto por <b>decreto</b>, e o órgão é extinto por <b>lei</b>. <span class=\"fund\">Art. 84, VI, \"b\", da CF; Art. 48, XI, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Atribuições privativas: Congresso Nacional ou Senado"
+     },
+     "confere": "1341:12g3hl6",
+     "html": "<p><b>Regra: o controle dos atos do Presidente cabe ao Congresso Nacional</b></p><ul><li>Os tratados, as convenções e os atos internacionais estão sujeitos a <b>referendo do Congresso Nacional</b> (inciso VIII).</li><li>O Presidente remete mensagem e plano de governo ao Congresso na <b>abertura da sessão legislativa</b> (inciso XI).</li><li>O Presidente presta contas do exercício anterior ao Congresso todo ano, em até <b>60 dias</b> da abertura da sessão legislativa (inciso XXIV).</li><li>A declaração de guerra e a celebração da paz dependem de autorização ou referendo do Congresso (incisos XIX e XX).</li><li>O Presidente envia ao Congresso o plano plurianual, a LDO e o orçamento (inciso XXIII).</li><li>O Presidente propõe ao Congresso a decretação de calamidade pública de âmbito nacional (inciso XXVIII).</li></ul><p><b>Exceção: autoridades nomeadas após aprovação do Senado Federal (inciso XIV)</b></p><ul><li>Ministros do <b>STF</b> e dos <b>Tribunais Superiores</b>.</li><li>Governadores de Territórios.</li><li><b>Procurador-Geral da República</b>.</li><li>Presidente e diretores do <b>Banco Central</b>.</li><li>Outros servidores, quando determinado em lei.</li></ul><p class=\"obs\"><b>Cuidado.</b> O inciso XIV é o único do art. 84 que fala em aprovação do Senado. Mas o XV remete ao art. 73, que também a exige para o 1/3 dos Ministros do TCU escolhido pelo Presidente. E, no crime de responsabilidade, quem julga é o Senado (art. 86).</p><p><b>Outras atribuições cobradas</b></p><ul><li>O Presidente exerce a direção superior da administração federal <b>com o auxílio</b> dos Ministros de Estado.</li><li>O Presidente pode vetar o projeto de lei de forma <b>total ou parcial</b>.</li><li>O Presidente <b>decreta e executa</b> a intervenção federal.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os tratados celebrados pelo Presidente estão sujeitos a referendo do Senado Federal.</span> <b class=\"ok\">Certo:</b> Os tratados estão sujeitos a referendo do <b>Congresso Nacional</b>. <span class=\"fund\">Art. 84, VIII, da CF</span></li><li><span class=\"err\">O Presidente exerce a direção superior exclusivamente, sem auxílio dos Ministros de Estado.</span> <b class=\"ok\">Certo:</b> O Presidente a exerce <b>com o auxílio</b> dos Ministros de Estado. <span class=\"fund\">Art. 84, II, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Quem autoriza e quem julga"
+     },
+     "confere": "763:1e9lyb7",
+     "html": "<ul><li>A <b>Câmara dos Deputados</b> precisa autorizar o processo contra o Presidente, por <b>2/3</b> dos seus membros. Isso vale para o crime comum e para o de responsabilidade.</li><li>Depois da autorização, o <b>STF</b> julga o <b>crime comum</b>.</li><li>Depois da autorização, o <b>Senado Federal</b> julga o <b>crime de responsabilidade</b>.</li></ul><p class=\"obs\"><b>Macete.</b> RE-SE. <b>RE</b>sponsabilidade, <b>SE</b>nado.</p><p><b>Homicídio doloso praticado pelo Presidente</b></p><ul><li>O <b>STF</b> julga o Presidente, porque o homicídio é infração penal comum.</li><li>O júri não julga esse caso, porque o foro do Presidente está expresso na <b>Constituição Federal</b>.</li><li>O júri só prevalece sobre o foro previsto <b>exclusivamente na Constituição Estadual</b> (Súmula Vinculante 45).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Senado Federal ou o Congresso Nacional admite a acusação por dois terços.</span> <b class=\"ok\">Certo:</b> A <b>Câmara dos Deputados</b> admite a acusação, por dois terços. <span class=\"fund\">Art. 86, caput, da CF</span></li><li><span class=\"err\">O crime de responsabilidade do Presidente é julgado pelo STF ou pelo Congresso Nacional.</span> <b class=\"ok\">Certo:</b> Ele é julgado pelo <b>Senado Federal</b>. <span class=\"fund\">Art. 86, caput, da CF; Art. 52, I, da CF</span></li><li><span class=\"err\">O Presidente que comete homicídio doloso é julgado pelo Tribunal do Júri.</span> <b class=\"ok\">Certo:</b> Ele é julgado pelo <b>STF</b>. <span class=\"fund\">Art. 86, caput, da CF; Art. 102, I, \"b\", da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Crimes de responsabilidade do Presidente"
+     },
+     "confere": "576:1x2x2o1",
+     "html": "<p><b>São crimes de responsabilidade os atos que atentem contra a Constituição e, especialmente, contra</b></p><ul><li>A <b>existência</b> da União.</li><li>A <b>lei orçamentária</b>.</li><li>A <b>segurança interna</b> do País.</li><li>A <b>probidade</b> na administração.</li><li>O <b>exercício dos direitos</b> políticos, individuais e sociais.</li><li>O <b>cumprimento</b> das leis e das decisões judiciais.</li><li>O <b>livre exercício</b> do Legislativo, do Judiciário, do Ministério Público e dos Poderes das unidades da Federação.</li></ul><p class=\"obs\"><b>Macete.</b> EXISTE LEI SEGURA PRO EX CUMPADRE LIVRE, na mesma ordem da lista acima.</p><p class=\"obs\"><b>Na banca.</b> O rol é exemplificativo.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Atentar contra a lei orçamentária é infração penal comum, julgada pelo STF.</span> <b class=\"ok\">Certo:</b> Esse ato é <b>crime de responsabilidade</b>, julgado pelo <b>Senado</b>. <span class=\"fund\">Art. 85, VI, da CF; Art. 86, caput, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Suspensão das funções e prazo de 180 dias"
+     },
+     "confere": "667:3ceyox",
+     "html": "<ul><li>No <b>crime comum</b>, o Presidente fica suspenso das funções quando o STF <b>recebe a denúncia ou a queixa-crime</b>.</li><li>No <b>crime de responsabilidade</b>, ele fica suspenso depois que o Senado <b>instaura o processo</b>.</li><li>Se passarem <b>180 dias</b> sem julgamento, o Presidente <b>volta ao cargo</b>, e o processo <b>continua</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O afastamento do Presidente cessa após cento e vinte dias sem julgamento.</span> <b class=\"ok\">Certo:</b> O afastamento cessa após <b>180 dias</b>. <span class=\"fund\">Art. 86, § 2º, da CF</span></li><li><span class=\"err\">O Presidente só é suspenso após decisão transitada em julgado.</span> <b class=\"ok\">Certo:</b> Ele é suspenso com o <b>recebimento da denúncia</b> pelo STF ou com a <b>instauração do processo</b> no Senado. <span class=\"fund\">Art. 86, § 1º, da CF</span></li><li><span class=\"err\">O afastamento dura até a conclusão do processo.</span> <b class=\"ok\">Certo:</b> O afastamento cessa em <b>180 dias</b>, e o processo continua. <span class=\"fund\">Art. 86, § 2º, da CF</span></li><li><span class=\"err\">O Presidente só é suspenso se o julgamento não terminar em 180 dias.</span> <b class=\"ok\">Certo:</b> A suspensão vem <b>antes</b>. Os 180 dias marcam o <b>fim</b> dela. <span class=\"fund\">Art. 86, §§ 1º e 2º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Órgãos do Poder Judiciário, sede"
+     },
+     "confere": "899:4uw42m",
+     "html": "<p><b>São órgãos do Poder Judiciário</b></p><ul><li><b>STF</b>, <b>CNJ</b>, <b>STJ</b> e <b>TST</b>.</li><li><b>TRFs</b> e Juízes Federais.</li><li>Tribunais e Juízes <b>do Trabalho</b>, <b>Eleitorais</b> e <b>Militares</b>.</li><li>Tribunais e Juízes <b>dos Estados e do DF</b>.</li></ul><p><b>Não são órgãos do Poder Judiciário</b></p><ul><li>O MP, a Defensoria Pública e a AGU são <b>funções essenciais à Justiça</b>, e não órgãos do Judiciário. O mesmo vale para o PGR e para o CNMP.</li></ul><p><b>Situação especial do CNJ</b></p><ul><li>O CNJ é órgão do Judiciário, mas <b>não exerce jurisdição</b>. Ele faz o controle <b>administrativo e financeiro</b>.</li></ul><p><b>Sede e jurisdição</b></p><ul><li>O STF, o <b>CNJ</b> e os Tribunais Superiores têm <b>sede na Capital Federal</b>.</li><li>Só o <b>STF e os Tribunais Superiores</b> têm <b>jurisdição em todo o território nacional</b>. O CNJ fica de fora, porque não tem jurisdição.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Apenas o CNJ não é órgão do Judiciário.</span> <b class=\"ok\">Certo:</b> O CNJ <b>é órgão</b> do Judiciário. <span class=\"fund\">Art. 92, I-A, da CF</span></li><li><span class=\"err\">O CNJ não tem sede na Capital Federal.</span> <b class=\"ok\">Certo:</b> O CNJ <b>tem</b> sede na Capital Federal, como o STF e os Tribunais Superiores. <span class=\"fund\">Art. 92, § 1º, da CF</span></li><li><span class=\"err\">O STF, o CNJ e os Tribunais Superiores têm jurisdição em todo o território nacional.</span> <b class=\"ok\">Certo:</b> Só o <b>STF e os Tribunais Superiores</b> têm essa jurisdição. O CNJ não exerce jurisdição. <span class=\"fund\">Art. 92, § 2º, da CF</span></li><li><span class=\"err\">O STF e os Tribunais Superiores têm jurisdição exclusivamente na Capital Federal.</span> <b class=\"ok\">Certo:</b> Na Capital Federal está a <b>sede</b> deles. A jurisdição é em todo o território nacional. <span class=\"fund\">Art. 92, §§ 1º e 2º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Estatuto da Magistratura"
+     },
+     "confere": "1569:l56kme",
+     "html": "<ul><li>O Estatuto da Magistratura é aprovado por <b>lei complementar</b>, de iniciativa do <b>STF</b>.</li></ul><p><b>Ingresso na carreira</b></p><ul><li>O cargo inicial é o de <b>juiz substituto</b>.</li><li>O ingresso depende de concurso de provas e títulos, com participação da <b>OAB em todas as fases</b>.</li><li>O candidato deve ser bacharel em direito com no mínimo <b>3 anos de atividade jurídica</b>. Ele não precisa estar inscrito na OAB.</li></ul><p class=\"obs\"><b>Mnemônico.</b> 3 anos para entrar e 3 de quarentena para sair.</p><p><b>Promoção de uma entrância para outra</b></p><ul><li>A promoção ocorre por antiguidade e por merecimento, <b>alternadamente</b>.</li><li>É <b>obrigatória</b> a promoção do juiz que figurar <b>3 vezes consecutivas ou 5 alternadas</b> em lista de merecimento.</li><li>Para ser promovido por merecimento, o juiz precisa de <b>2 anos</b> de exercício na entrância e deve estar na <b>primeira quinta parte</b> da lista de antiguidade. Essa exigência cai se ninguém com esses requisitos aceitar o lugar.</li><li>Na promoção por antiguidade, o tribunal só pode recusar o juiz mais antigo pelo voto fundamentado de <b>2/3</b> dos membros.</li><li><b>Não é promovido</b> o juiz que retém autos além do prazo sem justificativa.</li></ul><p><b>Acesso aos tribunais de 2º grau</b></p><ul><li>O acesso também ocorre por antiguidade e merecimento, <b>alternadamente</b>. Se a última vaga foi por merecimento, a próxima é por antiguidade.</li></ul><p><b>Quóruns e decisões</b></p><ul><li>O juiz só pode ser removido ou posto em disponibilidade por interesse público pelo voto da <b>maioria absoluta</b> do tribunal ou do CNJ, com ampla defesa.</li><li>As decisões administrativas dos tribunais são motivadas e tomadas em <b>sessão pública</b>.</li><li>As decisões disciplinares exigem o voto da <b>maioria absoluta</b>.</li><li>O quórum de <b>2/3</b> serve <b>só</b> para recusar o juiz mais antigo.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A promoção é obrigatória para o juiz que figure 2 vezes consecutivas ou 3 alternadas em lista de merecimento.</span> <b class=\"ok\">Certo:</b> Ela é obrigatória com <b>3 vezes consecutivas ou 5 alternadas</b>. <span class=\"fund\">Art. 93, II, \"a\", da CF</span></li><li><span class=\"err\">A promoção por merecimento exige 3 anos de exercício na entrância.</span> <b class=\"ok\">Certo:</b> Ela exige <b>2 anos</b> de exercício na entrância. <span class=\"fund\">Art. 93, II, \"b\", da CF</span></li><li><span class=\"err\">O juiz deve estar na primeira terça parte da lista de antiguidade.</span> <b class=\"ok\">Certo:</b> Ele deve estar na primeira <b>quinta parte</b> da lista. <span class=\"fund\">Art. 93, II, \"b\", da CF</span></li><li><span class=\"err\">As decisões administrativas dos tribunais são tomadas em sessão secreta.</span> <b class=\"ok\">Certo:</b> Elas são tomadas em sessão <b>pública</b>. <span class=\"fund\">Art. 93, X, da CF</span></li><li><span class=\"err\">As decisões disciplinares dos tribunais exigem 2/3 dos votos.</span> <b class=\"ok\">Certo:</b> Elas exigem <b>maioria absoluta</b>. O quórum de 2/3 serve só para recusar o juiz mais antigo. <span class=\"fund\">Art. 93, X, da CF; Art. 93, II, \"d\", da CF</span></li><li><span class=\"err\">O Estatuto da Magistratura é lei ordinária.</span> <b class=\"ok\">Certo:</b> O Estatuto da Magistratura é <b>lei complementar</b>. <span class=\"fund\">Art. 93, caput, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Leitura contraposta do STF e do STJ"
+     },
+     "confere": "1546:dmeub3",
+     "html": "<p>Quase todas as competências existem nos dois tribunais. O que muda é quem é a parte ou a autoridade.</p><p><b>Três diferenças para guardar</b></p><ul><li><b class=\"pista\">ADI:</b> o STF julga a ADI <b>LAFE</b>, contra <b>L</b>ei ou <b>A</b>to <b>F</b>ederal ou <b>E</b>stadual. O STJ não julga ADI. Ele só aprecia a inconstitucionalidade de forma <b>incidental</b>, como fundamento do pedido.</li><li><b class=\"pista\">Estado estrangeiro:</b> o STF julga <b>desde o início</b> a causa contra a União, os Estados, o DF ou os Territórios. O STJ julga só o <b>recurso ordinário</b> da causa contra <b>Município</b> ou <b>pessoa residente ou domiciliada no País</b>.</li><li><b class=\"pista\">CNJ, CNMP e magistratura:</b> o <b>STF</b> julga as ações contra o CNJ e o CNMP. Ele também julga a ação em que todos os magistrados sejam direta ou indiretamente interessados.</li></ul><p class=\"obs\"><b>Dica de estudo.</b> Não dá para decorar lendo o art. 102 e o art. 105 em sequência. Vale a leitura contraposta, em colunas.</p><table class=\"esq\"><tbody><tr><td>Tema</td><td>STF (Art. 102)</td><td>STJ (Art. 105)</td></tr><tr><td>ADI</td><td>Julga desde o início: lei ou ato normativo <b>federal ou estadual</b></td><td>Não julga; só controle incidental</td></tr><tr><td>Estado estrangeiro ou organismo internacional</td><td>Julga desde o início: contra <b>União, Estado, DF ou Território</b></td><td>Julga o recurso ordinário: contra <b>Município ou pessoa residente ou domiciliada no País</b></td></tr><tr><td>CNJ, CNMP e magistratura</td><td>Ações contra CNJ e CNMP; interesse de <b>todos</b> os magistrados ou de <b>mais da metade</b> do tribunal de origem</td><td>Não julga</td></tr><tr><td>MS e HD, conforme o autor do ato</td><td>Presidente, PGR, Mesas da Câmara e do Senado, TCU e o próprio STF</td><td>Ministro de Estado, Comandantes das Forças e o próprio STJ</td></tr><tr><td>HC, conforme quem está preso ou ameaçado (paciente)</td><td>Presidente, PGR, Ministro de Estado, Comandante, membro de Tribunal Superior ou do TCU</td><td>Governador, membro de TJ, TRF, TRT, TRE ou TCE</td></tr><tr><td>HC, conforme quem prendeu ou ameaça (coator)</td><td>Tribunal Superior</td><td>Ministro de Estado, Comandante, Governador e tribunal sujeito ao STJ</td></tr><tr><td>Conflito com lei federal</td><td><b>Lei</b> local contra lei federal: recurso extraordinário</td><td><b>Ato</b> de governo local contra lei federal: recurso especial</td></tr><tr><td>Conflitos</td><td>Entre STJ e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal</td><td>Entre tribunais (ressalvado o STF) e conflitos de <b>atribuições</b> entre autoridades administrativas e judiciárias da União</td></tr><tr><td>Sentença estrangeira</td><td>Não</td><td>Homologação e exequatur às cartas rogatórias</td></tr></tbody></table>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Mandado de segurança, habeas data e habeas corpus"
+     },
+     "confere": "1036:1jgpjp3",
+     "html": "<p><b>Mandado de segurança e habeas data: veja quem praticou o ato</b></p><ul><li>O <b>STF</b> julga os atos de <b>2 autoridades</b> (Presidente e PGR), de <b>2 Mesas</b> (Câmara e Senado) e de <b>2 tribunais</b> (TCU e STF).</li><li>O <b>STJ</b> julga os atos de <b>Ministro de Estado</b>, dos <b>Comandantes</b> do Exército, da Marinha e da Aeronáutica e do próprio <b>STJ</b>.</li><li>O <b>TJ</b> julga os atos do <b>Governador</b>.</li></ul><p class=\"obs\"><b>Lógica.</b> No mandado de segurança, no habeas data e no mandado de injunção, a instância fica mais ou menos no mesmo nível da autoridade.</p><p><b>Habeas corpus: veja quem é o paciente e quem é o coator</b></p><p>Paciente é quem está preso ou ameaçado de prisão. Coator é quem prendeu ou ameaça prender.</p><ul><li>O <b>STF</b> julga o habeas corpus quando o <b>paciente</b> é o Presidente, o PGR, Ministro de Estado, Comandante do Exército, da Marinha ou da Aeronáutica, membro dos Tribunais Superiores ou do TCU, ou chefe de <b>missão diplomática permanente</b>.</li><li>O <b>STF</b> também julga quando o <b>coator</b> é <b>Tribunal Superior</b>.</li><li>O <b>STJ</b> julga quando o <b>coator ou o paciente</b> é Governador ou membro de TRT, TRF, TRE, TJ ou TCE.</li><li>O <b>STJ</b> também julga quando o <b>coator</b> é <b>Ministro de Estado ou Comandante</b> das Forças, ressalvada a competência da Justiça Eleitoral.</li><li>O <b>TJ</b> julga quando o coator é Secretário de Estado.</li></ul><p class=\"obs\"><b>Não confundir.</b> Ministro de Estado como <b>paciente</b> leva o habeas corpus ao STF. Ministro de Estado como <b>coator</b> leva o habeas corpus ao STJ (art. 105, I, \"c\").</p><p class=\"obs\"><b>Lógica.</b> No habeas corpus, a instância fica acima de quem é parte ou, se isso não for possível, no mesmo nível.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O mandado de segurança contra ato de Ministro de Estado é julgado pelo STF.</span> <b class=\"ok\">Certo:</b> Ele é julgado pelo <b>STJ</b>. <span class=\"fund\">Art. 105, I, \"b\", da CF</span></li><li><span class=\"err\">O habeas data contra ato de Comandante das Forças é julgado pelo STF.</span> <b class=\"ok\">Certo:</b> Ele é julgado pelo <b>STJ</b>. <span class=\"fund\">Art. 105, I, \"b\", da CF</span></li><li><span class=\"err\">O habeas corpus em que o paciente é Ministro de Estado é julgado pelo STJ.</span> <b class=\"ok\">Certo:</b> Ele é julgado pelo <b>STF</b>. <span class=\"fund\">Art. 102, I, \"d\", da CF</span></li><li><span class=\"err\">O mandado de segurança contra ato do Comandante do Exército não é da competência do STJ.</span> <b class=\"ok\">Certo:</b> Ele <b>é julgado pelo STJ</b>. <span class=\"fund\">Art. 105, I, \"b\", da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Recursos ordinário, extraordinário e especial"
+     },
+     "confere": "654:17nmui5",
+     "html": "<p><b>Recurso extraordinário ou recurso especial</b></p><ul><li>Se a decisão considerou válida <b>lei local</b> contestada em face de lei federal, cabe <b>recurso extraordinário</b> ao STF. O problema é de divisão de competências na Federação (art. 102).</li><li>Se a decisão considerou válido <b>ato de governo local</b> contestado em face de lei federal, cabe <b>recurso especial</b> ao STJ. O problema é de legalidade (art. 105).</li><li>A expressão \"única ou última instância\" costuma indicar recurso <b>extraordinário</b> (STF) ou <b>especial</b> (STJ).</li></ul><p><b>Recurso ordinário ao STF</b></p><ul><li>Cabe contra a decisão que <b>nega</b> habeas corpus, mandado de segurança, habeas data ou mandado de injunção decididos em <b>única instância</b> pelos <b>Tribunais Superiores</b>.</li></ul><p><b>Recurso ordinário ao STJ</b></p><ul><li>Cabe contra a decisão que <b>nega habeas corpus</b> decidido em <b>única ou última instância</b> pelos TRFs ou pelos TJs.</li><li>Cabe contra a decisão que <b>nega mandado de segurança</b> decidido em <b>única instância</b> pelos TRFs ou pelos TJs.</li><li>Cabe na causa entre Estado estrangeiro ou organismo internacional e <b>Município ou pessoa residente ou domiciliada no País</b>.</li></ul><p><b>Habeas corpus originário e recurso ordinário em habeas corpus</b></p><ul><li>O habeas corpus impetrado <b>direto no STF</b> é <b>originário</b>.</li><li>O pedido apresentado ao STF depois do julgamento em instância inferior é <b>recurso ordinário</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> Julgar a inconstitucionalidade de ato normativo estadual é do STF.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Outras competências originárias"
+     },
+     "confere": "772:61vsm6",
+     "html": "<p><b>O STF julga</b></p><ul><li>As ações contra o <b>CNJ</b> e o <b>CNMP</b>.</li><li>A ação em que <b>todos</b> os membros da magistratura sejam interessados.</li><li>A ação em que <b>mais da metade</b> dos membros do tribunal de origem estejam impedidos ou sejam interessados.</li><li>Os conflitos de competência entre o STJ e quaisquer tribunais, entre <b>Tribunais Superiores</b>, ou entre estes e qualquer outro tribunal.</li></ul><p><b>O STJ julga</b></p><ul><li>Os <b>conflitos de atribuições</b> entre autoridades administrativas e judiciárias da União.</li><li>A <b>homologação de sentença estrangeira</b> e a concessão de exequatur, que é a ordem para cumprir carta rogatória.</li></ul><p><b>Crime político</b></p><ul><li>Os <b>juízes federais</b> julgam o crime político em 1º grau. O recurso ordinário vai direto ao <b>STF</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O STF julga a ação se dois terços dos membros do tribunal de origem estiverem impedidos.</span> <b class=\"ok\">Certo:</b> Basta que esteja impedida <b>mais da metade</b> dos membros. <span class=\"fund\">Art. 102, I, \"n\", da CF</span></li><li><span class=\"err\">O STJ julga as ações contra o CNJ.</span> <b class=\"ok\">Certo:</b> O <b>STF</b> julga as ações contra o CNJ. <span class=\"fund\">Art. 102, I, \"r\", da CF</span></li><li><span class=\"err\">O STJ julga a extradição e o litígio entre Estado estrangeiro e a União.</span> <b class=\"ok\">Certo:</b> O <b>STF</b> julga os dois. <span class=\"fund\">Art. 102, I, \"e\" e \"g\", da CF</span></li><li><span class=\"err\">O STF julga o conflito de atribuições entre autoridades administrativas e judiciárias da União.</span> <b class=\"ok\">Certo:</b> O <b>STJ</b> julga esse conflito. <span class=\"fund\">Art. 105, I, \"g\", da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Súmula vinculante (Art. 103-A)"
+     },
+     "confere": "481:pjbplx",
+     "html": "<ul><li>O STF aprova a súmula vinculante <b>de ofício ou por provocação</b>, pelo voto de <b>dois terços</b> dos seus membros.</li><li>A súmula depende de reiteradas decisões sobre matéria <b>constitucional</b>.</li><li>Ela vincula os demais órgãos do <b>Judiciário</b> e a <b>administração direta e indireta</b> federal, estadual e municipal.</li><li>Ela <b>não vincula</b> o Poder Legislativo na função de legislar.</li><li>Se um ato administrativo ou uma decisão judicial contrariar a súmula, cabe <b>reclamação</b> ao STF.</li></ul><p><b>Quem pode propor a edição, a revisão ou o cancelamento (Lei 11.417, art. 3º)</b></p><ul><li>Podem propor todos os legitimados da ADI.</li><li>A Lei 11.417 inclui também o <b>Defensor Público-Geral da União</b> e os <b>Tribunais</b>: Superiores, TJs, TRFs, TRTs, TREs e Tribunais Militares.</li><li>O <b>Município</b> pode propor só no curso de processo em que seja <b>parte</b>. Isso <b>não suspende</b> o processo.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Basta a maioria absoluta do STF para aprovar súmula vinculante.</span> <b class=\"ok\">Certo:</b> São necessários <b>dois terços</b> dos membros do STF. <span class=\"fund\">Art. 103-A, caput, da CF</span></li><li><span class=\"err\">A súmula vinculante não vincula a administração pública.</span> <b class=\"ok\">Certo:</b> Ela <b>vincula</b> a administração direta e a indireta. <span class=\"fund\">Art. 103-A, caput, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conselho Nacional de Justiça: composição"
+     },
+     "confere": "1798:dnpilg",
+     "html": "<p><b>Composição: 15 membros, mandato de 2 anos, admitida 1 recondução</b></p><ul><li><b class=\"pista\">Vagas ligadas ao STF (3):</b> o <b>Presidente do STF</b>, que preside o CNJ, 1 desembargador de Tribunal de Justiça e 1 juiz de direito.</li><li><b class=\"pista\">Vagas ligadas ao STJ (3):</b> 1 Ministro do STJ, que é o <b>Corregedor</b>, 1 juiz de TRF e 1 juiz federal.</li><li><b class=\"pista\">Vagas ligadas ao TST (3):</b> 1 Ministro do TST, 1 desembargador de TRT e 1 juiz do trabalho.</li><li><b class=\"pista\">Vagas do Ministério Público (2):</b> um membro do <b>MPU</b> e um do <b>MPE</b>.</li><li><b class=\"pista\">Vagas de advogados (2):</b> indicados pelo Conselho Federal da <b>OAB</b>, e não pela seccional.</li><li><b class=\"pista\">Vagas de cidadãos (2):</b> pessoas de notável saber jurídico e reputação ilibada, <b>uma indicada pela Câmara e outra pelo Senado</b>.</li><li>O Presidente da República nomeia os membros depois da aprovação pela <b>maioria absoluta do Senado</b>. A exceção é o Presidente do STF, que não passa por essa escolha (art. 103-B, § 2º).</li><li>A Constituição <b>não exige</b> que o membro do CNJ seja brasileiro nato.</li></ul><p><b>Relatórios</b></p><ul><li>O relatório <b>EST</b>atístico sobre processos e sentenças é sem<b>EST</b>ral. Ele trata só do Poder Judiciário, sem o MP.</li><li>O relatório de providênci<b>A</b>s é <b>A</b>nual.</li></ul><p><b>Reclamações e disciplina</b></p><ul><li>O CNJ recebe reclamações contra membros ou órgãos do Judiciário, inclusive <b>serventias e cartórios</b>. Os tribunais mantêm a própria competência disciplinar.</li><li>O CNJ pode <b>avocar</b> processos disciplinares, determinar a remoção ou a disponibilidade e aplicar sanções administrativas.</li><li>O CNJ revê, <b>de ofício ou mediante provocação</b>, processos disciplinares julgados há <b>menos de 1 ano</b>.</li><li>O CNJ comunica ao <b>Ministério Público</b> os crimes contra a administração pública e os casos de abuso de autoridade.</li></ul><p><b>Ouvidorias de justiça</b></p><ul><li>A <b>União</b> cria as ouvidorias.</li><li>Elas recebem reclamações e denúncias contra membros ou órgãos do Judiciário e <b>representam diretamente ao CNJ</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O CNJ tem 11 membros.</span> <b class=\"ok\">Certo:</b> O CNJ tem <b>15</b> membros. <span class=\"fund\">Art. 103-B, caput, da CF</span></li><li><span class=\"err\">O CNJ tem 1 advogado.</span> <b class=\"ok\">Certo:</b> O CNJ tem <b>2</b> advogados. <span class=\"fund\">Art. 103-B, XII, da CF</span></li><li><span class=\"err\">O mandato dos membros do CNJ é de 4 anos.</span> <b class=\"ok\">Certo:</b> O mandato é de <b>2 anos</b>. <span class=\"fund\">Art. 103-B, caput, da CF</span></li><li><span class=\"err\">É proibida a recondução dos membros do CNJ.</span> <b class=\"ok\">Certo:</b> É admitida <b>1 recondução</b>. <span class=\"fund\">Art. 103-B, caput, da CF</span></li><li><span class=\"err\">O relatório estatístico do CNJ é anual.</span> <b class=\"ok\">Certo:</b> O relatório estatístico é <b>semestral</b>. Anual é o relatório de providências. <span class=\"fund\">Art. 103-B, § 4º, VI e VII, da CF</span></li><li><span class=\"err\">O relatório estatístico do CNJ abrange o Ministério Público.</span> <b class=\"ok\">Certo:</b> Ele abrange só o <b>Poder Judiciário</b>. <span class=\"fund\">Art. 103-B, § 4º, VI, da CF</span></li><li><span class=\"err\">O CNJ só revê processos disciplinares mediante provocação.</span> <b class=\"ok\">Certo:</b> O CNJ também pode revê-los <b>de ofício</b>. <span class=\"fund\">Art. 103-B, § 4º, V, da CF</span></li><li><span class=\"err\">Os cidadãos são indicados pelo Presidente do STF ou do Congresso.</span> <b class=\"ok\">Certo:</b> Um é indicado pela <b>Câmara</b> e outro pelo <b>Senado</b>. <span class=\"fund\">Art. 103-B, XIII, da CF</span></li><li><span class=\"err\">Os advogados são indicados pela OAB do Estado.</span> <b class=\"ok\">Certo:</b> Eles são indicados pelo <b>Conselho Federal</b> da OAB. <span class=\"fund\">Art. 103-B, XII, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Competência do CNJ e representação nos CEJUSCs"
+     },
+     "confere": "98:1pwv7og",
+     "html": "<ul><li>CEJUSC é o centro judiciário em que se fazem as sessões de conciliação e de mediação.</li><li>O CNJ previu que a parte <b>pode</b> ir ao CEJUSC sem advogado nem defensor público. Para o STF, essa norma é <b>constitucional</b> (ADI 6.324).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Juízes federais: crimes contra a organização"
+     },
+     "confere": "825:16jjbmu",
+     "html": "<p><b>O que a Justiça Federal julga</b></p><ul><li>Os crimes cometidos <b>a bordo de navio ou aeronave</b>, ressalvada a competência da <b>Justiça Militar</b>.</li><li>As causas entre Estado estrangeiro ou organismo internacional e <b>Município</b> ou pessoa residente no País. O recurso ordinário vai ao <b>STJ</b>.</li><li>Os <b>crimes contra a organização do trabalho</b>. A Justiça do Trabalho <b>não julga crimes</b>, nem os que decorrem da relação de trabalho.</li><li>O mandado de segurança e o habeas corpus contra ato de <b>juiz federal</b> são julgados pelo <b>TRF</b>, e não por outro juiz federal.</li></ul><p><b>Incidente de deslocamento de competência</b></p><p>Esse incidente leva o processo ou o inquérito para a <b>Justiça Federal</b>.</p><ul><li>Ele cabe em caso de <b>grave violação de direitos humanos</b>, para assegurar o cumprimento de tratados.</li><li>Só o <b>PGR</b> pode suscitá-lo, em qualquer fase do inquérito ou do processo.</li><li>O <b>STJ</b> julga o incidente.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O juiz federal ou o Presidente do TRF suscita o incidente de deslocamento.</span> <b class=\"ok\">Certo:</b> Só o <b>PGR</b> pode suscitar o incidente. <span class=\"fund\">Art. 109, § 5º, da CF</span></li><li><span class=\"err\">O STF julga o incidente de deslocamento de competência.</span> <b class=\"ok\">Certo:</b> O <b>STJ</b> julga o incidente. <span class=\"fund\">Art. 109, § 5º, da CF</span></li></ul></div><p class=\"obs\"><b>Macete RIFA.</b> A União não litiga na Justiça Federal em <b>R</b>ecuperação judicial, <b>I</b>nsolvência civil, <b>F</b>alência e <b>A</b>cidente de trabalho.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Órgãos da Justiça do Trabalho, ENAMAT"
+     },
+     "confere": "980:1ldmmgk",
+     "html": "<ul><li>São órgãos da Justiça do Trabalho o TST, os TRTs e os Juízes do Trabalho.</li><li>Nas Varas do Trabalho, a jurisdição é exercida por <b>juiz singular</b>.</li><li>Na comarca sem vara do trabalho, a lei pode atribuir a jurisdição trabalhista ao <b>juiz de direito</b>. O recurso vai para o <b>TRT</b> (art. 112).</li><li>O TST julga desde o início a <b>reclamação</b> que busca preservar a sua competência e garantir a autoridade de suas decisões.</li></ul><p><b>O que funciona junto ao TST</b></p><ul><li>A <b>ENAMAT</b> regulamenta os <b>cursos oficiais</b> para ingresso e promoção na carreira.</li><li>O <b>CSJT</b> faz a supervisão <b>administrativa, orçamentária, financeira e patrimonial</b> da Justiça do Trabalho de 1º e 2º graus. Ele é o órgão central do sistema, e suas decisões têm <b>efeito vinculante</b>.</li><li>O CSJT funciona junto ao TST, mas <b>não é órgão</b> da Justiça do Trabalho.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O CSJT é órgão da Justiça do Trabalho.</span> <b class=\"ok\">Certo:</b> O CSJT <b>não é</b> órgão da Justiça do Trabalho. Ele funciona junto ao TST. <span class=\"fund\">Art. 111 da CF; Art. 111-A, § 2º, II, da CF</span></li><li><span class=\"err\">O nome é Conselho Superior da Justiça ou Conselho Nacional da Justiça do Trabalho.</span> <b class=\"ok\">Certo:</b> O nome é Conselho <b>Superior</b> da Justiça <b>do Trabalho</b>. <span class=\"fund\">Art. 111-A, § 2º, II, da CF</span></li><li><span class=\"err\">A ENAMAT faz a supervisão administrativa, e o CSJT cuida dos cursos.</span> <b class=\"ok\">Certo:</b> O <b>CSJT</b> faz a supervisão, e a <b>ENAMAT</b> cuida dos cursos. <span class=\"fund\">Art. 111-A, § 2º, I e II, da CF</span></li><li><span class=\"err\">O próprio TST exerce a supervisão administrativa e financeira da Justiça do Trabalho.</span> <b class=\"ok\">Certo:</b> O <b>CSJT</b> exerce essa supervisão. <span class=\"fund\">Art. 111-A, § 2º, II, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Composição do TST e dos TRTs"
+     },
+     "confere": "1242:1a1nebl",
+     "html": "<p><b>Números para decorar: idade mínima, idade máxima e quantidade</b></p><ul><li>No TRT, os números são <b>30 / 70 / 7</b>.</li><li>No TST, os números são <b>35 / 70 / 27</b>.</li></ul><table class=\"esq\"><tbody><tr><td></td><td>TRT (Art. 115)</td><td>TST (Art. 111-A)</td></tr><tr><td>Idade</td><td>Mais de <b>30</b> e menos de <b>70</b></td><td>Mais de <b>35</b> e menos de <b>70</b></td></tr><tr><td>Composição</td><td>No <b>mínimo 7</b> juízes, recrutados quando possível na região</td><td><b>27</b> Ministros (Trinta Sem Três)</td></tr><tr><td>Nomeação</td><td>Presidente da República, <b>sem</b> aprovação do Senado</td><td>Presidente da República após <b>maioria absoluta do Senado</b></td></tr><tr><td>Quinto constitucional</td><td>Advogados e membros do <b>MPT</b> com mais de 10 anos</td><td>Advogados e membros do <b>MPT</b> com mais de 10 anos</td></tr><tr><td>Demais vagas</td><td>Juízes do trabalho promovidos por antiguidade e merecimento, alternadamente</td><td>Juízes de TRT da magistratura de carreira, indicados pelo próprio TST</td></tr></tbody></table><p><b>Pontos que confundem</b></p><ul><li>O quinto do TST e o do TRT são só para o membro do <b>MPT</b>. O membro do MPF <b>não</b> entra.</li><li>A idade máxima de 65 anos é a regra <b>antiga</b>. Desde a EC 122/2022, a idade máxima é menos de 70 anos.</li><li>Têm quinto constitucional o TJ, o TRF, o TST, o TRT e o TJDFT.</li><li>O STJ não tem quinto. Ele tem <b>terço</b>, com 33 Ministros.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O candidato com 33 ou 34 anos pode ser Ministro do TST.</span> <b class=\"ok\">Certo:</b> Ele precisa ter <b>mais de 35 anos</b>. <span class=\"fund\">Art. 111-A, caput, da CF</span></li><li><span class=\"err\">O TRT tem no máximo 7 juízes, ou no mínimo 11.</span> <b class=\"ok\">Certo:</b> O TRT tem <b>no mínimo 7</b> juízes. <span class=\"fund\">Art. 115, caput, da CF</span></li><li><span class=\"err\">O Presidente do TST ou o do STF nomeia os membros do TST e dos TRTs.</span> <b class=\"ok\">Certo:</b> O <b>Presidente da República</b> nomeia os membros dos dois tribunais. <span class=\"fund\">Art. 111-A, caput, da CF; Art. 115, caput, da CF</span></li><li><span class=\"err\">Um terço das vagas é reservado a advogados e membros do MPT.</span> <b class=\"ok\">Certo:</b> A reserva é de <b>um quinto</b> das vagas. <span class=\"fund\">Art. 111-A, I, da CF; Art. 115, I, da CF</span></li><li><span class=\"err\">O advogado e o membro do MPT precisam de 5 ou de 15 anos de atividade.</span> <b class=\"ok\">Certo:</b> Eles precisam de <b>mais de 10 anos</b> de atividade. <span class=\"fund\">Art. 111-A, I, da CF; Art. 115, I, da CF</span></li><li><span class=\"err\">O nome é aprovado por maioria simples, da Câmara ou do Congresso.</span> <b class=\"ok\">Certo:</b> A aprovação é por <b>maioria absoluta do Senado</b> e só existe para o TST. <span class=\"fund\">Art. 111-A, caput, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Justiça itinerante e funcionamento descentralizado"
+     },
+     "confere": "590:wb5x5h",
+     "html": "<ul><li>Os TRTs <b>devem</b> instalar a <b>justiça itinerante</b>, com audiências e demais funções nos limites da sua jurisdição. Ela é <b>obrigatória</b>.</li><li>A justiça itinerante funciona em <b>equipamentos públicos e comunitários</b> (pensa nos ônibus da justiça itinerante).</li><li>Os TRTs <b>podem</b> funcionar de forma <b>descentralizada</b>, em <b>Câmaras Regionais</b>. Isso é <b>facultativo</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A justiça itinerante constitui Câmaras Regionais.</span> <b class=\"ok\">Certo:</b> A justiça itinerante usa <b>equipamentos públicos e comunitários</b>. <span class=\"fund\">Art. 115, § 1º, da CF</span></li><li><span class=\"err\">O funcionamento descentralizado serve-se de equipamentos públicos e comunitários.</span> <b class=\"ok\">Certo:</b> O funcionamento descentralizado constitui <b>Câmaras Regionais</b>. <span class=\"fund\">Art. 115, § 2º, da CF</span></li><li><span class=\"err\">Os TRTs \"deverão\" funcionar descentralizadamente.</span> <b class=\"ok\">Certo:</b> Os TRTs <b>poderão</b> funcionar descentralizadamente. <span class=\"fund\">Art. 115, § 2º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência da Justiça do Trabalho"
+     },
+     "confere": "1639:1pwp2w",
+     "html": "<p><b>Ações individuais que a Justiça do Trabalho julga</b></p><ul><li>As ações da <b>relação de trabalho</b>, inclusive com <b>entes de direito público externo</b> e com a administração <b>direta e indireta</b> de todos os entes.</li><li>As ações de <b>dano moral ou patrimonial</b> decorrente da relação de trabalho.</li><li>O <b>mandado de segurança, o habeas corpus e o habeas data</b>, quando o ato questionado envolver matéria sujeita à sua jurisdição.</li><li>As ações sobre <b>penalidades administrativas</b> impostas aos empregadores pela <b>fiscalização do trabalho</b>.</li><li>A <b>execução de ofício</b> das contribuições sociais das sentenças que proferir e dos acordos que homologar (Súmula Vinculante 53).</li></ul><p><b>Sindicato e greve</b></p><ul><li>As ações sobre <b>representação sindical</b> entre sindicatos, entre sindicatos e trabalhadores, e entre sindicatos e empregadores.</li><li>As ações que envolvem o <b>direito de greve</b>. Isso inclui a <b>ação possessória</b> ligada à greve dos trabalhadores da iniciativa privada (Súmula Vinculante 23).</li><li>Na greve em atividade essencial, com possível lesão ao interesse público, o <b>MPT</b> pode ajuizar o dissídio coletivo. A <b>Justiça do Trabalho decide</b>.</li></ul><p><b>Negociação coletiva</b></p><ul><li>Se a negociação coletiva não der certo, as partes <b>podem</b> escolher árbitros.</li><li>Se uma parte recusar a negociação ou a arbitragem, as duas <b>podem</b>, <b>de comum acordo</b>, ajuizar dissídio coletivo de natureza econômica. A <b>Justiça do Trabalho</b> decide.</li></ul><p><b>O que a Justiça do Trabalho não julga</b></p><ul><li>Ela <b>não julga crimes</b>. A Justiça Federal julga os crimes contra a organização do trabalho.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A competência da Justiça do Trabalho exclui a administração indireta e os entes de direito público externo.</span> <b class=\"ok\">Certo:</b> A competência <b>abrange</b> os dois. <span class=\"fund\">Art. 114, I, da CF</span></li><li><span class=\"err\">A disputa de representação só entre sindicatos fica fora da Justiça do Trabalho.</span> <b class=\"ok\">Certo:</b> Essa disputa <b>é julgada</b> pela Justiça do Trabalho. <span class=\"fund\">Art. 114, III, da CF</span></li><li><span class=\"err\">A arbitragem é proibida na negociação coletiva.</span> <b class=\"ok\">Certo:</b> A arbitragem é <b>facultada</b> às partes. <span class=\"fund\">Art. 114, § 1º, da CF</span></li><li><span class=\"err\">O dissídio coletivo econômico é obrigatório, ou é decidido pela Justiça Federal.</span> <b class=\"ok\">Certo:</b> O dissídio é <b>facultativo</b>, depende de comum acordo e é decidido pela <b>Justiça do Trabalho</b>. <span class=\"fund\">Art. 114, § 2º, da CF</span></li><li><span class=\"err\">O MPT decide o conflito de greve em atividade essencial.</span> <b class=\"ok\">Certo:</b> O MPT <b>ajuíza</b> o dissídio, e a Justiça do Trabalho decide. <span class=\"fund\">Art. 114, § 3º, da CF</span></li><li><span class=\"err\">A Justiça do Trabalho não tem competência para ações de greve.</span> <b class=\"ok\">Certo:</b> Ela <b>tem</b> competência para essas ações. <span class=\"fund\">Art. 114, II, da CF</span></li><li><span class=\"err\">A Justiça Federal julga as penalidades da fiscalização do trabalho e executa as contribuições das sentenças trabalhistas.</span> <b class=\"ok\">Certo:</b> As duas competências são da <b>Justiça do Trabalho</b>. <span class=\"fund\">Art. 114, VII e VIII, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Conflitos de competência trabalhista"
+     },
+     "confere": "417:r3yvtu",
+     "html": "<p><b>Quem julga o conflito entre</b></p><ul><li><b class=\"pista\">Duas Varas do mesmo TRT:</b> o <b>TRT</b>.</li><li><b class=\"pista\">Duas Varas de TRTs diferentes:</b> o <b>TST</b>.</li><li><b class=\"pista\">Dois TRTs:</b> o <b>TST</b>.</li><li><b class=\"pista\">Um TRT e uma Vara não vinculada a ele:</b> o <b>TST</b>.</li><li><b class=\"pista\">Um TRT e um TJ ou TRF:</b> o <b>STJ</b>.</li><li><b class=\"pista\">Um juiz do trabalho e um juiz de direito, um TJ ou um TRF:</b> o <b>STJ</b>.</li><li><b class=\"pista\">Uma Vara do Trabalho e um juiz de direito investido na jurisdição trabalhista, na mesma região:</b> o <b>TRT</b> (Súmula 180 do STJ).</li><li><b class=\"pista\">O TST e qualquer outro tribunal:</b> o <b>STF</b>.</li></ul><p><b>Quando não existe conflito (Súmula 420 do TST)</b></p><ul><li>Não há conflito entre o TRT e a Vara do Trabalho <b>vinculada a ele</b>, porque a Vara deve seguir o TRT.</li><li>Não há conflito entre o <b>TRT e o TST</b>, pelo mesmo motivo.</li><li>Só há conflito entre juízos de <b>mesma hierarquia</b> ou <b>sem vinculação</b> entre si.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Regiões da Justiça do Trabalho"
+     },
+     "confere": "124:v549gd",
+     "html": "<ul><li>A Justiça do Trabalho tem <b>24 regiões</b> e, por isso, 24 TRTs.</li><li>Quatro Estados não têm TRT próprio (<b>RATA</b>): <b>R</b>oraima, <b>A</b>mapá, <b>T</b>ocantins e <b>A</b>cre.</li><li>São Paulo tem dois TRTs: o da 2ª Região, na capital, e o da 15ª Região, em Campinas.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Definição, princípios, estrutura e autonomia do Ministério"
+     },
+     "confere": "578:6p1f94",
+     "html": "<p><b>Estrutura</b></p><ul><li>O Ministério Público abrange o <b>MPU</b> e os <b>Ministérios Públicos dos Estados</b> (MPEs).</li><li>O <b>MPU</b> é formado pelo <b>MPF, MPM, MPT e MPDFT</b>.</li></ul><p><b>Definição</b></p><ul><li>O Ministério Público é instituição <b>permanente</b>, essencial à função jurisdicional do Estado.</li><li>Ele defende a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis.</li><li>Ele <b>não integra</b> a estrutura de nenhum dos Poderes.</li></ul><p><b>Princípios institucionais</b></p><ul><li><b>Unidade</b>.</li><li><b>Indivisibilidade</b>.</li><li><b>Independência funcional</b>.</li></ul><p><b>Autonomia</b></p><ul><li>O Ministério Público tem autonomia <b>funcional e administrativa</b>.</li><li>Ele propõe <b>ao Poder Legislativo</b> a criação e a extinção de seus cargos e serviços auxiliares.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Ministério Público propõe ao Judiciário a criação de seus cargos.</span> <b class=\"ok\">Certo:</b> A proposta vai ao <b>Legislativo</b>. <span class=\"fund\">Art. 127, § 2º, da CF</span></li><li><span class=\"err\">O MPU não compreende o MPT.</span> <b class=\"ok\">Certo:</b> O MPU <b>compreende</b> o MPT. <span class=\"fund\">Art. 128, I, \"b\", da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Chefia do Ministério Público"
+     },
+     "confere": "975:347d7k",
+     "html": "<p><b>PGR e PGJ, lado a lado</b></p><table class=\"esq\"><tbody><tr><td>Ponto</td><td>PGR</td><td>PGJ (Procurador-Geral de Justiça)</td></tr><tr><td><b>Chefia</b></td><td><b>MPU</b></td><td><b>MPEs</b> e MPDFT</td></tr><tr><td><b>Escolha</b></td><td>Dentre integrantes da carreira, <b>maiores de 35 anos</b></td><td><b>Lista tríplice</b> dentre integrantes da carreira, feita pelos Ministérios Públicos dos Estados e o do Distrito Federal e Territórios</td></tr><tr><td><b>Nomeação</b></td><td><b>Presidente da República</b>, após aprovação pela <b>maioria absoluta dos membros do Senado Federal</b></td><td><b>Chefe do Poder Executivo</b></td></tr><tr><td><b>Mandato</b></td><td><b>2 anos, permitida a recondução</b></td><td><b>2 anos, permitida uma recondução</b></td></tr><tr><td><b>Destituição</b></td><td>Iniciativa do <b>Presidente da República</b>, com autorização prévia da <b>maioria absoluta do Senado</b></td><td>Deliberação da <b>maioria absoluta do Poder Legislativo</b>, na forma da lei complementar</td></tr></tbody></table><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O PGR é escolhido em lista tríplice.</span> <b class=\"ok\">Certo:</b> <b>Não há</b> lista tríplice para o PGR na Constituição. <span class=\"fund\">Art. 128, § 1º, da CF</span></li><li><span class=\"err\">O PGJ é nomeado ou aprovado pelo Senado.</span> <b class=\"ok\">Certo:</b> O PGJ é nomeado pelo <b>Chefe do Poder Executivo</b>. <span class=\"fund\">Art. 128, § 3º, da CF</span></li><li><span class=\"err\">O PGJ pode ser reconduzido várias vezes.</span> <b class=\"ok\">Certo:</b> O PGJ só pode ser reconduzido <b>uma vez</b>. <span class=\"fund\">Art. 128, § 3º, da CF</span></li><li><span class=\"err\">O Senado tem a iniciativa de destituir o PGR, e o Presidente autoriza.</span> <b class=\"ok\">Certo:</b> O <b>Presidente</b> tem a iniciativa, e o <b>Senado</b> autoriza. <span class=\"fund\">Art. 128, § 2º, da CF</span></li><li><span class=\"err\">O membro de Ministério Público estadual pode ser PGR.</span> <b class=\"ok\">Certo:</b> Ele <b>não pode</b>, porque o PGR sai da carreira do MPU. <span class=\"fund\">Art. 128, § 1º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Garantias e vedações dos membros do Ministério"
+     },
+     "confere": "813:198b31t",
+     "html": "<p><b>Garantias</b></p><ul><li><b class=\"pista\">Vitaliciedade:</b> é adquirida após <b>2 anos</b> de exercício. Depois dela, o membro só perde o cargo por <b>sentença judicial transitada em julgado</b>.</li><li><b class=\"pista\">Inamovibilidade:</b> o membro só é removido contra a vontade por interesse público. A decisão cabe ao órgão colegiado competente do MP, pela <b>maioria absoluta</b>, com ampla defesa.</li><li><b class=\"pista\">Irredutibilidade:</b> o <b>subsídio</b> do membro não pode ser reduzido.</li></ul><p><b>O que o membro não pode fazer</b></p><ul><li>Receber <b>honorários</b>, percentagens ou custas processuais.</li><li>Exercer a <b>advocacia</b>.</li><li>Participar de sociedade comercial, na forma da lei.</li><li>Exercer outra função pública, ainda que em disponibilidade, <b>salvo uma de magistério</b>.</li><li>Exercer atividade <b>político-partidária</b>.</li><li>Receber auxílios ou contribuições de pessoas físicas ou entidades, salvo exceções legais.</li></ul><p><b>Membros do MP junto aos Tribunais de Contas</b></p><ul><li>Eles seguem as mesmas regras de <b>direitos, vedações e forma de investidura</b> dos membros do Ministério Público.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O membro do Ministério Público adquire a vitaliciedade em 3 anos.</span> <b class=\"ok\">Certo:</b> Ele a adquire em <b>2 anos</b>. O prazo de 3 anos é o da estabilidade do servidor. <span class=\"fund\">Art. 128, § 5º, I, \"a\", da CF</span></li><li><span class=\"err\">O membro do Ministério Público pode acumular duas funções de magistério.</span> <b class=\"ok\">Certo:</b> Ele só pode exercer <b>uma</b>. <span class=\"fund\">Art. 128, § 5º, II, \"d\", da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Funções institucionais do Ministério Público"
+     },
+     "confere": "620:f0icvx",
+     "html": "<ul><li>O Ministério Público promove a <b>ação penal pública</b> de forma <b>privativa</b>.</li><li>Ele promove o <b>inquérito civil e a ação civil pública</b> para proteger o patrimônio público e social, o meio ambiente e outros interesses difusos e coletivos.</li><li>Ele defende <b>judicialmente</b> os direitos e interesses das <b>populações indígenas</b>.</li><li>Ele zela para que os Poderes Públicos e os serviços de relevância pública respeitem os direitos assegurados na Constituição.</li><li>Ele pode <b>requisitar</b> diligências investigatórias e a instauração de inquérito policial.</li><li>Ele pode exercer outras funções, se forem compatíveis com a sua finalidade.</li><li>Ele <b>não pode</b> fazer a <b>representação judicial</b> nem a <b>consultoria jurídica</b> de entidades públicas.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A ação civil pública é privativa do Ministério Público.</span> <b class=\"ok\">Certo:</b> Ela <b>não é</b> privativa. Outros legitimados também podem propô-la. <span class=\"fund\">Art. 129, § 1º, da CF</span></li><li><span class=\"err\">O Ministério Público presta consultoria jurídica ao Poder Executivo.</span> <b class=\"ok\">Certo:</b> Essa consultoria cabe à <b>Advocacia Pública</b>. <span class=\"fund\">Art. 129, IX, da CF; Art. 131 da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Advocacia Pública: Advocacia-Geral"
+     },
+     "confere": "1179:xhkfds",
+     "html": "<p><b>Quem integra a AGU</b></p><ul><li>Os <b>Advogados da União</b>, os <b>Procuradores Federais</b>, os <b>Procuradores da Fazenda Nacional</b> e os <b>Procuradores do Banco Central</b>.</li></ul><p><b>Quem não integra a AGU</b></p><ul><li>Os <b>Procuradores dos Estados e do DF</b> e os <b>Procuradores Municipais</b>.</li></ul><p><b>Chefia em cada ente</b></p><ul><li><b class=\"pista\">União:</b> <b>AGU</b> (Advogado-Geral da União).</li><li><b class=\"pista\">Estado:</b> <b>PGE</b> (Procurador-Geral do Estado).</li><li><b class=\"pista\">Município:</b> <b>PGM</b> (Procurador-Geral do Município).</li></ul><p><b>Advogado-Geral da União</b></p><ul><li>O Presidente da República o nomeia <b>livremente</b>, sem aprovação do Senado.</li><li>Ele é escolhido entre cidadãos <b>maiores de 35 anos</b>, de notável saber jurídico e reputação ilibada.</li></ul><p><b>O que faz a Advocacia-Geral da União</b></p><ul><li>Ela representa a União <b>judicial e extrajudicialmente</b>, diretamente ou por órgão vinculado.</li><li>Ela presta consultoria e assessoramento jurídico ao <b>Poder Executivo</b>.</li><li>A <b>Procuradoria-Geral da Fazenda Nacional</b> representa a União na execução da dívida ativa tributária.</li><li>O ingresso nas classes iniciais das carreiras depende de <b>concurso público</b> de provas e títulos.</li></ul><p><b>Procuradores dos Estados e do DF</b></p><ul><li>Eles ingressam por concurso de provas e títulos, <b>com participação da OAB em todas as fases</b>.</li><li>Eles fazem a representação judicial e a consultoria jurídica do seu Estado ou do DF.</li><li>Eles adquirem <b>estabilidade</b> após <b>3 anos</b>, com avaliação de desempenho e relatório das corregedorias. Eles <b>não têm vitaliciedade</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Constituição prevê a participação da OAB no concurso da AGU.</span> <b class=\"ok\">Certo:</b> A Constituição prevê essa participação no concurso de <b>Procurador do Estado</b>. <span class=\"fund\">Art. 132 da CF</span></li><li><span class=\"err\">O MPF representa a União na execução da dívida ativa tributária.</span> <b class=\"ok\">Certo:</b> Essa tarefa é da <b>Procuradoria-Geral da Fazenda Nacional</b>. <span class=\"fund\">Art. 131, § 3º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Advocacia (Art. 133)"
+     },
+     "confere": "122:nc7e8k",
+     "html": "<ul><li>O advogado é <b>indispensável</b> à administração da justiça.</li><li>Ele é <b>inviolável</b> por seus atos e manifestações no exercício da profissão, <b>nos limites da lei</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Defensoria Pública (Art. 134)"
+     },
+     "confere": "717:n67ys9",
+     "html": "<p><b>Estrutura e chefia</b></p><ul><li>A Defensoria Pública da União (<b>DPU</b>) é chefiada pelo Defensor Público-Geral da União.</li><li>As Defensorias Públicas dos Estados (<b>DPEs</b>) são chefiadas pelos Defensores Públicos-Gerais dos Estados.</li><li>O Distrito Federal também tem a sua Defensoria (<b>DP do DF</b>).</li></ul><p><b>Definição</b></p><ul><li>A Defensoria é instituição <b>permanente</b>. Ela cuida da orientação jurídica, da promoção dos direitos humanos e da defesa dos <b>necessitados</b>.</li><li>Ela atua em todos os graus, de forma <b>judicial e extrajudicial</b>.</li><li>Ela defende direitos <b>individuais e coletivos</b>, de forma <b>integral e gratuita</b>.</li></ul><p><b>Autonomia</b></p><ul><li>As Defensorias têm autonomia <b>funcional e administrativa</b> e a iniciativa da própria <b>proposta orçamentária</b>, nos limites da LDO.</li><li>Essa autonomia vale para as Defensorias dos Estados e, desde a EC 74/2013, também para a DPU e a DP do DF.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Defensoria Pública só defende os necessitados em juízo.</span> <b class=\"ok\">Certo:</b> A defesa é <b>judicial e extrajudicial</b>. <span class=\"fund\">Art. 134, caput, da CF</span></li><li><span class=\"err\">A Defensoria Pública não tem autonomia funcional.</span> <b class=\"ok\">Certo:</b> Ela <b>tem</b> autonomia funcional e administrativa. <span class=\"fund\">Art. 134, § 2º, da CF</span></li><li><span class=\"err\">A defesa dos necessitados cabe à AGU.</span> <b class=\"ok\">Certo:</b> A defesa dos <b>necessitados</b> cabe à Defensoria. A AGU representa a União. <span class=\"fund\">Art. 134, caput, da CF; Art. 131, caput, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Rol de legitimados e quem não pode propor"
+     },
+     "confere": "1055:1lt9rnb",
+     "html": "<p>A mesma lista de legitimados vale para <b>ADI, ADC, ADO e ADPF</b>.</p><p><b>3 CHEFES</b></p><ul><li><b>Presidente da República</b> (chefe do Executivo federal).</li><li><b>Governador</b> de Estado ou do DF (chefe do Executivo estadual).</li><li><b>Procurador-Geral da República</b> (chefe do Ministério Público da União).</li></ul><p><b>nas 3 MESAS</b></p><ul><li>Mesa da <b>Câmara dos Deputados</b>.</li><li>Mesa do <b>Senado Federal</b>.</li><li>Mesa da <b>Assembleia Legislativa</b> ou da Câmara Legislativa do DF.</li></ul><p><b>CON PA CON</b></p><ul><li><b>CON</b>selho Federal da OAB.</li><li><b>PA</b>rtido político <b>com</b> representação no Congresso Nacional.</li><li><b>CON</b>federação sindical ou entidade de classe de âmbito nacional.</li></ul><p><b>Alcance da lista</b></p><ul><li>A entidade de classe é de <b>âmbito nacional</b> quando tem associados em pelo menos <b>9 Estados ou DF</b> (Informativo 988 do STF).</li><li>Só o <b>PGR</b> pode propor a <b>ADI interventiva</b>.</li><li>Na <b>súmula vinculante</b>, todos eles podem propor, e a Lei 11.417 inclui outros. A lista completa está no tópico Súmula vinculante.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A Mesa do Congresso Nacional é legitimada para propor ADI.</span> <b class=\"ok\">Certo:</b> Ela <b>não é</b> legitimada. São legitimadas a Mesa do Senado e a da Câmara, separadamente. <span class=\"fund\">Art. 103, II e III, da CF</span></li><li><span class=\"err\">O Procurador-Geral de Justiça é legitimado para propor ADI no STF.</span> <b class=\"ok\">Certo:</b> O legitimado é o <b>Procurador-Geral da República</b>. <span class=\"fund\">Art. 103, VI, da CF</span></li><li><span class=\"err\">O sindicato, a federação e a central sindical são legitimados para propor ADI.</span> <b class=\"ok\">Certo:</b> Entre as entidades sindicais, só a <b>confederação</b> é legitimada. <span class=\"fund\">Art. 103, IX, da CF</span></li><li><span class=\"err\">O Presidente e os Ministros do STF podem propor ADI.</span> <b class=\"ok\">Certo:</b> Eles <b>só julgam</b> a ação. <span class=\"fund\">Art. 103 da CF</span></li><li><span class=\"err\">Cabe ADC sobre lei estadual.</span> <b class=\"ok\">Certo:</b> A ADC só cabe sobre lei ou ato normativo <b>federal</b>. <span class=\"fund\">Art. 102, I, \"a\", da CF</span></li></ul></div><p class=\"obs\"><b>A Mesa do Congresso existe.</b> Ela é presidida pelo Presidente do Senado (art. 57, § 5º). Só não é legitimada.</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Pertinência temática e capacidade postulatória"
+     },
+     "confere": "234:114artl",
+     "html": "<p><b>Quem precisa provar pertinência temática</b></p><p>Pertinência temática é a ligação entre a norma questionada e os interesses de quem propõe a ação.</p><ul><li>A Mesa de <b>Assembleia Legislativa</b> ou da Câmara Legislativa do DF.</li><li>O <b>Governador</b>.</li><li>A <b>confederação sindical</b> e a entidade de classe de âmbito nacional.</li></ul><p><b>Quem precisa de advogado para propor a ação</b></p><ul><li>O <b>partido político</b>.</li><li>A <b>confederação sindical</b> e a entidade de classe.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Oitiva do PGR e citação do AGU"
+     },
+     "confere": "206:dfhjp2",
+     "html": "<ul><li>O <b>PGR</b> deve ser <b>sempre ouvido antes</b> nas ações de inconstitucionalidade e em todos os processos de competência do STF, mesmo que não seja o autor.</li><li>O <b>AGU</b> é <b>citado</b>, e não intimado, para defender o ato impugnado.</li><li>Na <b>ADO</b>, a manifestação do AGU <b>não é obrigatória</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "ADI contra lei federal ou estadual"
+     },
+     "confere": "296:1dfqz8y",
+     "html": "<p><b>O que o STF julga desde o início</b></p><ul><li>A <b>ADI</b> contra lei ou ato normativo <b>federal ou estadual</b>.</li><li>A <b>ADC</b> sobre lei ou ato normativo <b>federal</b>.</li></ul><p><b>Lei municipal</b></p><ul><li>Contra lei municipal que viola a <b>Constituição Federal</b> cabe <b>ADPF</b>. Não cabe ADI no STF.</li><li>A ação contra lei municipal que viola a <b>Constituição Estadual</b> é julgada pelo <b>Tribunal de Justiça</b>.</li></ul><p><b>Também não cabe ADI contra</b></p><ul><li>Súmula vinculante.</li><li>Decisão judicial.</li><li>Lei <b>revogada</b>.</li><li>Lei <b>anterior à Constituição de 1988</b>.</li><li>Norma constitucional <b>originária</b>, isto é, aprovada pelo próprio constituinte de 1988.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência, objeto, cabimento e legitimados da ADPF"
+     },
+     "confere": "459:1u9tkoz",
+     "html": "<ul><li>A ADPF é julgada pelo <b>STF</b>.</li><li>Ela serve para evitar ou reparar <b>lesão a preceito fundamental</b> causada por ato do Poder Público.</li><li>Podem propô-la <b>os mesmos legitimados da ADI</b>, inclusive a confederação sindical e a entidade de classe de âmbito nacional.</li><li>Ela é <b>subsidiária</b>: só cabe quando não há outro meio eficaz para resolver o problema.</li><li>Ela é <b>fungível</b>: o STF pode recebê-la como ADI, e vice-versa, quando houver dúvida razoável.</li><li>A decisão é <b>irrecorrível</b> e não admite ação rescisória.</li></ul><p><b>Contra o que cabe</b></p><ul><li>Direito <b>anterior à Constituição</b>. O STF diz se ele foi recepcionado.</li><li>Direito <b>municipal</b> contrário à Constituição Federal.</li><li><b>Interpretações judiciais</b> que violam preceito fundamental.</li><li>Direito posterior à Constituição, mas já <b>revogado</b> ou com efeitos esgotados.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Providências após a declaração de omissão"
+     },
+     "confere": "367:1soli2q",
+     "html": "<p><b>O que acontece depois que o STF declara a omissão</b></p><ul><li>O STF dá ciência da decisão ao Poder competente.</li><li>Se a omissão for de <b>órgão administrativo</b>, ele deve agir em <b>30 dias</b>. O STF pode fixar outro prazo razoável, em caráter excepcional.</li><li>Se a omissão for do <b>Legislativo</b>, a Constituição <b>não fixa</b> prazo. Mesmo assim, o STF já fixou prazo razoável (ADO 25).</li><li>A norma constitucional que ficou sem regulamentação é de <b>eficácia limitada</b>.</li></ul><p><b>Quem é ouvido na ADO</b></p><ul><li>O <b>PGR</b> deve ser ouvido.</li><li>O <b>AGU</b> não precisa ser ouvido.</li><li>A <b>autoridade responsável pela omissão</b> presta informações em 30 dias (Lei 9.868, arts. 6º e 12-E).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Desistência na ADI, ADC e ADO"
+     },
+     "confere": "54:1i7mtq3",
+     "html": "<ul><li>Depois de proposta a ação, o autor <b>não pode desistir</b>. Isso vale para a ADI, a ADC e a ADO.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Eficácia contra todos, efeito vinculante"
+     },
+     "confere": "568:gjb0ui",
+     "html": "<p><b>Efeitos da decisão definitiva de mérito</b></p><ul><li>A decisão vale <b>contra todos</b> (erga omnes) e <b>vincula</b> os demais órgãos do Judiciário e a administração direta e indireta federal, estadual e municipal.</li><li>Em regra, a decisão <b>retroage</b> à data em que a norma foi editada (ex tunc).</li><li>A decisão <b>não vincula</b> o <b>Legislativo</b> na função de legislar <b>nem o próprio Plenário do STF</b>.</li><li>Por isso, se o Legislativo aprovar lei nova de teor idêntico, é preciso propor <b>nova ADI</b>. Não cabe reclamação.</li></ul><p><b>Quóruns no STF</b></p><ul><li>Para a sessão de julgamento, devem estar <b>presentes 8</b> ministros.</li><li>Para declarar a constitucionalidade ou a inconstitucionalidade, é preciso <b>maioria absoluta</b> (6 ministros).</li><li>Para <b>modular</b> os efeitos, isto é, limitar desde quando a decisão vale, são precisos <b>2/3</b> (8 ministros).</li></ul><p><b>Caráter dúplice</b></p><ul><li>Julgar <b>procedente a ADI</b> equivale a julgar <b>improcedente a ADC</b> sobre a mesma norma, e vice-versa.</li></ul><p><b>Controle preventivo, por mandado de segurança de parlamentar</b></p><ul><li>Contra <b>projeto de lei</b>, o parlamentar só pode alegar vício <b>formal</b>, do processo legislativo.</li><li>Contra <b>PEC</b>, ele também pode alegar vício <b>material</b>, quando a proposta atinge cláusula pétrea.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Medida cautelar na ADC"
+     },
+     "confere": "150:23qb1h",
+     "html": "<ul><li>O STF pode conceder cautelar na ADC, por <b>maioria absoluta</b> dos ministros.</li><li>A cautelar <b>suspende o julgamento</b> dos processos que envolvam a norma.</li><li>O STF deve julgar a ação em <b>180 dias</b>. Depois desse prazo, a cautelar perde a eficácia.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Custeio da seguridade social"
+     },
+     "confere": "461:q039uy",
+     "html": "<ul><li>As <b>empresas</b> contribuem sobre a folha de salários, sobre a <b>receita ou o faturamento</b> e sobre o lucro.</li><li>O <b>empregado</b> contribui com alíquotas <b>progressivas</b>, até o <b>teto</b> do salário de contribuição.</li><li>O <b>segurado especial</b> contribui sobre o que recebe com a <b>comercialização</b> da produção.</li><li>A receita de loterias e apostas (<b>concursos de prognósticos</b>) também financia a seguridade.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A contribuição da empresa incide só sobre a folha de salários.</span> <b class=\"ok\">Certo:</b> Ela incide também sobre a <b>receita ou o faturamento</b> e sobre o <b>lucro</b>. <span class=\"fund\">Art. 195, I, da CF</span></li><li><span class=\"err\">O segurado especial paga valor fixo mensal.</span> <b class=\"ok\">Certo:</b> Ele contribui sobre o que <b>comercializa</b>. <span class=\"fund\">Art. 195, § 8º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime geral e previdência complementar"
+     },
+     "confere": "559:lw5kl2",
+     "html": "<p><b>Regime geral</b></p><ul><li>O regime geral cobre, entre outros, a <b>incapacidade</b> temporária ou permanente, a idade avançada, a <b>maternidade</b>, o <b>desemprego involuntário</b> e a morte.</li><li>Ele deve manter o equilíbrio financeiro e atuarial.</li><li>Em regra, é proibido adotar critérios diferenciados para conceder benefícios. A lei complementar pode prevê-los para a pessoa com deficiência e para quem trabalha exposto a agentes nocivos.</li></ul><p><b>Previdência complementar</b></p><ul><li>A previdência complementar é <b>privada, autônoma e facultativa</b>.</li><li>Ela se baseia na formação de <b>reservas</b> e é regulada por <b>lei complementar</b>.</li></ul><p class=\"obs\"><b>Termos antigos.</b> A banca ainda escreveu \"doença\" e \"invalidez\". Desde a EC 103/2019, o texto fala em incapacidade.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A adesão à previdência complementar é automática.</span> <b class=\"ok\">Certo:</b> A adesão é <b>facultativa</b>. <span class=\"fund\">Art. 202, caput, da CF</span></li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-port": [
