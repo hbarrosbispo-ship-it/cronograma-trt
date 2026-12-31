@@ -35569,6 +35569,247 @@
      "soma": 13
     }
    ]
+  },
+  {
+   "id": "2026-12-31-PCD-frases-completas",
+   "titulo": "PCD reescrito em frases completas",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Quem é pessoa com deficiência"
+     },
+     "confere": "688:kan3mm",
+     "html": "<ul><li>Tem deficiência quem tem impedimento de <b>longo prazo</b> que, somado a uma ou mais <b>barreiras</b>, pode dificultar a sua participação plena na sociedade, em igualdade com os outros.</li><li>O impedimento pode ser físico, mental, <b>intelectual</b> ou sensorial.</li><li>Quando necessária, a avaliação é <b>biopsicossocial</b>. Ela é feita por equipe <b>multiprofissional e interdisciplinar</b>.</li></ul><p><b>O que a avaliação considera (são só quatro)</b></p><ul><li>Os impedimentos nas funções e nas estruturas do <b>corpo</b>.</li><li>Os fatores <b>socioambientais, psicológicos e pessoais</b>.</li><li>A limitação no desempenho de <b>atividades</b>.</li><li>A restrição de <b>participação</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A avaliação considera o histórico psiquiátrico e o respaldo do núcleo familiar.</span> <b class=\"ok\">Certo:</b> Ela considera só <b>quatro</b> fatores: corpo, fatores socioambientais, psicológicos e pessoais, atividades e participação. <span class=\"fund\">Art. 2º, § 1º, da Lei 13.146/2015</span></li><li><span class=\"err\">O impedimento intelectual está excluído do conceito.</span> <b class=\"ok\">Certo:</b> Ele está <b>incluído</b>. <span class=\"fund\">Art. 2º da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cordão de girassol"
+     },
+     "confere": "154:tc14fx",
+     "html": "<ul><li>O cordão de fita com desenhos de <b>girassóis</b> identifica quem tem deficiência <b>oculta</b>, isto é, que não se percebe à primeira vista.</li><li>O uso é <b>opcional</b>. Quem não usa não perde direitos.</li><li>O cordão <b>não dispensa</b> o documento que comprova a deficiência, se ele for pedido.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Barreiras, desenho universal e adaptação razoável"
+     },
+     "confere": "1064:1gyp2va",
+     "html": "<p><b>Tipos de barreira</b></p><ul><li><b class=\"pista\">Urbanística:</b> fica nas <b>vias e nos espaços</b> abertos ao público ou de uso coletivo, públicos ou privados.</li><li><b class=\"pista\">Arquitetônica:</b> fica nos <b>edifícios</b> públicos e privados.</li><li><b class=\"pista\">Nos transportes:</b> fica nos sistemas e meios de transporte.</li><li><b class=\"pista\">Nas comunicações e na informação:</b> é o que dificulta expressar ou receber mensagens.</li><li><b class=\"pista\">Atitudinal:</b> são atitudes ou comportamentos que prejudicam a participação social.</li><li><b class=\"pista\">Tecnológica:</b> é o que dificulta o acesso às tecnologias.</li></ul><p class=\"obs\"><b>Macete.</b> Urbanística lembra <b>rua</b>. Arquitetônica lembra <b>prédio</b>. Falta de elevador em edifício é arquitetônica.</p><p><b>Conceitos que se confundem</b></p><ul><li><b class=\"pista\">Desenho universal:</b> o produto ou o espaço já nasce para servir a <b>todas as pessoas</b>, sem adaptação nem projeto específico. É sempre a <b>regra geral</b>.</li><li><b class=\"pista\">Adaptação razoável:</b> é um ajuste feito para o caso, <b>sem custo desproporcional ou indevido</b>. Ela só é usada quando se comprova que o desenho universal não pode ser feito.</li><li><b class=\"pista\">Tecnologia assistiva ou ajuda técnica:</b> são produtos, recursos e serviços que <b>promovem</b> a funcionalidade e a autonomia.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As barreiras existentes nas vias e nos espaços públicos são arquitetônicas.</span> <b class=\"ok\">Certo:</b> Elas são <b>urbanísticas</b>. <span class=\"fund\">Art. 3º, IV, \"a\", da Lei 13.146/2015</span></li><li><span class=\"err\">Se o desenho universal não puder ser empreendido, adota-se o desenho possível.</span> <b class=\"ok\">Certo:</b> Adota-se a <b>adaptação razoável</b>. <span class=\"fund\">Art. 55, § 2º, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Residência inclusiva, moradia independente"
+     },
+     "confere": "881:nzt0yb",
+     "html": "<p><b>Onde a pessoa mora</b></p><ul><li><b class=\"pista\">Residência inclusiva:</b> unidade de acolhimento do <b>Suas</b>. Ela é para quem está em <b>dependência</b>, não consegue se sustentar e tem <b>vínculos familiares fragilizados ou rompidos</b>.</li><li><b class=\"pista\">Moradia para a vida independente:</b> moradia com apoio que respeita e amplia o <b>grau de autonomia</b> da pessoa.</li></ul><p><b>Quem ajuda a pessoa</b></p><ul><li><b class=\"pista\">Atendente pessoal:</b> presta os cuidados básicos e essenciais. Ele pode ser <b>da família ou não</b> e trabalhar <b>com ou sem</b> remuneração. Ele não faz técnicas de profissões regulamentadas, como a enfermagem.</li><li><b class=\"pista\">Acompanhante:</b> acompanha a pessoa e <b>pode ou não</b> fazer também o papel de atendente pessoal.</li></ul><p><b>Assistência social</b></p><ul><li>Ela reúne a Proteção Social <b>Básica e a Especial</b>, dentro do <b>Suas</b>.</li><li>Ela atende a pessoa com deficiência <b>e a sua família</b>.</li></ul><p class=\"obs\"><b>Macete.</b> Residência inclu<b>S</b>iva tem o S de <b>Suas</b>.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Residências inclusivas são moradias que respeitam e ampliam o grau de autonomia de jovens e adultos com deficiência.</span> <b class=\"ok\">Certo:</b> Essa é a <b>moradia para a vida independente</b>. <span class=\"fund\">Art. 3º, XI, da Lei 13.146/2015</span></li><li><span class=\"err\">A residência inclusiva é prestada no âmbito do SUS.</span> <b class=\"ok\">Certo:</b> Ela é prestada no âmbito do <b>Suas</b>. <span class=\"fund\">Art. 31, § 2º, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Igualdade e plena capacidade civil"
+     },
+     "confere": "560:1gknp0k",
+     "html": "<ul><li>A deficiência <b>não afeta</b> a plena capacidade civil.</li><li>Ninguém é <b>obrigado</b> a usar benefício de ação afirmativa.</li></ul><p><b>A pessoa com deficiência pode</b></p><ul><li>Casar e constituir união estável.</li><li>Exercer direitos sexuais e reprodutivos.</li><li>Decidir o número de filhos.</li><li>Conservar a fertilidade. A esterilização compulsória é <b>proibida</b>.</li><li>Conviver com a família e a comunidade.</li><li>Exercer a guarda, a tutela, a curatela e a adoção, como <b>adotante ou adotando</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A esterilização compulsória é admitida com ordem judicial.</span> <b class=\"ok\">Certo:</b> Ela é <b>proibida</b>. <span class=\"fund\">Art. 6º, IV, da Lei 13.146/2015</span></li><li><span class=\"err\">A pessoa com deficiência não pode exercer a tutela ou a curatela.</span> <b class=\"ok\">Certo:</b> Ela <b>pode</b>, em igualdade de oportunidades. <span class=\"fund\">Art. 6º, VI, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Curatela e tomada de decisão apoiada"
+     },
+     "confere": "495:1u5dn7j",
+     "html": "<p><b>Curatela</b></p><ul><li>O curador decide só sobre atos <b>patrimoniais e negociais</b>.</li><li>A curatela <b>não alcança</b> o próprio corpo, a sexualidade, o matrimônio, a privacidade, a educação, a saúde, o trabalho e o voto.</li></ul><p><b>Tomada de decisão apoiada</b></p><ul><li>A <b>própria pessoa</b> com deficiência escolhe pelo menos <b>2</b> pessoas para apoiá-la nas decisões. Elas devem ser idôneas, ter vínculo com ela e ser de sua confiança.</li><li>As partes assinam um termo com os limites do apoio, os compromissos dos apoiadores, o <b>prazo de vigência</b> e o respeito à vontade da pessoa.</li><li>A decisão tomada dentro dos limites do apoio vale perante terceiros <b>sem restrições</b>. O terceiro pode pedir que os apoiadores também assinem o contrato.</li><li>O apoiador só pode sair com a <b>manifestação do juiz</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Atendimento prioritário"
+     },
+     "confere": "630:ixram5",
+     "html": "<p><b>O acompanhante e o atendente também têm prioridade?</b></p><ul><li><b>Sim</b>, em socorro, atendimento ao público, recursos, transporte e informação.</li><li><b>Não</b>, na <b>restituição de imposto de renda</b> e na <b>tramitação de processo</b> judicial ou administrativo.</li></ul><p class=\"obs\"><b>Macete.</b> O acompanhante não <b>IMPÕE</b> o <b>PROCESSO</b>, ele apenas acompanha (imposto e processo).</p><p><b>Emergência de saúde</b></p><ul><li>Pelo <b>Estatuto</b>, a prioridade depende dos <b>protocolos de atendimento médico</b>.</li><li>Pelo <b>Decreto 5.296</b>, ela depende da <b>avaliação médica</b> da gravidade dos casos.</li></ul><p><b>Quem tem prioridade na Lei 10.048</b></p><ul><li>As pessoas com deficiência, com <b>transtorno do espectro autista</b> ou com mobilidade reduzida.</li><li>Os idosos a partir de <b>60 anos</b>.</li><li>As gestantes, as lactantes e as pessoas com criança de colo.</li><li>Os obesos.</li><li>Os <b>doadores de sangue</b>, que são atendidos <b>depois</b> de todos os demais.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Consentimento, tratamento e pesquisa científica"
+     },
+     "confere": "703:1v2qzak",
+     "html": "<ul><li>A pessoa deve dar consentimento <b>prévio, livre e esclarecido</b> para tratamento, procedimento, hospitalização e pesquisa.</li><li>Ninguém pode ser <b>forçado</b> a tratamento, cirurgia ou institucionalização.</li><li>Se a pessoa está em curatela, ela participa da decisão no <b>maior grau possível</b>. O consentimento pode ser suprido, na forma da lei.</li><li>Só se atende <b>sem consentimento</b> em caso de <b>risco de morte e emergência</b> em saúde, respeitado o superior interesse da pessoa.</li></ul><p><b>Pesquisa com pessoa em tutela ou curatela</b></p><p>Ela é <b>excepcional</b> e exige as duas condições juntas:</p><ul><li>Há indícios de <b>benefício direto</b> para a saúde da própria pessoa <b>ou</b> de outras pessoas com deficiência.</li><li><b>Não há outra opção</b> de eficácia comparável com participantes que não estejam em tutela ou curatela.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A pesquisa com pessoa curatelada é possível mesmo que exista outra opção de eficácia comparável.</span> <b class=\"ok\">Certo:</b> Ela só é possível se <b>não houver</b> outra opção comparável. <span class=\"fund\">Art. 12, § 2º, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Habilitação e reabilitação"
+     },
+     "confere": "353:1m826v",
+     "html": "<ul><li>A habilitação e a reabilitação desenvolvem <b>potencialidades, talentos, habilidades e aptidões</b>, para a autonomia e a participação social.</li><li>Elas se baseiam em avaliação <b>multidisciplinar</b>.</li><li>A primeira diretriz é o diagnóstico e a intervenção <b>precoces</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Desenvolver potencialidades, talentos e aptidões é o objetivo do processo de inclusão social.</span> <b class=\"ok\">Certo:</b> É o objetivo da <b>habilitação e reabilitação</b>. <span class=\"fund\">Art. 14, parágrafo único, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Saúde, internação e planos"
+     },
+     "confere": "742:kipx95",
+     "html": "<p><b>SUS</b></p><ul><li>A pessoa com deficiência tem atenção integral em <b>todos</b> os níveis de complexidade.</li><li>Ela <b>participa</b> da elaboração das políticas de saúde.</li><li>A habilitação e a reabilitação são oferecidas para <b>qualquer</b> tipo de deficiência.</li><li>O atendimento psicológico também alcança os <b>familiares e os atendentes</b> pessoais.</li><li>As diretrizes valem também para a instituição privada que complementa o SUS <b>ou</b> recebe recurso público.</li></ul><p><b>Internação</b></p><ul><li>A pessoa tem direito a acompanhante ou atendente em <b>tempo integral</b>.</li><li>Se a permanência não for possível, o <b>profissional de saúde</b> responsável justifica <b>por escrito</b>.</li><li>Nesse caso, o hospital deve tomar providências para <b>suprir a ausência</b>.</li></ul><p><b>Planos de saúde</b></p><ul><li>Eles garantem, no mínimo, os <b>mesmos</b> serviços dos demais clientes.</li><li>Eles <b>não podem</b> cobrar valor diferente por causa da deficiência.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A impossibilidade de acompanhante é justificada pelo dono do hospital, ainda que oralmente.</span> <b class=\"ok\">Certo:</b> Ela é justificada pelo <b>profissional de saúde responsável</b>, por <b>escrito</b>. <span class=\"fund\">Art. 22, § 1º, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Educação: escola privada, Libras"
+     },
+     "confere": "993:lfhyeb",
+     "html": "<p><b>Tradutor e intérprete de Libras</b></p><table class=\"esq\"><tbody><tr><td>Onde atua</td><td>Escolaridade</td><td>Requisito a mais</td></tr><tr><td>Educação básica</td><td>Ensino <b>médio</b> completo</td><td><b>Certificado de proficiência</b> na Libras</td></tr><tr><td>Graduação e pós</td><td>Nível <b>superior</b></td><td>Habilitação, <b>prioritariamente</b>, em Tradução e Interpretação em Libras</td></tr></tbody></table><p class=\"obs\"><b>Macete.</b> Básica pede médio e certificado. Superior pede superior e habilitação.</p><p><b>Escola privada</b></p><ul><li>Ela é obrigada a cumprir quase todas as medidas do art. 28, <b>sem cobrar</b> valor adicional.</li><li>Só fica livre da <b>educação bilíngue</b> e das <b>pesquisas</b> (incisos IV e VI).</li></ul><p><b>Processo seletivo (ensino superior e profissional)</b></p><ul><li>O candidato <b>solicita e escolhe</b> antes os recursos de acessibilidade de que precisa.</li><li>Para ter <b>tempo extra</b>, ele deve pedir antes e <b>comprovar</b> a necessidade.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A habilitação em Tradução e Interpretação em Libras é obrigatória no ensino superior.</span> <b class=\"ok\">Certo:</b> Ela é <b>prioritária</b>. <span class=\"fund\">Art. 28, § 2º, II, da Lei 13.146/2015</span></li><li><span class=\"err\">Na educação básica, não se exige certificado de proficiência.</span> <b class=\"ok\">Certo:</b> Ele <b>é exigido</b>, além do ensino médio completo. <span class=\"fund\">Art. 28, § 2º, I, da Lei 13.146/2015</span></li><li><span class=\"err\">Os recursos de acessibilidade são solicitados pelo candidato e escolhidos pela instituição.</span> <b class=\"ok\">Certo:</b> Eles são solicitados <b>e escolhidos</b> pelo candidato. <span class=\"fund\">Art. 30, IV, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Trabalho (Arts. 34"
+     },
+     "confere": "1044:29z4se",
+     "html": "<p><b>Garantias</b></p><ul><li><b>Toda</b> pessoa jurídica, pública ou privada, deve ter ambiente de trabalho acessível e inclusivo.</li><li>A remuneração é igual para trabalho de <b>igual valor</b>.</li><li>A discriminação é proibida em todas as etapas, inclusive no <b>recrutamento</b>. A empresa também não pode exigir <b>aptidão plena</b>.</li><li>A CF proíbe discriminar no <b>salário e nos critérios de admissão</b>.</li><li>O incentivo ao empreendedorismo inclui o <b>cooperativismo e o associativismo</b>, com linhas de crédito quando necessárias.</li></ul><p><b>Colocação competitiva e trabalho com apoio (Estatuto)</b></p><ul><li>A pessoa com deficiência compete em igualdade de oportunidades com as <b>demais pessoas</b>.</li><li>No trabalho com apoio, tem prioridade quem tem <b>maior dificuldade</b> de inserção.</li><li>O apoio também é dado aos empregadores, inclusive para vencer barreiras <b>atitudinais</b>.</li></ul><p><b>Formas de colocação no trabalho (Decreto 3.298)</b></p><ul><li><b class=\"pista\">Competitiva:</b> é a contratação regular que <b>não depende</b> de procedimentos especiais.</li><li><b class=\"pista\">Seletiva:</b> é a contratação regular que <b>depende</b> de procedimentos e apoios especiais.</li><li><b class=\"pista\">Conta própria:</b> é o trabalho autônomo, cooperativado ou em economia familiar.</li><li>A <b>entidade beneficente</b> pode intermediar a <b>seletiva</b> e a <b>conta própria</b>, mas não a competitiva.</li><li>Quem tem deficiência <b>grave ou severa</b> pode ser contratado por meio de <b>cooperativas sociais</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A colocação seletiva independe de procedimentos e apoios especiais.</span> <b class=\"ok\">Certo:</b> Quem não depende deles é a <b>competitiva</b>. <span class=\"fund\">Art. 35, I, do Dec. 3.298/1999</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cultura e obra em formato acessível"
+     },
+     "confere": "122:1jdtsdq",
+     "html": "<ul><li><b>Ninguém pode recusar</b> a oferta de obra intelectual em formato acessível, <b>sob qualquer argumento</b>.</li><li>Nem a proteção da <b>propriedade intelectual</b> justifica a recusa.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Percentuais e números que mais caem"
+     },
+     "confere": "1785:1k5s0wm",
+     "html": "<p><b>Tudo que tem roda = 2</b></p><ul><li>A cadeira de rodas tem <b>2</b> rodas.</li><li>O <b>estacionamento</b> reserva <b>2%</b> das vagas, no mínimo 1.</li><li>O <b>transporte coletivo interestadual</b> reserva <b>2</b> assentos por veículo do serviço convencional.</li></ul><p class=\"obs\"><b>Exceções ao macete.</b> Táxi tem <b>10%</b> da frota. Locadora tem <b>1 veículo adaptado a cada 20</b>.</p><p><b>Moradia, hospedagem e concurso</b></p><ul><li>Os <b>programas públicos de habitação</b> reservam no mínimo <b>3%</b> das unidades.</li><li>Os <b>hotéis e pousadas já existentes</b> têm <b>10%</b> dos dormitórios acessíveis, no mínimo 1.</li><li>O <b>concurso público federal</b> reserva <b>até 20%</b> das vagas (Lei 8.112, art. 5º, § 2º).</li></ul><p><b>Teatros, cinemas, estádios e locais de espetáculo (Decreto 5.296, art. 23)</b></p><ul><li>Com <b>até mil lugares</b>, eles reservam <b>2%</b> de espaços para cadeira de rodas e <b>2%</b> de assentos, no mínimo 1 de cada.</li><li>Com <b>mais de mil lugares</b>, eles reservam <b>20</b> espaços e <b>20</b> assentos, mais <b>1%</b> do que passar de mil.</li></ul><p class=\"obs\"><b>Exemplo.</b> Estádio com 5.000 lugares tem 20 + 1% de 4.000, isto é, 60 espaços e 60 assentos.</p><p><b>Outras reservas</b></p><ul><li>Os <b>brinquedos e equipamentos de lazer</b> de parques têm no mínimo <b>5%</b> adaptados (Lei 10.098, art. 4º).</li><li>Os <b>banheiros químicos</b> em eventos têm <b>10%</b> acessíveis, no mínimo <b>1</b> (Lei 10.098, art. 6º).</li><li>Os <b>banheiros de parques e praças</b> têm pelo menos <b>1 sanitário e 1 lavatório</b> acessíveis.</li></ul><p><b>Regras que acompanham os números</b></p><ul><li>Na moradia, a pessoa só usa a prioridade <b>uma vez</b>. Se não há interessado, a unidade vai para as <b>demais pessoas</b>.</li><li>A reserva de moradia vale para programa público <b>ou</b> subsidiado com recursos públicos.</li><li>A vaga de estacionamento fica perto do <b>acesso de pedestres</b>. A <b>credencial</b> vale em todo o território nacional.</li><li>O táxi acessível <b>não pode</b> cobrar tarifa diferenciada.</li><li>O veículo da locadora tem câmbio automático, direção hidráulica, vidros elétricos e comandos <b>manuais</b> de freio e embreagem.</li></ul><p class=\"obs\"><b>Contas.</b> 2% de 1.000 vagas são 20. 3% de 1.000 unidades são 30.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Acima de mil lugares, são 2% do total.</span> <b class=\"ok\">Certo:</b> São <b>20 mais 1%</b> do que passar de mil. <span class=\"fund\">Art. 23, § 1º, II, do Dec. 5.296/2004</span></li><li><span class=\"err\">Nos programas habitacionais, reservam-se 2% das unidades.</span> <b class=\"ok\">Certo:</b> Reservam-se no mínimo <b>3%</b>. Os 2% são do <b>estacionamento</b>. <span class=\"fund\">Art. 32, I, da Lei 13.146/2015</span></li><li><span class=\"err\">Nos estacionamentos, o mínimo é de duas vagas.</span> <b class=\"ok\">Certo:</b> O mínimo é de <b>uma</b> vaga. <span class=\"fund\">Art. 47, § 1º, da Lei 13.146/2015</span></li><li><span class=\"err\">As unidades habitacionais não utilizadas continuam reservadas.</span> <b class=\"ok\">Certo:</b> Elas vão para as <b>demais pessoas</b>. <span class=\"fund\">Art. 32, § 3º, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Passe livre no transporte interestadual"
+     },
+     "confere": "88:w907s9",
+     "html": "<ul><li>A pessoa com deficiência <b>comprovadamente carente</b> não paga passagem no transporte coletivo <b>interestadual</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Banheiros acessíveis"
+     },
+     "confere": "382:19u8mu0",
+     "html": "<p><b>Edifício de uso público: a chave é \"por pavimento\"</b></p><ul><li>O edifício <b>a construir</b> tem no mínimo <b>1 cabine para cada sexo em cada pavimento</b>, com entrada independente.</li><li>O edifício <b>já existente</b> tem no mínimo <b>1 banheiro por pavimento</b>, com entrada independente.</li></ul><p><b>Edifício de uso coletivo: a chave é \"normas da ABNT\"</b></p><ul><li>No edifício <b>a construir, ampliar ou reformar</b>, os sanitários acessíveis têm entrada independente dos demais e seguem as normas técnicas de acessibilidade.</li><li>No edifício <b>já existente</b>, os sanitários acessíveis ficam nos <b>pavimentos acessíveis</b>. Eles também têm entrada independente e seguem as normas técnicas.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Passeio público, a calçada"
+     },
+     "confere": "391:b0pxsr",
+     "html": "<ul><li>O passeio é elemento <b>obrigatório</b> da urbanização e <b>faz parte</b> da via pública.</li><li>Ele é <b>normalmente</b> separado da rua e fica em nível <b>diferente</b>.</li><li>Ele é só para pedestres. <b>Quando possível</b>, também recebe mobiliário urbano e vegetação.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O passeio é excepcionalmente segregado e no mesmo nível.</span> <b class=\"ok\">Certo:</b> Ele é <b>normalmente</b> segregado e em nível <b>diferente</b>. <span class=\"fund\">Art. 3º, parágrafo único, da Lei 10.098/2000</span></li><li><span class=\"err\">Não se admite vegetação no passeio público.</span> <b class=\"ok\">Certo:</b> Ela é admitida <b>quando possível</b>. <span class=\"fund\">Art. 3º, parágrafo único, da Lei 10.098/2000</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Mobiliário urbano e semáforos"
+     },
+     "confere": "827:5urz31",
+     "html": "<p><b>O que deve seguir as regras de acessibilidade</b></p><ul><li>As marquises, os toldos, a sinalização e os luminosos que se projetam <b>sobre</b> a faixa de pedestres.</li><li>As plantas que se projetam <b>sobre</b> a faixa.</li><li>As cabines telefônicas e os terminais de autoatendimento.</li><li>Os telefones públicos <b>sem</b> cabine.</li><li>As aberturas, as <b>botoeiras</b> e os comandos.</li><li>O uso do solo para instalar <b>postes</b>.</li></ul><p><b>Sinais</b></p><ul><li>O semáforo de pedestres tem sinal sonoro <b>suave, intermitente e sem estridência</b>, ou mecanismo alternativo.</li><li>O sinal sonoro é <b>obrigatório</b> em via de grande circulação ou que dá acesso a serviço de reabilitação.</li><li>O mobiliário que oferece risco de acidente tem <b>sinalização tátil de alerta</b> no piso.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Incluem-se as espécies vegetais com projeção fora da faixa de pedestres.</span> <b class=\"ok\">Certo:</b> Incluem-se as que têm projeção <b>sobre</b> a faixa. <span class=\"fund\">Art. 16, § 1º, VII, do Dec. 5.296/2004</span></li><li><span class=\"err\">Incluem-se os telefones públicos com cabine.</span> <b class=\"ok\">Certo:</b> O inciso fala em telefones <b>sem cabine</b>. <span class=\"fund\">Art. 16, § 1º, III, do Dec. 5.296/2004</span></li><li><span class=\"err\">Inclui-se o uso do solo urbano, exceto para posteamento.</span> <b class=\"ok\">Certo:</b> O posteamento <b>está incluído</b>. <span class=\"fund\">Art. 16, § 1º, VI, do Dec. 5.296/2004</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Edifícios de uso coletivo"
+     },
+     "confere": "183:1jocnus",
+     "html": "<ul><li>Quem constrói, amplia ou reforma <b>deve</b> deixar o edifício acessível.</li><li>O edifício tem pelo menos <b>1 itinerário</b> acessível que liga as dependências entre si e ao exterior.</li><li>Ele tem pelo menos <b>1 banheiro</b> acessível.</li><li>Ele tem vagas próximas dos acessos de pedestres.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cão-guia"
+     },
+     "confere": "483:fm8xsj",
+     "html": "<ul><li>Tem direito ao cão-guia a pessoa com deficiência visual, isto é, com <b>cegueira ou baixa visão</b>.</li><li>Ela pode entrar com ele em <b>todos</b> os meios de transporte e estabelecimentos abertos ao público, de uso público ou privados de uso coletivo.</li><li>O direito vale também na viagem internacional <b>com origem no Brasil</b>.</li><li>Impedir ou dificultar a entrada é ato de <b>discriminação</b>, punido com <b>interdição e multa</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Impedir o ingresso do cão-guia é crime punido com detenção.</span> <b class=\"ok\">Certo:</b> É ato de discriminação, com <b>interdição e multa</b>. <span class=\"fund\">Art. 3º da Lei 11.126/2005</span></li><li><span class=\"err\">O direito restringe-se à cegueira.</span> <b class=\"ok\">Certo:</b> Ele alcança também a <b>baixa visão</b>. <span class=\"fund\">Art. 1º, § 1º, da Lei 11.126/2005</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Símbolo Internacional de Surdez"
+     },
+     "confere": "367:1nhl8jl",
+     "html": "<ul><li>O símbolo indica locais e serviços para pessoas com deficiência <b>auditiva</b>.</li><li>Ele é <b>obrigatório</b> e fica em local visível ao público.</li><li>O desenho <b>não pode</b> ser modificado nem receber acréscimos.</li><li>Ele <b>não pode</b> ser usado para outra finalidade. As exceções são as publicações de interesse do deficiente auditivo e o <b>adesivo do veículo</b> que ele conduz.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O símbolo da Lei 8.160 identifica local habilitado ao uso de pessoa com deficiência visual.</span> <b class=\"ok\">Certo:</b> Ele se refere à deficiência <b>auditiva</b>. <span class=\"fund\">Art. 1º da Lei 8.160/1991</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Deveres do Poder Público por área"
+     },
+     "confere": "846:1ibzppb",
+     "html": "<p><b>Educação</b></p><ul><li>A Educação Especial é <b>obrigatória e gratuita</b> em estabelecimento <b>público</b>.</li><li>Quem puder se integrar tem matrícula <b>compulsória</b> em cursos <b>regulares</b>, públicos e particulares.</li><li>O aluno com deficiência tem os mesmos benefícios dos demais, inclusive material, merenda e bolsa.</li></ul><p><b>Saúde</b></p><ul><li>O Poder Público promove ações <b>preventivas</b>, como planejamento familiar, aconselhamento genético e imunização.</li><li>Ele cria uma rede de serviços de <b>reabilitação e habilitação</b>.</li><li>Ele garante atendimento em casa ao deficiente <b>grave não internado</b>.</li></ul><p><b>Trabalho e pesquisa</b></p><ul><li>Ele promove empregos, inclusive de <b>tempo parcial</b>, para quem não consegue os empregos comuns.</li><li>Ele adota lei específica sobre <b>reserva de mercado</b> de trabalho.</li><li>Ele incentiva a pesquisa e o desenvolvimento tecnológico.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Poder Público garante matrícula em cursos adaptados à deficiência.</span> <b class=\"ok\">Certo:</b> Ele garante matrícula <b>compulsória</b> em cursos <b>regulares</b>. <span class=\"fund\">Art. 2º, parágrafo único, I, \"f\", da Lei 7.853/1989</span></li><li><span class=\"err\">O atendimento domiciliar é para quem passou por internação.</span> <b class=\"ok\">Certo:</b> Ele é para o deficiente <b>grave não internado</b>. <span class=\"fund\">Art. 2º, parágrafo único, II, \"e\", da Lei 7.853/1989</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ação civil e inquérito"
+     },
+     "confere": "815:19izd9r",
+     "html": "<p><b>Quem pode propor a ação</b></p><ul><li>O Ministério Público, a Defensoria, a União, os Estados, os Municípios e o DF.</li><li>A associação constituída há <b>mais de 1 ano</b>.</li><li>A autarquia, a empresa pública, a fundação ou a sociedade de economia mista que tenha essa <b>finalidade institucional</b>.</li><li>Se o autor desistir ou abandonar a ação, qualquer outro legitimado <b>pode assumi-la</b>.</li></ul><p><b>Prazos</b></p><ul><li>A certidão pedida pelo interessado sai em <b>15 dias</b> e serve só para instruir a ação.</li><li>Quando o Ministério Público requisita documentos, ele fixa o prazo. Esse prazo não pode ser <b>menor que 10 dias úteis</b>.</li></ul><p><b>Sentença</b></p><ul><li>Em regra, ela vale <b>para todos</b> (erga omnes).</li><li>A exceção é a improcedência por <b>falta de prova</b>. Nesse caso, qualquer legitimado pode propor outra ação, com nova prova.</li><li>Se a ação for julgada improcedente ou extinta por carência, a sentença passa pelo <b>duplo grau</b>. Ela só produz efeito depois de confirmada pelo tribunal.</li></ul><p class=\"obs\"><b>Macete.</b> 1nquérit0 lembra <b>10</b>. Cert1dão5 lembra <b>15</b>.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A sentença terá, em todos os casos, eficácia erga omnes.</span> <b class=\"ok\">Certo:</b> Ela não terá se a improcedência for por <b>deficiência de prova</b>. <span class=\"fund\">Art. 4º da Lei 7.853/1989</span></li><li><span class=\"err\">A associação deve estar constituída há mais de seis meses.</span> <b class=\"ok\">Certo:</b> Ela deve estar constituída há mais de <b>1 ano</b>. <span class=\"fund\">Art. 3º da Lei 7.853/1989</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Política Nacional: princípio, diretriz"
+     },
+     "confere": "1010:2f58ia",
+     "html": "<p><b>Como reconhecer cada um</b></p><ul><li><b class=\"pista\">Princípios (RED):</b> <b>R</b>espeito às pessoas com deficiência, <b>E</b>stabelecimento de mecanismos legais e <b>D</b>esenvolvimento de ação conjunta do Estado e da sociedade.</li><li><b class=\"pista\">Diretrizes:</b> começam com <b>verbo no infinitivo</b>, como estabelecer, adotar, incluir, viabilizar, ampliar e garantir.</li><li><b class=\"pista\">Objetivo mais cobrado:</b> desenvolvimento de <b>programas setoriais</b>.</li><li><b class=\"pista\">Instrumentos (FAFFA):</b> <b>F</b>omento a recursos humanos, <b>A</b>plicação da legislação, <b>F</b>omento da bioengenharia, <b>F</b>iscalização da legislação e <b>A</b>rticulação entre entidades.</li></ul><p class=\"obs\"><b>Cuidado.</b> Articulação aparece nos dois. <b>Adotar estratégias</b> de articulação é diretriz. A articulação <b>entre entidades</b> governamentais e não governamentais é instrumento. <b>Formação</b> de recursos humanos é objetivo, e o <b>fomento</b> a essa formação é instrumento.</p><p><b>A palavra \"sem\" decide duas questões</b></p><ul><li>É diretriz garantir o atendimento das necessidades <b>sem</b> o cunho assistencialista.</li><li>É princípio o respeito, com igualdade de oportunidades, <b>sem</b> privilégios ou paternalismos.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É diretriz garantir o atendimento das necessidades com o cunho assistencialista.</span> <b class=\"ok\">Certo:</b> É diretriz garanti-lo <b>sem</b> o cunho assistencialista. <span class=\"fund\">Art. 6º, VI, do Dec. 3.298/1999</span></li><li><span class=\"err\">Fiscalizar o cumprimento da legislação é diretriz.</span> <b class=\"ok\">Certo:</b> Isso é <b>instrumento</b>. <span class=\"fund\">Art. 8º, V, do Dec. 3.298/1999</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Penas do Estatuto"
+     },
+     "confere": "1495:hqs4yx",
+     "html": "<p><b>Da menor para a maior pena</b></p><table class=\"esq\"><tbody><tr><td>Crime</td><td>Pena (todas com multa)</td><td>Aumento de 1/3</td></tr><tr><td>Reter ou usar <b>cartão</b> ou documento da pessoa (art. 91)</td><td><b>Detenção</b>, 6 meses a 2 anos</td><td>Se o agente é tutor ou curador</td></tr><tr><td><b>Discriminar</b> (art. 88)</td><td>Reclusão, 1 a 3 anos</td><td>Se a vítima está sob cuidado e responsabilidade do agente</td></tr><tr><td><b>Apropriar-se</b> de bens ou rendimentos (art. 89)</td><td>Reclusão, 1 a 4 anos</td><td>Se o agente é tutor, curador, síndico, inventariante e afins, ou age em razão de ofício ou profissão</td></tr><tr><td><b>Discriminar</b> por meio de comunicação social ou publicação (art. 88, § 2º)</td><td>Reclusão, 2 a 5 anos</td><td>O aumento está só no § 1º, junto da forma simples</td></tr><tr><td><b>Abandonar</b> em hospital, abrigo ou similar (art. 90)</td><td>Reclusão, <b>2 a 5</b> anos</td><td>Não há</td></tr><tr><td>Recusar matrícula, emprego ou assistência médica (<b>Lei 7.853</b>, art. 8º)</td><td>Reclusão, 2 a 5 anos</td><td>Se a vítima é menor de 18 anos, ou se é caso de urgência e emergência</td></tr><tr><td>Abandono com <b>lesão grave</b> (art. 90, § 1º)</td><td>Reclusão, 3 a 7 anos</td><td>Não há</td></tr><tr><td>Abandono com <b>morte</b> (art. 90, § 2º)</td><td>Reclusão, 8 a 14 anos</td><td>Não há</td></tr></tbody></table><p><b>Para fixar</b></p><ul><li>Todas as penas são de <b>reclusão</b>, menos a do <b>cartão</b>, que é de detenção.</li><li><b>Todas</b> têm multa.</li><li>O aumento é sempre de <b>1/3</b>. O <b>abandono não tem</b> aumento, porque já tem formas mais graves.</li><li>Quem é obrigado por lei ou mandado a <b>prover as necessidades básicas</b> da pessoa e não provê recebe as mesmas penas do abandono.</li></ul><p class=\"obs\"><b>Lei nova.</b> A pena do abandono era de 6 meses a 3 anos e passou a <b>2 a 5 anos</b> com a Lei 15.163/2025. Questão antiga traz a pena velha.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Abandonar pessoa com deficiência em hospital é punido com reclusão de 6 meses a 3 anos.</span> <b class=\"ok\">Certo:</b> A pena é de reclusão de <b>2 a 5 anos</b>, desde a Lei 15.163/2025. <span class=\"fund\">Art. 90 da Lei 13.146/2015</span></li><li><span class=\"err\">Recusar assistência médica à pessoa com deficiência é punido com detenção de 1 a 4 anos.</span> <b class=\"ok\">Certo:</b> A pena é de <b>reclusão de 2 a 5 anos</b> (Lei 7.853). <span class=\"fund\">Art. 8º, IV, da Lei 7.853/1989</span></li><li><span class=\"err\">Na discriminação, se a vítima estiver sob cuidado do agente, a pena aumenta de metade.</span> <b class=\"ok\">Certo:</b> Ela aumenta em <b>1/3</b>. <span class=\"fund\">Art. 88, § 1º, da Lei 13.146/2015</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "O que a banca trocou"
+     },
+     "confere": "1007:d5ssu2",
+     "html": "<p><b>Educação: a palavra que decide é \"compulsório\" (= obrigatório)</b></p><ul><li>O ensino <b>primário</b> é gratuito <b>e compulsório</b>.</li><li>O ensino <b>secundário</b> é acessível em igualdade de condições. O texto <b>não</b> diz que ele é compulsório.</li><li>O ensino <b>superior</b> é acessível <b>sem</b> discriminação. O texto não diz que ele é gratuito.</li></ul><p class=\"obs\"><b>Macete.</b> Apareceu \"compulsório\" ou \"obrigatório\" junto de \"secundário\", \"superior\" ou \"técnico\"? Desconfie. Na DUDH e no PIDESC a obrigatoriedade também é só do ensino elementar ou primário.</p><p><b>Outros pontos</b></p><ul><li>A Convenção tem força de <b>norma constitucional</b>. Por isso, a lei que restringe o conceito de pessoa com deficiência é <b>inconstitucional</b> (STF, ADI 7.028).</li><li>Se a família não tem condições de cuidar da criança, ela vai primeiro para <b>outros parentes</b>. Se não for possível, fica em ambiente familiar <b>na comunidade</b>.</li><li>Os membros do Comitê têm mandato de <b>4 anos</b>, com <b>uma</b> reeleição. O Comitê apresenta relatório a cada <b>2 anos</b>.</li><li>Os edifícios abertos ao público têm sinalização em <b>braille</b> e em formatos de fácil leitura.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As crianças não serão excluídas do ensino primário ou secundário gratuitos e compulsórios.</span> <b class=\"ok\">Certo:</b> Só o <b>primário</b> é gratuito e compulsório. <span class=\"fund\">Art. 24 da Convenção sobre os Direitos das Pessoas com Deficiência</span></li><li><span class=\"err\">O Comitê apresenta relatório todo ano.</span> <b class=\"ok\">Certo:</b> Ele apresenta a cada <b>dois anos</b>. <span class=\"fund\">Art. 39 da Convenção sobre os Direitos das Pessoas com Deficiência</span></li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-inf": [
