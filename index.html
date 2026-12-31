@@ -380,6 +380,7 @@
   .cn-met summary{cursor:pointer;font-weight:bold;font-size:14px;color:var(--blue-dark);} .cn-met p{font-size:13px;line-height:1.5;color:#333;margin:10px 0;} .cn-met-g{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;} @media (max-width:760px){ .cn-met-g{grid-template-columns:minmax(0,1fr);} }
   .cn-g{border:1px solid var(--border);border-left:5px solid var(--hc);border-radius:8px;margin-top:8px;} .cn-g summary{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;cursor:pointer;font-size:14px;color:#222;} .cn-g summary>span{text-align:right;} .cn-g small{color:var(--gray);font-size:12px;}
   .cn-q{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 12px;border-top:1px solid #EDF0F4;font-size:13px;color:#222;}
+  .cn-h{display:block;margin-top:3px;font-size:12px;color:var(--gray);} .cn-h .er{color:#B03A2E;font-weight:bold;} .cn-h .ok{color:#1E7A45;font-weight:bold;}
   @media (max-width:560px){ .cn-q{grid-template-columns:82px minmax(0,1fr);gap:2px 10px;} .cn-q small{grid-column:2;} }
   .mc-tit{font-weight:bold;font-size:13px;color:var(--blue-dark);padding:12px 12px 6px;border-top:1px solid #EDF0F4;} .mc-tit small{font-weight:400;color:var(--gray);margin-left:6px;}
   .cd-n b{display:block;font-size:13.5px;color:#222;} .cd-n small{font-size:11.5px;color:var(--gray);} .cd-nr{font-size:12px;color:var(--gray);} .cd-ev{text-align:right;} .cd-ev small{display:block;}
@@ -3383,6 +3384,29 @@ function cnBloco(){
     ${g.map(x=>`<details class="cn-g" data-cn="${x.sj}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cnAbertas.has(x.sj)?'open':''}><summary><b>${SUBJ_ICONE[x.sj]||''} ${SUBJECT_NAMES[x.sj]}</b><span><b>${cnPct(x.mal.length, x.n)}</b> <small>${x.mal.length} de ${x.n} questões</small></span></summary>
       ${x.mal.map(q=>`<div class="cn-q">${/^Q\d+$/.test(q.cod) ? `<a href="https://www.qconcursos.com/questoes-de-concursos/questoes?q=${q.cod}" target="_blank" rel="noopener">${q.cod}</a>` : '<span>sem código</span>'}<span>${escapeHtml(q.assunto)}</span><small>${q.k==='riscou' ? 'riscou a correta' : 'errou com certeza'}</small></div>`).join('')}</details>`).join('')}</div>`;
 }
+// ---------- Erros que se repetem ----------
+// Uma resposta por dia (a primeira, antes de ver o gabarito). "Errou de novo" = errou em dois dias ou mais; "passou a errar" = acertava
+// e errou na última vez. A questão sai da lista só quando a última resposta for um acerto com certeza.
+function cnRepetidas(){
+  const g = new Map(), dia = x=>new Date(x.ts).toLocaleDateString('pt-BR');
+  cnResp.forEach(x=>{ const v = g.get(x.id) || []; if(!v.length || dia(v[v.length-1])!==dia(x)) v.push(x); g.set(x.id, v); });
+  return [...g.values()].map(v=>{
+    const u = v[v.length-1], e = v.filter(x=>!x.ok).length;
+    if(v.length<2 || !e || (u.ok && u.k==='certeza')) return null;
+    return e>1 ? { v, u, e, novo:true } : (!u.ok ? { v, u, e, novo:false } : null);
+  }).filter(Boolean).sort((a,b)=>(b.novo-a.novo) || (b.e-a.e) || (a.u.ts<b.u.ts ? 1 : -1));
+}
+function cnRepBloco(){
+  const rep = cnRepetidas(); if(!rep.length) return '';
+  const COMO = { certeza:'com certeza', duvida:'em dúvida', nada:'sem riscar nada', riscou:'riscou a correta' };
+  const hist = v=>v.map(x=>`<span class="${x.ok?'ok':'er'}">${x.ok?'acertou':'errou'} ${new Date(x.ts).toLocaleDateString('pt-BR').slice(0,5)}</span> (${COMO[x.k]})`).join(' · ');
+  const g = SUBJECTS.concat('').map(sj=>({ sj, l:rep.filter(r=>SUBJECTS.includes(r.u.sj) ? r.u.sj===sj : !sj) })).filter(x=>x.l.length).sort((a,b)=>b.l.length-a.l.length);
+  return `<div class="chart-card" style="margin-top:14px"><h3>Erros que se repetem</h3>
+    <div class="chart-sub">Questões que você errou em dois dias ou mais e as que acertava e passou a errar, desde 03/11. Saem da lista quando você acertar com certeza.</div>
+    ${g.map(x=>{ const n = x.l.filter(r=>r.novo).length, k = 'rep:'+x.sj;
+      return `<details class="cn-g" data-cn="${k}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cnAbertas.has(k)?'open':''}><summary><b>${SUBJ_ICONE[x.sj]||'📘'} ${SUBJECT_NAMES[x.sj]||'Outras'}</b><span>${[n && 'errou de novo: <b>'+n+'</b>', x.l.length-n && 'passou a errar: <b>'+(x.l.length-n)+'</b>'].filter(Boolean).join(' · ')}</span></summary>
+      ${x.l.map(r=>`<div class="cn-q">${/^Q\d+$/.test(r.u.cod) ? `<a href="https://www.qconcursos.com/questoes-de-concursos/questoes?q=${r.u.cod}" target="_blank" rel="noopener">${r.u.cod}</a>` : '<span>sem código</span>'}<span>${escapeHtml(r.u.assunto)}<span class="cn-h">${hist(r.v)}</span></span><small>${r.novo ? 'errou de novo' : 'passou a errar'}</small></div>`).join('')}</details>`; }).join('')}</div>`;
+}
 // ---------- Histórico dos filtros ----------
 let histCharts = {};
 // Tarefas com "parte":1 são pedaços de cadernos já existentes (Português dividido pelos capítulos do Tudão): contam em questões,
@@ -3702,7 +3726,7 @@ function renderDesMatCad(box){
       <label>Acerto na última vez: <select data-cd="histPct">${dsOp(O.pct,[['','qualquer'],['100','100%'],['90','acima de 90%'],['80','acima de 80%'],['70','acima de 70%'],['60','acima de 60%'],['lt60','abaixo de 60%']])}</select></label></div>
       <button type="button" class="subtab-btn" id="cdTodas" style="margin:10px 0 4px"></button>
       <div class="chart-sub">Clique em uma matéria para ver os cadernos dela.${cnResp.length ? ' Conhecimento e "sabe errado" contam só as respostas desde 03/11, por isso podem não acompanhar o acerto.' : ''}</div>
-      ${lst.length ? `<div class="cd-hd"><span>Matéria / caderno</span><span>1ª vez / cada vez que resolveu</span><span>Resultado</span><span>Evolução</span></div>${lst.map(x=>`<details class="cd-grp" data-sj="${x.sj}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cdAbertas.has(x.sj) ? 'open' : ''}>${cab(x)}${corpo(x)}</details>`).join('')}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>${erBloco()}${cnBloco()}`;
+      ${lst.length ? `<div class="cd-hd"><span>Matéria / caderno</span><span>1ª vez / cada vez que resolveu</span><span>Resultado</span><span>Evolução</span></div>${lst.map(x=>`<details class="cd-grp" data-sj="${x.sj}" style="--hc:${SUBJ_COLORS[x.sj]||'#305496'}" ${cdAbertas.has(x.sj) ? 'open' : ''}>${cab(x)}${corpo(x)}</details>`).join('')}` : '<div class="chart-empty">Nenhum caderno com esse critério.</div>'}</div>${erBloco()}${cnRepBloco()}${cnBloco()}`;
   box.querySelectorAll('[data-cn]').forEach(d=>d.addEventListener('toggle', ()=>{ if(d.open) cnAbertas.add(d.dataset.cn); else cnAbertas.delete(d.dataset.cn); }));
   const btr = box.querySelector('[data-tr]'); if(btr) btr.addEventListener('click', ()=>{ mtTodos = !mtTodos; renderDes(); });
   box.querySelectorAll('[data-cd]').forEach(el=>el.addEventListener('change', ()=>{ lsSet(el.dataset.cd, el.value); renderDes(); }));
