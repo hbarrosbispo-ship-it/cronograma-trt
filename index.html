@@ -1374,7 +1374,7 @@ const PLANO_REVISAO = [
 {"rid":"u013","de":"t593","date":"24/12/2026","mins":3,"amount":2},
 {"rid":"u014","de":"t617","date":"17/12/2026","mins":30,"amount":18},
 {"rid":"u015","de":"t483","date":"01/12/2026","mins":78,"amount":40},
-{"rid":"u016","de":"t634","date":"31/12/2026","mins":62,"amount":18},
+{"rid":"u016","de":"t634","date":"31/12/2026","mins":55,"amount":16},
 {"rid":"u017","de":"t441","date":"02/12/2026","mins":76,"amount":24},
 {"rid":"u018","de":"t444","date":"11/12/2026","mins":60,"amount":29},
 {"rid":"u019","de":"t462","date":"01/12/2026","mins":45,"amount":27},
@@ -3322,7 +3322,7 @@ function acCarregarErros(){
 // Nada riscado = não sei: acerto 0,5, erro 0. Vale o que estava riscado na hora da resposta (nas anteriores a 29/12/2026,
 // só há como a tesourinha ficou no fim). "Sabe errado" = errou com certeza ou riscou a correta.
 let cnResp = [];
-const CN_FORA = new Set(['Q3214714','Q3170813','Q3302468','Q3627574']);   // desconsiderada e repetidas com outro código
+const CN_FORA = new Set(['Q3214714','Q3170813','Q3302468','Q3627574','Q3170814','Q3445897']);   // desconsiderada e repetidas com outro código
 const CN_DUV = { 2:.8, 3:.7, 4:.6 };
 function cnPontos(ok, n, risc, gab){
   if(!risc.length) return { p: ok ? .5 : 0, k:'nada' };
