@@ -1832,6 +1832,56 @@
      "html": "<ul><li><b class=\"pista\">Petição de homologação de acordo:</b> <b>suspende</b> a prescrição, só quanto aos <b>direitos nela especificados</b> (art. 855-E).</li><li><b class=\"pista\">Ajuizamento da petição inicial da reclamação:</b> <b>interrompe</b> a prescrição, só quanto aos <b>pedidos idênticos</b>, mesmo em juízo incompetente ou com extinção sem resolução do mérito (art. 11, § 3º).</li><li>O prazo suspenso <b>volta a fluir</b> no <b>dia útil seguinte ao trânsito em julgado</b> da decisão que <b>negar</b> a homologação.</li></ul><p class=\"obs\"><b>Macete.</b> Homologa<b>SÃO</b> <b>S</b>uspende (o erro de grafia é proposital, só para lembrar). Petição <b>IN</b>icial <b>IN</b>terrompe.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPT IN 39",
+   "titulo": "DPT IN 39: quando o CPC se aplica, precedentes, regras do CPC na execução e interlocutórias",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Organização da Justiça do Trabalho"
+     },
+     "html": "<h2>Aplicação do CPC ao processo do trabalho (IN 39/2016 do TST)</h2><h3 data-inc=\"1\">Quando o CPC se aplica e quais temas entram (IN 39/2016 do TST, Arts. 1º e 3º)</h3><p><b>Requisitos</b></p><ul><li><b class=\"pista\">Omissão:</b> a CLT não trata do assunto.</li><li><b class=\"pista\">Compatibilidade:</b> a regra do CPC combina com as normas e os princípios do processo do trabalho.</li></ul><p><b>Como se aplica</b></p><ul><li>De forma <b>subsidiária e supletiva</b> (CLT, arts. 769 e 889, e CPC, art. 15).</li><li>A lista de temas do art. 3º é <b>exemplificativa</b>.</li></ul><p><b>O que a IN 39 preserva do processo do trabalho</b></p><ul><li><b class=\"pista\">Interlocutórias:</b> continuam <b>sem recurso em separado</b>.</li><li><b class=\"pista\">Prazo dos recursos:</b> <b>8 dias</b> para recorrer e contra-arrazoar, inclusive no agravo interno e no regimental.</li><li><b class=\"pista\">Exceção:</b> embargos de declaração.</li></ul><p class=\"obs\"><b>Onde continuar.</b> Os temas do CPC cobrados na execução (penhora, fraudes e parcelamento) estão no título de liquidação e execução.</p><h3 data-inc=\"1\">O que vale como precedente na fundamentação das decisões (IN 39/2016 do TST, Art. 15, e CPC, Art. 489, § 1º)</h3><p><b>É precedente apenas</b></p><ul><li><b class=\"pista\">Recursos repetitivos:</b> acórdão do <b>STF ou do TST</b>.</li><li><b class=\"pista\">Incidentes:</b> entendimento firmado em <b>IRDR ou em assunção de competência</b>.</li><li><b class=\"pista\">Controle concentrado:</b> decisão do <b>STF</b>.</li><li><b class=\"pista\">Tese prevalecente em TRT:</b> só se <b>não conflitar</b> com súmula ou OJ do TST.</li><li><b class=\"pista\">Órgão uniformizador:</b> decisão do <b>plenário, do órgão especial ou da seção especializada</b> competente para uniformizar a jurisprudência, do tribunal a que o juiz está vinculado ou do TST.</li></ul><p><b>Também contam na fundamentação</b></p><ul><li>Súmula do STF.</li><li>Súmula e OJ do TST.</li><li>Súmula de TRT que não conflite com súmula ou OJ do TST.</li><li><b class=\"pista\">Condição:</b> trazer referência explícita aos <b>fundamentos determinantes</b> (ratio decidendi).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">São precedentes as teses prevalecentes no TST, fixadas a partir de recursos de pelo menos metade dos TRTs.</span> <b class=\"ok\">Certo:</b> são as teses prevalecentes em <b>TRT</b>, sem exigência de metade dos tribunais.</li><li><span class=\"err\">São precedentes as decisões do STF em ações diretas de constitucionalidade.</span> <b class=\"ok\">Certo:</b> são as decisões em <b>controle concentrado</b>. Essa ação não existe: há a ação direta de <b>inconstitucionalidade</b> e a ação <b>declaratória</b> de constitucionalidade.</li><li><span class=\"err\">O entendimento firmado em IRDR é precedente, mas o firmado em assunção de competência não é.</span> <b class=\"ok\">Certo:</b> <b>os dois</b> são.</li><li><span class=\"err\">A tese de TRT só precisa respeitar as súmulas do TST, e não as OJs.</span> <b class=\"ok\">Certo:</b> não pode conflitar com <b>súmula nem com OJ</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos à execução e impugnação"
+     },
+     "html": "<h3 data-inc=\"1\">Regras do CPC na execução trabalhista: hipoteca judiciária, protesto, cadastros, fraudes, intimação da penhora e parcelamento (IN 39/2016 do TST, Arts. 3º e 17)</h3><p><b>Medidas que se somam ao BNDT (IN 39, Art. 17)</b></p><ul><li><b>Hipoteca judiciária</b> (CPC, art. 495).</li><li><b>Protesto</b> da decisão judicial (CPC, art. 517).</li><li>Inclusão do executado em <b>cadastros de inadimplentes</b> (CPC, art. 782, §§ 3º a 5º).</li></ul><p><b>Fraude contra credores ou fraude à execução</b></p><ul><li><b class=\"pista\">Fraude contra credores:</b> reconhecida em <b>ação autônoma</b>, que anula a alienação ou o ônus real. O bem volta a responder pela execução (CPC, art. 790, VI).</li><li><b class=\"pista\">Fraude à execução:</b> o devedor aliena ou onera o bem quando <b>já tramitava ação</b> capaz de reduzi-lo à insolvência (CPC, art. 792, IV).</li></ul><p class=\"obs\"><b>Como separar.</b> Falou em ação autônoma, é contra credores. Falou em ação já em curso contra o devedor, é à execução.</p><p><b>Intimação da penhora (CPC, Art. 841)</b></p><ul><li><b class=\"pista\">Quando:</b> <b>imediatamente</b>, depois de formalizada a penhora.</li><li><b class=\"pista\">Regra:</b> ao <b>advogado</b> do executado ou à sociedade de advogados.</li><li><b class=\"pista\">Sem advogado nos autos:</b> ao executado, pessoalmente, de preferência por <b>via postal</b>.</li></ul><p><b>Parcelamento da dívida (CPC, Art. 916)</b></p><ul><li><b class=\"pista\">Quando:</b> no prazo para embargos, <b>reconhecendo o crédito</b>.</li><li><b class=\"pista\">Depósito:</b> <b>30%</b> do valor em execução, mais custas e honorários de advogado.</li><li><b class=\"pista\">Restante:</b> até <b>6 parcelas mensais</b>, com correção monetária e juros de <b>1% ao mês</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> O § 7º do art. 916 afasta o parcelamento no cumprimento da sentença. Nos comentários da questão, a leitura é que ele vale sem restrição no título extrajudicial e, no título judicial, depende da concordância do credor.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O executado deposita 35% e parcela o restante em até 6 vezes.</span> <b class=\"ok\">Certo:</b> o depósito é de <b>30%</b>.</li><li><span class=\"err\">Respondem pela execução os bens cuja alienação foi anulada por fraude à execução reconhecida em ação autônoma.</span> <b class=\"ok\">Certo:</b> a ação autônoma reconhece a fraude <b>contra credores</b>.</li><li><span class=\"err\">Alienar o bem quando já corria ação capaz de levar o devedor à insolvência é fraude contra credores.</span> <b class=\"ok\">Certo:</b> é fraude <b>à execução</b>.</li><li><span class=\"err\">O executado é intimado da penhora pessoalmente, de preferência por oficial de justiça.</span> <b class=\"ok\">Certo:</b> a intimação vai ao <b>advogado</b>. Sem advogado, é pessoal, de preferência por <b>via postal</b>.</li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regras gerais: rol, interlocutórias"
+     },
+     "confere": "259:rcd0hc",
+     "html": "<ul><li><b class=\"pista\">Regra:</b> sem recurso imediato. São revistas no recurso contra a <b>decisão definitiva</b>.</li><li><b class=\"pista\">Não homologação de acordo:</b> sem recurso nem MS (Súmula 418). A matéria volta no RO contra a sentença de mérito.</li><li><b class=\"pista\">IDPJ na fase de conhecimento:</b> <b>sem recurso imediato</b>. O processo fica suspenso, mas cabe tutela de urgência cautelar.</li><li><b class=\"pista\">Preliminar no recurso:</b> o Tribunal analisa a preliminar e o mérito <b>no mesmo julgamento</b>.</li></ul>",
+     "flex": true
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regras gerais: rol, interlocutórias"
+     },
+     "confere": "267:1qccr2s",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Cabe agravo de instrumento contra interlocutória.</span> <b class=\"ok\">Certo:</b> <b>não há</b> recurso imediato.</li><li><span class=\"err\">Os prazos são em dias corridos ou sucessivos.</span> <b class=\"ok\">Certo:</b> são em <b>dias úteis</b> e comuns.</li><li><span class=\"err\">Litisconsortes têm prazo em dobro.</span> <b class=\"ok\">Certo:</b> <b>não têm</b> (OJ 310).</li><li><span class=\"err\">Cabe MS contra a recusa de homologar acordo.</span> <b class=\"ok\">Certo:</b> <b>não cabe</b> (Súmula 418).</li><li><span class=\"err\">A apreciação prévia da interlocutória pelo Tribunal é requisito para o recurso prosseguir.</span> <b class=\"ok\">Certo:</b> a lei <b>não exige</b> isso.</li></ul></div>",
+     "flex": true
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regras gerais: rol, interlocutórias"
+     },
+     "soma": 1
+    }
+   ]
   }
  ],
  "tudao-dpc": [
