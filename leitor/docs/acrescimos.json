@@ -1882,6 +1882,654 @@
      "soma": 1
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPT Trocas em duas colunas",
+   "titulo": "DPT: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "157:ec1rgh",
+       "Art. 15, I, \"d\", da IN 39 do TST"
+      ],
+      [
+       "200:1ie76ms",
+       "Art. 15, I, caput, da IN 39 do TST"
+      ],
+      [
+       "93:1k0td4g",
+       "Art. 15, I, \"b\", da IN 39 do TST"
+      ],
+      [
+       "93:14jfcvv",
+       "Art. 15, I, \"d\", da IN 39 do TST"
+      ],
+      [
+       "63:kw8ojq",
+       "Art. 111-A, § 2º, da CF"
+      ],
+      [
+       "55:4t48da",
+       "Art. 111-A, I, da CF"
+      ],
+      [
+       "76:t6v28y",
+       "Art. 111-A, II, da CF"
+      ],
+      [
+       "64:1lvj2lz",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "88:nk7cwz",
+       "Art. 715 da CLT"
+      ],
+      [
+       "97:1k0pr2l",
+       "Art. 715 da CLT"
+      ],
+      [
+       "137:1huxpel",
+       "Tema 544 de repercussão geral do STF"
+      ],
+      [
+       "91:1gfwqlq",
+       "Súmula Vinculante 23 do STF"
+      ],
+      [
+       "102:1qvhejg",
+       "Súmula Vinculante 53 do STF; Tema 36 de repercussão geral do STF"
+      ],
+      [
+       "69:1dndzf3",
+       "Art. 114, VII, da CF"
+      ],
+      [
+       "78:1qwdbmy",
+       "Art. 114, VII, da CF"
+      ],
+      [
+       "61:d3jls6",
+       "Art. 114, VIII, da CF"
+      ],
+      [
+       "74:1iioepu",
+       "Súmula 368, I, do TST"
+      ],
+      [
+       "93:wtxdqw",
+       "Súmula Vinculante 23 do STF"
+      ],
+      [
+       "60:x8b2li",
+       "Art. 643, caput, da CLT"
+      ],
+      [
+       "62:1gq27pj",
+       "Art. 643, § 3º, da CLT"
+      ],
+      [
+       "67:1piy5br",
+       "Art. 800 da CLT"
+      ],
+      [
+       "115:szd9e2",
+       "Art. 800 da CLT"
+      ],
+      [
+       "54:rqphy3",
+       "Art. 800 da CLT"
+      ],
+      [
+       "50:pxerwv",
+       "Art. 808, \"a\", da CLT"
+      ],
+      [
+       "122:idppoe",
+       "Art. 83, III, da LC 75/1993"
+      ],
+      [
+       "130:15mogq8",
+       "Art. 83, IV, da LC 75/1993"
+      ],
+      [
+       "150:1d5793k",
+       "Arts. 87 e 88 da LC 75/1993"
+      ],
+      [
+       "182:7xc1w3",
+       "Art. 95, II e III, da LC 75/1993"
+      ],
+      [
+       "89:zfwqu3",
+       "Art. 104 da LC 75/1993"
+      ],
+      [
+       "120:tng5tj",
+       "Art. 86 da LC 75/1993"
+      ],
+      [
+       "135:1kbmrx4",
+       "Art. 110 da LC 75/1993"
+      ],
+      [
+       "88:162sfsh",
+       "Art. 107 da LC 75/1993"
+      ],
+      [
+       "67:j56v14",
+       "Súmula 425 do TST"
+      ],
+      [
+       "74:1uqejk6",
+       "Art. 791 da CLT"
+      ],
+      [
+       "82:1e7vo6q",
+       "Art. 793-C, § 1º, da CLT"
+      ],
+      [
+       "58:h5l7th",
+       "Art. 13, § 1º, da Resolução CSJT 247/2019"
+      ],
+      [
+       "64:cm0npm",
+       "Art. 8º, § 3º, da Resolução CSJT 247/2019"
+      ],
+      [
+       "57:xhlofh",
+       "Art. 17, II, da Resolução CSJT 247/2019"
+      ],
+      [
+       "34:p0wjxk",
+       "Art. 791-A da CLT"
+      ],
+      [
+       "75:1pnrxv8",
+       "Art. 791-A, caput e § 1º, da CLT"
+      ],
+      [
+       "44:1q80bg2",
+       "Art. 775 da CLT"
+      ],
+      [
+       "93:6awwu9",
+       "Art. 775 da CLT"
+      ],
+      [
+       "106:d9c5u7",
+       "Art. 775, § 1º, da CLT"
+      ],
+      [
+       "69:wppbk7",
+       "Art. 3º, parágrafo único, da Lei 11.419/2006"
+      ],
+      [
+       "78:1p1h70e",
+       "Art. 10, § 2º, da Lei 11.419/2006"
+      ],
+      [
+       "127:1ujbi3p",
+       "Art. 11 da Lei 11.419/2006"
+      ],
+      [
+       "92:1bxjnsg",
+       "Art. 6º da Lei 11.419/2006"
+      ],
+      [
+       "82:ue3p1u",
+       "Art. 4º, § 3º, da Lei 11.419/2006"
+      ],
+      [
+       "122:1ufry34",
+       "Art. 4º, § 4º, da Lei 11.419/2006"
+      ],
+      [
+       "82:r7r4ai",
+       "Art. 770, parágrafo único, da CLT"
+      ],
+      [
+       "46:aeun6u",
+       "Art. 770, parágrafo único, da CLT"
+      ],
+      [
+       "66:1g3x7em",
+       "Art. 775-A da CLT"
+      ],
+      [
+       "56:1475me",
+       "Art. 775-A da CLT"
+      ],
+      [
+       "108:1bp2hqq",
+       "Art. 790-A, I, da CLT"
+      ],
+      [
+       "107:1pmtp3b",
+       "Art. 790-A, I e II, da CLT"
+      ],
+      [
+       "94:9l0yn5",
+       "Art. 899, § 9º, da CLT"
+      ],
+      [
+       "75:1qrs3at",
+       "Súmula 308, I, do TST"
+      ],
+      [
+       "75:1reikon",
+       "Súmula 74, I, do TST"
+      ],
+      [
+       "60:1wnmyzx",
+       "Art. 844, § 5º, da CLT"
+      ],
+      [
+       "46:1sw8pma",
+       "Art. 843, § 3º, da CLT"
+      ],
+      [
+       "95:ohv0ow",
+       "Art. 790-B da CLT"
+      ],
+      [
+       "73:1p3hszz",
+       "Súmula 341 do TST"
+      ],
+      [
+       "71:13dfirv",
+       "Art. 3º, parágrafo único, da Lei 5.584/1970"
+      ],
+      [
+       "58:5lmra",
+       "Art. 852-A da CLT"
+      ],
+      [
+       "37:13floxv",
+       "Art. 852-B, III, da CLT"
+      ],
+      [
+       "71:xzbk6j",
+       "Art. 852-A, parágrafo único, da CLT"
+      ],
+      [
+       "78:18l8dqu",
+       "Art. 855-C da CLT; Art. 477, § 6º, da CLT"
+      ],
+      [
+       "44:8j151n",
+       "Art. 855-C da CLT; Art. 477, § 6º, da CLT"
+      ],
+      [
+       "42:17lz68x",
+       "Art. 855-C da CLT; Art. 477, § 8º, da CLT"
+      ],
+      [
+       "120:r6yvg1",
+       "Art. 895, I, da CLT"
+      ],
+      [
+       "130:1qah89f",
+       "Súmula 418 do TST"
+      ],
+      [
+       "104:hgfe3d",
+       "Art. 855-E da CLT; Art. 11, § 3º, da CLT"
+      ],
+      [
+       "54:b2wlnw",
+       "Art. 855-E, parágrafo único, da CLT"
+      ],
+      [
+       "40:1bntdzk",
+       "Súmula 62 do TST; Súmula 403 do STF"
+      ],
+      [
+       "39:1k1jdk1",
+       "Art. 853 da CLT"
+      ],
+      [
+       "43:10nst0x",
+       "Art. 853 da CLT"
+      ],
+      [
+       "75:1mrah5z",
+       "Art. 494, parágrafo único, da CLT"
+      ],
+      [
+       "73:8qeb0e",
+       "Art. 114, § 2º, da CF; Tema 841 de repercussão geral do STF"
+      ],
+      [
+       "72:zwboa",
+       "Art. 114, § 2º, da CF"
+      ],
+      [
+       "83:1tzokub",
+       "Art. 114, § 2º, da CF"
+      ],
+      [
+       "94:cwgjgb",
+       "Art. 878 da CLT"
+      ],
+      [
+       "72:pykuow",
+       "Art. 878 da CLT"
+      ],
+      [
+       "60:19tk1lb",
+       "Art. 880 da CLT"
+      ],
+      [
+       "39:1seto08",
+       "Art. 879, § 2º, da CLT"
+      ],
+      [
+       "55:1471swm",
+       "Art. 879, §§ 2º e 3º, da CLT"
+      ],
+      [
+       "41:s7bv02",
+       "Art. 879, § 2º, da CLT"
+      ],
+      [
+       "77:pq2uoz",
+       "Art. 879, § 1º-B, da CLT"
+      ],
+      [
+       "45:r2rrjc",
+       "Art. 883-A da CLT"
+      ],
+      [
+       "56:mwzqde",
+       "Art. 883-A da CLT"
+      ],
+      [
+       "116:1fof077",
+       "Art. 3º, I, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "135:136kb8q",
+       "Art. 3º, § 1º, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "121:s0l5t0",
+       "Art. 6º, parágrafo único, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "151:1ihvroz",
+       "Art. 4º do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "107:191cayv",
+       "Art. 899, § 10, da CLT"
+      ],
+      [
+       "72:1hhf7o7",
+       "Art. 916 do CPC; Art. 3º, XXI, da IN 39 do TST"
+      ],
+      [
+       "144:3bwoqh",
+       "Art. 790, VI, do CPC"
+      ],
+      [
+       "106:ykglqd",
+       "Art. 792, IV, do CPC"
+      ],
+      [
+       "151:albpjp",
+       "Art. 841, §§ 1º e 2º, do CPC"
+      ],
+      [
+       "55:11l9mk5",
+       "Art. 884 da CLT"
+      ],
+      [
+       "76:o7nui",
+       "Art. 884 da CLT"
+      ],
+      [
+       "73:1vo76j4",
+       "Art. 884, § 6º, da CLT"
+      ],
+      [
+       "69:1jcbygu",
+       "Art. 910 do CPC"
+      ],
+      [
+       "88:1fp3man",
+       "Art. 884, § 2º, da CLT"
+      ],
+      [
+       "26:1bctry8",
+       "Art. 888, § 2º, da CLT"
+      ],
+      [
+       "40:e4m8ec",
+       "Art. 888, § 4º, da CLT"
+      ],
+      [
+       "94:acwbse",
+       "Art. 888, § 4º, da CLT"
+      ],
+      [
+       "64:16dw2cj",
+       "Art. 888, § 4º, da CLT"
+      ],
+      [
+       "88:lmkspk",
+       "Art. 826 do CPC"
+      ],
+      [
+       "70:mbaqg8",
+       "Art. 721, §§ 2º e 3º, da CLT"
+      ],
+      [
+       "88:1ag82tj",
+       "Art. 674, § 2º, I, do CPC"
+      ],
+      [
+       "37:ej250b",
+       "Art. 675 do CPC"
+      ],
+      [
+       "49:iu53bx",
+       "Art. 11-A da CLT"
+      ],
+      [
+       "120:137pr69",
+       "Art. 11-A, § 1º, da CLT"
+      ],
+      [
+       "49:1b6ov0d",
+       "Art. 11-A, § 2º, da CLT"
+      ],
+      [
+       "59:hu210d",
+       "Art. 11-A, § 2º, da CLT"
+      ],
+      [
+       "71:f1lbwe",
+       "Art. 893, § 1º, da CLT; Súmula 214 do TST"
+      ],
+      [
+       "66:fi97qy",
+       "Art. 775 da CLT"
+      ],
+      [
+       "50:1ves8fe",
+       "OJ 310 da SDI-1 do TST"
+      ],
+      [
+       "62:14xlv7s",
+       "Súmula 418 do TST"
+      ],
+      [
+       "101:1a9ez5p",
+       "Art. 893, § 1º, da CLT"
+      ],
+      [
+       "101:5b11yi",
+       "Art. 895, II, da CLT; Súmula 158 do TST"
+      ],
+      [
+       "37:sl6o4b",
+       "Art. 895, I e II, da CLT"
+      ],
+      [
+       "60:msy5en",
+       "Art. 896, § 9º, da CLT"
+      ],
+      [
+       "77:op4tvb",
+       "Art. 896, § 9º, da CLT"
+      ],
+      [
+       "64:y4giy",
+       "Súmula 442 do TST"
+      ],
+      [
+       "71:qgumv3",
+       "Art. 895, § 1º, II, da CLT"
+      ],
+      [
+       "48:br3ug8",
+       "Art. 896, § 1º, da CLT"
+      ],
+      [
+       "68:1tk9uvf",
+       "Art. 896, § 2º, da CLT; Súmula 266 do TST"
+      ],
+      [
+       "163:r9jndq",
+       "Art. 896-A, § 1º, II, III e IV, da CLT"
+      ],
+      [
+       "77:121l1jy",
+       "Art. 896-A, § 2º, da CLT"
+      ],
+      [
+       "73:1osfibj",
+       "Art. 897-A da CLT; Art. 1º, § 1º, da IN 40 do TST"
+      ],
+      [
+       "70:15zv3d6",
+       "Art. 1º da IN 40 do TST"
+      ],
+      [
+       "93:1qk4mxu",
+       "Art. 1º-A da IN 40 do TST"
+      ],
+      [
+       "77:h63uha",
+       "Art. 894, I, \"a\", da CLT"
+      ],
+      [
+       "56:usxq1a",
+       "Art. 897-A, § 3º, da CLT"
+      ],
+      [
+       "34:1yk8gs3",
+       "Art. 897 da CLT"
+      ],
+      [
+       "78:7pfpum",
+       "Art. 897, \"b\", da CLT"
+      ],
+      [
+       "39:1ixqal4",
+       "Art. 897, § 2º, da CLT"
+      ],
+      [
+       "64:eguxe6",
+       "Súmula 283 do TST"
+      ],
+      [
+       "42:9xjur8",
+       "Súmula 283 do TST"
+      ],
+      [
+       "62:197160y",
+       "Súmula 283 do TST"
+      ],
+      [
+       "81:10gr4tt",
+       "Art. 899, § 10, da CLT"
+      ],
+      [
+       "45:rmb7vx",
+       "Art. 899, § 9º, da CLT"
+      ],
+      [
+       "56:1khwvzd",
+       "Art. 789 da CLT; Art. 790-A da CLT"
+      ],
+      [
+       "76:ib92td",
+       "Súmula 86 do TST"
+      ],
+      [
+       "87:maheh3",
+       "OJ 140 da SDI-1 do TST"
+      ],
+      [
+       "69:1gykh3m",
+       "OJ 409 da SDI-1 do TST"
+      ],
+      [
+       "63:1ny7o6o",
+       "Art. 899, § 11, da CLT"
+      ],
+      [
+       "98:bzp98c",
+       "Súmula 99 do TST"
+      ],
+      [
+       "71:1dqg01x",
+       "Art. 1º, III, do DL 779/1969"
+      ],
+      [
+       "47:5ha6rg",
+       "Art. 2º, § 4º, da Lei 5.584/1970"
+      ],
+      [
+       "71:e3o933",
+       "Art. 11, § 1º, da IN 38 do TST"
+      ],
+      [
+       "87:1iymtbc",
+       "Art. 2º, § 4º, da IN 38 do TST"
+      ],
+      [
+       "79:8ctfl3",
+       "Art. 174, § 1º, do Regimento Interno do TST"
+      ],
+      [
+       "75:eyfz1u",
+       "Art. 173, § 2º, do Regimento Interno do TST"
+      ],
+      [
+       "59:kbpvmo",
+       "Art. 174, § 3º, do Regimento Interno do TST"
+      ],
+      [
+       "102:15t35r9",
+       "Art. 831, parágrafo único, da CLT; Súmula 259 do TST"
+      ],
+      [
+       "118:171lkym",
+       "Súmula 100, I, do TST"
+      ],
+      [
+       "79:172q7vp",
+       "Súmula 407 do TST"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -5193,6 +5841,1078 @@
      "html": "<p>Tudo o que é dito ou apresentado na mediação é sigiloso para quem não participou dela. Assim, as partes podem negociar sem medo de que suas palavras sejam usadas contra elas depois.</p><p><b>Regra</b></p><ul><li>As informações da mediação não podem ser reveladas a terceiros, <b>nem mesmo em processo</b> judicial ou arbitral.</li><li>O dever de sigilo vale para o mediador, as partes, os prepostos, os advogados, os assessores técnicos e as pessoas de confiança das partes que participaram da mediação.</li><li>Se alguém apresentar no processo uma prova obtida com quebra desse sigilo, a prova <b>não será admitida</b>.</li><li>O que uma parte conta ao mediador em sessão privada também é sigiloso. O mediador só pode contar à outra parte se tiver <b>autorização expressa</b>.</li></ul><p><b>Exceções: quando a informação pode ser revelada</b></p><ul><li>As partes decidem <b>expressamente</b> que a informação pode ser revelada.</li><li>A <b>lei</b> exige que a informação seja divulgada.</li><li>A divulgação é necessária para <b>cumprir o acordo</b> obtido na mediação.</li><li>A informação é sobre a ocorrência de <b>crime de ação pública</b>.</li><li>A informação deve ser prestada à <b>administração tributária</b> (o fisco), depois do termo final da mediação.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As informações da mediação não podem ser divulgadas em processo judicial em nenhuma hipótese.</span> <b class=\"ok\">Certo:</b> elas <b>podem</b> ser divulgadas nas exceções da lei, como quando as partes decidem isso expressamente ou quando a lei exige a divulgação.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPC Trocas em duas colunas",
+   "titulo": "DPC: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "109:w9k6h7",
+       "Art. 9º, parágrafo único, do CPC"
+      ],
+      [
+       "78:z3xb7v",
+       "Art. 10 do CPC"
+      ],
+      [
+       "108:1x94u9s",
+       "Art. 12 do CPC"
+      ],
+      [
+       "59:17mhwcm",
+       "Art. 14 do CPC"
+      ],
+      [
+       "78:1u3whcz",
+       "Art. 14 do CPC"
+      ],
+      [
+       "54:1f4wm6d",
+       "Art. 20 do CPC"
+      ],
+      [
+       "66:100flc2",
+       "Art. 19, I, do CPC; Art. 20 do CPC"
+      ],
+      [
+       "105:1egojtz",
+       "Art. 46, § 3º, do CPC"
+      ],
+      [
+       "141:1rw2a9c",
+       "Art. 48 do CPC"
+      ],
+      [
+       "67:fi76p1",
+       "Art. 49 do CPC"
+      ],
+      [
+       "88:ndicoj",
+       "Art. 50 do CPC"
+      ],
+      [
+       "83:1iirydj",
+       "Art. 53, V, do CPC"
+      ],
+      [
+       "79:9wzp17",
+       "Art. 55, § 3º, do CPC"
+      ],
+      [
+       "81:awpkxy",
+       "Art. 59 do CPC"
+      ],
+      [
+       "86:z4e4at",
+       "Art. 240, § 1º, do CPC"
+      ],
+      [
+       "76:1yonjw5",
+       "Arts. 62 e 63 do CPC"
+      ],
+      [
+       "63:1vl4q19",
+       "Art. 63, § 2º, do CPC"
+      ],
+      [
+       "54:1atpa0q",
+       "Art. 63, § 3º, do CPC"
+      ],
+      [
+       "125:1jsshbe",
+       "Art. 63, §§ 3º e 5º, do CPC"
+      ],
+      [
+       "83:2psjy",
+       "Art. 64, § 3º, do CPC"
+      ],
+      [
+       "61:1du5oj1",
+       "Art. 64 do CPC; Art. 337, II, do CPC"
+      ],
+      [
+       "87:1l3vvkp",
+       "Art. 72, II, do CPC"
+      ],
+      [
+       "67:1sxrx8w",
+       "Art. 72, II, do CPC"
+      ],
+      [
+       "62:n307s9",
+       "Art. 72, parágrafo único, do CPC"
+      ],
+      [
+       "67:1o5np6x",
+       "Art. 75, I, do CPC"
+      ],
+      [
+       "56:4avk79",
+       "Art. 75, II, do CPC"
+      ],
+      [
+       "75:1ys34j5",
+       "Art. 75, VII, do CPC"
+      ],
+      [
+       "78:1fbcvq1",
+       "Art. 75, XI, do CPC"
+      ],
+      [
+       "92:6sb3yb",
+       "Art. 75, § 3º, do CPC"
+      ],
+      [
+       "98:1g5kr78",
+       "Art. 80, II, do CPC"
+      ],
+      [
+       "69:65k46w",
+       "Art. 83, § 1º, III, do CPC"
+      ],
+      [
+       "97:1r4l0fs",
+       "Art. 85, § 16, do CPC"
+      ],
+      [
+       "73:5vcyuh",
+       "Art. 85, § 14, do CPC"
+      ],
+      [
+       "71:10rn1ji",
+       "Art. 85, § 1º, do CPC"
+      ],
+      [
+       "48:i1eii9",
+       "Art. 85, § 1º, do CPC"
+      ],
+      [
+       "99:po83r4",
+       "Art. 105, § 4º, do CPC"
+      ],
+      [
+       "93:oktj62",
+       "Art. 103 do CPC"
+      ],
+      [
+       "63:geozr0",
+       "Art. 113, § 1º, do CPC"
+      ],
+      [
+       "120:1qaeki8",
+       "Arts. 114 e 116 do CPC"
+      ],
+      [
+       "92:ao0xdm",
+       "Arts. 113 e 116 do CPC"
+      ],
+      [
+       "59:1wgmr2b",
+       "Art. 118 do CPC"
+      ],
+      [
+       "103:oamnsu",
+       "Art. 119, parágrafo único, do CPC"
+      ],
+      [
+       "82:158gfqu",
+       "Art. 119, caput, do CPC"
+      ],
+      [
+       "58:zj2csg",
+       "Art. 122 do CPC"
+      ],
+      [
+       "86:1fq9fra",
+       "Art. 130, I, do CPC"
+      ],
+      [
+       "57:i5twup",
+       "Art. 125, II, do CPC"
+      ],
+      [
+       "65:27d6ro",
+       "Art. 125, § 2º, do CPC"
+      ],
+      [
+       "40:1swarqe",
+       "Art. 130 do CPC"
+      ],
+      [
+       "88:1rc6x8o",
+       "Art. 131 do CPC"
+      ],
+      [
+       "80:1xw44dt",
+       "Art. 138, caput, do CPC"
+      ],
+      [
+       "83:ztgb0d",
+       "Art. 138 do CPC; Art. 72 do CPC"
+      ],
+      [
+       "89:1465t3j",
+       "Art. 139, III, do CPC"
+      ],
+      [
+       "58:vcqaz2",
+       "Art. 139, parágrafo único, do CPC"
+      ],
+      [
+       "60:1hbljpm",
+       "Art. 139, IV, do CPC"
+      ],
+      [
+       "68:1s1047x",
+       "Art. 139, VIII, do CPC"
+      ],
+      [
+       "63:f28oqd",
+       "Art. 144, IV, do CPC"
+      ],
+      [
+       "81:zh93u8",
+       "Art. 144, VII e IX, do CPC"
+      ],
+      [
+       "43:1izva09",
+       "Art. 145, I, do CPC"
+      ],
+      [
+       "87:r5cfr",
+       "Art. 146, § 1º, do CPC"
+      ],
+      [
+       "56:qdtcpj",
+       "Arts. 183 e 186 do CPC"
+      ],
+      [
+       "63:nyeplm",
+       "Arts. 183 e 186 do CPC"
+      ],
+      [
+       "62:1oxbtkr",
+       "Art. 186, § 3º, do CPC"
+      ],
+      [
+       "69:1xf9u8b",
+       "Art. 190 do CPC"
+      ],
+      [
+       "64:jcv1",
+       "Art. 190 do CPC"
+      ],
+      [
+       "59:1by1j2n",
+       "Art. 218, § 2º, do CPC"
+      ],
+      [
+       "46:1dcujm1",
+       "Art. 218, § 4º, do CPC"
+      ],
+      [
+       "46:zjvzxz",
+       "Art. 219 do CPC"
+      ],
+      [
+       "93:6awwu9",
+       "Art. 224, caput, do CPC"
+      ],
+      [
+       "75:wdy4up",
+       "Art. 224, § 2º, do CPC"
+      ],
+      [
+       "93:y3uz2k",
+       "Art. 222, § 1º, do CPC"
+      ],
+      [
+       "81:1goj7wv",
+       "Art. 222, § 1º, do CPC"
+      ],
+      [
+       "40:1v28ky6",
+       "Art. 225 do CPC"
+      ],
+      [
+       "47:p9rpaq",
+       "Art. 225 do CPC"
+      ],
+      [
+       "32:jyke1c",
+       "Art. 244, III, do CPC"
+      ],
+      [
+       "66:1ks5nln",
+       "Art. 244, IV, do CPC"
+      ],
+      [
+       "50:tdkplf",
+       "Art. 244, IV, do CPC"
+      ],
+      [
+       "79:699xf3",
+       "Art. 245, § 5º, do CPC; Art. 252 do CPC"
+      ],
+      [
+       "51:dnliqk",
+       "Art. 245, § 2º, do CPC"
+      ],
+      [
+       "73:m1snwq",
+       "Art. 245 do CPC"
+      ],
+      [
+       "115:pjjr84",
+       "Art. 248, §§ 2º e 4º, do CPC"
+      ],
+      [
+       "94:11f6gzh",
+       "Art. 248, § 4º, do CPC"
+      ],
+      [
+       "86:11g7zpg",
+       "Art. 249 do CPC"
+      ],
+      [
+       "93:15hg0r",
+       "Art. 252 do CPC"
+      ],
+      [
+       "83:eyqfo8",
+       "Art. 255 do CPC"
+      ],
+      [
+       "54:9evmz",
+       "Art. 269, § 1º, do CPC"
+      ],
+      [
+       "75:1ck3lwx",
+       "Art. 271 do CPC"
+      ],
+      [
+       "41:1r06376",
+       "Art. 275, § 2º, do CPC"
+      ],
+      [
+       "58:ppay0f",
+       "Art. 276 do CPC"
+      ],
+      [
+       "70:bygk61",
+       "Art. 277 do CPC"
+      ],
+      [
+       "65:qd66ts",
+       "Art. 281 do CPC"
+      ],
+      [
+       "86:1joo6y9",
+       "Art. 292, VI e VII, do CPC"
+      ],
+      [
+       "52:3855y3",
+       "Art. 292, VIII, do CPC"
+      ],
+      [
+       "99:7pe2er",
+       "Art. 293 do CPC"
+      ],
+      [
+       "60:1jisgm7",
+       "Art. 296 do CPC"
+      ],
+      [
+       "52:19g6bbk",
+       "Art. 295 do CPC"
+      ],
+      [
+       "56:1yphm9q",
+       "Art. 294, parágrafo único, do CPC"
+      ],
+      [
+       "56:slrq3b",
+       "Art. 311, caput, do CPC"
+      ],
+      [
+       "51:7stofz",
+       "Art. 311, parágrafo único, do CPC; Art. 9º, parágrafo único, II, do CPC"
+      ],
+      [
+       "69:4ppzqb",
+       "Art. 311, parágrafo único, do CPC; Art. 9º, parágrafo único, II, do CPC"
+      ],
+      [
+       "79:1piy86a",
+       "Art. 312 do CPC"
+      ],
+      [
+       "83:10l9zdc",
+       "Art. 313, § 4º, do CPC"
+      ],
+      [
+       "42:cxlvku",
+       "Art. 313, § 7º, do CPC"
+      ],
+      [
+       "78:1v85h3b",
+       "Art. 313, § 3º, do CPC"
+      ],
+      [
+       "30:3iyjb3",
+       "Art. 315, caput, do CPC"
+      ],
+      [
+       "49:k89um7",
+       "Art. 315, § 1º, do CPC"
+      ],
+      [
+       "88:1dec6wp",
+       "Art. 315, § 2º, do CPC"
+      ],
+      [
+       "67:tkr4w1",
+       "Art. 332, § 1º, do CPC"
+      ],
+      [
+       "43:h1iq3m",
+       "Art. 332, § 3º, do CPC"
+      ],
+      [
+       "63:6fkiej",
+       "Art. 332, caput, do CPC"
+      ],
+      [
+       "104:1d0wyzk",
+       "Art. 335, II, do CPC"
+      ],
+      [
+       "58:14j36m8",
+       "Art. 335, II, do CPC"
+      ],
+      [
+       "67:6szw3q",
+       "Art. 487, II, do CPC"
+      ],
+      [
+       "71:vdq75s",
+       "Art. 337, II, do CPC"
+      ],
+      [
+       "46:17fmhbz",
+       "Art. 338, caput, do CPC"
+      ],
+      [
+       "94:13gosbw",
+       "Art. 338, parágrafo único, do CPC"
+      ],
+      [
+       "122:twxi6t",
+       "Art. 342 do CPC"
+      ],
+      [
+       "52:mk7z2b",
+       "Art. 343, caput, do CPC"
+      ],
+      [
+       "74:nh8ejs",
+       "Art. 343, § 1º, do CPC"
+      ],
+      [
+       "59:c9k9t1",
+       "Art. 343, § 2º, do CPC"
+      ],
+      [
+       "62:ztzecz",
+       "Arts. 344 e 345 do CPC"
+      ],
+      [
+       "83:1qypi7u",
+       "Art. 346, parágrafo único, do CPC"
+      ],
+      [
+       "78:1cj1sej",
+       "Art. 72, II, do CPC"
+      ],
+      [
+       "64:1k3b24i",
+       "Art. 356, § 5º, do CPC"
+      ],
+      [
+       "45:oescyk",
+       "Art. 356, § 2º, do CPC"
+      ],
+      [
+       "45:kcazap",
+       "Art. 356, § 1º, do CPC"
+      ],
+      [
+       "112:1cda0m5",
+       "Art. 356, I e II, do CPC"
+      ],
+      [
+       "48:candsb",
+       "Art. 370 do CPC"
+      ],
+      [
+       "75:17255on",
+       "Art. 369 do CPC"
+      ],
+      [
+       "68:yv3yzx",
+       "Art. 371 do CPC"
+      ],
+      [
+       "92:ti3cby",
+       "Art. 373, § 1º, do CPC"
+      ],
+      [
+       "61:37b1wk",
+       "Art. 373, § 4º, do CPC"
+      ],
+      [
+       "76:11bnasv",
+       "Art. 373, § 3º, do CPC"
+      ],
+      [
+       "80:15ucxie",
+       "Art. 485, II, do CPC"
+      ],
+      [
+       "105:11csu3w",
+       "Art. 485, §§ 4º e 5º, do CPC"
+      ],
+      [
+       "60:9xvv7m",
+       "Art. 485, V, do CPC"
+      ],
+      [
+       "79:1lqctun",
+       "Art. 485, § 6º, do CPC"
+      ],
+      [
+       "68:itejw2",
+       "Art. 495, § 5º, do CPC"
+      ],
+      [
+       "55:1i2iezz",
+       "Art. 495, § 5º, do CPC"
+      ],
+      [
+       "69:1mj0gi7",
+       "Art. 513, § 2º, II, do CPC"
+      ],
+      [
+       "76:1p830t2",
+       "Art. 513, § 2º, I, do CPC"
+      ],
+      [
+       "88:1s2e5d2",
+       "Art. 513, § 2º, III, do CPC"
+      ],
+      [
+       "67:x1mh7f",
+       "Art. 525, caput, do CPC"
+      ],
+      [
+       "107:thez3n",
+       "Art. 525, §§ 4º e 5º, do CPC"
+      ],
+      [
+       "83:xqy6i7",
+       "Art. 540 do CPC"
+      ],
+      [
+       "72:1ytr7jz",
+       "Art. 542, parágrafo único, do CPC"
+      ],
+      [
+       "91:btcvyw",
+       "Art. 541 do CPC; Art. 542, I, do CPC"
+      ],
+      [
+       "83:rxt7hj",
+       "Art. 554, caput, do CPC"
+      ],
+      [
+       "52:1bujo1u",
+       "Art. 555 do CPC"
+      ],
+      [
+       "53:niax8s",
+       "Art. 556 do CPC"
+      ],
+      [
+       "93:xx73wb",
+       "Art. 554, § 1º, do CPC"
+      ],
+      [
+       "85:7sr6u1",
+       "Art. 554, § 3º, do CPC"
+      ],
+      [
+       "60:12o1mqr",
+       "Art. 557, parágrafo único, do CPC"
+      ],
+      [
+       "73:9zpu72",
+       "Art. 557, caput, do CPC"
+      ],
+      [
+       "67:gktldi",
+       "Art. 558 do CPC"
+      ],
+      [
+       "51:3fov2k",
+       "Art. 558, parágrafo único, do CPC"
+      ],
+      [
+       "71:1kyck3w",
+       "Art. 564, caput, do CPC"
+      ],
+      [
+       "100:12mxh5u",
+       "Art. 565, caput, do CPC"
+      ],
+      [
+       "55:1vu0pn8",
+       "Art. 567 do CPC"
+      ],
+      [
+       "104:g94bnk",
+       "Art. 674, § 2º, I, do CPC"
+      ],
+      [
+       "58:ts9ot3",
+       "Art. 674 do CPC; Art. 996 do CPC"
+      ],
+      [
+       "85:1hk0svi",
+       "Art. 674 do CPC"
+      ],
+      [
+       "35:1evms6f",
+       "Art. 675 do CPC"
+      ],
+      [
+       "87:ip1w0z",
+       "Art. 675 do CPC"
+      ],
+      [
+       "41:xmn7i6",
+       "Art. 676, caput, do CPC"
+      ],
+      [
+       "94:tr4jig",
+       "Art. 676, parágrafo único, do CPC"
+      ],
+      [
+       "57:exlhfs",
+       "Art. 677 do CPC"
+      ],
+      [
+       "85:1nspjog",
+       "Art. 678 do CPC"
+      ],
+      [
+       "50:bk4xrr",
+       "Art. 700, § 6º, do CPC"
+      ],
+      [
+       "60:a69rzm",
+       "Art. 700, § 7º, do CPC"
+      ],
+      [
+       "100:k64vz9",
+       "Art. 700, § 5º, do CPC"
+      ],
+      [
+       "29:i546tg",
+       "Art. 701 do CPC"
+      ],
+      [
+       "57:1s5urwr",
+       "Art. 701 do CPC"
+      ],
+      [
+       "54:6ilczu",
+       "Art. 702, caput, do CPC"
+      ],
+      [
+       "30:1u38j1w",
+       "Art. 702, § 6º, do CPC"
+      ],
+      [
+       "42:1r5iun1",
+       "Art. 702, § 6º, do CPC"
+      ],
+      [
+       "50:8twx9f",
+       "Art. 778, § 1º, IV, do CPC"
+      ],
+      [
+       "56:1dbztw2",
+       "Art. 778, § 2º, do CPC"
+      ],
+      [
+       "141:1sdc3ij",
+       "Art. 775, parágrafo único, do CPC"
+      ],
+      [
+       "89:qrhhr9",
+       "Art. 781, I, do CPC"
+      ],
+      [
+       "78:1k4lejo",
+       "Art. 774, parágrafo único, do CPC"
+      ],
+      [
+       "87:1afjcsz",
+       "Art. 77, §§ 2º e 3º, do CPC"
+      ],
+      [
+       "70:wc2r8e",
+       "Art. 828, § 4º, do CPC"
+      ],
+      [
+       "40:1slllyu",
+       "Art. 801 do CPC"
+      ],
+      [
+       "85:1qe3psl",
+       "Art. 800, caput e § 2º, do CPC"
+      ],
+      [
+       "72:1keukgt",
+       "Art. 803, parágrafo único, do CPC"
+      ],
+      [
+       "61:3ct50d",
+       "Art. 805 do CPC"
+      ],
+      [
+       "36:69t77q",
+       "Súmula 393 do STJ"
+      ],
+      [
+       "40:zwoprp",
+       "Súmula 393 do STJ"
+      ],
+      [
+       "50:f7txm1",
+       "Art. 803, parágrafo único, do CPC"
+      ],
+      [
+       "97:2qaji5",
+       "Art. 815 do CPC"
+      ],
+      [
+       "55:1gc2ioa",
+       "Art. 814, caput, do CPC"
+      ],
+      [
+       "62:7hbgg6",
+       "Art. 814, parágrafo único, do CPC"
+      ],
+      [
+       "49:ve52q2",
+       "Art. 827, § 1º, do CPC"
+      ],
+      [
+       "61:18cwl6p",
+       "Art. 827, caput e § 2º, do CPC"
+      ],
+      [
+       "81:15k45dj",
+       "Art. 826 do CPC"
+      ],
+      [
+       "62:33c83o",
+       "Art. 523 do CPC; Art. 829 do CPC"
+      ],
+      [
+       "79:1l37lf",
+       "Art. 833, II, do CPC"
+      ],
+      [
+       "84:lpn96w",
+       "Art. 833, VIII, do CPC"
+      ],
+      [
+       "83:zf0dyq",
+       "Art. 834 do CPC"
+      ],
+      [
+       "78:y9vs17",
+       "Art. 833, § 2º, do CPC"
+      ],
+      [
+       "88:dtqeyj",
+       "Tema 1.235 dos repetitivos do STJ"
+      ],
+      [
+       "29:1oe9t2l",
+       "Art. 848, parágrafo único, do CPC"
+      ],
+      [
+       "48:uduytr",
+       "Art. 835, caput, do CPC"
+      ],
+      [
+       "85:a0rd8m",
+       "Art. 850 do CPC"
+      ],
+      [
+       "111:4oelv8",
+       "Art. 851 do CPC"
+      ],
+      [
+       "70:o0bj5v",
+       "Art. 840, § 1º, do CPC"
+      ],
+      [
+       "51:1wxrx9b",
+       "Art. 846 do CPC"
+      ],
+      [
+       "56:9qw5xi",
+       "Art. 836, § 1º, do CPC"
+      ],
+      [
+       "67:x2ns7s",
+       "Art. 871, IV, do CPC"
+      ],
+      [
+       "63:1p2ui7l",
+       "Art. 871, II, do CPC"
+      ],
+      [
+       "80:j3cofv",
+       "Art. 891, parágrafo único, do CPC"
+      ],
+      [
+       "52:phjuhn",
+       "Art. 876, § 6º, do CPC"
+      ],
+      [
+       "95:1mquk4w",
+       "Art. 902 do CPC"
+      ],
+      [
+       "120:1qxcwer",
+       "Art. 914, § 1º, do CPC"
+      ],
+      [
+       "86:3byeha",
+       "Art. 915, § 1º, do CPC"
+      ],
+      [
+       "58:1hm5cbl",
+       "Art. 919, caput e § 1º, do CPC"
+      ],
+      [
+       "71:nm49fh",
+       "Art. 988, III, do CPC"
+      ],
+      [
+       "93:2r3f2w",
+       "Art. 3º, § 3º, da Lei 9.099/1995"
+      ],
+      [
+       "131:13hkux7",
+       "Art. 3º, IV, da Lei 9.099/1995"
+      ],
+      [
+       "92:1ykzl90",
+       "Art. 3º, IV, da Lei 9.099/1995"
+      ],
+      [
+       "71:1wn8xp",
+       "Art. 3º, § 1º, II, da Lei 9.099/1995"
+      ],
+      [
+       "88:3kvwke",
+       "Art. 3º, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "94:3mhntj",
+       "Art. 8º, § 1º, I, da Lei 9.099/1995"
+      ],
+      [
+       "81:mm8rcy",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "51:v7phff",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "88:msnj86",
+       "Art. 9º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "99:dx1on8",
+       "Art. 41, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "75:lpatnh",
+       "Art. 31 da Lei 9.099/1995"
+      ],
+      [
+       "103:1p2ar6b",
+       "Art. 42, § 1º, da Lei 9.099/1995"
+      ],
+      [
+       "54:pi9185",
+       "Art. 42, § 1º, da Lei 9.099/1995"
+      ],
+      [
+       "84:k5yvkk",
+       "Art. 42, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "86:17cm5v7",
+       "Art. 5º, V, da Lei 7.347/1985"
+      ],
+      [
+       "40:15bp52l",
+       "Art. 5º, V, \"a\", da Lei 7.347/1985"
+      ],
+      [
+       "49:1xf9p36",
+       "Art. 5º, § 1º, da Lei 7.347/1985"
+      ],
+      [
+       "72:1bqi3o9",
+       "Art. 6º da Lei 7.347/1985"
+      ],
+      [
+       "110:1ksi9v7",
+       "Art. 1º, § 1º, da Lei 12.016/2009"
+      ],
+      [
+       "131:16ir1ev",
+       "Art. 1º, § 1º, da Lei 12.016/2009"
+      ],
+      [
+       "61:cndn9b",
+       "Art. 1º, caput, da Lei 12.016/2009"
+      ],
+      [
+       "72:162hyx6",
+       "Art. 5º, LXXI, da CF"
+      ],
+      [
+       "110:m13apj",
+       "Art. 5º, III, da Lei 12.016/2009"
+      ],
+      [
+       "120:1airldw",
+       "Art. 5º, II, da Lei 12.016/2009"
+      ],
+      [
+       "104:5140aa",
+       "Súmula 415 do TST"
+      ],
+      [
+       "92:19f2xpp",
+       "Súmula 415 do TST"
+      ],
+      [
+       "99:3c2mdt",
+       "Art. 21 da Lei 12.016/2009"
+      ],
+      [
+       "59:i283en",
+       "Art. 21 da Lei 12.016/2009"
+      ],
+      [
+       "49:uv8pm4",
+       "Art. 23 da Lei 12.016/2009"
+      ],
+      [
+       "79:1h4dhci",
+       "Art. 23 da Lei 12.016/2009"
+      ],
+      [
+       "120:1v4dbc7",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015; Art. 165, §§ 2º e 3º, do CPC"
+      ],
+      [
+       "106:75cpz5",
+       "Art. 2º da Lei 13.140/2015"
+      ],
+      [
+       "78:1lyp0qj",
+       "Art. 3º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "106:1s9c2n4",
+       "Art. 3º, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "73:23qos6",
+       "Art. 6º da Lei 13.140/2015"
+      ],
+      [
+       "98:7bvjt6",
+       "Art. 5º da Lei 13.140/2015"
+      ],
+      [
+       "65:9hs1u3",
+       "Art. 7º da Lei 13.140/2015"
+      ],
+      [
+       "68:bvbzzz",
+       "Art. 25 da Lei 13.140/2015"
+      ],
+      [
+       "86:h7xwfy",
+       "Art. 9º da Lei 13.140/2015"
+      ],
+      [
+       "91:oi8huv",
+       "Art. 10 da Lei 13.140/2015"
+      ],
+      [
+       "68:1xnjlfx",
+       "Art. 10 da Lei 13.140/2015"
+      ],
+      [
+       "82:1caxswm",
+       "Art. 17, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "81:1uel0sc",
+       "Art. 16 da Lei 13.140/2015"
+      ],
+      [
+       "98:1nzeor1",
+       "Art. 19 da Lei 13.140/2015"
+      ],
+      [
+       "118:pqkqbr",
+       "Art. 22, § 2º, IV, da Lei 13.140/2015"
+      ],
+      [
+       "108:18rpujl",
+       "Art. 29 da Lei 13.140/2015"
+      ],
+      [
+       "86:wm8vq6",
+       "Arts. 332 e 334 do CPC"
+      ],
+      [
+       "143:vgtl4j",
+       "Art. 30 da Lei 13.140/2015"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "tudao-dci": [
@@ -7426,6 +9146,1150 @@
       "texto": "Direitos reais"
      },
      "html": "<h2>Direito de Empresa (CC, Arts. 966 e seguintes)</h2><h3 data-inc=\"5\">Empresário: conceito, inscrição, impedido e incapaz (CC, Arts. 966 a 974)</h3><ul><li><b class=\"pista\">Empresário:</b> exerce <b>profissionalmente</b> atividade econômica <b>organizada</b> para produzir ou circular bens ou serviços.</li><li><b class=\"pista\">Profissão intelectual:</b> científica, literária ou artística <b>não é</b> empresária, ainda que com auxiliares.</li><li><b class=\"pista\">Exceção:</b> é empresária se o exercício da profissão for <b>elemento de empresa</b>.</li><li><b class=\"pista\">Inscrição:</b> é <b>obrigatória</b>, no Registro Público de Empresas Mercantis, <b>antes</b> do início da atividade.</li><li><b class=\"pista\">Empresário rural e pequeno empresário:</b> a lei dá tratamento <b>favorecido, diferenciado e simplificado</b> quanto à inscrição e aos seus efeitos.</li><li><b class=\"pista\">Legalmente impedido:</b> se exercer a atividade, <b>responde</b> pelas obrigações contraídas.</li><li><b class=\"pista\">Incapaz:</b> pode <b>continuar</b> a empresa, por representante ou assistido.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O profissional intelectual é empresário quando tem auxiliares ou colaboradores.</span> <b class=\"ok\">Certo:</b> só se a profissão for <b>elemento de empresa</b>.</li><li><span class=\"err\">O impedido de ser empresário não responde pelas obrigações que contraiu.</span> <b class=\"ok\">Certo:</b> <b>responde</b>.</li><li><span class=\"err\">A inscrição do empresário pode ser feita depois do início da atividade.</span> <b class=\"ok\">Certo:</b> tem de ser <b>antes</b>.</li></ul></div><h3 data-inc=\"4\">Empresário casado: sociedade entre cônjuges e imóveis da empresa (CC, Arts. 977 a 979)</h3><ul><li><b class=\"pista\">Sociedade entre cônjuges:</b> podem contratar sociedade, entre si ou com terceiros, <b>salvo em dois regimes</b>: comunhão <b>universal</b> e separação <b>obrigatória</b>.</li><li><b class=\"pista\">Imóvel da empresa:</b> o empresário casado vende ou grava <b>sem outorga conjugal</b>, em <b>qualquer regime</b>.</li><li><b class=\"pista\">Pacto antenupcial e bens clausulados:</b> registro <b>duplo</b>, no Registro Civil e no Registro de Empresas.</li></ul><p class=\"obs\"><b>Como separar.</b> Ser <b>sócio</b> depende do regime de bens. <b>Vender imóvel</b> da empresa não depende.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os cônjuges podem contratar sociedade qualquer que seja o regime de bens.</span> <b class=\"ok\">Certo:</b> é vedado na comunhão <b>universal</b> e na separação <b>obrigatória</b>.</li><li><span class=\"err\">O empresário casado só aliena imóvel da empresa se autorizado pelo cônjuge.</span> <b class=\"ok\">Certo:</b> <b>não precisa</b> de outorga, em qualquer regime.</li></ul></div><h3 data-inc=\"2\">Contrato de sociedade e contribuição em serviços (CC, Arts. 981, 997, 1.006 e 1.040)</h3><ul><li><b class=\"pista\">Conceito:</b> as pessoas se obrigam a contribuir, com <b>bens ou serviços</b>, para exercer atividade econômica e partilhar os resultados.</li><li><b class=\"pista\">Objeto:</b> pode ser só <b>um ou mais negócios determinados</b>.</li></ul><p><b>Sócio pode contribuir só com serviços?</b></p><ul><li><b class=\"pista\">Sociedade simples:</b> <b>sim</b>.</li><li><b class=\"pista\">Sociedade em nome coletivo:</b> <b>é possível</b>, porque segue, no que for omissa, as regras da sociedade simples.</li><li><b class=\"pista\">Sociedade limitada:</b> <b>não</b>, é vedado.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Nas sociedades limitadas, é permitida a contribuição de sócio em prestação de serviços.</span> <b class=\"ok\">Certo:</b> é <b>vedada</b> na limitada e permitida na <b>simples</b>.</li><li><span class=\"err\">A lei civil proíbe, no contrato de sociedade, a contribuição com serviços.</span> <b class=\"ok\">Certo:</b> a regra geral admite <b>bens ou serviços</b>.</li><li><span class=\"err\">Na sociedade em nome coletivo, todos os sócios devem contribuir com bens e serviços.</span> <b class=\"ok\">Certo:</b> a contribuição em serviços é <b>possível</b>, não obrigatória.</li><li><span class=\"err\">A sociedade de capital e indústria passou a se chamar comandita simples.</span> <b class=\"ok\">Certo:</b> a comandita simples é <b>outro tipo</b> de sociedade.</li></ul></div><h3 data-inc=\"3\">Personalidade jurídica e sociedades não personificadas (CC, Arts. 985 a 996)</h3><ul><li><b class=\"pista\">Quando nasce a personalidade:</b> com a <b>inscrição dos atos constitutivos no registro próprio</b>.</li><li><b class=\"pista\">Não contam:</b> assinatura do contrato, CNPJ, publicação, integralização do capital e início das atividades.</li><li><b class=\"pista\">Não personificadas:</b> sociedade em <b>comum</b> e em <b>conta de participação</b>.</li><li><b class=\"pista\">Personificadas:</b> todas as outras (simples, limitada, anônima, cooperativa etc.).</li></ul><p class=\"obs\"><b>Macete.</b> COM COPA: <b>COM</b>um e <b>CO</b>nta de <b>PA</b>rticipação não têm personalidade.</p><p><b>Sociedade em comum</b></p><ul><li><b class=\"pista\">Prova pelos sócios:</b> <b>só por escrito</b>.</li><li><b class=\"pista\">Prova pelos terceiros:</b> <b>de qualquer modo</b>.</li><li><b class=\"pista\">Atos de gestão:</b> os bens sociais respondem pelos atos de <b>qualquer sócio</b>, salvo pacto expresso que limite poderes.</li><li><b class=\"pista\">Pacto limitativo:</b> só vale contra o terceiro que o <b>conheça ou deva conhecer</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A existência legal da sociedade começa com a inscrição no CNPJ.</span> <b class=\"ok\">Certo:</b> começa com a inscrição do contrato no <b>Registro de Empresas</b>.</li></ul></div><h3>Sociedade limitada (CC, Arts. 1.052 a 1.087)</h3><h4 data-inc=\"5\">Responsabilidade dos sócios e regras supletivas (CC, Arts. 1.052 e 1.053)</h4><ul><li><b class=\"pista\">Regra:</b> cada sócio responde até o <b>valor de suas quotas</b>.</li><li><b class=\"pista\">Capital não integralizado:</b> <b>todos os sócios</b> respondem <b>solidariamente</b> pelo que falta, até quem já pagou a sua parte.</li><li><b class=\"pista\">Administrador não sócio:</b> <b>não entra</b> nessa solidariedade.</li><li><b class=\"pista\">Número de sócios:</b> <b>um ou mais</b> (limitada unipessoal).</li><li><b class=\"pista\">Omissão da lei:</b> aplicam-se as normas da sociedade <b>simples</b>. As da <b>anônima</b>, só se o contrato previr.</li></ul><p class=\"obs\"><b>Diferença para a anônima.</b> Na S/A, cada acionista responde <b>só</b> pelo preço de emissão das suas ações.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Pela integralização respondem todos os sócios e administradores, sócios ou não, solidariamente.</span> <b class=\"ok\">Certo:</b> só os <b>sócios</b>, todos eles, solidariamente.</li><li><span class=\"err\">Pela integralização respondem apenas os titulares das quotas não integralizadas.</span> <b class=\"ok\">Certo:</b> respondem <b>todos</b> os sócios.</li><li><span class=\"err\">A limitada exige ao menos dois sócios.</span> <b class=\"ok\">Certo:</b> basta <b>um</b>.</li></ul></div><h4 data-inc=\"7\">Capital social e quotas (CC, Arts. 1.055 a 1.059)</h4><ul><li><b class=\"pista\">Quotas:</b> <b>iguais ou desiguais</b>, cabendo <b>uma ou diversas</b> a cada sócio.</li><li><b class=\"pista\">Valor dos bens conferidos:</b> <b>todos</b> os sócios respondem <b>solidariamente</b> pela exata estimação, por <b>cinco anos</b> do <b>registro</b> da sociedade.</li><li><b class=\"pista\">Serviços:</b> <b>vedada</b> a contribuição em prestação de serviços.</li><li><b class=\"pista\">Quota perante a sociedade:</b> <b>indivisível</b>, salvo para transferência. Admite condomínio.</li><li><b class=\"pista\">Lucros distribuídos com prejuízo do capital:</b> os sócios <b>devolvem</b>, ainda que o contrato autorize a retirada.</li></ul><p><b>Cessão de quota, se o contrato nada diz</b></p><ul><li><b class=\"pista\">Para outro sócio:</b> <b>livre</b>, sem ouvir os demais.</li><li><b class=\"pista\">Para estranho:</b> permitida se não houver oposição de titulares de <b>mais de 1/4</b> do capital.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os sócios respondem individual e limitadamente pela exata estimação dos bens conferidos ao capital.</span> <b class=\"ok\">Certo:</b> <b>todos</b>, <b>solidariamente</b>, por cinco anos do registro.</li><li><span class=\"err\">A quota é sempre divisível em relação à sociedade, inclusive para transferência.</span> <b class=\"ok\">Certo:</b> é <b>indivisível</b>, <b>salvo</b> para transferência.</li><li><span class=\"err\">Na omissão do contrato, o sócio não pode ceder a quota a outro sócio sem a concordância dos demais.</span> <b class=\"ok\">Certo:</b> para outro sócio, a cessão é <b>livre</b>.</li><li><span class=\"err\">O capital da limitada divide-se em quotas necessariamente iguais.</span> <b class=\"ok\">Certo:</b> quotas <b>iguais ou desiguais</b>.</li></ul></div><h4 data-inc=\"5\">Administração (CC, Arts. 1.060 a 1.063)</h4><ul><li><b class=\"pista\">Quem administra:</b> uma ou mais pessoas designadas no <b>contrato social ou em ato separado</b>.</li><li><b class=\"pista\">Administração dada a todos os sócios:</b> <b>não se estende</b> automaticamente a quem entrar depois.</li><li><b class=\"pista\">Não sócio, capital não integralizado:</b> aprovação de <b>2/3 dos sócios</b>, no mínimo.</li><li><b class=\"pista\">Não sócio, capital integralizado:</b> aprovação de <b>mais da metade do capital</b>.</li><li><b class=\"pista\">Fim do cargo:</b> destituição a <b>qualquer tempo</b> ou término do prazo sem recondução. Averba-se com pedido em <b>dez dias</b>.</li></ul><p><b>Renúncia do administrador: a partir de quando vale</b></p><ul><li><b class=\"pista\">Para a sociedade:</b> quando ela <b>toma conhecimento</b> da comunicação escrita.</li><li><b class=\"pista\">Para terceiros:</b> após a <b>averbação e a publicação</b>.</li></ul><p class=\"obs\"><b>Cuidado.</b> Questão antiga traz unanimidade e 2/3 para o administrador não sócio. A regra atual é da Lei 14.451/2022.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Enquanto o capital não estiver integralizado, só sócio pode administrar.</span> <b class=\"ok\">Certo:</b> não sócio também pode, com aprovação de <b>2/3 dos sócios</b>.</li><li><span class=\"err\">A administração atribuída a todos os sócios se estende de pleno direito aos novos.</span> <b class=\"ok\">Certo:</b> <b>não</b> se estende.</li></ul></div><h4 data-inc=\"1\">Conselho fiscal (CC, Arts. 1.066 e 1.068)</h4><ul><li><b class=\"pista\">Composição:</b> é facultativo, com <b>três ou mais</b> membros, sócios ou não, <b>residentes no País</b>.</li><li><b class=\"pista\">Minoritários com 1/5 do capital:</b> elegem, em separado, <b>um membro</b> e o suplente.</li><li><b class=\"pista\">Remuneração:</b> fixada todo ano pela <b>assembleia</b> que elege o conselho.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O conselho fiscal fixa, anualmente, a remuneração de seus membros.</span> <b class=\"ok\">Certo:</b> quem fixa é a <b>assembleia dos sócios</b>.</li></ul></div><h4 data-inc=\"6\">Deliberações dos sócios: assembleia, quórum e responsabilidade (CC, Arts. 1.071 a 1.080)</h4><ul><li><b class=\"pista\">Assembleia obrigatória:</b> quando há <b>mais de dez</b> sócios. Até dez, o contrato pode prever reunião.</li><li><b class=\"pista\">Mesa:</b> presidente e secretário são <b>sócios escolhidos entre os presentes</b>.</li><li><b class=\"pista\">Voto em causa própria:</b> <b>proibido</b>, por si ou como mandatário.</li><li><b class=\"pista\">Deliberação contra a lei ou o contrato:</b> responsabilidade <b>ilimitada</b>, só de quem a <b>aprovou expressamente</b>.</li></ul><p><b>Quórum</b></p><ul><li><b class=\"pista\">Mais da metade do capital:</b> designar, destituir e remunerar <b>administradores</b>, <b>modificar o contrato</b>, incorporação, fusão, dissolução e fim da liquidação.</li><li><b class=\"pista\">Maioria dos presentes:</b> <b>contas</b> da administração, nomeação e destituição de <b>liquidantes</b> e demais casos.</li></ul><p class=\"obs\"><b>A lei mudou.</b> O quórum de <b>3/4</b> para modificar o contrato, que aparece em questão antiga, foi revogado pela Lei 14.451/2022.</p><p class=\"obs\"><b>Macete.</b> Time de futebol: com 11 sócios, a assembleia é obrigatória.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A deliberação em assembleia é obrigatória se houver mais de dois sócios.</span> <b class=\"ok\">Certo:</b> <b>mais de dez</b>.</li><li><span class=\"err\">A modificação do contrato social exige a unanimidade do capital.</span> <b class=\"ok\">Certo:</b> <b>mais da metade</b> do capital.</li><li><span class=\"err\">Só a modificação do contrato depende dos sócios, e o resto cabe ao administrador.</span> <b class=\"ok\">Certo:</b> a lista é ampla e inclui as <b>contas</b> e os <b>administradores</b>.</li><li><span class=\"err\">A deliberação ilegal torna ilimitada a responsabilidade de todos os sócios.</span> <b class=\"ok\">Certo:</b> só dos que <b>expressamente a aprovaram</b>.</li></ul></div><h4 data-inc=\"1\">Redução do capital (CC, Art. 1.082)</h4><ul><li>Exige modificação do contrato.</li><li><b class=\"pista\">Perdas irreparáveis:</b> só <b>depois de integralizado</b> o capital.</li><li><b class=\"pista\">Capital excessivo:</b> em relação ao objeto da sociedade.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Após a integralização das quotas, é vedado reduzir o capital.</span> <b class=\"ok\">Certo:</b> é <b>permitido</b> nas duas hipóteses acima.</li></ul></div><h3 data-inc=\"1\">Sociedade cooperativa (CC, Art. 1.094)</h3><ul><li><b class=\"pista\">Capital:</b> <b>variável</b> ou até <b>dispensado</b>. Há limite para a soma de quotas de cada sócio.</li><li><b class=\"pista\">Sócios:</b> mínimo para compor a administração, <b>sem máximo</b>.</li><li><b class=\"pista\">Quotas:</b> <b>intransferíveis</b> a estranhos, <b>ainda que por herança</b>.</li><li><b class=\"pista\">Voto:</b> <b>um por sócio</b>, qualquer que seja a participação.</li><li><b class=\"pista\">Quórum:</b> pelo <b>número de sócios presentes</b>, não pelo capital.</li><li><b class=\"pista\">Resultados:</b> proporcionais às <b>operações</b> do sócio com a cooperativa. Pode haver juro fixo ao capital realizado.</li><li><b class=\"pista\">Fundo de reserva:</b> <b>indivisível</b>, até na dissolução.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As quotas da cooperativa podem passar a terceiros estranhos em caso de herança.</span> <b class=\"ok\">Certo:</b> são intransferíveis, <b>ainda que por herança</b>.</li></ul></div><h3 data-inc=\"2\">Dissolução e liquidação da sociedade (CC, Arts. 1.033 a 1.038 e 1.102 a 1.109)</h3><p><b>As três etapas</b></p><ul><li><b class=\"pista\">Dissolução:</b> a sociedade <b>ainda existe</b>.</li><li><b class=\"pista\">Liquidação:</b> apura bens e paga dívidas.</li><li><b class=\"pista\">Extinção:</b> só com a <b>averbação da ata</b> que aprova as contas.</li></ul><p><b>Dissolução</b></p><ul><li><b class=\"pista\">Fim do prazo:</b> dissolve. Se ninguém se opuser e não houver liquidação, a sociedade <b>se prorroga por prazo indeterminado</b>.</li><li><b class=\"pista\">Administradores:</b> providenciam <b>logo</b> a investidura do liquidante e só fazem <b>negócios inadiáveis</b>.</li><li><b class=\"pista\">Novas operações:</b> vedadas. Quem as faz responde <b>solidária e ilimitadamente</b>.</li><li><b class=\"pista\">Dissolução de pleno direito:</b> o sócio pode pedir desde logo a <b>liquidação judicial</b>.</li></ul><p><b>Liquidante</b></p><ul><li><b class=\"pista\">Escolha:</b> se o contrato não indicar, é <b>eleito pelos sócios</b> e pode ser <b>estranho</b> à sociedade.</li><li><b class=\"pista\">Poderes:</b> representa a sociedade, <b>vende bens</b> móveis e imóveis, transige, recebe e dá quitação.</li><li><b class=\"pista\">Pagamento:</b> respeitados os preferenciais, paga <b>proporcionalmente</b> dívidas vencidas e vincendas, estas <b>com desconto</b>.</li><li><b class=\"pista\">Rateio antecipado aos sócios:</b> por <b>maioria de votos</b> e só <b>depois de pagos os credores</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O liquidante pode ser indicado pelo juízo de qualquer execução contra a sociedade.</span> <b class=\"ok\">Certo:</b> é <b>eleito pelos sócios</b>, se o contrato não o designar.</li><li><span class=\"err\">Os sócios decidem, por unanimidade e antes de pagar os credores, o rateio antecipado.</span> <b class=\"ok\">Certo:</b> por <b>maioria</b>, <b>depois</b> de pagos os credores.</li><li><span class=\"err\">Com a dissolução, a personalidade jurídica extingue-se imediatamente.</span> <b class=\"ok\">Certo:</b> só ao fim da <b>liquidação</b>, com a averbação.</li><li><span class=\"err\">O liquidante não pode alienar bens nem transigir.</span> <b class=\"ok\">Certo:</b> <b>pode</b>.</li></ul></div><h3 data-inc=\"1\">Transformação, incorporação e fusão (CC, Arts. 1.113 a 1.119)</h3><ul><li><b class=\"pista\">Transformação:</b> <b>não depende</b> de dissolução ou liquidação. Exige o consentimento de <b>todos</b> os sócios, salvo se prevista no ato constitutivo.</li><li><b class=\"pista\">Incorporação:</b> uma ou várias sociedades são <b>absorvidas</b> por outra.</li><li><b class=\"pista\">Fusão:</b> as sociedades se extinguem e formam uma <b>nova</b>.</li><li><b class=\"pista\">Direitos e obrigações:</b> passam à sociedade que fica, na incorporação e na fusão.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A incorporação extingue as sociedades que se unem para formar uma nova.</span> <b class=\"ok\">Certo:</b> isso é <b>fusão</b>.</li><li><span class=\"err\">A transformação depende da maioria absoluta dos sócios.</span> <b class=\"ok\">Certo:</b> de <b>todos</b> os sócios, em regra.</li></ul></div><h3 data-inc=\"2\">Estabelecimento: venda, dívidas e concorrência (CC, Arts. 1.143 a 1.147)</h3><ul><li><b class=\"pista\">Negócio:</b> o estabelecimento pode ser objeto <b>unitário</b> de direitos e de negócios.</li><li><b class=\"pista\">Efeito perante terceiros:</b> só após <b>averbação</b> no Registro de Empresas e <b>publicação</b> na imprensa oficial.</li><li><b class=\"pista\">Vendedor sem bens para pagar o passivo:</b> a venda só é eficaz com o <b>pagamento de todos</b> os credores ou o consentimento deles, <b>expresso ou tácito</b>, em <b>30 dias</b> da notificação.</li><li><b class=\"pista\">Comprador:</b> responde pelos débitos anteriores <b>regularmente contabilizados</b>.</li><li><b class=\"pista\">Vendedor:</b> continua solidário por <b>um ano</b>, contado da publicação (créditos vencidos) ou do vencimento (os outros).</li><li><b class=\"pista\">Concorrência:</b> sem autorização expressa, o vendedor não concorre por <b>cinco anos</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A venda do estabelecimento depende sempre do pagamento ou do consentimento dos credores.</span> <b class=\"ok\">Certo:</b> só se <b>não restarem bens</b> suficientes ao vendedor.</li><li><span class=\"err\">O consentimento dos credores tem de ser expresso.</span> <b class=\"ok\">Certo:</b> pode ser <b>tácito</b>, pelo silêncio em 30 dias.</li><li><span class=\"err\">Sem proibição expressa, o vendedor pode concorrer a qualquer tempo.</span> <b class=\"ok\">Certo:</b> sem <b>autorização</b> expressa, não concorre por <b>cinco anos</b>.</li></ul></div><h3 data-inc=\"3\">Nome empresarial da limitada: firma ou denominação (CC, Art. 1.158)</h3><ul><li>A limitada <b>escolhe</b> firma ou denominação, sempre com a palavra final <b>limitada</b> ou a abreviatura.</li><li><b class=\"pista\">Firma:</b> nome de um ou mais sócios, só <b>pessoas físicas</b>.</li><li><b class=\"pista\">Denominação:</b> <b>designa o objeto</b> da sociedade. O nome de sócio é permitido.</li><li><b class=\"pista\">Faltou a palavra limitada:</b> os <b>administradores</b> que usarem o nome assim respondem <b>solidária e ilimitadamente</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A limitada deve adotar denominação, vedado o uso de firma.</span> <b class=\"ok\">Certo:</b> pode adotar <b>qualquer das duas</b>.</li><li><span class=\"err\">A firma deve designar o objeto da sociedade.</span> <b class=\"ok\">Certo:</b> quem designa o objeto é a <b>denominação</b>.</li></ul></div><h3 data-inc=\"1\">Falência: ordem dos créditos (Lei 11.101/2005, Art. 83)</h3><ol><li><b>Trabalhistas</b> até <b>150 salários mínimos por credor</b> e os de acidente de trabalho.</li><li>Com <b>garantia real</b>, até o valor do bem gravado.</li><li><b>Tributários</b>, exceto multas e extraconcursais.</li><li><b>Quirografários</b>, inclusive o que passar dos 150 salários mínimos.</li><li>Multas, inclusive as tributárias.</li><li>Subordinados.</li><li>Juros vencidos após a decretação da falência.</li></ol><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O crédito trabalhista prefere aos demais até 150 salários mínimos, com exceção dos tributários.</span> <b class=\"ok\">Certo:</b> não há essa exceção: até o limite, vem <b>antes</b> dos tributários.</li><li><span class=\"err\">O crédito trabalhista prefere a todos, independentemente do valor.</span> <b class=\"ok\">Certo:</b> só até <b>150 salários mínimos</b> por credor.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DCI Trocas em duas colunas",
+   "titulo": "DCI: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "76:17cki25",
+       "Art. 1º da LINDB"
+      ],
+      [
+       "121:ssiedu",
+       "Art. 2º, § 1º, da LINDB"
+      ],
+      [
+       "67:11y8zrh",
+       "Art. 2º, § 2º, da LINDB"
+      ],
+      [
+       "74:1h1c9cu",
+       "Art. 2º, § 3º, da LINDB"
+      ],
+      [
+       "78:1nqe3hz",
+       "Art. 2º, § 3º, da LINDB"
+      ],
+      [
+       "128:ruu41b",
+       "Art. 4º da LINDB"
+      ],
+      [
+       "83:1j7g789",
+       "Art. 6º, § 2º, da LINDB"
+      ],
+      [
+       "91:czi44a",
+       "Art. 6º da LINDB; Art. 5º, XXXVI, da CF"
+      ],
+      [
+       "109:hwo2x2",
+       "Art. 21 da LINDB"
+      ],
+      [
+       "129:cdy448",
+       "Art. 22, § 1º, da LINDB"
+      ],
+      [
+       "53:14fl2a7",
+       "Art. 24, caput, da LINDB"
+      ],
+      [
+       "45:1wuy5je",
+       "Art. 24, parágrafo único, da LINDB"
+      ],
+      [
+       "64:wu305u",
+       "Art. 24, caput, da LINDB"
+      ],
+      [
+       "61:3mkhww",
+       "Art. 24, caput, da LINDB"
+      ],
+      [
+       "53:ebffxd",
+       "Art. 24, parágrafo único, da LINDB"
+      ],
+      [
+       "60:1renj7r",
+       "Art. 28 da LINDB"
+      ],
+      [
+       "86:bayj9",
+       "Art. 1º do CC"
+      ],
+      [
+       "75:1bw6n9n",
+       "Arts. 1º e 2º do CC"
+      ],
+      [
+       "101:13s0rye",
+       "Art. 2º do CC"
+      ],
+      [
+       "75:1u3j5xz",
+       "Art. 2º do CC"
+      ],
+      [
+       "69:74tux",
+       "Arts. 2º e 5º do CC"
+      ],
+      [
+       "86:1q7wqpa",
+       "Art. 4º, III, do CC"
+      ],
+      [
+       "116:1bti6dw",
+       "Art. 4º, II e III, do CC"
+      ],
+      [
+       "88:lw8niy",
+       "Art. 3º do CC"
+      ],
+      [
+       "95:1v75ut3",
+       "Art. 5º, parágrafo único, do CC"
+      ],
+      [
+       "71:1vhlstk",
+       "Art. 7º do CC"
+      ],
+      [
+       "85:6byz3",
+       "Art. 7º, II, do CC"
+      ],
+      [
+       "77:a46aih",
+       "Art. 9º, IV, do CC"
+      ],
+      [
+       "72:16n2of1",
+       "Art. 6º do CC"
+      ],
+      [
+       "54:1sjr4ap",
+       "Art. 12, parágrafo único, do CC"
+      ],
+      [
+       "61:q3bvc0",
+       "Art. 12, caput, do CC"
+      ],
+      [
+       "122:1sgt733",
+       "Art. 11 do CC"
+      ],
+      [
+       "91:1ksn5pf",
+       "Art. 45, caput, do CC"
+      ],
+      [
+       "71:1jvjhxe",
+       "Art. 45, caput, do CC"
+      ],
+      [
+       "58:1pecyks",
+       "Art. 45, parágrafo único, do CC"
+      ],
+      [
+       "47:1nmytof",
+       "Art. 48, caput, do CC"
+      ],
+      [
+       "38:bbj36w",
+       "Art. 48, parágrafo único, do CC"
+      ],
+      [
+       "89:gkr8dd",
+       "Art. 49 do CC"
+      ],
+      [
+       "76:g8k3zg",
+       "Art. 50, caput, do CC"
+      ],
+      [
+       "95:biruto",
+       "Art. 50, caput, do CC"
+      ],
+      [
+       "113:gec5q7",
+       "Art. 50, § 4º, do CC"
+      ],
+      [
+       "68:1718oyv",
+       "Art. 67, I, do CC"
+      ],
+      [
+       "66:d4bj22",
+       "Art. 67, III, do CC"
+      ],
+      [
+       "71:cnit35",
+       "Art. 70 do CC"
+      ],
+      [
+       "75:9tzxfy",
+       "Art. 73 do CC"
+      ],
+      [
+       "69:1kk91rb",
+       "Art. 75 do CC"
+      ],
+      [
+       "39:1bleq4s",
+       "Art. 80, II, do CC"
+      ],
+      [
+       "68:giuro6",
+       "Art. 84 do CC"
+      ],
+      [
+       "79:12xn3ll",
+       "Arts. 85 e 86 do CC"
+      ],
+      [
+       "63:1r0awox",
+       "Art. 86 do CC"
+      ],
+      [
+       "114:5c80ya",
+       "Art. 94 do CC"
+      ],
+      [
+       "71:z2vzjc",
+       "Art. 100 do CC"
+      ],
+      [
+       "83:tuhgiw",
+       "Art. 101 do CC"
+      ],
+      [
+       "98:1mxfwgr",
+       "Art. 185 do CC; Doutrina"
+      ],
+      [
+       "52:uxr3h",
+       "Art. 185 do CC; Doutrina"
+      ],
+      [
+       "75:12y0fmc",
+       "Doutrina"
+      ],
+      [
+       "65:y338kp",
+       "Art. 107 do CC"
+      ],
+      [
+       "105:73l38d",
+       "Art. 106 do CC"
+      ],
+      [
+       "97:9ybquq",
+       "Art. 106 do CC"
+      ],
+      [
+       "112:1427870",
+       "Art. 111 do CC"
+      ],
+      [
+       "78:1nd9fz",
+       "Art. 113, § 1º, I, do CC"
+      ],
+      [
+       "62:qol9yt",
+       "Arts. 121 e 131 do CC"
+      ],
+      [
+       "59:e2r1p4",
+       "Art. 131 do CC"
+      ],
+      [
+       "66:zz41ji",
+       "Art. 131 do CC"
+      ],
+      [
+       "69:q6rpq7",
+       "Art. 122 do CC"
+      ],
+      [
+       "67:1kr780q",
+       "Art. 130 do CC"
+      ],
+      [
+       "105:tkj3er",
+       "Art. 127 do CC"
+      ],
+      [
+       "123:o83ex3",
+       "Art. 155 do CC"
+      ],
+      [
+       "55:q0nuvm",
+       "Art. 166, III, do CC"
+      ],
+      [
+       "82:3cm718",
+       "Art. 166, III, do CC"
+      ],
+      [
+       "70:1koqpmm",
+       "Art. 171, II, do CC"
+      ],
+      [
+       "60:8h1wu5",
+       "Art. 166, II, do CC"
+      ],
+      [
+       "40:1mv42kx",
+       "Art. 178 do CC"
+      ],
+      [
+       "40:18sartd",
+       "Art. 178 do CC"
+      ],
+      [
+       "79:v955r7",
+       "Art. 178, II, do CC"
+      ],
+      [
+       "67:1g46keo",
+       "Art. 188, II, do CC"
+      ],
+      [
+       "72:1y1domk",
+       "Art. 187 do CC"
+      ],
+      [
+       "84:1fhupsp",
+       "Art. 187 do CC"
+      ],
+      [
+       "50:16usufs",
+       "Art. 192 do CC"
+      ],
+      [
+       "96:ydeawd",
+       "Art. 196 do CC"
+      ],
+      [
+       "91:fvigcp",
+       "Art. 198, I, do CC"
+      ],
+      [
+       "80:120rikn",
+       "Art. 198, I, do CC"
+      ],
+      [
+       "82:rcei5s",
+       "Art. 201 do CC"
+      ],
+      [
+       "103:l793l8",
+       "Art. 204, § 3º, do CC"
+      ],
+      [
+       "94:1b6ty1l",
+       "Art. 204, § 1º, do CC"
+      ],
+      [
+       "50:1b94417",
+       "Art. 206, § 3º, V, do CC"
+      ],
+      [
+       "35:1t04eii",
+       "Art. 205 do CC"
+      ],
+      [
+       "112:f9q1eo",
+       "Art. 206, § 5º, III, do CC; Art. 206, § 1º, III, do CC"
+      ],
+      [
+       "121:1qoy2r1",
+       "Art. 234 do CC"
+      ],
+      [
+       "119:1jo9c5e",
+       "Art. 234 do CC"
+      ],
+      [
+       "121:1o8fiha",
+       "Art. 233 do CC"
+      ],
+      [
+       "117:6bcqtw",
+       "Art. 236 do CC"
+      ],
+      [
+       "85:1trriyd",
+       "Art. 252, caput, do CC"
+      ],
+      [
+       "109:gund0t",
+       "Art. 252, caput, do CC"
+      ],
+      [
+       "105:aw8ajg",
+       "Art. 253 do CC"
+      ],
+      [
+       "117:f7iqne",
+       "Art. 262, caput, do CC"
+      ],
+      [
+       "100:ux41z1",
+       "Art. 262, parágrafo único, do CC"
+      ],
+      [
+       "111:fkbx1p",
+       "Art. 259, parágrafo único, do CC"
+      ],
+      [
+       "128:1oiqlnq",
+       "Art. 271 do CC"
+      ],
+      [
+       "80:82mc45",
+       "Art. 265 do CC"
+      ],
+      [
+       "80:49kzme",
+       "Art. 266 do CC"
+      ],
+      [
+       "113:10auzwm",
+       "Art. 283 do CC"
+      ],
+      [
+       "86:b8nnyp",
+       "Art. 275, parágrafo único, do CC"
+      ],
+      [
+       "85:flb0g6",
+       "Art. 282, parágrafo único, do CC"
+      ],
+      [
+       "101:1rqy9vq",
+       "Art. 275, caput, do CC"
+      ],
+      [
+       "115:1h1d7oi",
+       "Art. 299 do CC"
+      ],
+      [
+       "71:bfqbdy",
+       "Art. 302 do CC"
+      ],
+      [
+       "99:lwmi26",
+       "Art. 287 do CC"
+      ],
+      [
+       "135:1aqy3zd",
+       "Art. 286 do CC"
+      ],
+      [
+       "73:1ksz1hr",
+       "Art. 189 do CC"
+      ],
+      [
+       "95:6yj5cs",
+       "Art. 385 do CC"
+      ],
+      [
+       "95:2etz2c",
+       "Art. 305 do CC"
+      ],
+      [
+       "83:vwwx9a",
+       "Art. 309 do CC"
+      ],
+      [
+       "74:hqssdd",
+       "Art. 319 do CC"
+      ],
+      [
+       "106:s9iq4g",
+       "Art. 347, I, do CC"
+      ],
+      [
+       "87:8r6okm",
+       "Art. 346, I, do CC"
+      ],
+      [
+       "105:1fafmfn",
+       "Art. 356 do CC"
+      ],
+      [
+       "79:3qf8le",
+       "Art. 362 do CC"
+      ],
+      [
+       "50:ov60lh",
+       "Art. 367 do CC"
+      ],
+      [
+       "125:y43hj6",
+       "Art. 369 do CC"
+      ],
+      [
+       "90:qlhmjz",
+       "Art. 368 do CC"
+      ],
+      [
+       "107:3aezgb",
+       "Art. 393 do CC"
+      ],
+      [
+       "143:1l72dlr",
+       "Art. 397, caput e parágrafo único, do CC"
+      ],
+      [
+       "94:eakplo",
+       "Art. 406, § 1º, do CC"
+      ],
+      [
+       "102:121mbwn",
+       "Art. 406, § 1º, do CC"
+      ],
+      [
+       "56:1b68big",
+       "Art. 419 do CC"
+      ],
+      [
+       "80:sgn888",
+       "Art. 419 do CC"
+      ],
+      [
+       "86:1vvebc5",
+       "Art. 431 do CC"
+      ],
+      [
+       "93:8twuj6",
+       "Art. 437 do CC"
+      ],
+      [
+       "57:fuk2yr",
+       "Art. 447 do CC"
+      ],
+      [
+       "85:by8vz0",
+       "Art. 448 do CC"
+      ],
+      [
+       "83:1gn6fdf",
+       "Art. 462 do CC"
+      ],
+      [
+       "108:1b08lvz",
+       "Arts. 481 e 482 do CC"
+      ],
+      [
+       "75:195gmpk",
+       "Arts. 483 e 486 do CC"
+      ],
+      [
+       "146:11n1cuf",
+       "Arts. 490 e 492 do CC"
+      ],
+      [
+       "123:l7f5l3",
+       "Art. 491 do CC"
+      ],
+      [
+       "52:1r4fts8",
+       "Art. 496 do CC"
+      ],
+      [
+       "111:1xe86h1",
+       "Arts. 505 e 513 do CC"
+      ],
+      [
+       "66:nq2eps",
+       "Art. 513, parágrafo único, do CC"
+      ],
+      [
+       "104:75xm4p",
+       "Art. 611 do CC"
+      ],
+      [
+       "37:ggqaq6",
+       "Art. 618, caput, do CC"
+      ],
+      [
+       "57:s4v7ax",
+       "Art. 618, parágrafo único, do CC"
+      ],
+      [
+       "59:1bdh4qc",
+       "Art. 618, parágrafo único, do CC"
+      ],
+      [
+       "96:fidhp4",
+       "Art. 617 do CC"
+      ],
+      [
+       "79:11g9sbv",
+       "Art. 661, caput, do CC"
+      ],
+      [
+       "67:gusmud",
+       "Art. 662, parágrafo único, do CC"
+      ],
+      [
+       "64:14asrt9",
+       "Art. 655 do CC"
+      ],
+      [
+       "55:l7uuc8",
+       "Art. 843 do CC"
+      ],
+      [
+       "67:1onujty",
+       "Art. 844, § 1º, do CC"
+      ],
+      [
+       "109:1k9xde",
+       "Art. 844, caput, do CC"
+      ],
+      [
+       "49:7917ws",
+       "Art. 847 do CC"
+      ],
+      [
+       "62:it9oq6",
+       "Art. 848 do CC"
+      ],
+      [
+       "96:xzebsk",
+       "Art. 876 do CC"
+      ],
+      [
+       "82:k1e4p2",
+       "Art. 884 do CC"
+      ],
+      [
+       "98:152dfme",
+       "Art. 927, parágrafo único, do CC"
+      ],
+      [
+       "91:s62tyz",
+       "Art. 928 do CC"
+      ],
+      [
+       "89:1giep26",
+       "Art. 928 do CC"
+      ],
+      [
+       "105:10bl34g",
+       "Art. 928 do CC"
+      ],
+      [
+       "103:uqbr2p",
+       "Art. 931 do CC"
+      ],
+      [
+       "120:bb8koz",
+       "Art. 932, I, do CC"
+      ],
+      [
+       "116:caammg",
+       "Art. 932, III, do CC"
+      ],
+      [
+       "118:136p4je",
+       "Art. 932, V, do CC; Art. 933 do CC"
+      ],
+      [
+       "106:14l41h0",
+       "Art. 942 do CC; Art. 283 do CC"
+      ],
+      [
+       "98:mmyvqz",
+       "Art. 934 do CC"
+      ],
+      [
+       "101:1fnbsm3",
+       "Art. 942 do CC"
+      ],
+      [
+       "112:kjwydo",
+       "Art. 935 do CC"
+      ],
+      [
+       "77:kryyf8",
+       "Art. 935 do CC"
+      ],
+      [
+       "110:1n31r7j",
+       "Art. 935 do CC"
+      ],
+      [
+       "93:1gxqlfc",
+       "Art. 935 do CC"
+      ],
+      [
+       "122:g38l6h",
+       "Art. 936 do CC"
+      ],
+      [
+       "100:1p02hr2",
+       "Art. 938 do CC"
+      ],
+      [
+       "99:lo461t",
+       "Art. 943 do CC"
+      ],
+      [
+       "111:1ujvyp",
+       "Art. 966, parágrafo único, do CC"
+      ],
+      [
+       "77:1lrqrb2",
+       "Art. 973 do CC"
+      ],
+      [
+       "80:1boqi9q",
+       "Art. 967 do CC"
+      ],
+      [
+       "118:1ae76r2",
+       "Art. 977 do CC"
+      ],
+      [
+       "107:vha2jd",
+       "Art. 978 do CC"
+      ],
+      [
+       "118:1r0yheb",
+       "Art. 1.055, § 2º, do CC"
+      ],
+      [
+       "101:13o09zu",
+       "Art. 981 do CC"
+      ],
+      [
+       "125:30c0hu",
+       "Arts. 981 e 1.040 do CC"
+      ],
+      [
+       "106:yhdb5j",
+       "Art. 1.045 do CC"
+      ],
+      [
+       "109:hxj3r4",
+       "Art. 985 do CC"
+      ],
+      [
+       "126:1cz8eas",
+       "Art. 1.052, caput, do CC"
+      ],
+      [
+       "100:zu0nzp",
+       "Art. 1.052, caput, do CC"
+      ],
+      [
+       "46:gsezy3",
+       "Art. 1.052, § 1º, do CC"
+      ],
+      [
+       "136:1uhzevn",
+       "Art. 1.055, § 1º, do CC"
+      ],
+      [
+       "111:1p9lh11",
+       "Art. 1.056 do CC"
+      ],
+      [
+       "116:rxk8ey",
+       "Art. 1.057 do CC"
+      ],
+      [
+       "87:141y9ch",
+       "Art. 1.055, caput, do CC"
+      ],
+      [
+       "115:7r7g3m",
+       "Art. 1.061 do CC"
+      ],
+      [
+       "88:htf8q3",
+       "Art. 1.060, parágrafo único, do CC"
+      ],
+      [
+       "93:1x4e66u",
+       "Art. 1.068 do CC"
+      ],
+      [
+       "77:gjaz6g",
+       "Art. 1.072, § 1º, do CC"
+      ],
+      [
+       "83:14j11ae",
+       "Art. 1.076, II, do CC"
+      ],
+      [
+       "120:1mibrqx",
+       "Art. 1.071 do CC"
+      ],
+      [
+       "103:1teq0zg",
+       "Art. 1.080 do CC"
+      ],
+      [
+       "90:19coytb",
+       "Art. 1.082 do CC"
+      ],
+      [
+       "111:xsc43e",
+       "Art. 1.094, IV, do CC"
+      ],
+      [
+       "119:123ne4",
+       "Art. 1.038 do CC"
+      ],
+      [
+       "113:n5vn91",
+       "Art. 1.107 do CC"
+      ],
+      [
+       "102:gm3s9g",
+       "Art. 1.109 do CC; Art. 51 do CC"
+      ],
+      [
+       "53:5nrnfb",
+       "Art. 1.105 do CC"
+      ],
+      [
+       "77:4ge6zm",
+       "Art. 1.119 do CC"
+      ],
+      [
+       "78:sgeyw0",
+       "Art. 1.114 do CC"
+      ],
+      [
+       "123:1n69abz",
+       "Art. 1.145 do CC"
+      ],
+      [
+       "83:13loeiz",
+       "Art. 1.145 do CC"
+      ],
+      [
+       "111:1kz4q2t",
+       "Art. 1.147 do CC"
+      ],
+      [
+       "81:18w5st7",
+       "Art. 1.158, caput, do CC"
+      ],
+      [
+       "75:4mut7",
+       "Art. 1.158, § 2º, do CC"
+      ],
+      [
+       "139:ldbyau",
+       "Art. 83, I e III, da Lei 11.101/2005"
+      ],
+      [
+       "97:ad1s6h",
+       "Art. 83, I, da Lei 11.101/2005"
+      ],
+      [
+       "96:7d4zlx",
+       "Art. 1.198 do CC"
+      ],
+      [
+       "87:fq687a",
+       "Art. 1.225 do CC"
+      ],
+      [
+       "68:1tmuuok",
+       "Art. 1.225, IV, VIII e IX, do CC"
+      ],
+      [
+       "93:galdxd",
+       "Art. 1.228, § 2º, do CC"
+      ],
+      [
+       "124:ktl4j6",
+       "Art. 1.228, § 1º, do CC"
+      ],
+      [
+       "84:j4vsl1",
+       "Art. 1.231 do CC"
+      ],
+      [
+       "72:1avpjj4",
+       "Art. 1.242 do CC"
+      ],
+      [
+       "80:1vpach4",
+       "Art. 1.275 do CC"
+      ],
+      [
+       "117:8g9izl",
+       "Art. 1.275 do CC"
+      ],
+      [
+       "98:1y1mt9s",
+       "Art. 1.318 do CC"
+      ],
+      [
+       "72:1euli1a",
+       "Art. 1.314, parágrafo único, do CC"
+      ],
+      [
+       "56:16jl2x8",
+       "Art. 1.320, § 1º, do CC"
+      ],
+      [
+       "105:l5r6jc",
+       "Art. 1.332 do CC"
+      ],
+      [
+       "65:yvss2y",
+       "Art. 1.333, parágrafo único, do CC"
+      ],
+      [
+       "70:1xf1vtw",
+       "Art. 1.334, § 1º, do CC"
+      ],
+      [
+       "61:6pu9vr",
+       "Art. 1.351 do CC"
+      ],
+      [
+       "48:1xtkjhg",
+       "Art. 1.361, § 1º, do CC"
+      ],
+      [
+       "49:46o2ak",
+       "Art. 1.361, § 1º, do CC"
+      ],
+      [
+       "50:1hfwugu",
+       "Art. 1.361, § 2º, do CC"
+      ],
+      [
+       "33:1mxmzla",
+       "Art. 1.361, caput, do CC"
+      ],
+      [
+       "68:v5b0ut",
+       "Art. 1.428, caput, do CC"
+      ],
+      [
+       "68:18td2y0",
+       "Art. 1.428, parágrafo único, do CC"
+      ],
+      [
+       "79:1tm842y",
+       "Art. 1.425, IV, do CC"
+      ],
+      [
+       "60:7ye97v",
+       "Art. 1.429 do CC"
+      ],
+      [
+       "48:i3shl2",
+       "Art. 1.435, II, do CC"
+      ],
+      [
+       "108:3qxpi5",
+       "Art. 1.431, parágrafo único, do CC"
+      ],
+      [
+       "74:hclxxt",
+       "Art. 1.431, caput, do CC"
+      ],
+      [
+       "56:1m6tkd2",
+       "Art. 1.435, V, do CC"
+      ],
+      [
+       "86:v3t88p",
+       "Art. 1.433, II, do CC"
+      ],
+      [
+       "88:s18fnh",
+       "Art. 1.433, V, do CC"
+      ],
+      [
+       "87:dt2a7f",
+       "Art. 1.436, II, do CC"
+      ],
+      [
+       "92:qpeujl",
+       "Art. 1.443, parágrafo único, do CC"
+      ],
+      [
+       "95:om18ds",
+       "Art. 1.467 do CC"
+      ],
+      [
+       "57:vfhrba",
+       "Art. 1.473, X, do CC"
+      ],
+      [
+       "107:10qdw9e",
+       "Art. 1.474 do CC"
+      ],
+      [
+       "100:1t6pyre",
+       "Art. 1.475 do CC"
+      ],
+      [
+       "98:2oa7jh",
+       "Art. 1.523, III, do CC"
+      ],
+      [
+       "127:15nymjv",
+       "Art. 1.523, I, do CC"
+      ],
+      [
+       "115:1nci9s",
+       "Art. 1.521, VII, do CC"
+      ],
+      [
+       "92:5rubss",
+       "Art. 1.550, IV, do CC"
+      ],
+      [
+       "98:i7vzz1",
+       "Art. 1.518 do CC"
+      ],
+      [
+       "82:pvvvc3",
+       "Art. 1.517 do CC"
+      ],
+      [
+       "145:wwenh0",
+       "Art. 1.520 do CC; Art. 1.517, parágrafo único, do CC"
+      ],
+      [
+       "69:7t1hoy",
+       "Art. 1.548, II, do CC"
+      ],
+      [
+       "72:wroyua",
+       "Art. 1.550, III, do CC"
+      ],
+      [
+       "95:beujj9",
+       "Art. 1.550, II, do CC"
+      ],
+      [
+       "78:1u97ntn",
+       "Art. 1.566, II, do CC"
+      ],
+      [
+       "107:y0o7o2",
+       "Art. 1.566, III, do CC"
+      ],
+      [
+       "107:urg6oe",
+       "Art. 1.584, § 2º, do CC"
+      ],
+      [
+       "96:1dylvd2",
+       "Art. 1.584, II, do CC"
+      ],
+      [
+       "99:186ndvx",
+       "Art. 1.584, § 1º, do CC"
+      ],
+      [
+       "107:12g7xzw",
+       "Art. 1.634, VII, do CC"
+      ],
+      [
+       "83:1vv1q4a",
+       "Art. 1.635 do CC"
+      ],
+      [
+       "128:1hfv1ew",
+       "Art. 1.639, § 2º, do CC"
+      ],
+      [
+       "132:12y66uq",
+       "Art. 1.639, § 2º, do CC"
+      ],
+      [
+       "97:1x0imv0",
+       "Art. 1.639, § 2º, do CC"
+      ],
+      [
+       "82:6mfojl",
+       "Art. 1.639, § 1º, do CC"
+      ],
+      [
+       "136:fkmxys",
+       "Art. 1.653 do CC; Art. 1.640, parágrafo único, do CC"
+      ],
+      [
+       "101:15iqhvm",
+       "Art. 1.640, parágrafo único, do CC"
+      ],
+      [
+       "78:dza06j",
+       "Art. 1.640, parágrafo único, do CC"
+      ],
+      [
+       "80:2m77zl",
+       "Art. 1.641, II, do CC"
+      ],
+      [
+       "144:g4qc6p",
+       "Art. 1.641, II, do CC"
+      ],
+      [
+       "124:11wia5r",
+       "Art. 1.647, I, do CC"
+      ],
+      [
+       "106:1grwnes",
+       "Art. 1.656 do CC"
+      ],
+      [
+       "83:j8t60c",
+       "Art. 1.656 do CC"
+      ],
+      [
+       "86:cvr6z3",
+       "Art. 1.672 do CC"
+      ],
+      [
+       "70:1sht4f7",
+       "Art. 1.672 do CC"
+      ],
+      [
+       "92:qicf3n",
+       "Art. 1.725 do CC"
+      ],
+      [
+       "89:1l36gv",
+       "Art. 1.660, IV, do CC"
+      ],
+      [
+       "107:8py5m4",
+       "Art. 1.660, I, do CC"
+      ],
+      [
+       "109:1ovx985",
+       "Art. 1.659, I, do CC; Art. 1.660, III, do CC"
+      ],
+      [
+       "72:ttrsqq",
+       "Art. 1.785 do CC"
+      ]
+     ]
     }
    ]
   }
@@ -10107,6 +12971,1026 @@
      "html": "<ul><li><b class=\"pista\">Atraso no pagamento (art. 477, § 8º):</b> multa <b>a favor do empregado</b>, no valor do seu <b>salário</b>, salvo se ele der causa à mora.</li><li><b class=\"pista\">Contagem dos 10 dias (OJ 162 da SDI-1 do TST):</b> <b>exclui</b> o dia da notificação da demissão e <b>inclui</b> o do vencimento.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Com aviso indenizado, o pagamento é no primeiro dia útil após a rescisão.</span> <b class=\"ok\">Certo:</b> o prazo é de <b>10 dias</b> em qualquer caso.</li><li><span class=\"err\">As verbas rescisórias são pagas em até 10 dias úteis.</span> <b class=\"ok\">Certo:</b> são 10 dias <b>corridos</b>.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DT Trocas em duas colunas",
+   "titulo": "DT: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "90:y6ejiy",
+       "Doutrina"
+      ],
+      [
+       "65:1gpzd1i",
+       "Doutrina"
+      ],
+      [
+       "92:4f2k47",
+       "Doutrina"
+      ],
+      [
+       "79:ic415v",
+       "Art. 8º, caput, da CLT"
+      ],
+      [
+       "84:kcz3a9",
+       "Art. 8º, § 1º, da CLT"
+      ],
+      [
+       "95:by4mne",
+       "Doutrina"
+      ],
+      [
+       "63:17vnmz3",
+       "Doutrina"
+      ],
+      [
+       "91:s5mdt6",
+       "Súmula 212 do TST"
+      ],
+      [
+       "85:v9yufy",
+       "Doutrina"
+      ],
+      [
+       "117:1f3bbfl",
+       "Art. 2º da CLT"
+      ],
+      [
+       "104:v7th4u",
+       "Art. 2º da CLT"
+      ],
+      [
+       "101:1rubxzk",
+       "Doutrina"
+      ],
+      [
+       "105:1rk0iih",
+       "Art. 2º, § 2º, da CLT"
+      ],
+      [
+       "156:5yverr",
+       "Art. 2º, § 2º, da CLT"
+      ],
+      [
+       "156:7hj9ey",
+       "OJ 225 da SDI-1 do TST"
+      ],
+      [
+       "144:1gny5uu",
+       "OJ 92 da SDI-1 do TST"
+      ],
+      [
+       "132:14m9wz9",
+       "Art. 60, parágrafo único, da Lei 11.101/2005"
+      ],
+      [
+       "127:1r9tmhu",
+       "Art. 448-A da CLT"
+      ],
+      [
+       "138:fvspfw",
+       "Art. 10-A da CLT"
+      ],
+      [
+       "132:5smse8",
+       "Art. 855-A, § 1º, I, da CLT"
+      ],
+      [
+       "107:1lgxvkp",
+       "Art. 855-A, § 1º, II, da CLT"
+      ],
+      [
+       "82:1pg58ou",
+       "Art. 855-A, § 2º, da CLT"
+      ],
+      [
+       "67:16hmt7k",
+       "Art. 855-A, § 2º, da CLT"
+      ],
+      [
+       "83:1r5xopx",
+       "Art. 135 do CPC"
+      ],
+      [
+       "125:h6uerr",
+       "Art. 13 da IN 41 do TST"
+      ],
+      [
+       "87:1nf37hv",
+       "Art. 137 do CPC"
+      ],
+      [
+       "78:1nkknk5",
+       "Informativo 170 do TST"
+      ],
+      [
+       "77:d05ffv",
+       "Informativo 170 do TST"
+      ],
+      [
+       "44:13v6tin",
+       "Art. 3º da CLT"
+      ],
+      [
+       "87:lfythh",
+       "Art. 442-B da CLT"
+      ],
+      [
+       "125:1x1qpf9",
+       "Doutrina"
+      ],
+      [
+       "60:ommpmo",
+       "Art. 3º da CLT"
+      ],
+      [
+       "70:1tp9fca",
+       "Art. 2º, caput, da CLT"
+      ],
+      [
+       "69:nf5u0i",
+       "Art. 6º, parágrafo único, da CLT"
+      ],
+      [
+       "52:1dsw7d2",
+       "Art. 29, caput, da CLT"
+      ],
+      [
+       "92:18quix6",
+       "Art. 75-C, § 2º, da CLT"
+      ],
+      [
+       "83:xn4xoc",
+       "Art. 75-C, § 2º, da CLT"
+      ],
+      [
+       "104:qhfe2a",
+       "Art. 75-C, § 1º, da CLT"
+      ],
+      [
+       "129:josgdj",
+       "Art. 75-B, § 1º, da CLT"
+      ],
+      [
+       "111:1u0rzu",
+       "Art. 75-D da CLT"
+      ],
+      [
+       "81:bgwoh",
+       "Art. 75-D, parágrafo único, da CLT"
+      ],
+      [
+       "146:6ydczl",
+       "Art. 75-E da CLT"
+      ],
+      [
+       "103:1ls4g7g",
+       "Art. 75-B, § 6º, da CLT"
+      ],
+      [
+       "108:1bdjqbw",
+       "Art. 75-B, § 7º, da CLT"
+      ],
+      [
+       "101:oarupz",
+       "Art. 75-F da CLT; Art. 7º da Lei 14.457/2022"
+      ],
+      [
+       "92:122rgrx",
+       "Art. 468, § 2º, da CLT"
+      ],
+      [
+       "79:1om2vs0",
+       "Art. 468, § 1º, da CLT"
+      ],
+      [
+       "64:10vqgtc",
+       "Art. 445, caput, da CLT"
+      ],
+      [
+       "77:1vekbm1",
+       "Art. 443, § 3º, da CLT"
+      ],
+      [
+       "51:xondmo",
+       "Art. 452-A, § 1º, da CLT"
+      ],
+      [
+       "46:14ao1yz",
+       "Art. 452-A, § 2º, da CLT"
+      ],
+      [
+       "141:nhze2q",
+       "Art. 452-A, caput, da CLT"
+      ],
+      [
+       "137:c5wfoh",
+       "Art. 507-A da CLT; Art. 444, parágrafo único, da CLT"
+      ],
+      [
+       "134:ceh47g",
+       "Art. 855-B da CLT"
+      ],
+      [
+       "100:qsdl3l",
+       "Art. 457, § 2º, da CLT"
+      ],
+      [
+       "47:dos4rb",
+       "Art. 457, § 2º, da CLT"
+      ],
+      [
+       "84:5pflpf",
+       "Art. 457, § 2º, da CLT"
+      ],
+      [
+       "84:1etwl2d",
+       "Art. 457, §§ 1º e 2º, da CLT"
+      ],
+      [
+       "74:1ej3koz",
+       "Súmula 354 do TST"
+      ],
+      [
+       "118:w04h33",
+       "Art. 458, § 2º, da CLT"
+      ],
+      [
+       "90:1te2kxf",
+       "Art. 458, § 5º, da CLT"
+      ],
+      [
+       "84:bx96vc",
+       "Súmula 367, I, do TST"
+      ],
+      [
+       "54:uswew9",
+       "Art. 7º, IV, da CF"
+      ],
+      [
+       "69:1u7ikj4",
+       "Art. 7º, IV, da CF"
+      ],
+      [
+       "96:1uvc3hx",
+       "Art. 7º, IV, da CF"
+      ],
+      [
+       "77:nndndw",
+       "Art. 428, § 2º, da CLT"
+      ],
+      [
+       "105:14fgwma",
+       "Art. 462 da CLT; Súmula 342 do TST"
+      ],
+      [
+       "79:m8chqi",
+       "Súmula Vinculante 40 do STF"
+      ],
+      [
+       "91:4s9vv4",
+       "Art. 461, caput, da CLT"
+      ],
+      [
+       "52:eygzok",
+       "Art. 461, § 1º, da CLT"
+      ],
+      [
+       "83:1kt3rg9",
+       "Art. 461, § 2º, da CLT"
+      ],
+      [
+       "72:x7chp6",
+       "Art. 461, caput, da CLT"
+      ],
+      [
+       "75:187jwya",
+       "Art. 461 da CLT; Súmula 455 do TST"
+      ],
+      [
+       "104:bjzqtw",
+       "Art. 461, § 2º, da CLT"
+      ],
+      [
+       "81:1oiqwtv",
+       "Art. 461, caput, da CLT"
+      ],
+      [
+       "67:65raed",
+       "Art. 2º, § 2º, da Lei 4.749/1965"
+      ],
+      [
+       "100:mmy9pu",
+       "Art. 2º, § 1º, da Lei 4.749/1965"
+      ],
+      [
+       "69:1gvxi7m",
+       "Art. 1º da Lei 4.749/1965"
+      ],
+      [
+       "74:1tlpxsl",
+       "Art. 4º-A da Lei 6.019/1974"
+      ],
+      [
+       "64:1c9tx1k",
+       "Art. 4º-C, § 2º, da Lei 6.019/1974"
+      ],
+      [
+       "53:nkqa6r",
+       "Art. 5º-D da Lei 6.019/1974"
+      ],
+      [
+       "87:ukqv9m",
+       "Art. 4º-B, III, \"b\", da Lei 6.019/1974"
+      ],
+      [
+       "121:131z4am",
+       "Tema 383 de repercussão geral do STF; Art. 4º-C, § 1º, da Lei 6.019/1974"
+      ],
+      [
+       "91:161kumo",
+       "Súmula 331, IV, do TST"
+      ],
+      [
+       "81:1563mre",
+       "Súmula 331, VI, do TST"
+      ],
+      [
+       "60:1u09av2",
+       "Art. 16 da Lei 6.019/1974"
+      ],
+      [
+       "40:gpl4nt",
+       "Art. 10, § 1º, da Lei 6.019/1974"
+      ],
+      [
+       "116:1mpfpru",
+       "Art. 6º, III, da Lei 6.019/1974"
+      ],
+      [
+       "81:1xyq18q",
+       "Art. 4º da Lei 6.019/1974"
+      ],
+      [
+       "116:1elmkkz",
+       "Art. 18 da Lei 6.019/1974"
+      ],
+      [
+       "92:1thufk",
+       "Art. 10, §§ 1º e 2º, da Lei 6.019/1974"
+      ],
+      [
+       "75:8gvznq",
+       "Art. 11 da Lei 6.019/1974"
+      ],
+      [
+       "72:pdlfzn",
+       "Art. 12, \"b\", da Lei 6.019/1974"
+      ],
+      [
+       "81:1xqa0su",
+       "Art. 5º, III, da Lei 12.023/2009; Art. 6º, II, da Lei 12.023/2009"
+      ],
+      [
+       "58:pmj3xi",
+       "Art. 8º da Lei 12.023/2009"
+      ],
+      [
+       "49:16ke4ki",
+       "Art. 6º, III, da Lei 12.023/2009"
+      ],
+      [
+       "64:dmjt3f",
+       "Art. 1º da Lei 12.023/2009"
+      ],
+      [
+       "74:pojszi",
+       "Art. 40, § 1º, II, da Lei 12.815/2013"
+      ],
+      [
+       "88:oefkdl",
+       "Art. 40, § 1º, IV e VI, da Lei 12.815/2013"
+      ],
+      [
+       "100:1he1z32",
+       "Art. 487, § 6º, da CLT"
+      ],
+      [
+       "73:1d9vxgv",
+       "Art. 484-A, II, da CLT"
+      ],
+      [
+       "69:1b8ewsz",
+       "Art. 484-A, § 1º, da CLT"
+      ],
+      [
+       "71:unz57l",
+       "Art. 484-A, I, \"b\", da CLT"
+      ],
+      [
+       "62:1wjhicf",
+       "Art. 484-A, § 2º, da CLT"
+      ],
+      [
+       "92:1htfvog",
+       "Art. 477, § 6º, da CLT"
+      ],
+      [
+       "97:1wtacb",
+       "Art. 477, § 6º, da CLT"
+      ],
+      [
+       "68:1s2giei",
+       "Art. 477, § 6º, da CLT"
+      ],
+      [
+       "96:t7dzoj",
+       "Art. 3º, § 3º, da Lei 8.036/1990"
+      ],
+      [
+       "81:17rvlf0",
+       "Art. 5º, III, da Lei 8.036/1990"
+      ],
+      [
+       "111:16ln7fu",
+       "Art. 7º, V, da Lei 8.036/1990"
+      ],
+      [
+       "55:1c6x8m4",
+       "Art. 15, caput, da Lei 8.036/1990"
+      ],
+      [
+       "66:27swfy",
+       "Art. 15, § 7º, da Lei 8.036/1990"
+      ],
+      [
+       "104:ovo9yq",
+       "Art. 16 da Lei 8.036/1990"
+      ],
+      [
+       "86:pwpj1d",
+       "OJ 195 da SDI-1 do TST; Súmula 305 do TST"
+      ],
+      [
+       "79:19r5y5c",
+       "Art. 15, caput, da Lei 8.036/1990"
+      ],
+      [
+       "117:1qorqzj",
+       "OJ 232 da SDI-1 do TST"
+      ],
+      [
+       "46:1xj43lu",
+       "Art. 13 da Lei 8.036/1990"
+      ],
+      [
+       "46:1je8yi5",
+       "Art. 13 da Lei 8.036/1990"
+      ],
+      [
+       "67:83560u",
+       "Art. 18, § 1º, da Lei 8.036/1990"
+      ],
+      [
+       "64:xzo6xs",
+       "Art. 18, § 2º, da Lei 8.036/1990"
+      ],
+      [
+       "114:1mwppud",
+       "OJ 361 da SDI-1 do TST"
+      ],
+      [
+       "57:11dtdxr",
+       "Art. 20, XV, da Lei 8.036/1990"
+      ],
+      [
+       "73:1hb2saj",
+       "Art. 20, X, da Lei 8.036/1990"
+      ],
+      [
+       "67:1o7ffdo",
+       "Art. 20, VIII, da Lei 8.036/1990"
+      ],
+      [
+       "82:1w2wbgh",
+       "Art. 20, IV, da Lei 8.036/1990"
+      ],
+      [
+       "88:18dq5kv",
+       "Art. 20, V e VI, da Lei 8.036/1990"
+      ],
+      [
+       "82:x874hu",
+       "Art. 20, XIII, da Lei 8.036/1990"
+      ],
+      [
+       "119:1124kpl",
+       "Art. 20, IV, da Lei 8.036/1990"
+      ],
+      [
+       "89:w691rt",
+       "Art. 20-C, caput, da Lei 8.036/1990"
+      ],
+      [
+       "66:zcift6",
+       "Art. 20-C, § 1º, I, da Lei 8.036/1990"
+      ],
+      [
+       "85:es6w19",
+       "Art. 20-A, § 2º, II, da Lei 8.036/1990"
+      ],
+      [
+       "55:rg1qrs",
+       "Art. 193, § 1º, da CLT"
+      ],
+      [
+       "60:f07vqj",
+       "Art. 193, § 1º, da CLT"
+      ],
+      [
+       "101:1uijc1v",
+       "Art. 193, II, da CLT"
+      ],
+      [
+       "45:1ok0qxn",
+       "Art. 193 da CLT"
+      ],
+      [
+       "58:m9ojbf",
+       "Súmula 364, II, do TST"
+      ],
+      [
+       "45:2v1aqv",
+       "Art. 7º, parágrafo único, da CF"
+      ],
+      [
+       "57:mvd5f6",
+       "Art. 192 da CLT"
+      ],
+      [
+       "103:1picpqf",
+       "Tema 248 de IRR do TST"
+      ],
+      [
+       "105:xzfctg",
+       "Tema 5 de IRR do TST"
+      ],
+      [
+       "100:vq02eb",
+       "Art. 193, § 2º, da CLT; Tema 17 de IRR do TST"
+      ],
+      [
+       "113:1oxoyml",
+       "Tema 10 de IRR do TST"
+      ],
+      [
+       "44:lr8dve",
+       "Art. 134, § 1º, da CLT"
+      ],
+      [
+       "37:12g42ae",
+       "Art. 134, § 1º, da CLT"
+      ],
+      [
+       "53:1emmnsm",
+       "Art. 134, § 3º, da CLT"
+      ],
+      [
+       "70:1eqblyh",
+       "Art. 134, § 1º, da CLT; Art. 17, § 2º, da LC 150/2015"
+      ],
+      [
+       "70:wc9jgl",
+       "Art. 135 da CLT"
+      ],
+      [
+       "56:1rztn04",
+       "Art. 134, § 1º, da CLT"
+      ],
+      [
+       "59:1d19ela",
+       "Art. 133, II, da CLT"
+      ],
+      [
+       "62:1yoxpmi",
+       "Art. 133, IV, da CLT"
+      ],
+      [
+       "58:c7k5zz",
+       "Art. 133, IV, da CLT"
+      ],
+      [
+       "71:10urfo",
+       "Art. 130, IV, da CLT"
+      ],
+      [
+       "52:1yrvy1x",
+       "Art. 139, § 2º, da CLT"
+      ],
+      [
+       "66:1u09nei",
+       "Art. 139, § 1º, da CLT"
+      ],
+      [
+       "77:1r9wsh7",
+       "Art. 140 da CLT"
+      ],
+      [
+       "94:1jj9jd5",
+       "Art. 143, § 1º, da CLT"
+      ],
+      [
+       "37:o5rsnc",
+       "Art. 143, caput, da CLT"
+      ],
+      [
+       "69:5xx8du",
+       "Art. 145 da CLT"
+      ],
+      [
+       "72:1e0whda",
+       "Art. 223-B da CLT; Súmula 227 do STJ"
+      ],
+      [
+       "66:wcjbea",
+       "Art. 223-D da CLT"
+      ],
+      [
+       "120:wv1a0i",
+       "Art. 223-F, caput e § 2º, da CLT"
+      ],
+      [
+       "57:16ysiu9",
+       "Art. 223-G, § 1º, III e IV, da CLT"
+      ],
+      [
+       "70:scgoiy",
+       "Art. 223-G, § 2º, da CLT"
+      ],
+      [
+       "63:1mrp5hf",
+       "ADI 6.050 do STF"
+      ],
+      [
+       "45:1duh3d8",
+       "ADI 6.050 do STF"
+      ],
+      [
+       "94:1e4dtny",
+       "Art. 4º, § 2º, VIII, da CLT"
+      ],
+      [
+       "56:1b9z2vt",
+       "Art. 58, § 1º, da CLT"
+      ],
+      [
+       "70:usoctt",
+       "Art. 58, § 2º, da CLT"
+      ],
+      [
+       "41:46ayhv",
+       "Art. 58, § 2º, da CLT"
+      ],
+      [
+       "50:12rizx4",
+       "Art. 58, § 2º, da CLT"
+      ],
+      [
+       "119:10s1oz0",
+       "Art. 58-A, § 7º, da CLT"
+      ],
+      [
+       "54:1qf8mla",
+       "Art. 58-A, caput, da CLT"
+      ],
+      [
+       "130:19pfcb6",
+       "Art. 58-A, § 2º, da CLT"
+      ],
+      [
+       "80:gvzx69",
+       "Art. 59, §§ 2º e 5º, da CLT"
+      ],
+      [
+       "95:28e5mm",
+       "Art. 59, §§ 2º e 5º, da CLT"
+      ],
+      [
+       "61:196aviw",
+       "Art. 59, § 5º, da CLT"
+      ],
+      [
+       "74:1kfl9fu",
+       "Art. 59, § 3º, da CLT"
+      ],
+      [
+       "83:1smyayx",
+       "Art. 240, parágrafo único, da CLT"
+      ],
+      [
+       "75:xymhxz",
+       "Art. 240, parágrafo único, da CLT"
+      ],
+      [
+       "69:132uzbr",
+       "Art. 240, caput, da CLT"
+      ],
+      [
+       "83:1k64ohe",
+       "Art. 71, caput, da CLT; Súmula 437, IV, do TST"
+      ],
+      [
+       "50:cmei59",
+       "Art. 71, § 1º, da CLT"
+      ],
+      [
+       "80:1ehx4ag",
+       "Art. 71, § 3º, da CLT; Art. 611-A, III, da CLT"
+      ],
+      [
+       "63:32jv19",
+       "Art. 71, § 4º, da CLT"
+      ],
+      [
+       "50:3eelyg",
+       "Art. 73, caput, da CLT; Art. 7º, parágrafo único, da Lei 5.889/1973"
+      ],
+      [
+       "53:181tfiz",
+       "Art. 7º da Lei 5.889/1973"
+      ],
+      [
+       "95:1vvc574",
+       "Súmula 265 do TST"
+      ],
+      [
+       "72:7iu2eu",
+       "Art. 6º, parágrafo único, da Lei 10.101/2000"
+      ],
+      [
+       "55:1az2srl",
+       "Art. 7º, \"d\", da Lei 605/1949"
+      ],
+      [
+       "50:1omkoqj",
+       "Art. 7º, \"a\", da Lei 605/1949; Súmula 172 do TST"
+      ],
+      [
+       "49:1ddiw90",
+       "Súmula 225 do TST"
+      ],
+      [
+       "76:kht3op",
+       "Art. 6º da Lei 605/1949"
+      ],
+      [
+       "106:1vfp4k8",
+       "Art. 373-A, VI, da CLT"
+      ],
+      [
+       "140:1yob8j3",
+       "Art. 391 da CLT; Súmula 244, I, do TST"
+      ],
+      [
+       "98:1x4henk",
+       "Art. 390-B da CLT"
+      ],
+      [
+       "72:30d5tx",
+       "Art. 390, caput, da CLT"
+      ],
+      [
+       "94:m1215l",
+       "Art. 390, parágrafo único, da CLT"
+      ],
+      [
+       "87:wr2kgo",
+       "Art. 389, § 1º, da CLT"
+      ],
+      [
+       "153:7qo3gm",
+       "Art. 389, III, da CLT"
+      ],
+      [
+       "93:12umfrz",
+       "Art. 396 da CLT"
+      ],
+      [
+       "92:prmnum",
+       "Art. 394-A da CLT; ADI 5.938 do STF"
+      ],
+      [
+       "89:9s2fmt",
+       "Art. 394-A da CLT"
+      ],
+      [
+       "77:f2aipw",
+       "Art. 395 da CLT"
+      ],
+      [
+       "93:15ns0mf",
+       "Art. 27 da Lei 14.457/2022"
+      ],
+      [
+       "95:f8jqgu",
+       "Art. 15 da Lei 14.457/2022"
+      ],
+      [
+       "81:1fv6qa3",
+       "Art. 23 da Lei 14.457/2022"
+      ],
+      [
+       "90:or14vy",
+       "Art. 7º da Lei 14.457/2022"
+      ],
+      [
+       "70:6k9h39",
+       "Art. 7º da Lei 14.457/2022"
+      ],
+      [
+       "54:1m9r40f",
+       "Art. 8º da Lei 14.457/2022"
+      ],
+      [
+       "66:rqgdyf",
+       "Art. 9º da Lei 14.457/2022"
+      ],
+      [
+       "100:qy3lmp",
+       "Art. 403 da CLT; Art. 7º, XXXIII, da CF"
+      ],
+      [
+       "103:1db04oh",
+       "Art. 439 da CLT"
+      ],
+      [
+       "146:197bjbw",
+       "Art. 5º da Lei 7.347/1985; Art. 129, III, da CF"
+      ],
+      [
+       "157:19mionr",
+       "Art. 5º da Lei 7.347/1985; Art. 129, III, da CF"
+      ],
+      [
+       "148:71vqeq",
+       "Art. 81, parágrafo único, I, do CDC"
+      ],
+      [
+       "78:1ndwgri",
+       "Art. 625-B, § 1º, da CLT"
+      ],
+      [
+       "85:3danp",
+       "Art. 3º, § 9º, da Lei 8.036/1990; Art. 3º, § 7º, da Lei 8.213/1991"
+      ],
+      [
+       "70:yyn751",
+       "Art. 625-B, § 1º, da CLT"
+      ],
+      [
+       "75:tzr3qw",
+       "Art. 510-D da CLT; OJ 253 da SDI-1 do TST"
+      ],
+      [
+       "73:3tln0n",
+       "Art. 165 da CLT; Art. 10, II, \"a\", do ADCT"
+      ],
+      [
+       "89:4grtbv",
+       "Art. 165 da CLT"
+      ],
+      [
+       "74:rzospq",
+       "Art. 10, II, \"b\", do ADCT"
+      ],
+      [
+       "64:169xmr3",
+       "Art. 10, II, \"b\", do ADCT"
+      ],
+      [
+       "73:1xtmsiy",
+       "Art. 392, § 1º, da CLT"
+      ],
+      [
+       "50:vn66sr",
+       "Art. 392, § 3º, da CLT"
+      ],
+      [
+       "62:webeof",
+       "Art. 392-A da CLT"
+      ],
+      [
+       "56:1bo2c3y",
+       "Art. 392, § 4º, II, da CLT"
+      ],
+      [
+       "89:mlitqz",
+       "Art. 118 da Lei 8.213/1991"
+      ],
+      [
+       "214:e93kha",
+       "Art. 2º da Convenção 87 da OIT"
+      ],
+      [
+       "174:50z05j",
+       "Art. 7º da Convenção 87 da OIT"
+      ],
+      [
+       "108:3j3nj5",
+       "Art. 5º da Convenção 87 da OIT"
+      ],
+      [
+       "144:1kc3rq1",
+       "Art. 5º da Convenção 87 da OIT"
+      ],
+      [
+       "130:8qqztv",
+       "Art. 3º da Convenção 87 da OIT"
+      ],
+      [
+       "115:ekvfch",
+       "Art. 9º da Convenção 87 da OIT"
+      ],
+      [
+       "191:1vp7arz",
+       "Arts. 9º e 11 da Convenção 87 da OIT"
+      ],
+      [
+       "157:1oh1hh3",
+       "Art. 8º, II, da CF"
+      ],
+      [
+       "138:8x3b15",
+       "Art. 8º, I, da CF"
+      ],
+      [
+       "166:17iv8vy",
+       "Art. 8º, II e V, da CF"
+      ],
+      [
+       "91:tjdyt1",
+       "Art. 611-A, § 3º, da CLT"
+      ],
+      [
+       "80:83u39x",
+       "Art. 611-A, § 3º, da CLT"
+      ],
+      [
+       "113:ru4k8p",
+       "Art. 7º, VI, da CF"
+      ],
+      [
+       "116:16e0f5m",
+       "Art. 611-A, XI, da CLT"
+      ],
+      [
+       "135:1hdq51h",
+       "Art. 611-A, XIII, da CLT"
+      ],
+      [
+       "85:15x9fk",
+       "Art. 611-A, III, da CLT"
+      ],
+      [
+       "92:1td08xi",
+       "Art. 611-A, XV, da CLT"
+      ],
+      [
+       "102:qv3ocn",
+       "Art. 611-A, XII, da CLT; Art. 611-B, XVIII, da CLT"
+      ],
+      [
+       "77:1ldtlh8",
+       "Art. 611-B, V, da CLT"
+      ],
+      [
+       "176:1mws96x",
+       "Art. 611-B, XXX, da CLT"
+      ],
+      [
+       "116:xv7377",
+       "Art. 611-B, VI, da CLT"
+      ],
+      [
+       "98:wd4lfl",
+       "Art. 611-B, III, da CLT"
+      ],
+      [
+       "105:xbwoxs",
+       "Art. 611-B, V, da CLT"
+      ],
+      [
+       "103:1ahd6ot",
+       "Art. 611-B, IX, da CLT"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "tudao-dh": [
@@ -10428,6 +14312,162 @@
       "texto": "Sistema interamericano"
      },
      "html": "<h2>Tribunal Penal Internacional (Estatuto de Roma, Decreto nº 4.388/2002)</h2><h3 data-inc=\"1\">Natureza, sede e território de atuação do Tribunal (Arts. 3º e 4º)</h3><ul><li><b class=\"pista\">Natureza:</b> tribunal <b>permanente</b> e <b>independente</b>, com personalidade jurídica internacional.</li><li><b class=\"pista\">ONU:</b> o Tribunal <b>não integra</b> a ONU, só coopera com ela.</li><li><b class=\"pista\">Sede:</b> <b>Haia</b>, nos Países Baixos. Pode funcionar em <b>outro local</b> quando entender conveniente.</li><li><b class=\"pista\">Território:</b> atua em qualquer Estado Parte. Em outro Estado, só por <b>acordo especial</b>.</li><li><b class=\"pista\">Papel complementar:</b> só atua se o Estado não tiver <b>vontade ou capacidade</b> de julgar.</li></ul><p><b>Juízes e penas</b></p><ul><li><b class=\"pista\">Juízes:</b> <b>18</b>, com mandato de <b>nove anos</b>.</li><li><b class=\"pista\">Prisão por tempo determinado:</b> até <b>30 anos</b>.</li><li><b class=\"pista\">Prisão perpétua:</b> cabe se o elevado grau de ilicitude do fato e as condições pessoais do condenado a justificarem.</li><li><b class=\"pista\">Pena de morte:</b> <b>não existe</b> no Estatuto.</li></ul><p class=\"obs\"><b>Cuidado.</b> Roma é o nome do tratado. A sede fica na Haia.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Tribunal não possui personalidade jurídica internacional.</span> <b class=\"ok\">Certo:</b> <b>possui</b> personalidade jurídica internacional.</li></ul></div><h3 data-inc=\"5\">Crimes da competência do Tribunal (Arts. 5º a 7º)</h3><p>São só <b>quatro</b> crimes, os mais graves para a comunidade internacional, e todos são <b>imprescritíveis</b>.</p><ul><li><b>G</b>enocídio.</li><li>Crimes contra a <b>Hu</b>manidade.</li><li>Crimes de <b>G</b>uerra.</li><li>Crime de <b>A</b>gressão, que depende de disposição aprovada para definir o crime e as condições de julgamento.</li></ul><p class=\"obs\"><b>Macete.</b> GHUGA.</p><p><b>Como separar genocídio de crime contra a humanidade</b></p><ul><li><b class=\"pista\">Genocídio:</b> há <b>intenção de destruir</b>, no todo ou em parte, um grupo nacional, étnico, racial ou religioso.</li><li><b class=\"pista\">Crime contra a humanidade:</b> atos desumanos em ataque generalizado ou sistemático contra a <b>população civil</b>, sem precisar da intenção de destruir um grupo.</li></ul><p class=\"obs\"><b>Exemplo.</b> Presidente que se recusa a enfrentar uma pandemia, com muitas mortes evitáveis e vulneráveis mais atingidos, responde por crime contra a humanidade. Falta a intenção de destruir um grupo.</p><p class=\"obs\"><b>Na banca.</b> Ficam fora do rol o tráfico de drogas, o tráfico de pessoas, o terrorismo, o bioterrorismo e os crimes contra o sistema financeiro internacional.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">São da competência do Tribunal, exclusivamente, os crimes contra a humanidade, o crime de genocídio e os crimes de guerra.</span> <b class=\"ok\">Certo:</b> falta o crime de <b>agressão</b>.</li></ul></div><h3 data-inc=\"3\">Aplicação no tempo, coisa julgada e quem responde (Arts. 11, 20, 24 e 25)</h3><p><b>Aplicação no tempo</b></p><ul><li><b class=\"pista\">Crimes julgados:</b> só os cometidos <b>após a entrada em vigor</b> do Estatuto.</li><li><b class=\"pista\">Estado que adere depois:</b> só os crimes posteriores à vigência do Estatuto <b>para ele</b>, salvo declaração aceitando a competência (Art. 12, § 3º).</li><li><b class=\"pista\">Direito modificado antes da sentença definitiva:</b> aplica-se o <b>mais favorável</b> à pessoa.</li></ul><p><b>Coisa julgada (ne bis in idem)</b></p><ul><li><b class=\"pista\">No próprio Tribunal:</b> quem ele já condenou ou absolveu não é julgado de novo pelos mesmos atos, <b>salvo disposição contrária do Estatuto</b>.</li><li><b class=\"pista\">Em outro tribunal:</b> também não pode ser julgado pelo crime que o Tribunal já decidiu.</li></ul><p><b>Quem responde</b></p><ul><li><b class=\"pista\">Pessoas físicas:</b> respondem <b>individualmente</b>. O Tribunal não julga Estados.</li><li><b class=\"pista\">Menores de 18 anos na data do crime:</b> ficam <b>fora</b> da jurisdição.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Tribunal terá competência relativamente aos crimes cometidos antes e após a entrada em vigor do Estatuto de Roma, desde que manifestada expressamente a concordância do Estado-Parte.</span> <b class=\"ok\">Certo:</b> só os crimes cometidos <b>após</b> a entrada em vigor.</li><li><span class=\"err\">Uma pessoa poderá ser considerada criminalmente responsável por uma conduta anterior à entrada em vigor do Estatuto.</span> <b class=\"ok\">Certo:</b> <b>ninguém</b> responde por conduta anterior.</li><li><span class=\"err\">Se o direito aplicável for modificado antes ou depois de proferida sentença definitiva, aplicar-se-á sempre a nova regra.</span> <b class=\"ok\">Certo:</b> vale a mudança <b>antes</b> da sentença definitiva, e aplica-se o direito <b>mais favorável</b>.</li><li><span class=\"err\">O Tribunal não será competente para julgar as pessoas físicas que praticarem crimes previstos no Estatuto.</span> <b class=\"ok\">Certo:</b> julga <b>pessoas físicas</b>, que respondem individualmente.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DH Trocas em duas colunas",
+   "titulo": "DH: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "68:1k4h982",
+       "Art. 29 da CADH (princípio pro persona)"
+      ],
+      [
+       "62:14y75gs",
+       "Art. 29 da CADH (princípio pro persona)"
+      ],
+      [
+       "63:891yif",
+       "Art. 29 da CADH (princípio pro persona)"
+      ],
+      [
+       "112:14bts5h",
+       "Art. 1 (2) da Convenção Interamericana contra o Racismo"
+      ],
+      [
+       "98:sig5k8",
+       "ADPF 976 do STF"
+      ],
+      [
+       "49:gmf5ce",
+       "Art. 5º, § 3º, da CF"
+      ],
+      [
+       "51:dzsxij",
+       "Art. 5º, § 3º, da CF"
+      ],
+      [
+       "46:1dcu924",
+       "Art. 5º, § 3º, da CF"
+      ],
+      [
+       "81:18dwv8m",
+       "Art. 5º, § 3º, da CF"
+      ],
+      [
+       "54:b5qcl9",
+       "RE 466.343 do STF"
+      ],
+      [
+       "136:1e2akwx",
+       "Art. 5º, XLII e XLIII, da CF"
+      ],
+      [
+       "38:165jkb1",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "38:raugcp",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "64:ge8puc",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "143:1ilmuzh",
+       "Art. 26 da DUDH; Art. 13 do PIDESC"
+      ],
+      [
+       "73:1dn1yb2",
+       "Art. 26 da DUDH"
+      ],
+      [
+       "65:36im3j",
+       "Art. 26 (3) da DUDH"
+      ],
+      [
+       "115:8ouhw7",
+       "Art. 29 (2) da DUDH"
+      ],
+      [
+       "105:ep51wr",
+       "Art. 29 (1) da DUDH"
+      ],
+      [
+       "81:1410eh7",
+       "Art. 23 (2) da DUDH"
+      ],
+      [
+       "71:yb05j6",
+       "Art. 20 (2) da DUDH"
+      ],
+      [
+       "32:1w355yr",
+       "Art. 28 (1) do PIDCP"
+      ],
+      [
+       "31:v7d26z",
+       "Art. 29 (1) do PIDCP"
+      ],
+      [
+       "45:fq6rlp",
+       "Art. 29 (2) do PIDCP"
+      ],
+      [
+       "59:1x3evd2",
+       "Art. 29 (3) do PIDCP"
+      ],
+      [
+       "49:bmz35u",
+       "Art. 28 do PIDCP"
+      ],
+      [
+       "69:7oqes4",
+       "Art. 16 (2) do PIDESC"
+      ],
+      [
+       "113:bi83v8",
+       "Art. 16 (2) do PIDESC"
+      ],
+      [
+       "74:1uuc6rz",
+       "Art. 16 (2) do PIDESC"
+      ],
+      [
+       "62:1f6a8oy",
+       "Art. 17 (2) do PIDESC"
+      ],
+      [
+       "100:5wld2b",
+       "Art. 4 (1) do Estatuto de Roma"
+      ],
+      [
+       "131:1732vbc",
+       "Art. 5 do Estatuto de Roma"
+      ],
+      [
+       "202:h7exe1",
+       "Art. 11 do Estatuto de Roma"
+      ],
+      [
+       "140:gi4ut0",
+       "Art. 24 (1) do Estatuto de Roma"
+      ],
+      [
+       "180:hupe7x",
+       "Art. 24 (2) do Estatuto de Roma"
+      ],
+      [
+       "145:b8lhd9",
+       "Art. 25 (1) do Estatuto de Roma"
+      ]
+     ]
     }
    ]
   }
@@ -13862,6 +17902,1562 @@
      "html": "<h2>Abuso de autoridade (Lei 13.869/2019)</h2><h3 data-inc=\"5\">Quando a conduta é crime: dolo específico (Art. 1º)</h3><p><b>MPB, a finalidade específica</b></p><ul><li><b>M</b>ero capricho ou satisfação pessoal.</li><li><b>P</b>rejudicar outrem.</li><li><b>B</b>eneficiar a si mesmo ou a terceiro.</li></ul><p><b>O que não é abuso de autoridade</b></p><ul><li><b class=\"pista\">Sem a finalidade específica:</b> a conduta é <b>atípica</b>.</li><li><b class=\"pista\">Culpa:</b> <b>não</b> há modalidade culposa.</li><li><b class=\"pista\">Divergência na interpretação de lei ou na avaliação de fatos e provas:</b> <b>não configura</b> abuso, sem ressalva.</li></ul><p><b>Contexto do crime</b></p><ul><li>O agente abusa do poder <b>no exercício</b> das funções ou <b>a pretexto</b> de exercê-las.</li></ul><p class=\"obs\"><b>Cuidado.</b> O resumo dos comentários diz que não existe abuso de autoridade na modalidade tentada. A lei não traz regra sobre tentativa, então isso não é letra da lei.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A divergência na interpretação de lei pode configurar abuso de autoridade se a conduta se amoldar a um dos tipos penais.</span> <b class=\"ok\">Certo:</b> <b>não</b> configura. A lei não faz essa ressalva.</li><li><span class=\"err\">Admite-se a modalidade culposa na demora demasiada no exame de processo.</span> <b class=\"ok\">Certo:</b> todos os crimes exigem <b>dolo específico</b>.</li></ul></div><h3 data-inc=\"6\">Quem pode cometer o crime (Art. 2º)</h3><p><b>Regra</b></p><ul><li><b>Qualquer agente público</b>, servidor ou não, da administração direta, indireta ou fundacional, de qualquer Poder e de qualquer ente.</li><li>Vale mesmo que exerça a função <b>transitoriamente</b> ou <b>sem remuneração</b>.</li><li><b class=\"pista\">Agente honorífico:</b> <b>pode</b> cometer.</li><li><b class=\"pista\">Aposentado ou exonerado, sozinho:</b> <b>não</b> comete.</li></ul><p><b>Quem a lei nomeia (rol exemplificativo)</b></p><ul><li>Servidores públicos, militares e pessoas a eles equiparadas.</li><li>Membros do <b>Legislativo</b>, do <b>Executivo</b> e do <b>Judiciário</b>.</li><li>Membros do <b>Ministério Público</b>.</li><li>Membros dos <b>tribunais ou conselhos de contas</b>.</li></ul><p class=\"obs\"><b>Na banca.</b> Se a questão pede quem está previsto expressamente, só valem os nomeados. Defensoria Pública, agência reguladora e autarquia profissional não estão no texto.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O rol de sujeitos ativos compreende e limita-se aos agentes listados na lei.</span> <b class=\"ok\">Certo:</b> compreende, <b>mas não se limita</b> a eles.</li><li><span class=\"err\">Membros do Judiciário e do Ministério Público ficam fora, por terem regramento próprio.</span> <b class=\"ok\">Certo:</b> <b>estão no rol</b>.</li><li><span class=\"err\">Os detentores de mandato eletivo do Legislativo não são alcançados pela lei.</span> <b class=\"ok\">Certo:</b> os membros do <b>Legislativo</b> também são alcançados.</li></ul></div><h3 data-inc=\"2\">Ação penal (Art. 3º)</h3><ul><li><b class=\"pista\">Regra:</b> ação penal pública <b>incondicionada</b>, em todos os crimes.</li><li><b class=\"pista\">Ação privada subsidiária:</b> cabe se a ação pública <b>não for intentada no prazo legal</b>.</li><li><b class=\"pista\">Prazo da subsidiária:</b> <b>6 meses</b>, contados do <b>fim do prazo para a denúncia</b>.</li></ul><p><b>O que o MP pode fazer na ação subsidiária</b></p><ul><li>Aditar a queixa.</li><li><b>Repudiá-la</b> e oferecer denúncia substitutiva.</li><li>Intervir em todos os termos, fornecer provas e recorrer.</li><li><b>Retomar</b> a ação como parte principal, se o querelante for negligente.</li></ul><h3 data-inc=\"7\">Efeitos da condenação (Art. 4º)</h3><table class=\"esq\"><tbody><tr><td>Efeito</td><td>Automático?</td><td>Reincidência em abuso de autoridade</td><td>Motivação na sentença</td></tr><tr><td>Obrigação de <b>indenizar</b> o dano</td><td><b>Sim</b></td><td>Não exige</td><td>Não exige</td></tr><tr><td><b>Inabilitação</b> para cargo, mandato ou função, de <b>1 a 5 anos</b></td><td><b>Não</b></td><td>Exige</td><td>Exige</td></tr><tr><td><b>Perda</b> do cargo, mandato ou função</td><td><b>Não</b></td><td>Exige</td><td>Exige</td></tr></tbody></table><p><b>Valor mínimo da indenização</b></p><ul><li>O juiz fixa na sentença, <b>a requerimento do ofendido</b>, considerando os prejuízos sofridos.</li></ul><p><b>Consequências</b></p><ul><li><b class=\"pista\">Condenado primário:</b> só a obrigação de indenizar.</li><li><b class=\"pista\">Reincidência:</b> é <b>específica</b>, em crime de abuso de autoridade. A genérica não basta.</li></ul><p class=\"obs\"><b>Na banca.</b> Se a questão pergunta apenas quais são os efeitos da condenação, os três entram, mesmo os que dependem de reincidência.</p><p class=\"obs\"><b>Macete.</b> O carro não é automático, é manual. O juiz precisa motivar.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A perda do cargo é efeito automático da condenação e dispensa motivação.</span> <b class=\"ok\">Certo:</b> exige <b>reincidência específica</b> e <b>declaração motivada</b> na sentença.</li><li><span class=\"err\">A perda do cargo depende de reincidência, mas não precisa ser motivada na sentença.</span> <b class=\"ok\">Certo:</b> precisa das <b>duas</b> coisas.</li><li><span class=\"err\">A perda do cargo não é efeito da condenação por abuso de autoridade.</span> <b class=\"ok\">Certo:</b> <b>é</b> efeito, embora não automático.</li></ul></div><h3 data-inc=\"3\">Penas restritivas de direitos (Art. 5º)</h3><p><b>São só duas, em substituição à privativa de liberdade</b></p><ul><li><b>Prestação de serviços</b> à comunidade ou a entidades públicas.</li><li><b>Suspensão</b> do exercício do cargo, da função ou do mandato, de <b>1 a 6 meses</b>, <b>com perda</b> dos vencimentos e das vantagens.</li></ul><p><b>Como se aplicam</b></p><ul><li>De forma <b>autônoma ou cumulativa</b>.</li></ul><p><b>Três prazos que se confundem</b></p><ul><li><b class=\"pista\">Suspensão do cargo (pena):</b> 1 a 6 <b>meses</b>.</li><li><b class=\"pista\">Inabilitação (efeito da condenação):</b> 1 a 5 <b>anos</b>.</li><li><b class=\"pista\">Ação privada subsidiária:</b> <b>6 meses</b>.</li></ul><p class=\"obs\"><b>Macete.</b> S(eis)uspensão, até seis meses.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A suspensão do cargo é de 6 meses a 1 ano.</span> <b class=\"ok\">Certo:</b> <b>1 a 6 meses</b>.</li><li><span class=\"err\">A suspensão não pode ser cumulada com a prestação de serviços.</span> <b class=\"ok\">Certo:</b> pode ser <b>autônoma ou cumulativa</b>.</li><li><span class=\"err\">Há pena de proibição de exercer função policial ou militar no Município do crime, de 1 a 3 anos.</span> <b class=\"ok\">Certo:</b> <b>não</b> está entre as duas penas restritivas desta lei.</li></ul></div><h3 data-inc=\"7\">Responsabilidade civil, penal e administrativa (Arts. 6º a 8º)</h3><p><b>Regra: esferas independentes</b></p><ul><li>A responsabilidade é <b>tríplice</b>, e as penas da lei não dependem das sanções civis e administrativas.</li><li>A notícia de crime que descreve falta funcional <b>será informada</b> à autoridade competente, para apuração.</li></ul><p><b>Quando o juízo criminal vincula as outras esferas</b></p><ul><li><b class=\"pista\">Existência ou autoria do fato:</b> decididas no crime, <b>não se discutem mais</b>.</li><li><b class=\"pista\">Excludentes de ilicitude (LEEE):</b> a sentença penal que as reconhece <b>faz coisa julgada</b> no cível e no administrativo-disciplinar.</li></ul><p><b>LEEE</b></p><ul><li><b>L</b>egítima defesa.</li><li><b>E</b>stado de necessidade.</li><li><b>E</b>strito cumprimento de dever legal.</li><li><b>E</b>xercício regular de direito.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A decisão criminal só influencia as outras esferas quanto à existência ou à autoria do fato.</span> <b class=\"ok\">Certo:</b> influencia também quando reconhece uma das <b>excludentes de ilicitude</b>.</li><li><span class=\"err\">A sentença que reconhece legítima defesa faz coisa julgada no cível, mas não no administrativo-disciplinar.</span> <b class=\"ok\">Certo:</b> faz coisa julgada nas <b>duas esferas</b>.</li><li><span class=\"err\">As notícias de crime que descrevem falta funcional prescindem de remessa à autoridade competente.</span> <b class=\"ok\">Certo:</b> <b>devem</b> ser informadas a ela. Prescindir é dispensar.</li><li><span class=\"err\">Aplicada a suspensão do cargo nas esferas penal e administrativa, prevalece a de maior extensão.</span> <b class=\"ok\">Certo:</b> a lei <b>não traz</b> essa regra. As sanções são independentes.</li></ul></div><h3 data-inc=\"1\">Penas e crimes já cobrados (Arts. 9º a 38)</h3><p><b>Penas</b></p><ul><li>Sempre <b>detenção e multa</b>. <b>Não</b> há reclusão.</li><li><b class=\"pista\">Menos graves:</b> 6 meses a 2 anos.</li><li><b class=\"pista\">Mais graves:</b> 1 a 4 anos.</li><li><b class=\"pista\">Violência institucional (Art. 15-A, incluído em 2022):</b> <b>3 meses a 1 ano</b>.</li></ul><p><b>Detenção de 6 meses a 2 anos</b></p><ul><li>Deixar, sem justificativa, de comunicar a <b>prisão em flagrante</b> ao juiz no prazo legal (Art. 12).</li><li>Deixar de entregar a <b>nota de culpa</b> ao preso em <b>24 horas</b> (Art. 12, parágrafo único, III).</li><li>Impedir, <b>sem justa causa</b>, a entrevista pessoal e reservada do preso com o advogado (Art. 20).</li></ul><p><b>Detenção de 1 a 4 anos</b></p><ul><li>Constranger o preso, com <b>violência, grave ameaça ou redução da capacidade de resistência</b>, a situação vexatória, exibição do corpo ou produção de prova contra si ou terceiro (Art. 13).</li><li>Manter presos de <b>ambos os sexos</b> na mesma cela (Art. 21).</li></ul><p><b>Preso, réu solto ou investigado na audiência (Art. 20, parágrafo único)</b></p><ul><li>É crime impedir a conversa reservada com o defensor, por <b>prazo razoável</b>, antes da audiência, e impedir que se sente ao lado dele.</li><li><b class=\"pista\">Exceções:</b> durante o <b>interrogatório</b> e na audiência por <b>videoconferência</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A nota de culpa deve ser entregue ao preso em prazo razoável.</span> <b class=\"ok\">Certo:</b> em <b>24 horas</b>.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DA Trocas em duas colunas",
+   "titulo": "DA: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "62:xxtzub",
+       "Art. 2º, caput, da Lei 9.784/1999"
+      ],
+      [
+       "78:ou6d0c",
+       "Art. 37, caput, da CF"
+      ],
+      [
+       "80:196otwb",
+       "Art. 37, caput, da CF"
+      ],
+      [
+       "75:1e64ulg",
+       "Art. 37, § 1º, da CF"
+      ],
+      [
+       "103:12pwhk2",
+       "Doutrina (teoria do órgão)"
+      ],
+      [
+       "71:1umghj2",
+       "Tema 483 de repercussão geral do STF"
+      ],
+      [
+       "55:1mo2ves",
+       "Art. 37, XXI, da CF"
+      ],
+      [
+       "103:g41sns",
+       "Súmula 473 do STF"
+      ],
+      [
+       "111:1xaecyu",
+       "Doutrina"
+      ],
+      [
+       "71:1gg5o2",
+       "Doutrina"
+      ],
+      [
+       "110:b1j85l",
+       "Doutrina"
+      ],
+      [
+       "53:1whxlpl",
+       "Art. 50 da Lei 9.784/1999"
+      ],
+      [
+       "84:y4dlhy",
+       "Doutrina"
+      ],
+      [
+       "45:1pjq9d2",
+       "Art. 1º, § 2º, I, da Lei 9.784/1999"
+      ],
+      [
+       "81:kr8gs0",
+       "Art. 48, XI, da CF"
+      ],
+      [
+       "107:19ncoti",
+       "Art. 84, VI, \"a\", da CF"
+      ],
+      [
+       "63:346uqn",
+       "Art. 84, VI, \"b\", da CF"
+      ],
+      [
+       "105:96ev5h",
+       "Doutrina"
+      ],
+      [
+       "74:u3bmsb",
+       "Doutrina"
+      ],
+      [
+       "84:migvxn",
+       "Art. 37, XIX, da CF"
+      ],
+      [
+       "73:m2z3g4",
+       "Art. 37, XIX, da CF"
+      ],
+      [
+       "67:17bbtfz",
+       "Doutrina"
+      ],
+      [
+       "79:1s1xeqt",
+       "Art. 1º da Lei 13.303/2016"
+      ],
+      [
+       "75:5yzez4",
+       "Art. 173, § 2º, da CF"
+      ],
+      [
+       "67:1jx7wkb",
+       "Art. 6º, I, da Lei 11.107/2005"
+      ],
+      [
+       "138:1y432oi",
+       "Art. 1º da Lei 9.637/1998"
+      ],
+      [
+       "116:1wqaf2d",
+       "Art. 2º, VII, VIII e VIII-A, da Lei 13.019/2014"
+      ],
+      [
+       "50:1388d08",
+       "Art. 1º da Lei 9.637/1998"
+      ],
+      [
+       "76:1tveg4w",
+       "Art. 5º da Lei 9.637/1998"
+      ],
+      [
+       "43:irz8e5",
+       "ADI 1.923 do STF"
+      ],
+      [
+       "58:srhk73",
+       "ADI 1.923 do STF"
+      ],
+      [
+       "76:m33ma2",
+       "Art. 2º, I, \"b\", da Lei 13.019/2014"
+      ],
+      [
+       "106:6h7ofl",
+       "Art. 2º, I, \"a\", da Lei 13.019/2014"
+      ],
+      [
+       "126:1xbu6g0",
+       "Art. 2º, I, caput, da Lei 13.019/2014"
+      ],
+      [
+       "147:4t632k",
+       "Art. 2º, VII e VIII, da Lei 13.019/2014"
+      ],
+      [
+       "103:uxktsx",
+       "Art. 2º, VIII-A, da Lei 13.019/2014"
+      ],
+      [
+       "108:redckv",
+       "Art. 2º, VIII-A, da Lei 13.019/2014"
+      ],
+      [
+       "99:1pgdg8b",
+       "Art. 2º, VII e VIII-A, da Lei 13.019/2014"
+      ],
+      [
+       "107:ghmr9a",
+       "Art. 24, § 1º, IX, da Lei 13.019/2014"
+      ],
+      [
+       "127:t5duw0",
+       "Art. 27 da Lei 13.019/2014"
+      ],
+      [
+       "129:2cqz0r",
+       "Arts. 18 e 21 da Lei 13.019/2014"
+      ],
+      [
+       "136:2p3qjt",
+       "Art. 30, I, da Lei 13.019/2014"
+      ],
+      [
+       "138:1oebtst",
+       "Art. 199, § 1º, da CF"
+      ],
+      [
+       "71:ks4htz",
+       "Tema 544 de repercussão geral do STF"
+      ],
+      [
+       "130:1bf4j91",
+       "Tema 512 de repercussão geral do STF"
+      ],
+      [
+       "125:787xak",
+       "Art. 37, § 9º, da CF"
+      ],
+      [
+       "50:4aislt",
+       "Art. 8º da Lei 8.112/1990"
+      ],
+      [
+       "73:1fym678",
+       "Art. 13, § 1º, da Lei 8.112/1990; Art. 15, § 1º, da Lei 8.112/1990"
+      ],
+      [
+       "52:1qalpv5",
+       "Art. 20, § 2º, da Lei 8.112/1990"
+      ],
+      [
+       "69:8bn4s8",
+       "Arts. 28 e 29 da Lei 8.112/1990"
+      ],
+      [
+       "80:1942kki",
+       "Art. 8º da Lei 8.112/1990"
+      ],
+      [
+       "74:92ur30",
+       "Art. 83, § 2º, da Lei 8.112/1990"
+      ],
+      [
+       "61:1ode0t6",
+       "Art. 87 da Lei 8.112/1990"
+      ],
+      [
+       "66:hzsdow",
+       "Art. 97, III, da Lei 8.112/1990"
+      ],
+      [
+       "60:y3ss0k",
+       "Art. 51 da Lei 8.112/1990; Art. 61, IV, da Lei 8.112/1990"
+      ],
+      [
+       "73:1b24t9w",
+       "Art. 106 da Lei 8.112/1990"
+      ],
+      [
+       "85:i8kivy",
+       "Art. 142, § 1º, da Lei 8.112/1990"
+      ],
+      [
+       "121:eecnyr",
+       "Arts. 131 e 142 da Lei 8.112/1990"
+      ],
+      [
+       "44:odi17p",
+       "Art. 129 da Lei 8.112/1990"
+      ],
+      [
+       "50:sltj4r",
+       "Art. 130 da Lei 8.112/1990"
+      ],
+      [
+       "97:45w610",
+       "Art. 126 da Lei 8.112/1990"
+      ],
+      [
+       "62:shyenw",
+       "Art. 145, II, da Lei 8.112/1990"
+      ],
+      [
+       "79:ij6fdh",
+       "Art. 147, parágrafo único, da Lei 8.112/1990"
+      ],
+      [
+       "38:12iiecd",
+       "Art. 147, caput, da Lei 8.112/1990"
+      ],
+      [
+       "56:teys9n",
+       "Art. 149, § 2º, da Lei 8.112/1990"
+      ],
+      [
+       "43:uippzy",
+       "Art. 174 da Lei 8.112/1990"
+      ],
+      [
+       "47:6haleh",
+       "Art. 174 da Lei 8.112/1990"
+      ],
+      [
+       "126:beptxs",
+       "Art. 4º, II e III, da Lei 11.416/2006"
+      ],
+      [
+       "100:1skychg",
+       "Art. 3º, II, da Lei 11.416/2006"
+      ],
+      [
+       "123:17g20cn",
+       "Art. 2º da Lei 11.416/2006"
+      ],
+      [
+       "111:t0x8pu",
+       "Art. 5º, § 1º, da Lei 11.416/2006"
+      ],
+      [
+       "115:11usoes",
+       "Art. 5º, § 1º, da Lei 11.416/2006"
+      ],
+      [
+       "76:dc3549",
+       "Art. 5º, § 7º, da Lei 11.416/2006"
+      ],
+      [
+       "115:1qvhvy3",
+       "Art. 5º, §§ 2º e 8º, da Lei 11.416/2006"
+      ],
+      [
+       "123:khu5ae",
+       "Art. 6º da Lei 11.416/2006"
+      ],
+      [
+       "83:t48le3",
+       "Art. 9º, §§ 1º e 2º, da Lei 11.416/2006"
+      ],
+      [
+       "65:18emrnb",
+       "Art. 9º, § 2º, da Lei 11.416/2006"
+      ],
+      [
+       "86:1y2jkez",
+       "Art. 16, caput, da Lei 11.416/2006"
+      ],
+      [
+       "71:ry6ar4",
+       "Art. 16, § 2º, da Lei 11.416/2006"
+      ],
+      [
+       "127:qodsem",
+       "Art. 24, parágrafo único, da Lei 11.416/2006"
+      ],
+      [
+       "108:xfojmb",
+       "Doutrina (Di Pietro)"
+      ],
+      [
+       "97:6n6zs3",
+       "Súmula 333 do STJ"
+      ],
+      [
+       "90:1mkqfk9",
+       "Doutrina"
+      ],
+      [
+       "118:1213ro0",
+       "Art. 2º da Lei 4.717/1965"
+      ],
+      [
+       "70:g2kjui",
+       "Doutrina"
+      ],
+      [
+       "74:1vighzv",
+       "Art. 5º, XXXV, da CF"
+      ],
+      [
+       "58:15y6nv8",
+       "Súmula 473 do STF"
+      ],
+      [
+       "73:z5rk6q",
+       "Art. 5º, XXXV, da CF"
+      ],
+      [
+       "64:xczgos",
+       "Súmula 473 do STF"
+      ],
+      [
+       "67:9r0hpn",
+       "Art. 53 da Lei 9.784/1999"
+      ],
+      [
+       "30:1jbmuha",
+       "Súmula 473 do STF"
+      ],
+      [
+       "66:x7ggx6",
+       "Doutrina"
+      ],
+      [
+       "39:by6on1",
+       "Súmula 473 do STF"
+      ],
+      [
+       "78:x70ssz",
+       "Art. 55 da Lei 9.784/1999"
+      ],
+      [
+       "62:1u24pk6",
+       "Art. 55 da Lei 9.784/1999"
+      ],
+      [
+       "79:1xqgrlt",
+       "Art. 55 da Lei 9.784/1999"
+      ],
+      [
+       "84:1hx9d0r",
+       "Doutrina"
+      ],
+      [
+       "57:9kw1dj",
+       "Art. 15 da Lei 9.784/1999"
+      ],
+      [
+       "65:btgcb8",
+       "Doutrina"
+      ],
+      [
+       "85:ypprw8",
+       "Doutrina"
+      ],
+      [
+       "82:13sugpp",
+       "Doutrina"
+      ],
+      [
+       "61:1f0nu1t",
+       "Doutrina"
+      ],
+      [
+       "81:ch7cnj",
+       "Doutrina"
+      ],
+      [
+       "76:1l6zrtl",
+       "Doutrina"
+      ],
+      [
+       "123:1e82blt",
+       "Art. 84, IV, da CF; Art. 49, V, da CF"
+      ],
+      [
+       "74:1i08yoz",
+       "Art. 84, IV, da CF"
+      ],
+      [
+       "49:1jgzi84",
+       "Art. 78 do CTN"
+      ],
+      [
+       "51:1xryxit",
+       "Doutrina"
+      ],
+      [
+       "72:1bb2xhc",
+       "Art. 78 do CTN"
+      ],
+      [
+       "49:3twsu",
+       "Doutrina"
+      ],
+      [
+       "51:ug0ya4",
+       "Doutrina"
+      ],
+      [
+       "72:5735qu",
+       "Tema 532 de repercussão geral do STF"
+      ],
+      [
+       "104:vmhjdt",
+       "Tema 532 de repercussão geral do STF"
+      ],
+      [
+       "83:151weoe",
+       "Art. 37, § 6º, da CF"
+      ],
+      [
+       "77:el0hi0",
+       "Art. 25 da Lei 8.987/1995"
+      ],
+      [
+       "149:3xyddl",
+       "Art. 37, § 6º, da CF; Art. 21, XXIII, \"d\", da CF"
+      ],
+      [
+       "94:bzzjo8",
+       "Súmula 473 do STF"
+      ],
+      [
+       "87:n3osuz",
+       "Art. 70 da CF; Art. 5º, XXXV, da CF"
+      ],
+      [
+       "140:2fudka",
+       "Súmula 473 do STF"
+      ],
+      [
+       "96:14lakpv",
+       "Art. 49, V, da CF"
+      ],
+      [
+       "81:dy22cu",
+       "Art. 49, X, da CF"
+      ],
+      [
+       "102:18ioe1q",
+       "Art. 70 da CF"
+      ],
+      [
+       "69:krbmbn",
+       "Arts. 49 e 70 da CF"
+      ],
+      [
+       "71:1grvgp2",
+       "Art. 49, X, da CF"
+      ],
+      [
+       "76:cu6ygm",
+       "Art. 71, VIII, da CF"
+      ],
+      [
+       "95:ne3uiy",
+       "Art. 71, III, da CF"
+      ],
+      [
+       "94:12uw5mr",
+       "Art. 71, I, da CF; Art. 49, IX, da CF"
+      ],
+      [
+       "176:14qbofx",
+       "Art. 71, VIII, da CF"
+      ],
+      [
+       "82:1kmubso",
+       "Art. 71 da CF"
+      ],
+      [
+       "106:inhjcw",
+       "Art. 71, § 1º, da CF"
+      ],
+      [
+       "112:1sr4y48",
+       "Art. 71, § 1º, da CF"
+      ],
+      [
+       "116:z2bw6j",
+       "Doutrina"
+      ],
+      [
+       "90:1by144q",
+       "Doutrina"
+      ],
+      [
+       "84:1vbeg9q",
+       "Art. 5º, XXXV, da CF"
+      ],
+      [
+       "102:1rac3p2",
+       "Art. 2º do CPC"
+      ],
+      [
+       "74:h2jyjd",
+       "Art. 99, I e II, do CC"
+      ],
+      [
+       "68:1v0w8d2",
+       "Art. 99, III, do CC"
+      ],
+      [
+       "77:yflr8y",
+       "Doutrina"
+      ],
+      [
+       "37:xry0t6",
+       "Doutrina"
+      ],
+      [
+       "43:1pxqg1y",
+       "Art. 76, I, da Lei 14.133/2021"
+      ],
+      [
+       "71:d1vbl2",
+       "Art. 76, I e II, da Lei 14.133/2021"
+      ],
+      [
+       "63:17r8baw",
+       "Art. 100 do CC"
+      ],
+      [
+       "62:12lap1p",
+       "Art. 100 do CC"
+      ],
+      [
+       "58:1fkt5v",
+       "Art. 98 do CC"
+      ],
+      [
+       "46:1rno9ui",
+       "Art. 100 da CF"
+      ],
+      [
+       "70:1w4io5i",
+       "Art. 1.420, caput, do CC"
+      ],
+      [
+       "109:4okkhm",
+       "ADPF 588 do STF"
+      ],
+      [
+       "71:1qgnm3m",
+       "ADPF 588 do STF"
+      ],
+      [
+       "62:16gjg4i",
+       "Doutrina"
+      ],
+      [
+       "84:gf1x7d",
+       "Art. 2º, IV, da Lei 14.133/2021"
+      ],
+      [
+       "88:1hwrwcq",
+       "Art. 99, I, do CC"
+      ],
+      [
+       "72:z1mxys",
+       "Art. 5º, XXIV, da CF"
+      ],
+      [
+       "109:5stvl2",
+       "Art. 5º, XXIV, da CF"
+      ],
+      [
+       "75:1jli4hf",
+       "Art. 10 do DL 3.365/1941"
+      ],
+      [
+       "79:17j918",
+       "Art. 2º, § 2º, do DL 3.365/1941"
+      ],
+      [
+       "89:ph57v5",
+       "Art. 2º, § 2º, do DL 3.365/1941"
+      ],
+      [
+       "82:1qitmnk",
+       "Art. 2º, § 2º-A, do DL 3.365/1941"
+      ],
+      [
+       "63:qmj5rw",
+       "ACO 1.208 do STF"
+      ],
+      [
+       "87:11sw3r1",
+       "Art. 10 do DL 3.365/1941"
+      ],
+      [
+       "82:q8wmao",
+       "Art. 10 do DL 3.365/1941; Art. 3º da Lei 4.132/1962"
+      ],
+      [
+       "75:1460j7l",
+       "Art. 10-B do DL 3.365/1941"
+      ],
+      [
+       "61:15gfnfi",
+       "Art. 10-B, § 1º, do DL 3.365/1941"
+      ],
+      [
+       "84:td15sd",
+       "Art. 34-A, § 1º, do DL 3.365/1941"
+      ],
+      [
+       "101:5h2c12",
+       "Art. 40 do DL 3.365/1941"
+      ],
+      [
+       "64:1g3x8yw",
+       "Art. 175 da CF"
+      ],
+      [
+       "100:ec5bld",
+       "Art. 175 da CF"
+      ],
+      [
+       "74:11aa1lh",
+       "Art. 175 da CF"
+      ],
+      [
+       "65:1e3ds6t",
+       "Doutrina"
+      ],
+      [
+       "40:8tikv7",
+       "Doutrina"
+      ],
+      [
+       "77:dru2hs",
+       "Doutrina"
+      ],
+      [
+       "72:2v72o2",
+       "Art. 175 da CF"
+      ],
+      [
+       "82:ttzpla",
+       "Art. 6º, § 1º, da Lei 8.987/1995"
+      ],
+      [
+       "97:1r8bqmo",
+       "Art. 13 da Lei 8.987/1995"
+      ],
+      [
+       "50:5sxzzv",
+       "Art. 40 da Lei 8.987/1995; Art. 175 da CF"
+      ],
+      [
+       "92:a2hkqk",
+       "Art. 40 da Lei 8.987/1995"
+      ],
+      [
+       "98:dd09vt",
+       "Art. 2º, II, da Lei 8.987/1995"
+      ],
+      [
+       "81:1fdfias",
+       "Arts. 37 e 38 da Lei 8.987/1995"
+      ],
+      [
+       "127:gb9ah",
+       "Art. 39, parágrafo único, da Lei 8.987/1995"
+      ],
+      [
+       "91:8ffs9",
+       "Art. 2º, § 1º, da Lei 11.079/2004"
+      ],
+      [
+       "42:28fhs1",
+       "Art. 2º, § 2º, da Lei 11.079/2004"
+      ],
+      [
+       "66:1pz81bb",
+       "Art. 2º, § 2º, da Lei 11.079/2004"
+      ],
+      [
+       "54:1s5dh98",
+       "Art. 2º, § 4º, III, da Lei 11.079/2004"
+      ],
+      [
+       "98:p0hacn",
+       "Art. 2º, § 2º, da Lei 11.079/2004"
+      ],
+      [
+       "117:13h9bmm",
+       "Arts. 3º e 5º da Lei 11.107/2005"
+      ],
+      [
+       "93:1jjm4cl",
+       "Art. 6º, § 1º, da Lei 11.107/2005"
+      ],
+      [
+       "83:10e9fbx",
+       "Art. 8º, § 1º, da Lei 11.107/2005"
+      ],
+      [
+       "110:fuh0a6",
+       "Art. 2º, III, da Lei 14.133/2021"
+      ],
+      [
+       "98:75v7zt",
+       "Art. 49 da Lei 13.303/2016"
+      ],
+      [
+       "66:iugmmn",
+       "Art. 28 da Lei 13.303/2016"
+      ],
+      [
+       "155:5tw4qd",
+       "Art. 2º, V, da Lei 14.133/2021; Art. 3º da Lei 14.133/2021"
+      ],
+      [
+       "97:oaypek",
+       "Art. 5º da Lei 14.133/2021; Art. 7º, § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "91:tfn74c",
+       "Art. 72 da Lei 14.133/2021"
+      ],
+      [
+       "70:1eudufw",
+       "Art. 5º da Lei 14.133/2021"
+      ],
+      [
+       "93:a9pig0",
+       "Art. 6º, LVI e LVII, da Lei 14.133/2021"
+      ],
+      [
+       "67:8i3bho",
+       "Art. 6º, V e VI, da Lei 14.133/2021"
+      ],
+      [
+       "100:o8ruh5",
+       "Art. 6º, LI e LII, da Lei 14.133/2021"
+      ],
+      [
+       "105:1mz5yey",
+       "Art. 9º, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "124:oesw5d",
+       "Art. 9º, II, da Lei 14.133/2021"
+      ],
+      [
+       "148:em8r8z",
+       "Art. 169, II, da Lei 14.133/2021"
+      ],
+      [
+       "135:g3shvw",
+       "Art. 171 da Lei 14.133/2021"
+      ],
+      [
+       "112:1clcs7n",
+       "Art. 171 da Lei 14.133/2021"
+      ],
+      [
+       "77:1i0uk5c",
+       "Art. 17, caput e § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "65:1wxqcn3",
+       "Art. 17, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "82:1yx4j16",
+       "Art. 18, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "65:zcpeww",
+       "Art. 18, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "80:qea8gi",
+       "Art. 41, II, da Lei 14.133/2021"
+      ],
+      [
+       "73:1sx23r8",
+       "Art. 41, I, da Lei 14.133/2021"
+      ],
+      [
+       "101:1s4efl7",
+       "Art. 21 da Lei 14.133/2021"
+      ],
+      [
+       "67:1jgnb7",
+       "Art. 6º, XL, da Lei 14.133/2021"
+      ],
+      [
+       "76:n90443",
+       "Art. 6º, XXXIX, da Lei 14.133/2021"
+      ],
+      [
+       "61:bus9ks",
+       "Art. 6º, XLI, da Lei 14.133/2021"
+      ],
+      [
+       "58:18lj7sw",
+       "Art. 33, V, da Lei 14.133/2021"
+      ],
+      [
+       "66:15mlz2i",
+       "Art. 6º, XLI, da Lei 14.133/2021"
+      ],
+      [
+       "81:1y3vpye",
+       "Art. 29, parágrafo único, da Lei 14.133/2021"
+      ],
+      [
+       "89:1x2p83b",
+       "Art. 29, parágrafo único, da Lei 14.133/2021"
+      ],
+      [
+       "75:64s391",
+       "Art. 36, § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "41:1vd9n47",
+       "Art. 31, § 4º, da Lei 14.133/2021"
+      ],
+      [
+       "72:x07gqt",
+       "Art. 31, caput, da Lei 14.133/2021"
+      ],
+      [
+       "87:v0r6hd",
+       "Art. 31, § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "100:1bws34r",
+       "Art. 32, § 1º, II, da Lei 14.133/2021"
+      ],
+      [
+       "58:1t5fabw",
+       "Art. 32, § 1º, XI, da Lei 14.133/2021"
+      ],
+      [
+       "76:1oxmyty",
+       "Art. 32, § 1º, VIII, da Lei 14.133/2021"
+      ],
+      [
+       "101:1ulq9qw",
+       "Art. 15, III, da Lei 14.133/2021"
+      ],
+      [
+       "72:1hopprv",
+       "Art. 15 da Lei 14.133/2021"
+      ],
+      [
+       "106:19jcfwx",
+       "Art. 16, III, da Lei 14.133/2021"
+      ],
+      [
+       "93:o68r02",
+       "Art. 71, § 3º, da Lei 14.133/2021"
+      ],
+      [
+       "94:42cvnr",
+       "Art. 71, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "80:1ix7a5c",
+       "Art. 71, III, da Lei 14.133/2021"
+      ],
+      [
+       "58:147magu",
+       "Art. 71, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "99:47sfv7",
+       "Art. 74, I, da Lei 14.133/2021"
+      ],
+      [
+       "87:v9o02i",
+       "Art. 75, VII e X, da Lei 14.133/2021"
+      ],
+      [
+       "72:nsyl3u",
+       "Art. 74, I, da Lei 14.133/2021"
+      ],
+      [
+       "93:1bz4cs8",
+       "Art. 74, III, da Lei 14.133/2021"
+      ],
+      [
+       "70:kzta1e",
+       "Art. 74, III, da Lei 14.133/2021"
+      ],
+      [
+       "75:zu9n6n",
+       "Art. 75, III, da Lei 14.133/2021"
+      ],
+      [
+       "83:r84vbw",
+       "Art. 75, III, da Lei 14.133/2021"
+      ],
+      [
+       "120:1k5egzn",
+       "Art. 75, IX, da Lei 14.133/2021"
+      ],
+      [
+       "47:1c4ajk2",
+       "Art. 76, I, da Lei 14.133/2021"
+      ],
+      [
+       "69:1yiyle3",
+       "Art. 76, II, da Lei 14.133/2021"
+      ],
+      [
+       "86:63eide",
+       "Art. 76, I, da Lei 14.133/2021"
+      ],
+      [
+       "118:t5o21d",
+       "Art. 76, § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "77:a8d9b5",
+       "Art. 72, I, da Lei 14.133/2021"
+      ],
+      [
+       "80:8fknjp",
+       "Art. 73 da Lei 14.133/2021"
+      ],
+      [
+       "75:1fmr658",
+       "Art. 73 da Lei 14.133/2021"
+      ],
+      [
+       "89:mnjo5f",
+       "Art. 6º, XLIII, da Lei 14.133/2021"
+      ],
+      [
+       "65:44rqso",
+       "Art. 78, I, da Lei 14.133/2021"
+      ],
+      [
+       "100:16xnr4u",
+       "Art. 79, I, da Lei 14.133/2021"
+      ],
+      [
+       "121:rhqg6t",
+       "Art. 81 da Lei 14.133/2021"
+      ],
+      [
+       "92:1o8pcqw",
+       "Art. 87 da Lei 14.133/2021"
+      ],
+      [
+       "111:1f79sgo",
+       "Art. 80 da Lei 14.133/2021"
+      ],
+      [
+       "86:481t7",
+       "Art. 6º, XLV e XLVI, da Lei 14.133/2021"
+      ],
+      [
+       "48:dg1n85",
+       "Art. 83 da Lei 14.133/2021"
+      ],
+      [
+       "66:11ngob0",
+       "Art. 84 da Lei 14.133/2021"
+      ],
+      [
+       "97:1fl0gaz",
+       "Art. 6º, XXXII, da Lei 14.133/2021"
+      ],
+      [
+       "115:gwn671",
+       "Art. 6º, XXX, da Lei 14.133/2021"
+      ],
+      [
+       "71:3n18w6",
+       "Art. 46 da Lei 14.133/2021"
+      ],
+      [
+       "41:1pl7d0s",
+       "Art. 46, § 9º, da Lei 14.133/2021"
+      ],
+      [
+       "46:xa3fh8",
+       "Art. 165, I, da Lei 14.133/2021"
+      ],
+      [
+       "58:6qzgeo",
+       "Art. 164 da Lei 14.133/2021"
+      ],
+      [
+       "60:13n7muz",
+       "Art. 168 da Lei 14.133/2021"
+      ],
+      [
+       "95:dgzabu",
+       "Art. 170, § 4º, da Lei 14.133/2021"
+      ],
+      [
+       "83:15rpcn3",
+       "Art. 90, § 4º, da Lei 14.133/2021"
+      ],
+      [
+       "88:1i3wqb6",
+       "Art. 90, § 5º, da Lei 14.133/2021"
+      ],
+      [
+       "64:1uhnlb0",
+       "Art. 94 da Lei 14.133/2021"
+      ],
+      [
+       "49:1wdrumo",
+       "Art. 94 da Lei 14.133/2021"
+      ],
+      [
+       "130:rw9lpo",
+       "Art. 94, § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "110:v00ouy",
+       "Art. 104, § 1º, da Lei 14.133/2021"
+      ],
+      [
+       "101:wzdbl3",
+       "Art. 104, IV, da Lei 14.133/2021"
+      ],
+      [
+       "121:j9yu7j",
+       "Art. 109 da Lei 14.133/2021"
+      ],
+      [
+       "119:mbt17j",
+       "Art. 110, I e II, da Lei 14.133/2021"
+      ],
+      [
+       "123:1voe8s6",
+       "Arts. 107 e 111 da Lei 14.133/2021"
+      ],
+      [
+       "99:1pag7xf",
+       "Art. 105 da Lei 14.133/2021"
+      ],
+      [
+       "93:18ds7d5",
+       "Art. 114 da Lei 14.133/2021"
+      ],
+      [
+       "97:tn1btx",
+       "Art. 111 da Lei 14.133/2021"
+      ],
+      [
+       "170:1alj0w3",
+       "Art. 121, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "107:1vrzxf3",
+       "Art. 121, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "96:tlw8du",
+       "Art. 120 da Lei 14.133/2021"
+      ],
+      [
+       "82:ogo47z",
+       "Art. 125 da Lei 14.133/2021"
+      ],
+      [
+       "91:c8crc1",
+       "Art. 125 da Lei 14.133/2021"
+      ],
+      [
+       "94:cm5gp0",
+       "Art. 124, I, \"a\", da Lei 14.133/2021"
+      ],
+      [
+       "115:1l4ht65",
+       "Art. 130 da Lei 14.133/2021"
+      ],
+      [
+       "101:mdujma",
+       "Art. 137, § 2º, IV, da Lei 14.133/2021"
+      ],
+      [
+       "103:4qzpkk",
+       "Art. 137, § 2º, IV, da Lei 14.133/2021"
+      ],
+      [
+       "102:g7cwqr",
+       "Art. 137, § 3º, II, da Lei 14.133/2021"
+      ],
+      [
+       "99:dcwixc",
+       "Art. 145 da Lei 14.133/2021"
+      ],
+      [
+       "87:zvsmiw",
+       "Art. 143 da Lei 14.133/2021"
+      ],
+      [
+       "83:gq7b8d",
+       "Art. 148, § 2º, da Lei 14.133/2021"
+      ],
+      [
+       "89:89pgxq",
+       "Art. 155, VIII, da Lei 14.133/2021"
+      ],
+      [
+       "145:10tifcm",
+       "Art. 147 da Lei 14.133/2021"
+      ],
+      [
+       "107:20vqct",
+       "Art. 147 da Lei 14.133/2021"
+      ],
+      [
+       "99:1na2vtw",
+       "Art. 162, parágrafo único, da Lei 14.133/2021"
+      ],
+      [
+       "92:fui8y1",
+       "Art. 156, IV, da Lei 14.133/2021"
+      ],
+      [
+       "106:1jhlxiu",
+       "Art. 156, § 6º, da Lei 14.133/2021"
+      ],
+      [
+       "110:re7ngx",
+       "Art. 156, § 6º, da Lei 14.133/2021"
+      ],
+      [
+       "53:15b0bk9",
+       "Art. 152 da Lei 14.133/2021"
+      ],
+      [
+       "73:15blw59",
+       "Art. 153 da Lei 14.133/2021"
+      ],
+      [
+       "77:w4xijg",
+       "Art. 1º, §§ 1º e 2º, da Lei 8.429/1992"
+      ],
+      [
+       "68:1pbvqv5",
+       "Art. 12, III, da Lei 8.429/1992"
+      ],
+      [
+       "69:7z13f",
+       "Art. 12, II, da Lei 8.429/1992"
+      ],
+      [
+       "97:1gfqne",
+       "Art. 12, I, II e III, da Lei 8.429/1992"
+      ],
+      [
+       "62:177baz6",
+       "Art. 12, caput, da Lei 8.429/1992"
+      ],
+      [
+       "142:14r26e3",
+       "Art. 1º, § 2º, da Lei 13.869/2019"
+      ],
+      [
+       "102:1iz65rb",
+       "Art. 1º, § 1º, da Lei 13.869/2019"
+      ],
+      [
+       "101:1qheayx",
+       "Art. 2º da Lei 13.869/2019"
+      ],
+      [
+       "92:in5yb8",
+       "Art. 2º, IV e V, da Lei 13.869/2019"
+      ],
+      [
+       "113:1toiqti",
+       "Art. 2º, II, da Lei 13.869/2019"
+      ],
+      [
+       "124:36qaac",
+       "Art. 4º, parágrafo único, da Lei 13.869/2019"
+      ],
+      [
+       "97:gf1b7g",
+       "Art. 4º, parágrafo único, da Lei 13.869/2019"
+      ],
+      [
+       "90:1s4oc4b",
+       "Art. 4º, III, da Lei 13.869/2019"
+      ],
+      [
+       "47:15hq2o0",
+       "Art. 5º, II, da Lei 13.869/2019"
+      ],
+      [
+       "86:153ms5t",
+       "Art. 5º, parágrafo único, da Lei 13.869/2019"
+      ],
+      [
+       "127:jyh4bx",
+       "Art. 5º da Lei 13.869/2019"
+      ],
+      [
+       "143:3nnihp",
+       "Arts. 7º e 8º da Lei 13.869/2019"
+      ],
+      [
+       "129:1bs6uzd",
+       "Art. 8º da Lei 13.869/2019"
+      ],
+      [
+       "134:ey58qf",
+       "Art. 6º, parágrafo único, da Lei 13.869/2019"
+      ],
+      [
+       "135:4xgwzv",
+       "Art. 6º da Lei 13.869/2019"
+      ],
+      [
+       "66:1e2ut8v",
+       "Art. 12, parágrafo único, III, da Lei 13.869/2019"
+      ],
+      [
+       "65:k6mw1s",
+       "Art. 1º, parágrafo único, da Lei 12.527/2011"
+      ],
+      [
+       "58:iejnt9",
+       "Art. 1º, parágrafo único, II, da Lei 12.527/2011"
+      ],
+      [
+       "106:1wkmbsn",
+       "Art. 2º da Lei 12.527/2011"
+      ],
+      [
+       "71:1g9ars7",
+       "Art. 3º, I, da Lei 12.527/2011"
+      ],
+      [
+       "74:uin1ut",
+       "Art. 3º, II, da Lei 12.527/2011"
+      ],
+      [
+       "50:1ivn3mo",
+       "Art. 3º, V, da Lei 12.527/2011"
+      ],
+      [
+       "180:1vcbt8r",
+       "Art. 4º, VI, VII, VIII e IX, da Lei 12.527/2011"
+      ],
+      [
+       "57:1ptpj2x",
+       "Art. 4º da Lei 12.527/2011"
+      ],
+      [
+       "109:1hplihv",
+       "Art. 7º, § 1º, da Lei 12.527/2011"
+      ],
+      [
+       "90:103p9bw",
+       "Arts. 8º e 10 da Lei 12.527/2011"
+      ],
+      [
+       "97:v7ei3s",
+       "Art. 6º, II, da Lei 12.527/2011"
+      ],
+      [
+       "59:1l9eojc",
+       "Art. 10 da Lei 12.527/2011"
+      ],
+      [
+       "70:1t4t64z",
+       "Art. 10, § 3º, da Lei 12.527/2011"
+      ],
+      [
+       "65:27l41m",
+       "Art. 11, §§ 1º e 2º, da Lei 12.527/2011"
+      ],
+      [
+       "79:1vl3y5o",
+       "Arts. 15 e 16 da Lei 12.527/2011"
+      ],
+      [
+       "59:5oavle",
+       "Art. 16 da Lei 12.527/2011"
+      ],
+      [
+       "81:r933g",
+       "Art. 21, parágrafo único, da Lei 12.527/2011"
+      ],
+      [
+       "77:5zt6sh",
+       "Art. 23, III, da Lei 12.527/2011"
+      ],
+      [
+       "81:1hw3913",
+       "Art. 24 da Lei 12.527/2011"
+      ],
+      [
+       "45:1287d5a",
+       "Art. 24, § 1º, da Lei 12.527/2011"
+      ],
+      [
+       "46:9ysc8m",
+       "Art. 24, § 1º, da Lei 12.527/2011"
+      ],
+      [
+       "74:tq7int",
+       "Art. 27, II, da Lei 12.527/2011"
+      ],
+      [
+       "89:137jjkg",
+       "Art. 31, § 1º, I, da Lei 12.527/2011"
+      ],
+      [
+       "52:mem2hd",
+       "Art. 31, § 1º, I, da Lei 12.527/2011"
+      ],
+      [
+       "61:1jkpktp",
+       "Art. 33 da Lei 12.527/2011"
+      ],
+      [
+       "70:oipkw4",
+       "Art. 1º, § 2º, I e II, da Lei 9.784/1999"
+      ],
+      [
+       "66:xw50dh",
+       "Art. 2º, parágrafo único, XII, da Lei 9.784/1999"
+      ],
+      [
+       "71:1j8rlbw",
+       "Art. 2º, parágrafo único, XIII, da Lei 9.784/1999"
+      ],
+      [
+       "77:8rozem",
+       "Art. 3º, IV, da Lei 9.784/1999"
+      ],
+      [
+       "85:1qklh4k",
+       "Art. 6º da Lei 9.784/1999"
+      ],
+      [
+       "58:3elzx7",
+       "Arts. 12 e 15 da Lei 9.784/1999"
+      ],
+      [
+       "54:1ulpryi",
+       "Art. 14, § 2º, da Lei 9.784/1999"
+      ],
+      [
+       "64:1ulp3ag",
+       "Art. 14, caput, da Lei 9.784/1999"
+      ],
+      [
+       "49:10swa5p",
+       "Art. 14, § 3º, da Lei 9.784/1999"
+      ],
+      [
+       "113:lm61sb",
+       "Art. 17 da Lei 9.784/1999"
+      ],
+      [
+       "52:ijm9c6",
+       "Art. 18, III, da Lei 9.784/1999"
+      ],
+      [
+       "43:1izva09",
+       "Art. 20 da Lei 9.784/1999"
+      ],
+      [
+       "76:9ijsfz",
+       "Art. 19, parágrafo único, da Lei 9.784/1999"
+      ],
+      [
+       "125:nu0x7m",
+       "Art. 43 da Lei 9.784/1999; Art. 42, § 2º, da Lei 9.784/1999"
+      ],
+      [
+       "98:1cti2c8",
+       "Art. 42, § 1º, da Lei 9.784/1999"
+      ],
+      [
+       "98:11sds5f",
+       "Art. 38, § 2º, da Lei 9.784/1999"
+      ],
+      [
+       "81:9qihky",
+       "Art. 37 da Lei 9.784/1999"
+      ],
+      [
+       "80:1wj56oh",
+       "Art. 49-A, § 6º, da Lei 9.784/1999"
+      ],
+      [
+       "60:10pcfyt",
+       "Art. 49-A, § 5º, da Lei 9.784/1999"
+      ],
+      [
+       "94:ax1vls",
+       "Art. 49-A, § 4º, da Lei 9.784/1999"
+      ],
+      [
+       "55:1373yo",
+       "Art. 50, VI, da Lei 9.784/1999"
+      ],
+      [
+       "99:1ghjg02",
+       "Art. 41, § 1º, III, da CF"
+      ],
+      [
+       "75:w95lyw",
+       "Art. 5º, II, da CF; Art. 37, caput, da CF"
+      ],
+      [
+       "99:1vxrp3d",
+       "Doutrina"
+      ],
+      [
+       "120:1r23wiy",
+       "Doutrina"
+      ],
+      [
+       "103:1ck0r89",
+       "Doutrina"
+      ],
+      [
+       "99:1y7pv8b",
+       "Doutrina"
+      ],
+      [
+       "83:1n5vtdq",
+       "Doutrina"
+      ],
+      [
+       "111:1qg52l8",
+       "Doutrina"
+      ],
+      [
+       "77:17ijih8",
+       "Doutrina"
+      ],
+      [
+       "115:dnabxg",
+       "Doutrina"
+      ],
+      [
+       "118:4gmy5g",
+       "Doutrina"
+      ],
+      [
+       "94:14v31i5",
+       "Doutrina"
+      ],
+      [
+       "77:1ppc2pw",
+       "Doutrina"
+      ],
+      [
+       "74:gz2akz",
+       "Doutrina"
+      ],
+      [
+       "87:97epch",
+       "Doutrina"
+      ],
+      [
+       "109:fu8jmc",
+       "Doutrina"
+      ],
+      [
+       "73:ep86jp",
+       "Doutrina"
+      ],
+      [
+       "75:zt2e3w",
+       "Doutrina"
+      ],
+      [
+       "96:15xe6sj",
+       "Doutrina"
+      ],
+      [
+       "58:1647rk",
+       "Doutrina"
+      ],
+      [
+       "98:tz639l",
+       "Doutrina"
+      ],
+      [
+       "113:1q5tbx5",
+       "Art. 1º do Decreto 5.378/2005"
+      ],
+      [
+       "102:1nxvzkk",
+       "Doutrina"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "tudao-dco": [
@@ -16272,6 +21868,690 @@
      "confere": "202:157ir56",
      "html": "<ul><li><b class=\"pista\">Quem:</b> cônjuge e parentes até o <b>2º grau</b> ou por adoção, no território do titular.</li><li><b class=\"pista\">Salvo:</b> se já tiver mandato e disputar <b>reeleição</b>.</li><li><b class=\"pista\">Fim do casamento durante o mandato:</b> <b>não</b> afasta a inelegibilidade (SV 18).</li><li><b class=\"pista\">Morte do cônjuge:</b> a súmula <b>não se aplica</b>.</li></ul><p class=\"obs\"><b>Graus.</b> No 2º entram pais, filhos, avós, netos, irmãos, sogros e cunhados. Tio e sobrinho ficam fora (3º). Contagem em Direito Civil, Parentesco.</p>",
      "flex": true
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DCO Trocas em duas colunas",
+   "titulo": "DCO: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "36:e2ukc6",
+       "Preâmbulo da CF"
+      ],
+      [
+       "26:1e3hmxc",
+       "Art. 60 da CF"
+      ],
+      [
+       "27:1v65bdc",
+       "Doutrina"
+      ],
+      [
+       "27:1x7t4ob",
+       "Doutrina"
+      ],
+      [
+       "46:11oy5ue",
+       "Art. 37, VII, da CF"
+      ],
+      [
+       "44:b5umv8",
+       "Art. 9º da CF"
+      ],
+      [
+       "70:hbvf8l",
+       "Art. 37, VII, da CF"
+      ],
+      [
+       "72:11vlhhd",
+       "Doutrina (José Afonso da Silva)"
+      ],
+      [
+       "72:1ldxpn7",
+       "Art. 1º, V, da CF"
+      ],
+      [
+       "122:1qfczgn",
+       "Art. 2º da CF"
+      ],
+      [
+       "97:z21mn2",
+       "Art. 1º, I, da CF; Art. 4º, I, da CF"
+      ],
+      [
+       "71:1bfsxsr",
+       "Art. 4º, parágrafo único, da CF"
+      ],
+      [
+       "48:igx7h8",
+       "Art. 4º, IV, da CF"
+      ],
+      [
+       "58:7otem2",
+       "Art. 4º, X, da CF"
+      ],
+      [
+       "54:1vbtjwv",
+       "Art. 7º, XXI, da CF"
+      ],
+      [
+       "46:11i5ke4",
+       "Art. 7º, XVI, da CF"
+      ],
+      [
+       "52:pdpl3q",
+       "Art. 7º, II, da CF"
+      ],
+      [
+       "64:1tlgcld",
+       "Art. 7º, XXXIV, da CF"
+      ],
+      [
+       "34:3dp7mt",
+       "Art. 7º, XXV, da CF"
+      ],
+      [
+       "79:chnxub",
+       "Art. 8º, II, da CF"
+      ],
+      [
+       "59:lub9ss",
+       "Art. 14, § 10, da CF"
+      ],
+      [
+       "60:140p1jm",
+       "Art. 14, § 11, da CF"
+      ],
+      [
+       "118:1v0j68a",
+       "Art. 15, I, da CF"
+      ],
+      [
+       "76:27zhjn",
+       "Art. 15, II, da CF"
+      ],
+      [
+       "108:xyj5yv",
+       "Art. 22, XI, da CF; Art. 23, XII, da CF"
+      ],
+      [
+       "104:qpyti7",
+       "Art. 23, V, da CF; Art. 24, IX, da CF"
+      ],
+      [
+       "117:1iv5orn",
+       "Art. 23, VII, da CF; Art. 24, VI e VII, da CF"
+      ],
+      [
+       "88:jtb2jw",
+       "Art. 21, XII, XVIII e XXIV, da CF"
+      ],
+      [
+       "67:1n3kjhd",
+       "Art. 24, § 4º, da CF"
+      ],
+      [
+       "64:4lqamk",
+       "Art. 24, § 4º, da CF"
+      ],
+      [
+       "101:44p2cm",
+       "Art. 24, § 3º, da CF"
+      ],
+      [
+       "73:48iczo",
+       "Art. 24, § 1º, da CF"
+      ],
+      [
+       "48:m0jwjf",
+       "Art. 24, § 2º, da CF"
+      ],
+      [
+       "120:1l2hbrt",
+       "Art. 37, § 4º, da CF"
+      ],
+      [
+       "85:me8on0",
+       "Art. 37, XVII, da CF"
+      ],
+      [
+       "101:pi76uc",
+       "Art. 37, V, da CF"
+      ],
+      [
+       "86:1kksccm",
+       "Art. 39, § 3º, da CF; Súmula 683 do STF"
+      ],
+      [
+       "68:4eeara",
+       "Art. 39, § 9º, da CF"
+      ],
+      [
+       "73:l101ut",
+       "Art. 40, § 19, da CF"
+      ],
+      [
+       "81:z0vntq",
+       "Art. 40, § 1º, I, da CF"
+      ],
+      [
+       "71:a7887k",
+       "Art. 40, § 1º, I, da CF"
+      ],
+      [
+       "100:1awobrn",
+       "Art. 40, § 4º-C, da CF"
+      ],
+      [
+       "55:76clu6",
+       "Art. 41, caput, da CF"
+      ],
+      [
+       "82:1yd7psc",
+       "Art. 41, § 1º, I, da CF"
+      ],
+      [
+       "92:5xw1bh",
+       "Art. 41, § 3º, da CF"
+      ],
+      [
+       "105:1p5v3hj",
+       "Art. 41, § 3º, da CF"
+      ],
+      [
+       "105:nstmiz",
+       "Art. 49, XIII e XV, da CF"
+      ],
+      [
+       "90:cbb0ch",
+       "Arts. 48 e 61 da CF"
+      ],
+      [
+       "50:1t3xm6x",
+       "Art. 60, I, da CF"
+      ],
+      [
+       "47:1oyoh54",
+       "Art. 60, III, da CF"
+      ],
+      [
+       "43:182db8n",
+       "Art. 60, § 2º, da CF"
+      ],
+      [
+       "39:1c1q3t9",
+       "Art. 60, § 2º, da CF"
+      ],
+      [
+       "95:17h63k",
+       "Art. 60, § 3º, da CF"
+      ],
+      [
+       "115:3kczrc",
+       "Art. 60, § 5º, da CF; Art. 67 da CF"
+      ],
+      [
+       "117:yek8m8",
+       "Art. 61, §§ 1º e 2º, da CF"
+      ],
+      [
+       "73:1pdlnj6",
+       "Art. 61, § 2º, da CF"
+      ],
+      [
+       "110:ld0936",
+       "Art. 61, § 1º, da CF"
+      ],
+      [
+       "39:an1oc8",
+       "Art. 62, § 6º, da CF"
+      ],
+      [
+       "68:1sb1092",
+       "Art. 62, § 7º, da CF"
+      ],
+      [
+       "48:10396l1",
+       "Art. 62, § 3º, da CF"
+      ],
+      [
+       "87:12mzktp",
+       "Art. 62, § 2º, da CF"
+      ],
+      [
+       "80:2ohd9n",
+       "Art. 62, § 2º, da CF"
+      ],
+      [
+       "38:1mqrct6",
+       "Art. 62, § 8º, da CF"
+      ],
+      [
+       "65:ru1t0h",
+       "Art. 62, § 1º, I, \"b\", da CF"
+      ],
+      [
+       "64:5d7f91",
+       "Art. 60, § 5º, da CF"
+      ],
+      [
+       "99:1agk21i",
+       "Art. 67 da CF"
+      ],
+      [
+       "87:13eg1v6",
+       "Art. 62, § 10, da CF"
+      ],
+      [
+       "53:16dvb5j",
+       "Art. 65 da CF"
+      ],
+      [
+       "62:hcp616",
+       "Art. 66, § 4º, da CF"
+      ],
+      [
+       "47:1qsxuy9",
+       "Art. 66, § 4º, da CF"
+      ],
+      [
+       "113:rm563m",
+       "Art. 66, § 5º, da CF"
+      ],
+      [
+       "79:1dvhcd6",
+       "Art. 77, § 2º, da CF"
+      ],
+      [
+       "84:14o1yqk",
+       "Art. 77, § 3º, da CF"
+      ],
+      [
+       "79:qzag3e",
+       "Art. 77, § 3º, da CF"
+      ],
+      [
+       "87:1bjatcp",
+       "Art. 77, § 1º, da CF"
+      ],
+      [
+       "147:18chnxs",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "112:1o1z20s",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "65:1xsvk7r",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "126:xyevos",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "75:ugkjxg",
+       "Art. 88 da CF; Art. 48, XI, da CF"
+      ],
+      [
+       "129:1kp6umx",
+       "Art. 84, VI, \"b\", da CF; Art. 48, XI, da CF"
+      ],
+      [
+       "110:on6n49",
+       "Art. 84, VI, \"b\", da CF"
+      ],
+      [
+       "118:5w7vof",
+       "Art. 84, VI, \"b\", da CF; Art. 48, XI, da CF"
+      ],
+      [
+       "108:j6xw0g",
+       "Art. 84, VIII, da CF"
+      ],
+      [
+       "102:mkoxwm",
+       "Art. 84, II, da CF"
+      ],
+      [
+       "100:bm1o7b",
+       "Art. 86, caput, da CF"
+      ],
+      [
+       "99:1g71ulv",
+       "Art. 86, caput, da CF; Art. 52, I, da CF"
+      ],
+      [
+       "76:14xqkfo",
+       "Art. 86, caput, da CF; Art. 102, I, \"b\", da CF"
+      ],
+      [
+       "113:1ay1x6x",
+       "Art. 85, VI, da CF; Art. 86, caput, da CF"
+      ],
+      [
+       "80:39xce",
+       "Art. 86, § 2º, da CF"
+      ],
+      [
+       "124:137k9cp",
+       "Art. 86, § 1º, da CF"
+      ],
+      [
+       "83:158i1cz",
+       "Art. 86, § 2º, da CF"
+      ],
+      [
+       "105:1epakli",
+       "Art. 86, §§ 1º e 2º, da CF"
+      ],
+      [
+       "61:bkalb7",
+       "Art. 92, I-A, da CF"
+      ],
+      [
+       "72:1yg9o53",
+       "Art. 92, § 1º, da CF"
+      ],
+      [
+       "122:y6ot7a",
+       "Art. 92, § 2º, da CF"
+      ],
+      [
+       "99:n4r58q",
+       "Art. 92, §§ 1º e 2º, da CF"
+      ],
+      [
+       "118:1hodmr5",
+       "Art. 93, II, \"a\", da CF"
+      ],
+      [
+       "34:6lva2s",
+       "Art. 93, II, \"b\", da CF"
+      ],
+      [
+       "59:wkhanw",
+       "Art. 93, II, \"b\", da CF"
+      ],
+      [
+       "31:1qx5cjv",
+       "Art. 93, X, da CF"
+      ],
+      [
+       "88:1ka71ir",
+       "Art. 93, X, da CF; Art. 93, II, \"d\", da CF"
+      ],
+      [
+       "60:15posu2",
+       "Art. 93, caput, da CF"
+      ],
+      [
+       "44:6bplqo",
+       "Art. 105, I, \"b\", da CF"
+      ],
+      [
+       "38:f52yzi",
+       "Art. 105, I, \"b\", da CF"
+      ],
+      [
+       "49:zoqpk8",
+       "Art. 102, I, \"d\", da CF"
+      ],
+      [
+       "51:hafypy",
+       "Art. 105, I, \"b\", da CF"
+      ],
+      [
+       "74:1ilhdge",
+       "Art. 102, I, \"n\", da CF"
+      ],
+      [
+       "39:6rom1t",
+       "Art. 102, I, \"r\", da CF"
+      ],
+      [
+       "71:mt70mq",
+       "Art. 102, I, \"e\" e \"g\", da CF"
+      ],
+      [
+       "48:1wqt3hh",
+       "Art. 105, I, \"g\", da CF"
+      ],
+      [
+       "47:lrcoig",
+       "Art. 103-A, caput, da CF"
+      ],
+      [
+       "64:1jgikal",
+       "Art. 103-A, caput, da CF"
+      ],
+      [
+       "25:1irzsim",
+       "Art. 103-B, caput, da CF"
+      ],
+      [
+       "23:vpouvt",
+       "Art. 103-B, XII, da CF"
+      ],
+      [
+       "31:5lporr",
+       "Art. 103-B, caput, da CF"
+      ],
+      [
+       "46:12u29ky",
+       "Art. 103-B, caput, da CF"
+      ],
+      [
+       "67:154c28r",
+       "Art. 103-B, § 4º, VI e VII, da CF"
+      ],
+      [
+       "61:1oy5vaf",
+       "Art. 103-B, § 4º, VI, da CF"
+      ],
+      [
+       "73:17yfsy6",
+       "Art. 103-B, § 4º, V, da CF"
+      ],
+      [
+       "85:ebwap",
+       "Art. 103-B, XIII, da CF"
+      ],
+      [
+       "65:kqya7n",
+       "Art. 103-B, XII, da CF"
+      ],
+      [
+       "70:oiz3ca",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "30:141y8ha",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "61:oluli4",
+       "Art. 111 da CF; Art. 111-A, § 2º, II, da CF"
+      ],
+      [
+       "112:xf1qrx",
+       "Art. 111-A, § 2º, II, da CF"
+      ],
+      [
+       "96:16thne6",
+       "Art. 111-A, § 2º, I e II, da CF"
+      ],
+      [
+       "67:15ngi03",
+       "Art. 111-A, § 2º, II, da CF"
+      ],
+      [
+       "61:1gnrexj",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "52:12owd02",
+       "Art. 115, caput, da CF"
+      ],
+      [
+       "70:y241ug",
+       "Art. 111-A, caput, da CF; Art. 115, caput, da CF"
+      ],
+      [
+       "37:1q6sxsz",
+       "Art. 111-A, I, da CF; Art. 115, I, da CF"
+      ],
+      [
+       "49:1ifo83i",
+       "Art. 111-A, I, da CF; Art. 115, I, da CF"
+      ],
+      [
+       "92:1ybugmt",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "94:wldjwu",
+       "Art. 115, § 1º, da CF"
+      ],
+      [
+       "105:q9q558",
+       "Art. 115, § 2º, da CF"
+      ],
+      [
+       "59:l57wbw",
+       "Art. 115, § 2º, da CF"
+      ],
+      [
+       "81:6nq35",
+       "Art. 114, I, da CF"
+      ],
+      [
+       "46:14nmcov",
+       "Art. 114, III, da CF"
+      ],
+      [
+       "46:mlml22",
+       "Art. 114, § 1º, da CF"
+      ],
+      [
+       "110:hvojl0",
+       "Art. 114, § 2º, da CF"
+      ],
+      [
+       "78:1r6njtn",
+       "Art. 114, § 3º, da CF"
+      ],
+      [
+       "55:188akk",
+       "Art. 114, II, da CF"
+      ],
+      [
+       "105:6ndfdf",
+       "Art. 114, VII e VIII, da CF"
+      ],
+      [
+       "69:1ncmlj5",
+       "Art. 127, § 2º, da CF"
+      ],
+      [
+       "39:icjws",
+       "Art. 128, I, \"b\", da CF"
+      ],
+      [
+       "56:186vyq2",
+       "Art. 128, § 1º, da CF"
+      ],
+      [
+       "68:utzlk5",
+       "Art. 128, § 3º, da CF"
+      ],
+      [
+       "40:15guzd8",
+       "Art. 128, § 3º, da CF"
+      ],
+      [
+       "105:s4n647",
+       "Art. 128, § 2º, da CF"
+      ],
+      [
+       "43:1tm05kf",
+       "Art. 128, § 1º, da CF"
+      ],
+      [
+       "66:hvue63",
+       "Art. 128, § 5º, I, \"a\", da CF"
+      ],
+      [
+       "48:mkquzj",
+       "Art. 128, § 5º, II, \"d\", da CF"
+      ],
+      [
+       "43:1dmmg1l",
+       "Art. 129, § 1º, da CF"
+      ],
+      [
+       "63:1p5ivl8",
+       "Art. 129, IX, da CF; Art. 131 da CF"
+      ],
+      [
+       "83:1k988pp",
+       "Art. 132 da CF"
+      ],
+      [
+       "81:10vj4et",
+       "Art. 131, § 3º, da CF"
+      ],
+      [
+       "48:vlf3av",
+       "Art. 134, caput, da CF"
+      ],
+      [
+       "35:41bzrp",
+       "Art. 134, § 2º, da CF"
+      ],
+      [
+       "99:1wu00hi",
+       "Art. 134, caput, da CF; Art. 131, caput, da CF"
+      ],
+      [
+       "89:1ud49ay",
+       "Art. 103, II e III, da CF"
+      ],
+      [
+       "56:th8ta3",
+       "Art. 103, VI, da CF"
+      ],
+      [
+       "81:g3p0xq",
+       "Art. 103, IX, da CF"
+      ],
+      [
+       "52:12p8pve",
+       "Art. 103 da CF"
+      ],
+      [
+       "54:1nurall",
+       "Art. 102, I, \"a\", da CF"
+      ],
+      [
+       "96:4rr3tz",
+       "Art. 195, I, da CF"
+      ],
+      [
+       "69:12te5h8",
+       "Art. 195, § 8º, da CF"
+      ],
+      [
+       "62:1ahb9ez",
+       "Art. 202, caput, da CF"
+      ]
+     ]
     }
    ]
   }
@@ -19176,6 +25456,17 @@
      "html": "<p>Resposta: <b>B</b></p><p><b>Passo a passo</b></p><ol><li>Veja o que vem antes do \"que\". É \"histórias mais longas\", um nome.</li><li>Troque por \"as quais\". \"Histórias mais longas, <b>as quais</b> resultem em livros mais cheios.\" Cabe. É pronome relativo.</li><li>A oração diz como devem ser as histórias. É adjetiva. Só B junta os dois nomes certos.</li></ol><p><b>Cada opção</b></p><ul><li><b class=\"pista\">A:</b> demonstrativos são \"este\", \"esse\", \"aquele\", \"isso\". O \"que\" não é um deles.</li><li><b class=\"pista\">C:</b> para ser advérbio, teria de caber \"muito\". \"Muito resultem em livros\" não faz sentido.</li><li><b class=\"pista\">D:</b> para ser integrante, teria de caber \"isso\". O verbo \"pedem\" já tem complemento: \"histórias mais longas\".</li><li><b class=\"pista\">E:</b> para ser aditiva, teria de caber \"e\". \"Pedem histórias, e resultem em livros\" não faz sentido.</li></ul><p class=\"obs\"><b>Memorize:</b> o pronome relativo começa oração adjetiva. A conjunção integrante começa oração substantiva.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-PORT Trocas em duas colunas",
+   "titulo": "PORT: trocas da banca em duas colunas, Errado e Certo",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": []
+    }
+   ]
   }
  ],
  "tudao-leg": [
@@ -19287,6 +25578,370 @@
      "confere": "220:n0uvgz",
      "html": "<ul><li><b class=\"pista\">Parentesco:</b> cônjuges e parentes, consanguíneos ou afins, em linha reta ou colateral até o <b>3º grau</b>, não ficam na mesma <b>Turma ou Seção</b>.</li><li><b class=\"pista\">No Pleno:</b> podem estar juntos, mas o <b>primeiro que votar</b> exclui a participação do outro.</li><li><b class=\"pista\">Início da antiguidade:</b> <b>efetivo exercício</b>.</li></ul><p class=\"obs\"><b>Graus.</b> Tio e sobrinho entram (3º). Primo pode, porque é 4º. Contagem em Direito Civil, Parentesco.</p>",
      "flex": true
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-LEG Trocas em duas colunas",
+   "titulo": "LEG: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "138:unfnay",
+       "Art. 1º do Código de Ética do TRT8"
+      ],
+      [
+       "111:krunak",
+       "Art. 2º do Código de Ética do TRT8"
+      ],
+      [
+       "148:ryqwo9",
+       "Art. 3º do Código de Ética do TRT8"
+      ],
+      [
+       "99:z2pu8b",
+       "Art. 4º, X, do Código de Ética do TRT8"
+      ],
+      [
+       "98:isuq6i",
+       "Art. 7º, XIII, do Código de Ética do TRT8"
+      ],
+      [
+       "95:10wy7j5",
+       "Art. 7º, XIII, do Código de Ética do TRT8"
+      ],
+      [
+       "134:1khs9ri",
+       "Art. 7º, § 1º, do Código de Ética do TRT8"
+      ],
+      [
+       "106:jrbt18",
+       "Art. 18, caput, do Código de Ética do TRT8"
+      ],
+      [
+       "116:1lesag3",
+       "Art. 18, caput, do Código de Ética do TRT8"
+      ],
+      [
+       "137:1lot2mn",
+       "Art. 18, caput, do Código de Ética do TRT8"
+      ],
+      [
+       "116:7snwcg",
+       "Art. 2º do Regimento Interno do TRT8"
+      ],
+      [
+       "114:xtqsa",
+       "Art. 2º do Regimento Interno do TRT8"
+      ],
+      [
+       "87:31yght",
+       "Art. 5º do Regimento Interno do TRT8"
+      ],
+      [
+       "118:kwpbdu",
+       "Art. 6º, I, do Regimento Interno do TRT8"
+      ],
+      [
+       "101:lycgv8",
+       "Art. 14, § 3º, do Regimento Interno do TRT8"
+      ],
+      [
+       "114:5zc0jn",
+       "Art. 14, § 7º, do Regimento Interno do TRT8"
+      ],
+      [
+       "132:kd91nv",
+       "Art. 14, § 4º, do Regimento Interno do TRT8"
+      ],
+      [
+       "114:1ntdqd8",
+       "Art. 14, § 9º, do Regimento Interno do TRT8"
+      ],
+      [
+       "115:as1721",
+       "Art. 23, I, \"e\", do Regimento Interno do TRT8"
+      ],
+      [
+       "133:1iagb1w",
+       "Art. 23, III, \"a\", do Regimento Interno do TRT8"
+      ],
+      [
+       "97:s2qeyn",
+       "Art. 23, II, \"a\", do Regimento Interno do TRT8"
+      ],
+      [
+       "100:17r9wf",
+       "Art. 23, XXXV, do Regimento Interno do TRT8"
+      ],
+      [
+       "102:4yn5o8",
+       "Art. 30, II, \"a\", do Regimento Interno do TRT8"
+      ],
+      [
+       "99:1gu1xt4",
+       "Art. 30, I, \"a\", do Regimento Interno do TRT8"
+      ],
+      [
+       "116:52bvbw",
+       "Art. 15 do Regimento Interno do TRT8; Art. 27, \"a\", do Regimento Interno do TRT8"
+      ],
+      [
+       "105:1uvf0bu",
+       "Art. 33 do Regimento Interno do TRT8"
+      ],
+      [
+       "109:hh578k",
+       "Art. 31, caput, do Regimento Interno do TRT8"
+      ],
+      [
+       "116:1cjyv5x",
+       "Art. 31, § 2º, do Regimento Interno do TRT8"
+      ],
+      [
+       "106:1cvfq7u",
+       "Art. 32 do Regimento Interno do TRT8"
+      ],
+      [
+       "122:184tnth",
+       "Art. 37, IX, do Regimento Interno do TRT8"
+      ],
+      [
+       "100:s0v37a",
+       "Art. 37, LXVII, caput, do Regimento Interno do TRT8"
+      ],
+      [
+       "101:1qizpse",
+       "Art. 41, caput, do Regimento Interno do TRT8"
+      ],
+      [
+       "140:1ecrmp6",
+       "Art. 43, XV, do Regimento Interno do TRT8; Art. 37, XIX, do Regimento Interno do TRT8"
+      ],
+      [
+       "116:17r937e",
+       "Art. 41, parágrafo único, do Regimento Interno do TRT8"
+      ],
+      [
+       "107:kwiuwp",
+       "Art. 43, VII, do Regimento Interno do TRT8"
+      ],
+      [
+       "101:1cbxfvi",
+       "Art. 58, III, do Regimento Interno do TRT8"
+      ],
+      [
+       "116:1qc0ks4",
+       "Art. 57, § 3º, do Regimento Interno do TRT8"
+      ],
+      [
+       "100:c5hxkb",
+       "Art. 56 do Regimento Interno do TRT8"
+      ],
+      [
+       "70:19hwqkb",
+       "Art. 103, I, \"b\", do Regimento Interno do TRT8"
+      ],
+      [
+       "122:1ktr85b",
+       "Art. 121 do Regimento Interno do TRT8"
+      ],
+      [
+       "106:16v1gjz",
+       "Art. 122, V, do Regimento Interno do TRT8"
+      ],
+      [
+       "103:1fiae65",
+       "Art. 132, \"c\" e \"d\", do Regimento Interno do TRT8"
+      ],
+      [
+       "99:bsdm8s",
+       "Art. 120, § 1º, do Regimento Interno do TRT8"
+      ],
+      [
+       "135:1cw244r",
+       "Art. 212 do Regimento Interno do TRT8"
+      ],
+      [
+       "97:11zch2u",
+       "Art. 214 do Regimento Interno do TRT8"
+      ],
+      [
+       "127:1t1dleb",
+       "Art. 2º, V, da Resolução CSJT 368/2023"
+      ],
+      [
+       "168:15vvf3y",
+       "Art. 2º, XII, da Resolução CSJT 368/2023"
+      ],
+      [
+       "103:7ro443",
+       "Art. 2º, VIII, da Resolução CSJT 368/2023"
+      ],
+      [
+       "102:1tb4jdw",
+       "Art. 2º, IV, da Resolução CSJT 368/2023"
+      ],
+      [
+       "123:75ws9b",
+       "Art. 6º, IV, da Resolução CSJT 368/2023"
+      ],
+      [
+       "122:13xe1bx",
+       "Art. 6º, IV, da Resolução CSJT 368/2023"
+      ],
+      [
+       "132:1xdhunh",
+       "Art. 6º, V, da Resolução CSJT 368/2023"
+      ],
+      [
+       "145:1i4a943",
+       "Art. 6º, I e II, da Resolução CSJT 368/2023"
+      ],
+      [
+       "131:1o5hox6",
+       "Art. 6º, IV, da Resolução CSJT 368/2023"
+      ],
+      [
+       "104:hnl4a6",
+       "Art. 6º, § 1º, da Resolução CSJT 368/2023"
+      ],
+      [
+       "98:1dt7alj",
+       "Art. 6º, § 1º, da Resolução CSJT 368/2023"
+      ],
+      [
+       "133:1n5f85m",
+       "Art. 6º, § 2º, da Resolução CSJT 368/2023"
+      ],
+      [
+       "85:14n182l",
+       "Art. 7º da Resolução CSJT 368/2023"
+      ],
+      [
+       "150:7lywu0",
+       "Art. 1º da Resolução CNJ 492/2023"
+      ],
+      [
+       "103:u3w9on",
+       "Art. 1º da Resolução CNJ 492/2023"
+      ],
+      [
+       "106:qx38q0",
+       "Art. 1º da Resolução CNJ 492/2023"
+      ],
+      [
+       "115:qt0jz9",
+       "Art. 2º da Resolução CNJ 492/2023"
+      ],
+      [
+       "97:17w7xzl",
+       "Art. 2º da Resolução CNJ 492/2023"
+      ],
+      [
+       "78:refy3d",
+       "Art. 3º da Resolução CNJ 492/2023"
+      ],
+      [
+       "73:17b6vyr",
+       "Art. 3º da Resolução CNJ 492/2023"
+      ],
+      [
+       "101:1hcbf6t",
+       "Art. 4º, IV, da Resolução CNJ 492/2023"
+      ],
+      [
+       "108:1t17542",
+       "Art. 4º, VII, da Resolução CNJ 492/2023"
+      ],
+      [
+       "143:1ltvffb",
+       "Art. 4º, III, da Resolução CNJ 492/2023"
+      ],
+      [
+       "100:1t65yi7",
+       "Art. 5º da Resolução CNJ 492/2023"
+      ],
+      [
+       "166:zdztj5",
+       "Art. 5º da Resolução CNJ 492/2023"
+      ],
+      [
+       "132:db5gma",
+       "Art. 6º, parágrafo único, da Resolução CNJ 492/2023"
+      ],
+      [
+       "125:1rzboxr",
+       "Art. 1º, § 2º, da Resolução TRT8 65/2025"
+      ],
+      [
+       "150:1wb6642",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "153:1wlg5ye",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "136:1al581x",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "156:1bmdai",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "134:3y1t6o",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "161:1oc73ph",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "157:zw9ngq",
+       "Art. 2º da Resolução TRT8 65/2025"
+      ],
+      [
+       "160:12vbsf0",
+       "Art. 3º da Resolução TRT8 65/2025"
+      ],
+      [
+       "150:us7nsq",
+       "Art. 4º, parágrafo único, da Resolução TRT8 65/2025"
+      ],
+      [
+       "139:1264jfq",
+       "Art. 5º, § 2º, da Resolução TRT8 65/2025"
+      ],
+      [
+       "140:1encbl3",
+       "Art. 10 da Resolução TRT8 65/2025"
+      ],
+      [
+       "114:1c8qcte",
+       "Art. 10, I e II, da Resolução TRT8 65/2025"
+      ],
+      [
+       "153:3iafem",
+       "Art. 11 da Resolução TRT8 65/2025"
+      ],
+      [
+       "145:pcopgp",
+       "Art. 12, § 1º, da Resolução TRT8 65/2025"
+      ],
+      [
+       "202:1sfuqo7",
+       "Art. 12, § 5º, da Resolução TRT8 65/2025"
+      ],
+      [
+       "144:1at19t",
+       "Art. 17, § 2º, da Resolução TRT8 65/2025"
+      ]
+     ]
     }
    ]
   }
@@ -19410,6 +26065,106 @@
      "html": "<p class=\"obs\"><b>Cuidado.</b> Parar por força maior, falência ou razão econômica não é lockout.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O lockout é permitido se comunicado com 72 horas de antecedência.</span> <b class=\"ok\">Certo:</b> é <b>vedado</b>. O aviso de 72 horas é regra da greve.</li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DCT Trocas em duas colunas",
+   "titulo": "DCT: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "78:u6en9x",
+       "Art. 142, § 3º, IV, da CF"
+      ],
+      [
+       "81:wu82jq",
+       "Art. 9º da CF; Art. 1º da Lei 7.783/1989"
+      ],
+      [
+       "111:bz4686",
+       "Art. 3º da Lei 7.783/1989"
+      ],
+      [
+       "102:c0h86y",
+       "Art. 1º, parágrafo único, da Lei 7.783/1989"
+      ],
+      [
+       "92:kz1gxn",
+       "Art. 13 da Lei 7.783/1989"
+      ],
+      [
+       "101:1qoeay3",
+       "Art. 4º, § 1º, da Lei 7.783/1989"
+      ],
+      [
+       "131:mp27m8",
+       "Art. 4º, § 2º, da Lei 7.783/1989"
+      ],
+      [
+       "87:1d9ncg5",
+       "Art. 3º, parágrafo único, da Lei 7.783/1989; Art. 13 da Lei 7.783/1989"
+      ],
+      [
+       "105:1kr6lsl",
+       "Art. 13 da Lei 7.783/1989"
+      ],
+      [
+       "143:1o35hco",
+       "Art. 7º, parágrafo único, da Lei 7.783/1989; Art. 9º, parágrafo único, da Lei 7.783/1989"
+      ],
+      [
+       "111:5buln0",
+       "Art. 7º da Lei 7.783/1989"
+      ],
+      [
+       "92:soxrqi",
+       "Art. 7º da Lei 7.783/1989; Tema 531 de repercussão geral do STF"
+      ],
+      [
+       "76:dmh6x6",
+       "Art. 11 da Lei 7.783/1989"
+      ],
+      [
+       "158:1hra9lv",
+       "Art. 11, parágrafo único, da Lei 7.783/1989"
+      ],
+      [
+       "114:actth9",
+       "Art. 11 da Lei 7.783/1989"
+      ],
+      [
+       "142:mlex2s",
+       "Art. 12 da Lei 7.783/1989"
+      ],
+      [
+       "77:17wz7qf",
+       "Art. 12 da Lei 7.783/1989"
+      ],
+      [
+       "133:1vbq234",
+       "Art. 14 da Lei 7.783/1989"
+      ],
+      [
+       "121:1ehh2bw",
+       "OJ 38 da SDC do TST"
+      ],
+      [
+       "90:1200ikl",
+       "Art. 14, parágrafo único, I, da Lei 7.783/1989"
+      ],
+      [
+       "80:ufkyui",
+       "Art. 3º, parágrafo único, da Lei 7.783/1989"
+      ],
+      [
+       "98:m2vrwz",
+       "Art. 17 da Lei 7.783/1989"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "tudao-pcd": [
@@ -19481,6 +26236,170 @@
       "texto": "Reservas e percentuais"
      },
      "html": "<h2>Acessibilidade urbana e símbolos</h2><h3 data-inc=\"1\">Passeio público, a calçada (Lei 10.098, Art. 3º)</h3><ul><li>Elemento <b>obrigatório</b> de urbanização.</li><li><b>Faz parte</b> da via pública.</li><li><b>Normalmente</b> segregado e em nível <b>diferente</b>.</li><li>Só para pedestres e, <b>quando possível</b>, mobiliário urbano e vegetação.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O passeio é excepcionalmente segregado e no mesmo nível.</span> <b class=\"ok\">Certo:</b> <b>normalmente</b> segregado e em nível <b>diferente</b>.</li><li><span class=\"err\">Não se admite vegetação no passeio público.</span> <b class=\"ok\">Certo:</b> admite-se, <b>quando possível</b>.</li></ul></div><h3 data-inc=\"2\">Mobiliário urbano e semáforos (Decreto 5.296, Art. 16, e Lei 10.098, Arts. 9º e 10-A)</h3><p><b>Entram nas condições de acessibilidade</b></p><ul><li>Marquises, toldos, sinalização e luminosos com projeção <b>sobre</b> a faixa de pedestres.</li><li>Espécies vegetais com projeção <b>sobre</b> a faixa.</li><li>Cabines telefônicas e terminais de autoatendimento.</li><li>Telefones públicos <b>sem</b> cabine.</li><li>Aberturas, <b>botoeiras</b> e comandos.</li><li>Uso do solo para <b>posteamento</b>.</li></ul><p><b>Sinais</b></p><ul><li><b class=\"pista\">Semáforo:</b> sinal sonoro <b>suave, intermitente e sem estridência</b>, ou mecanismo alternativo.</li><li><b class=\"pista\">Via de grande circulação ou acesso a reabilitação:</b> sinal sonoro <b>obrigatório</b>.</li><li><b class=\"pista\">Mobiliário com risco de acidente:</b> <b>sinalização tátil de alerta</b> no piso.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Incluem-se as espécies vegetais com projeção fora da faixa de pedestres.</span> <b class=\"ok\">Certo:</b> com projeção <b>sobre</b> a faixa.</li><li><span class=\"err\">Incluem-se os telefones públicos com cabine.</span> <b class=\"ok\">Certo:</b> os telefones <b>sem cabine</b>.</li><li><span class=\"err\">Inclui-se o uso do solo urbano, exceto para posteamento.</span> <b class=\"ok\">Certo:</b> o posteamento <b>está incluído</b>.</li></ul></div><h3 data-inc=\"1\">Edifícios de uso coletivo (Lei 10.098, Art. 11)</h3><ul><li>Construção, ampliação ou reforma <b>deve</b> resultar em edifício acessível.</li><li>Pelo menos <b>1 itinerário</b> acessível entre as dependências e o exterior.</li><li>Pelo menos <b>1 banheiro</b> acessível.</li><li>Vagas próximas dos acessos de pedestres.</li></ul><h3 data-inc=\"7\">Cão-guia (Lei 11.126/2005)</h3><ul><li><b class=\"pista\">Quem:</b> pessoa com deficiência visual, isto é, <b>cegueira e baixa visão</b>.</li><li><b class=\"pista\">Onde:</b> <b>todos</b> os meios de transporte e estabelecimentos abertos ao público, de uso público ou privados de uso coletivo.</li><li><b class=\"pista\">Viagem internacional:</b> vale, com <b>origem no Brasil</b>.</li><li><b class=\"pista\">Impedir ou dificultar:</b> ato de <b>discriminação</b>, com <b>interdição e multa</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Impedir o ingresso do cão-guia é crime punido com detenção.</span> <b class=\"ok\">Certo:</b> é ato de discriminação, com <b>interdição e multa</b>.</li><li><span class=\"err\">O direito restringe-se à cegueira.</span> <b class=\"ok\">Certo:</b> alcança também a <b>baixa visão</b>.</li></ul></div><h3 data-inc=\"3\">Símbolo Internacional de Surdez (Lei 8.160/1991)</h3><ul><li><b class=\"pista\">Deficiência:</b> <b>auditiva</b>.</li><li><b class=\"pista\">Colocação:</b> <b>obrigatória</b>, em local visível ao público.</li><li><b class=\"pista\">Desenho:</b> <b>nenhuma</b> modificação ou adição.</li><li><b class=\"pista\">Outra finalidade:</b> <b>proibida</b>.</li><li><b class=\"pista\">Exceção:</b> pode reproduzir em publicações de interesse do deficiente auditivo e em <b>adesivo do veículo</b> que ele conduz.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O símbolo da Lei 8.160 identifica local habilitado ao uso de pessoa com deficiência visual.</span> <b class=\"ok\">Certo:</b> deficiência <b>auditiva</b>.</li></ul></div><h2>Integração social e proteção judicial</h2><h3 data-inc=\"3\">Deveres do Poder Público por área (Lei 7.853/1989, Art. 2º)</h3><p><b>Educação</b></p><ul><li>Educação Especial <b>obrigatória e gratuita</b> em estabelecimento <b>público</b>.</li><li>Matrícula <b>compulsória</b> em cursos <b>regulares</b>, públicos e particulares, de quem puder se integrar.</li><li>Mesmos benefícios dos demais alunos, inclusive material, merenda e bolsa.</li></ul><p><b>Saúde</b></p><ul><li>Ações <b>preventivas</b>, como planejamento familiar, aconselhamento genético e imunização.</li><li>Rede de serviços de <b>reabilitação e habilitação</b>.</li><li>Atendimento domiciliar ao deficiente <b>grave não internado</b>.</li></ul><p><b>Trabalho e pesquisa</b></p><ul><li>Empregos, inclusive de <b>tempo parcial</b>, para quem não tem acesso aos comuns.</li><li>Lei específica sobre <b>reserva de mercado</b> de trabalho.</li><li>Incentivo à pesquisa e ao desenvolvimento tecnológico.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Poder Público garante matrícula em cursos adaptados à deficiência.</span> <b class=\"ok\">Certo:</b> matrícula <b>compulsória</b> em cursos <b>regulares</b>.</li><li><span class=\"err\">O atendimento domiciliar é para quem passou por internação.</span> <b class=\"ok\">Certo:</b> é para o deficiente <b>grave não internado</b>.</li></ul></div><h3 data-inc=\"4\">Ação civil e inquérito (Lei 7.853/1989, Arts. 3º a 6º)</h3><p><b>Quem propõe</b></p><ul><li>MP, Defensoria, União, Estados, Municípios e DF.</li><li>Associação constituída há <b>mais de 1 ano</b>.</li><li>Autarquia, empresa pública, fundação ou sociedade de economia mista com essa <b>finalidade institucional</b>.</li><li>Houve desistência ou abandono? Qualquer colegitimado <b>pode assumir</b>.</li></ul><p><b>Prazos</b></p><ul><li><b class=\"pista\">Certidão pedida pelo interessado:</b> <b>15 dias</b>, só para instruir a ação.</li><li><b class=\"pista\">Requisição do MP:</b> prazo que ele assinalar, <b>não inferior a 10 dias úteis</b>.</li></ul><p><b>Sentença</b></p><ul><li><b class=\"pista\">Regra:</b> coisa julgada <b>erga omnes</b>.</li><li><b class=\"pista\">Exceção:</b> improcedência por <b>deficiência de prova</b>. Qualquer legitimado propõe outra ação, com nova prova.</li><li><b class=\"pista\">Carência ou improcedência:</b> <b>duplo grau</b>. Só produz efeito depois de confirmada.</li></ul><p class=\"obs\"><b>Macete.</b> 1nquérit0 lembra <b>10</b>. Cert1dão5 lembra <b>15</b>.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A sentença terá, em todos os casos, eficácia erga omnes.</span> <b class=\"ok\">Certo:</b> <b>salvo</b> improcedência por deficiência de prova.</li><li><span class=\"err\">A associação deve estar constituída há mais de seis meses.</span> <b class=\"ok\">Certo:</b> há mais de <b>1 ano</b>.</li></ul></div><h3 data-inc=\"3\">Política Nacional: princípio, diretriz, objetivo e instrumento (Decreto 3.298/1999, Arts. 5º a 8º)</h3><p><b>Como reconhecer</b></p><ul><li><b class=\"pista\">Princípios (RED):</b> <b>R</b>espeito, <b>E</b>stabelecimento de mecanismos legais e <b>D</b>esenvolvimento de ação conjunta do Estado e da sociedade.</li><li><b class=\"pista\">Diretrizes:</b> começam com <b>verbo no infinitivo</b>: estabelecer, adotar, incluir, viabilizar, ampliar, garantir.</li><li><b class=\"pista\">Objetivo mais cobrado:</b> desenvolvimento de <b>programas setoriais</b>.</li><li><b class=\"pista\">Instrumentos (FAFFA):</b> <b>F</b>omento a recursos humanos, <b>A</b>plicação da legislação, <b>F</b>omento da bioengenharia, <b>F</b>iscalização da legislação e <b>A</b>rticulação entre entidades.</li></ul><p class=\"obs\"><b>Cuidado.</b> Articulação aparece nos dois. <b>Adotar estratégias</b> de articulação é diretriz. A articulação <b>entre entidades</b> governamentais e não governamentais é instrumento. <b>Formação</b> de recursos humanos é objetivo, e o <b>fomento</b> a essa formação é instrumento.</p><p><b>Duas palavras que decidem</b></p><ul><li>Atendimento das necessidades <b>sem</b> cunho assistencialista (diretriz).</li><li>Igualdade de oportunidades <b>sem</b> privilégios ou paternalismos (princípio).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É diretriz garantir o atendimento das necessidades com o cunho assistencialista.</span> <b class=\"ok\">Certo:</b> <b>sem</b> o cunho assistencialista.</li><li><span class=\"err\">Fiscalizar o cumprimento da legislação é diretriz.</span> <b class=\"ok\">Certo:</b> é <b>instrumento</b>.</li></ul></div><h2>Crimes contra a pessoa com deficiência</h2><h3 data-inc=\"2\">Penas do Estatuto (Arts. 88 a 91) e da Lei 7.853 (Art. 8º)</h3><p><b>Da menor para a maior pena</b></p><table class=\"esq\"><tr><th>Crime</th><th>Pena (todas com multa)</th><th>Aumento de 1/3</th></tr><tr><td><b>Cartão</b>: reter ou usar cartão ou documento (art. 91)</td><td><b>Detenção</b>, 6 meses a 2 anos</td><td>Tutor ou curador</td></tr><tr><td><b>Discriminar</b> (art. 88)</td><td>Reclusão, 1 a 3 anos</td><td>Vítima sob cuidado e responsabilidade do agente</td></tr><tr><td><b>Apropriar-se</b> de bens ou rendimentos (art. 89)</td><td>Reclusão, 1 a 4 anos</td><td>Tutor, curador, síndico, inventariante e afins, ou em razão de ofício ou profissão</td></tr><tr><td><b>Discriminar</b> por meio de comunicação social ou publicação (art. 88, § 2º)</td><td>Reclusão, 2 a 5 anos</td><td>Previsto só no § 1º, junto da forma simples</td></tr><tr><td><b>Abandonar</b> em hospital, abrigo ou similar (art. 90)</td><td>Reclusão, <b>2 a 5</b> anos</td><td>Não há</td></tr><tr><td><b>Lei 7.853</b>: recusar matrícula, emprego ou assistência médica (art. 8º)</td><td>Reclusão, 2 a 5 anos</td><td>Vítima menor de 18 anos, ou urgência e emergência</td></tr><tr><td>Abandono com <b>lesão grave</b> (art. 90, § 1º)</td><td>Reclusão, 3 a 7 anos</td><td>Não há</td></tr><tr><td>Abandono com <b>morte</b> (art. 90, § 2º)</td><td>Reclusão, 8 a 14 anos</td><td>Não há</td></tr></table><p><b>Para fixar</b></p><ul><li>Tudo é <b>reclusão</b>, menos o <b>cartão</b>, que é detenção.</li><li><b>Todas</b> as penas têm multa.</li><li>O aumento é sempre de <b>1/3</b>, mas o <b>abandono não tem</b> aumento. Ele tem formas mais graves.</li><li>Quem <b>não provê as necessidades básicas</b>, quando obrigado por lei ou mandado, responde pelas mesmas penas do abandono.</li></ul><p class=\"obs\"><b>Lei nova.</b> A pena do abandono era de 6 meses a 3 anos e passou a <b>2 a 5 anos</b> com a Lei 15.163/2025. Comentário e questão antigos trazem a pena velha.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Abandonar pessoa com deficiência em hospital é punido com reclusão de 6 meses a 3 anos.</span> <b class=\"ok\">Certo:</b> reclusão de <b>2 a 5 anos</b>, desde a Lei 15.163/2025.</li><li><span class=\"err\">Recusar assistência médica à pessoa com deficiência é punido com detenção de 1 a 4 anos.</span> <b class=\"ok\">Certo:</b> <b>reclusão de 2 a 5 anos</b> (Lei 7.853).</li><li><span class=\"err\">Na discriminação, se a vítima estiver sob cuidado do agente, a pena aumenta de metade.</span> <b class=\"ok\">Certo:</b> aumenta em <b>1/3</b>.</li></ul></div><h2>Convenção sobre os Direitos das Pessoas com Deficiência</h2><h3>O que a banca trocou (Arts. 9, 23, 24, 34 e 39)</h3><p><b>Educação: a palavra que decide é \"compulsório\" (= obrigatório)</b></p><ul><li><b class=\"pista\">Primário:</b> gratuito <b>e compulsório</b>.</li><li><b class=\"pista\">Secundário:</b> acesso em igualdade de condições, <b>sem</b> a palavra compulsório.</li><li><b class=\"pista\">Superior:</b> acesso em geral, <b>sem</b> discriminação. O texto não fala em gratuito.</li></ul><p class=\"obs\"><b>Macete.</b> Apareceu \"compulsório\" ou \"obrigatório\" junto de \"secundário\", \"superior\" ou \"técnico\"? Desconfie. Na DUDH e no PIDESC a obrigatoriedade também é só do ensino elementar ou primário.</p><p><b>Outros pontos</b></p><ul><li><b class=\"pista\">Status:</b> equivale a <b>norma constitucional</b>. Lei que restringe o conceito de pessoa com deficiência é <b>inconstitucional</b> (STF, ADI 7.028).</li><li><b class=\"pista\">Família sem condições de cuidar da criança:</b> primeiro <b>outros parentes</b>, depois ambiente familiar <b>na comunidade</b>.</li><li><b class=\"pista\">Comitê:</b> mandato de <b>4 anos</b>, com <b>uma</b> reeleição. Relatório a cada <b>2 anos</b>.</li><li><b class=\"pista\">Edifícios:</b> sinalização em <b>braille</b> e formatos de fácil leitura.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As crianças não serão excluídas do ensino primário ou secundário gratuitos e compulsórios.</span> <b class=\"ok\">Certo:</b> só o <b>primário</b> é gratuito e compulsório.</li><li><span class=\"err\">O Comitê apresenta relatório todo ano.</span> <b class=\"ok\">Certo:</b> a cada <b>dois anos</b>.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-PCD Trocas em duas colunas",
+   "titulo": "PCD: trocas da banca com o fundamento de cada resposta",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": [
+      [
+       "97:bvhezw",
+       "Art. 2º, § 1º, da Lei 13.146/2015"
+      ],
+      [
+       "65:fhs23q",
+       "Art. 2º da Lei 13.146/2015"
+      ],
+      [
+       "87:1lzdtbz",
+       "Art. 3º, IV, \"a\", da Lei 13.146/2015"
+      ],
+      [
+       "100:czd0so",
+       "Art. 55, § 2º, da Lei 13.146/2015"
+      ],
+      [
+       "140:4q2myl",
+       "Art. 3º, XI, da Lei 13.146/2015"
+      ],
+      [
+       "64:fe7rxn",
+       "Art. 31, § 2º, da Lei 13.146/2015"
+      ],
+      [
+       "65:6lrzyo",
+       "Art. 6º, IV, da Lei 13.146/2015"
+      ],
+      [
+       "92:fboq3q",
+       "Art. 6º, VI, da Lei 13.146/2015"
+      ],
+      [
+       "122:1qjd0hw",
+       "Art. 12, § 2º, da Lei 13.146/2015"
+      ],
+      [
+       "124:wg024t",
+       "Art. 14, parágrafo único, da Lei 13.146/2015"
+      ],
+      [
+       "131:tyrvnk",
+       "Art. 22, § 1º, da Lei 13.146/2015"
+      ],
+      [
+       "92:um14gq",
+       "Art. 28, § 2º, II, da Lei 13.146/2015"
+      ],
+      [
+       "94:beoy3e",
+       "Art. 28, § 2º, I, da Lei 13.146/2015"
+      ],
+      [
+       "122:184130p",
+       "Art. 30, IV, da Lei 13.146/2015"
+      ],
+      [
+       "92:ibzp55",
+       "Art. 35, I, do Decreto 3.298/1999"
+      ],
+      [
+       "64:gel7j4",
+       "Art. 23, § 1º, II, do Decreto 5.296/2004"
+      ],
+      [
+       "92:1ehss0z",
+       "Art. 32, I, da Lei 13.146/2015"
+      ],
+      [
+       "63:1ekvcbt",
+       "Art. 47, § 1º, da Lei 13.146/2015"
+      ],
+      [
+       "85:f0chs0",
+       "Art. 32, § 3º, da Lei 13.146/2015"
+      ],
+      [
+       "92:1r6qipd",
+       "Art. 3º, parágrafo único, da Lei 10.098/2000"
+      ],
+      [
+       "68:4w4laj",
+       "Art. 3º, parágrafo único, da Lei 10.098/2000"
+      ],
+      [
+       "91:bfs4cf",
+       "Art. 16, § 1º, VII, do Decreto 5.296/2004"
+      ],
+      [
+       "66:1shenyy",
+       "Art. 16, § 1º, III, do Decreto 5.296/2004"
+      ],
+      [
+       "79:m5kxuq",
+       "Art. 16, § 1º, VI, do Decreto 5.296/2004"
+      ],
+      [
+       "96:169ryhs",
+       "Art. 3º da Lei 11.126/2005"
+      ],
+      [
+       "61:lwgll7",
+       "Art. 1º, § 1º, da Lei 11.126/2005"
+      ],
+      [
+       "103:ha9b7o",
+       "Art. 1º da Lei 8.160/1991"
+      ],
+      [
+       "103:6opc6c",
+       "Art. 2º, parágrafo único, I, \"f\", da Lei 7.853/1989"
+      ],
+      [
+       "91:1hzqn0t",
+       "Art. 2º, parágrafo único, II, \"e\", da Lei 7.853/1989"
+      ],
+      [
+       "93:1wzd1w9",
+       "Art. 4º da Lei 7.853/1989"
+      ],
+      [
+       "68:b1ex4w",
+       "Art. 3º da Lei 7.853/1989"
+      ],
+      [
+       "102:oaazk9",
+       "Art. 6º, VI, do Decreto 3.298/1999"
+      ],
+      [
+       "63:8170v7",
+       "Art. 8º, V, do Decreto 3.298/1999"
+      ],
+      [
+       "117:8qrqvj",
+       "Art. 90 da Lei 13.146/2015"
+      ],
+      [
+       "107:hhemuf",
+       "Art. 8º, IV, da Lei 7.853/1989"
+      ],
+      [
+       "91:k7iyei",
+       "Art. 88, § 1º, da Lei 13.146/2015"
+      ],
+      [
+       "117:d0yikt",
+       "Art. 24 da Convenção sobre os Direitos das Pessoas com Deficiência"
+      ],
+      [
+       "53:uzknyb",
+       "Art. 39 da Convenção sobre os Direitos das Pessoas com Deficiência"
+      ]
+     ]
     }
    ]
   }
@@ -19556,6 +26475,17 @@
       "texto": "Drive: compartilhar pasta ou arquivo"
      },
      "soma": -1
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-INF Trocas em duas colunas",
+   "titulo": "INF: trocas da banca em duas colunas, Errado e Certo",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "fundamentos",
+     "itens": []
     }
    ]
   }

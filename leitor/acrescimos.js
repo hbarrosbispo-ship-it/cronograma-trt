@@ -11,6 +11,8 @@
 // trocar_resolucao (sem âncora) troca só a resolução da questão de código op.questao.
 // Operação com "flex": true: se o trecho foi editado ou grifado, só ela fica de fora.
 // tirar_secao retira o título e todo o conteúdo dele, conferido por op.confere (só a pedido do usuário).
+// fundamentos (sem âncora) põe a base legal (span.fund) no fim da resposta de cada troca da banca, achada pelo texto da linha em
+// op.itens ([[marcaTexto, fundamento], ...]), e deixa a resposta com inicial maiúscula; só acrescenta, então vale também com grifo.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Pacote com "parcial": true: o trecho que o usuário editou ou grifou fica de fora e os demais entram.
 (function () {
@@ -57,6 +59,21 @@
       if (!c || !op.html || marcaTexto(c.textContent) !== op.confere) return 'a resolução da ' + op.questao + ' foi editada depois da minha leitura, então não mexi nela';
       if ([...c.children].some(temGrifo)) return 'a resolução da ' + op.questao + ' tem grifos seus, então não mexi nela';
       c.innerHTML = op.html; return;
+    }
+    if (op.tipo === 'fundamentos') {
+      const base = new Map(op.itens || []), achados = new Set();
+      for (const li of tmp.querySelectorAll('ul.trocas>li')) {
+        const ok = li.querySelector(':scope>.err+b.ok'); if (!ok) continue;
+        const f = li.querySelector('.fund'), marca = marcaTexto(li.textContent.slice(0, li.textContent.length - (f ? f.textContent.length : 0)));
+        if (base.has(marca)) {
+          achados.add(marca);
+          if (!f) { const s = document.createElement('span'); s.className = 'fund'; s.textContent = base.get(marca); li.append(' ', s); }
+        }
+        const w = document.createTreeWalker(li, 4); let n; // 4 = só texto
+        while ((n = w.nextNode())) if (n.textContent.trim() && !li.querySelector('.err').contains(n) && !ok.contains(n)) { n.textContent = n.textContent.replace(/\S/, c => c.toUpperCase()); break; }
+      }
+      const falta = base.size - achados.size;
+      return falta ? falta + ' troca(s) da banca sem o fundamento, porque o texto foi editado depois da minha leitura' : undefined;
     }
     const h = acharTitulo(tmp, op.ancora || {}), nome = '"' + (op.ancora || {}).texto + '"';
     if (!h || h === 'várias') return (h ? 'mais de um título começa com ' : 'não achei o título ') + nome;
