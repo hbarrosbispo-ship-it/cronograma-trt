@@ -3413,7 +3413,16 @@ function filterAttemptsBySubject(){
     const c = Math.min(Number(acertosSeguros(t)||0), amt), d = Math.min(Number(acertosDuvida(t)||0), amt-c);
     const part = { id: t.id, date: effectiveDate(t), amt, c, d, min: taskMinutes(t), total: totStr==='' ? null : Math.min(Number(totStr), amt) };
     if(/^Refazer/i.test(t.desc||'')) f.redos.push(part); else f.firstParts.push(part);
+    const ids = String(t.link||'').match(/notebook_ids%5B%5D=\d+/g);
+    if(ids && ids.length===1) (f.nbs = f.nbs || new Set()).add(ids[0]);
   });
+  // Refeito com o nome editado à mão ("Estabilidade" em vez de "DT Estabilidade") volta para a 1ª vez do mesmo caderno do qconcursos.
+  Object.values(map).forEach(m=>Object.keys(m).forEach(k=>{
+    const f = m[k]; if(f.firstParts.length || !f.nbs) return;
+    const g = Object.values(m).filter(x=>x!==f && x.firstParts.length && x.nbs && [...f.nbs].some(n=>x.nbs.has(n)));
+    if(g.length!==1) return;
+    g[0].redos.push(...f.redos); delete m[k];
+  }));
   REFEITOS_UNIFICADOS.forEach(r=>{ const f = (map[r.subj]||{})['c:'+r.nome.toLowerCase()];
     if(f) f.redos.push({ id:'', date:r.date, amt:r.amt, c:r.c, d:r.d, min:r.min||0, total:r.c+r.d }); });
   // Um filtro dividido em dois dias na 1ª vez conta como uma tentativa só (soma das partes).
