@@ -19682,6 +19682,175 @@
      "soma": 6
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DH-frases-completas",
+   "titulo": "Direitos Humanos reescrito em frases completas",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Universalismo e relativismo cultural"
+     },
+     "confere": "640:9ao24m",
+     "html": "<p><b>As duas correntes</b></p><ul><li><b class=\"pista\">Universalismo:</b> os direitos humanos valem para <b>todas as culturas</b>. É a linha da DUDH de 1948, reafirmada em <b>Viena, em 1993</b>.</li><li><b class=\"pista\">Relativismo:</b> os direitos devem respeitar o <b>sistema cultural, político, social e econômico</b> de cada povo.</li></ul><p><b>Visão atual</b></p><ul><li>O contexto cultural <b>pode ajudar na interpretação</b>, mas <b>não afasta a proteção essencial</b> do direito.</li><li>O relativismo <b>extremo</b> é rejeitado.</li><li>Os órgãos internacionais podem controlar o respeito aos direitos humanos nos países.</li></ul><p><b>Propostas de diálogo entre as culturas</b></p><ul><li><b class=\"pista\">Hermenêutica diatópica:</b> é de <b>Boaventura de Sousa Santos</b>. As culturas dialogam, porque cada uma é incompleta.</li><li><b class=\"pista\">Universalismo de chegada:</b> é de <b>Herrera Flores</b>. O universal é o resultado do diálogo, não o ponto de partida.</li></ul><p><b>Margem de apreciação</b></p><ul><li>É a <b>liberdade que os Estados têm</b> para decidir temas culturais polêmicos.</li><li>A <b>Corte Europeia</b> usa muito essa ideia. A Corte Interamericana também a admite (Opinião Consultiva 4/1984).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Perspectivas críticas dos direitos humanos"
+     },
+     "confere": "253:1ahswul",
+     "html": "<ul><li>Os direitos humanos <b>não são</b> um código fechado, imposto <b>de cima para baixo</b>.</li><li>Eles são um <b>campo aberto e vivo</b>, construído <b>de baixo para cima</b>, pelas lutas de quem resiste à opressão.</li><li>Para serem cumpridos, eles dependem de mudanças <b>sociais, políticas e econômicas</b>. Os instrumentos jurídicos e processuais não bastam.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Princípio pro persona"
+     },
+     "confere": "570:1h8xgln",
+     "html": "<ul><li>Aplica-se a norma ou a interpretação <b>mais favorável à pessoa humana</b>. Isso vale também quando um tratado e uma norma interna se chocam.</li><li>O princípio também se chama <b>pro homine</b>.</li><li>A Convenção Americana não pode ser usada para <b>limitar</b> direito garantido pelas leis do país ou por outra convenção de que ele faça parte.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A cláusula que aplica a norma mais favorável é a universalidade.</span> <b class=\"ok\">Certo:</b> Ela é a <b>pro persona</b>. <span class=\"fund\">Art. 29 da CADH (princípio pro persona)</span></li><li><span class=\"err\">Essa cláusula é a imprescritibilidade ou a transnacionalidade.</span> <b class=\"ok\">Certo:</b> Ela é a <b>pro persona</b>. <span class=\"fund\">Art. 29 da CADH (princípio pro persona)</span></li><li><span class=\"err\">Essa cláusula é a não exaustividade dos fatores de discriminação.</span> <b class=\"ok\">Certo:</b> Ela é a <b>pro persona</b>. <span class=\"fund\">Art. 29 da CADH (princípio pro persona)</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Discriminação direta e indireta"
+     },
+     "confere": "671:1jmhljl",
+     "html": "<ul><li><b class=\"pista\">Direta:</b> a norma se volta <b>explicitamente</b> contra um grupo.</li><li><b class=\"pista\">Indireta:</b> a norma <b>parece neutra</b>, mas na prática causa <b>prejuízo desproporcional</b> a um grupo vulnerável.</li><li>A discriminação indireta <b>não exige</b> intenção de discriminar. Ela pode estar até em uma lei.</li><li>A norma é analisada pela interpretação <b>pro persona</b>, a mais favorável à pessoa.</li></ul><p class=\"obs\"><b>Jurisprudência.</b> Na ADPF 976, o STF decidiu que o Estado deve assegurar o mínimo existencial das pessoas em situação de rua, sem marginalizá-las ou invisibilizá-las.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">É direta a discriminação de lei que não menciona o grupo atingido.</span> <b class=\"ok\">Certo:</b> Ela é <b>indireta</b>. A direta se volta explicitamente contra o grupo. <span class=\"fund\">Art. 1 (2) da Convenção Interamericana contra o Racismo</span></li><li><span class=\"err\">A natureza social do direito (ex.: alimentação) impede o controle judicial da política pública.</span> <b class=\"ok\">Certo:</b> Ela <b>não impede</b>. <span class=\"fund\">ADPF 976 do STF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Hierarquia dos tratados de direitos humanos"
+     },
+     "confere": "1201:5g801k",
+     "html": "<p><b>Que força o tratado tem no Brasil</b></p><table class=\"esq\"><tbody><tr><td>Tratado</td><td>Aprovação</td><td>Força</td></tr><tr><td><b>Sobre direitos humanos</b></td><td>Em <b>cada Casa</b> do Congresso, em <b>dois turnos</b>, por <b>três quintos</b> dos membros</td><td>Vale como <b>emenda constitucional</b></td></tr><tr><td><b>Sobre direitos humanos</b></td><td>Pelo rito comum</td><td>É <b>supralegal</b> (abaixo da CF e acima das leis)</td></tr><tr><td><b>Sobre outro assunto</b></td><td>Por qualquer quórum</td><td>Vale como <b>lei ordinária</b></td></tr></tbody></table><p><b>Exemplos</b></p><ul><li><b class=\"pista\">Supralegal:</b> Convenção Americana de Direitos Humanos. Ela foi incorporada em <b>1992</b>, antes de a EC 45/2004 criar o rito especial (STF, RE 466.343).</li><li><b class=\"pista\">Emenda:</b> Convenção sobre os Direitos das Pessoas com <b>Deficiência</b> e seu Protocolo Facultativo, Tratado de <b>Marraqueche</b> e Convenção Interamericana contra o <b>Racismo</b>.</li></ul><p><b>Conta do quórum, em cada turno</b></p><ul><li>Na Câmara, 3/5 de 513 deputados são <b>308</b> votos.</li><li>No Senado, 3/5 de 81 senadores são <b>49</b> votos.</li></ul><p><b>Crimes na Constituição</b></p><ul><li>O <b>racismo</b> é inafiançável e <b>imprescritível</b>, com pena de reclusão (Art. 5º, XLII).</li><li>A <b>tortura, o tráfico, o terrorismo e os crimes hediondos</b> são inafiançáveis e <b>não admitem graça nem anistia</b> (Art. 5º, XLIII).</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O quórum é de 2/5, maioria absoluta ou simples.</span> <b class=\"ok\">Certo:</b> O quórum é de <b>3/5</b>. <span class=\"fund\">Art. 5º, § 3º, da CF</span></li><li><span class=\"err\">A aprovação é em turno único ou em três.</span> <b class=\"ok\">Certo:</b> Ela é em <b>dois turnos</b>. <span class=\"fund\">Art. 5º, § 3º, da CF</span></li><li><span class=\"err\">Basta a aprovação em uma só Casa.</span> <b class=\"ok\">Certo:</b> Ela deve ocorrer nas <b>duas Casas</b>. <span class=\"fund\">Art. 5º, § 3º, da CF</span></li><li><span class=\"err\">Quaisquer tratados têm status de emenda.</span> <b class=\"ok\">Certo:</b> Só têm os de <b>direitos humanos</b> aprovados nesse rito. <span class=\"fund\">Art. 5º, § 3º, da CF</span></li><li><span class=\"err\">Há normas supraconstitucionais no Brasil.</span> <b class=\"ok\">Certo:</b> Elas <b>não existem</b>. <span class=\"fund\">RE 466.343 do STF</span></li><li><span class=\"err\">O racismo é insuscetível de graça ou anistia, como os 3T e os hediondos.</span> <b class=\"ok\">Certo:</b> O racismo é <b>inafiançável e imprescritível</b>. A tortura, o tráfico, o terrorismo e os hediondos é que são inafiançáveis e insuscetíveis de graça ou anistia. <span class=\"fund\">Art. 5º, XLII e XLIII, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle de convencionalidade"
+     },
+     "confere": "831:u1lss9",
+     "html": "<p><b>O que é</b></p><ul><li>É o exame que verifica se os atos do país respeitam os <b>tratados de direitos humanos</b>. Ele alcança as ações e as <b>omissões</b> do Estado.</li><li>O Sistema Interamericano o adotou no caso <b>Almonacid Arellano vs. Chile</b> (2006).</li></ul><p><b>Quem faz (não é só a Corte)</b></p><ul><li>No plano internacional, os órgãos criados por tratados, como a <b>Corte Interamericana</b>.</li><li>No plano nacional, os tribunais constitucionais, <b>todos os juízes</b> e os órgãos ligados à justiça.</li></ul><p><b>Efeito</b></p><ul><li>Se a lei contraria tratado supralegal, o juiz <b>não a aplica no caso concreto</b>. Ele não declara a lei inconstitucional.</li><li>O controle não depende de o Brasil já ter sido <b>condenado</b>. Também não depende de o tratado ter força de <b>emenda</b>.</li></ul><p><b>Duplo controle</b></p><ul><li>O controle de constitucionalidade e o de convencionalidade são <b>independentes</b>. A lei precisa passar pelos dois.</li><li>O Estado é obrigado a garantir <b>memória, verdade e reparação</b> às vítimas de regimes autoritários (justiça de transição). A obrigação existe mesmo com a Lei de Anistia.</li></ul><p class=\"obs\"><b>Exemplo.</b> A Lei de Anistia foi validada pelo STF (ADPF 153), mas é inconvencional para a Corte Interamericana (casos Gomes Lund e Herzog).</p>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Precedentes internacionais: coisa julgada"
+     },
+     "confere": "271:v2ayxf",
+     "html": "<ul><li><b class=\"pista\">Coisa julgada:</b> a sentença da Corte Interamericana obriga o <b>Estado que foi parte</b> no caso (CADH, Art. 68.1).</li><li><b class=\"pista\">Coisa interpretada:</b> a interpretação dada pela Corte serve de parâmetro para <b>todos os Estados-partes</b>.</li><li>Os tribunais nacionais <b>podem usar</b> decisão proferida contra outro Estado. Isso não depende de lei interna nem de autorização do STF.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Incidente de deslocamento de competência"
+     },
+     "confere": "441:15zyeux",
+     "html": "<ul><li>O incidente leva o caso para a <b>Justiça Federal</b> (EC 45/2004).</li><li>Ele cabe quando há <b>grave violação</b> de direitos humanos. O objetivo é garantir o cumprimento de tratados de que o Brasil seja parte.</li><li>Só o <b>Procurador-Geral da República</b> pode pedi-lo.</li><li>Ele é pedido ao <b>STJ</b>, em <b>qualquer fase</b> do inquérito ou do processo.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O incidente é suscitado no STF.</span> <b class=\"ok\">Certo:</b> Ele é suscitado no <b>STJ</b>. <span class=\"fund\">Art. 109, § 5º, da CF</span></li><li><span class=\"err\">O juiz federal pode suscitar o incidente.</span> <b class=\"ok\">Certo:</b> Só o <b>PGR</b> pode. <span class=\"fund\">Art. 109, § 5º, da CF</span></li><li><span class=\"err\">O incidente cabe só antes do processo.</span> <b class=\"ok\">Certo:</b> Ele cabe em <b>qualquer fase</b> do inquérito ou processo. <span class=\"fund\">Art. 109, § 5º, da CF</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direito à educação (DUDH"
+     },
+     "confere": "936:1y1n8ym",
+     "html": "<p><b>DUDH, Art. 26</b></p><ul><li>O ensino <b>elementar</b> é <b>gratuito e obrigatório</b>. O ensino <b>fundamental</b> também é gratuito.</li><li>O ensino <b>técnico-profissional</b> é <b>acessível a todos</b>.</li><li>O ensino <b>superior</b> é acessível a todos, com base no <b>mérito</b>.</li><li>A instrução promove a compreensão, a tolerância e a amizade entre as nações e os grupos <b>raciais ou religiosos</b>.</li><li>Os <b>pais</b> têm <b>prioridade</b> para escolher o tipo de instrução dos filhos.</li></ul><p><b>PIDESC, Art. 13, § 2º</b></p><ul><li>A educação <b>primária</b> é <b>obrigatória e gratuita</b> para todos.</li><li>A <b>secundária</b>, inclusive a técnica e profissional, deve ser <b>generalizada</b> e acessível a todos. A gratuidade é implantada aos poucos.</li><li>A <b>superior</b> é acessível a todos, <b>com base na capacidade de cada um</b>. A gratuidade também é implantada aos poucos.</li><li>Para quem não concluiu a primária, o Estado deve incentivar a <b>educação de base</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O ensino superior é gratuito a todos, \"generalizado\" ou baseado na condição social.</span> <b class=\"ok\">Certo:</b> Ele é acessível a todos, pelo <b>mérito</b> (DUDH) ou pela <b>capacidade</b> de cada um (PIDESC). <span class=\"fund\">Art. 26 da DUDH; Art. 13 do PIDESC</span></li><li><span class=\"err\">O ensino técnico-profissional é gratuito ou obrigatório.</span> <b class=\"ok\">Certo:</b> Ele é <b>acessível a todos</b> (DUDH). <span class=\"fund\">Art. 26 da DUDH</span></li><li><span class=\"err\">O poder público escolhe o gênero de instrução.</span> <b class=\"ok\">Certo:</b> Os <b>pais</b> têm prioridade na escolha. <span class=\"fund\">Art. 26 (3) da DUDH</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "DUDH: demais direitos e deveres cobrados"
+     },
+     "confere": "1329:hrhj0r",
+     "html": "<p><b>Natureza</b></p><ul><li>A DUDH foi proclamada em 1948 pela Assembleia Geral da ONU, como <b>ideal comum</b> a ser atingido por todos os povos. Ela <b>não</b> se confunde com o Pacto de São José da Costa Rica, de 1969.</li></ul><p><b>Liberdades</b></p><ul><li>Todo acusado se presume inocente. A pena aplicável é a do <b>momento em que o ato foi praticado</b> (Art. 11).</li><li>Toda pessoa tem direito à propriedade, <b>sozinha ou em sociedade</b> com outros (Art. 17).</li><li>Ninguém pode ser <b>obrigado</b> a fazer parte de uma associação (Art. 20, § 2º).</li></ul><p><b>Trabalho e família</b></p><ul><li>Todos têm direito a <b>igual remuneração por igual trabalho</b>, sem distinção (Art. 23, § 2º).</li><li>Todos têm direito a repouso, lazer, limitação <b>razoável</b> das horas de trabalho e <b>férias remuneradas</b> periódicas (Art. 24).</li><li>A maternidade e a infância têm direito a cuidados especiais. A criança nascida fora do casamento tem a <b>mesma</b> proteção social (Art. 25).</li></ul><p><b>Deveres e limites (Art. 29)</b></p><ul><li>Toda pessoa tem deveres com a <b>comunidade</b>, onde a sua personalidade se desenvolve.</li><li>Só a <b>lei</b> pode limitar os direitos. O limite serve para proteger os direitos dos outros <b>e</b> atender à moral, à ordem pública e ao bem-estar.</li><li>Os direitos nunca podem ser exercidos contra os <b>objetivos e princípios da ONU</b>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As limitações servem \"exclusivamente\" para garantir direitos de outrem.</span> <b class=\"ok\">Certo:</b> Elas também atendem à <b>moral, à ordem pública e ao bem-estar</b>. <span class=\"fund\">Art. 29 (2) da DUDH</span></li><li><span class=\"err\">A personalidade se desenvolve sem depender dos deveres sociais.</span> <b class=\"ok\">Certo:</b> Ela se desenvolve <b>na comunidade</b>, com a qual a pessoa tem deveres. <span class=\"fund\">Art. 29 (1) da DUDH</span></li><li><span class=\"err\">A remuneração varia conforme o grau de instrução.</span> <b class=\"ok\">Certo:</b> A remuneração é <b>igual</b> por igual trabalho. <span class=\"fund\">Art. 23 (2) da DUDH</span></li><li><span class=\"err\">A associação pode ser obrigatória.</span> <b class=\"ok\">Certo:</b> <b>Ninguém</b> pode ser obrigado a associar-se. <span class=\"fund\">Art. 20 (2) da DUDH</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "PIDCP: natureza e direitos cobrados"
+     },
+     "confere": "1074:87itk",
+     "html": "<p>PIDCP é o Pacto Internacional sobre Direitos Civis e Políticos.</p><p><b>Natureza</b></p><ul><li>Ele retoma os direitos civis e políticos da DUDH, agora com <b>força de tratado</b>. Ele obriga quem adere.</li><li>O Brasil aderiu em <b>1992</b>.</li><li>Foram feitos dois pactos, o PIDCP e o PIDESC, porque os blocos dos EUA e da URSS divergiam.</li></ul><p><b>Garantias gerais</b></p><ul><li>Todos os povos têm direito à <b>autodeterminação</b>, isto é, a decidir seu próprio destino. O Art. 1º é igual no PIDESC.</li><li>O Estado não pode reduzir direito que já garante, alegando que o Pacto não o prevê ou o prevê em <b>menor grau</b> (Art. 5º).</li></ul><p><b>Trabalho forçado (Art. 8º)</b></p><ul><li>São proibidos a escravidão, o tráfico de escravos, a servidão e o trabalho forçado.</li><li><b>Não é</b> trabalho forçado o do <b>preso</b> por decisão judicial.</li><li><b>Não é</b> o <b>serviço militar</b>, nem o serviço alternativo de quem o recusa por motivo de consciência.</li><li><b>Não é</b> o serviço exigido em <b>emergência ou calamidade</b>.</li><li><b>Não é</b> o que faz parte das <b>obrigações cívicas</b> normais.</li></ul><p><b>Prisão (Arts. 9º e 10)</b></p><ul><li>Quem é preso pode <b>recorrer a um tribunal</b>, que decide se a prisão é legal.</li><li>O preso deve ser julgado em <b>prazo razoável</b> ou posto em liberdade.</li><li>A prisão antes do julgamento <b>não é proibida</b>, mas <b>não deve ser a regra</b>.</li><li>O Pacto <b>não fixa</b> prazo para o inquérito.</li><li>Os que ainda não foram condenados ficam separados dos condenados e têm tratamento diferente. Só circunstâncias excepcionais afastam a separação.</li></ul><p><b>Julgamento (Art. 14)</b></p><ul><li>Todos são <b>iguais</b> perante os tribunais.</li><li>O julgamento é público, em regra. A imprensa e o público podem ser excluídos de <b>parte ou de todo</b> o julgamento.</li><li>A sentença é <b>pública</b>. As exceções são o interesse de menores, as questões matrimoniais e a tutela de menores.</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "PIDCP: Comitê de Direitos Humanos"
+     },
+     "confere": "982:jxmv71",
+     "html": "<p><b>O que o PIDCP criou</b></p><ul><li>Ele criou o <b>Comitê de Direitos Humanos</b> e a <b>Comissão de Conciliação ad hoc</b>.</li><li>Ele <b>não</b> criou Comitê Interamericano, Tribunal Penal Interamericano nem Corte Internacional de Direitos Humanos.</li></ul><p><b>Comitê de Direitos Humanos</b></p><ul><li>Ele tem <b>18 membros</b>, que são nacionais dos Estados Partes e atuam em <b>nome próprio</b>, não em nome do país.</li><li>Os membros devem ter elevada reputação moral e competência em direitos humanos. É considerado útil que alguns tenham experiência jurídica.</li><li>A eleição é por <b>votação secreta</b>.</li><li>Cada Estado indica <b>duas</b> pessoas, nacionais suas. A mesma pessoa pode ser indicada <b>mais de uma vez</b>.</li><li>Ele estuda os relatórios dos Estados e <b>envia</b> a eles o seu próprio relatório.</li></ul><p><b>Comissão de Conciliação ad hoc</b></p><ul><li>Ela tem <b>5 membros</b> e é criada para um caso específico, com o <b>consentimento</b> dos Estados interessados.</li><li>Ela oferece ajuda (bons ofícios) para uma solução amistosa.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Comitê tem 27 membros.</span> <b class=\"ok\">Certo:</b> Ele tem <b>18</b>. <span class=\"fund\">Art. 28 (1) do PIDCP</span></li><li><span class=\"err\">A votação é aberta.</span> <b class=\"ok\">Certo:</b> Ela é <b>secreta</b>. <span class=\"fund\">Art. 29 (1) do PIDCP</span></li><li><span class=\"err\">Cada Estado indica três pessoas.</span> <b class=\"ok\">Certo:</b> Ele indica <b>duas</b>. <span class=\"fund\">Art. 29 (2) do PIDCP</span></li><li><span class=\"err\">A mesma pessoa só pode ser indicada uma vez.</span> <b class=\"ok\">Certo:</b> Ela pode ser indicada <b>mais de uma vez</b>. <span class=\"fund\">Art. 29 (3) do PIDCP</span></li><li><span class=\"err\">O Comitê de Direitos Humanos é do PIDESC.</span> <b class=\"ok\">Certo:</b> Ele é do <b>PIDCP</b>. <span class=\"fund\">Art. 28 do PIDCP</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "PIDESC: igualdade e sistema de relatórios"
+     },
+     "confere": "864:8k07p2",
+     "html": "<p>PIDESC é o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais.</p><ul><li>O homem e a mulher têm <b>igualdade</b> no gozo dos direitos econômicos, sociais e culturais. Essa regra é do <b>PIDESC</b>, não do PIDCP (Art. 3º).</li></ul><p><b>Relatórios dos Estados</b></p><ul><li>O Estado envia o relatório ao <b>Secretário-Geral da ONU</b>. Ele manda cópias ao <b>Conselho Econômico e Social</b>, que as examina (Art. 16).</li><li>O relatório <b>poderá</b> indicar as dificuldades que atrapalham o cumprimento do Pacto (Art. 17).</li><li>O Conselho <b>poderá</b> mandar os relatórios à Comissão de Direitos Humanos, para estudo e recomendação geral ou para informação (Art. 19).</li><li>O texto do Pacto <b>não prevê</b> um comitê próprio.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os relatórios vão ao Secretário-Geral da OEA.</span> <b class=\"ok\">Certo:</b> Eles vão ao Secretário-Geral da <b>ONU</b>. <span class=\"fund\">Art. 16 (2) do PIDESC</span></li><li><span class=\"err\">Os relatórios vão direto à Assembleia-Geral ou ao Conselho Econômico e Social.</span> <b class=\"ok\">Certo:</b> Eles passam pelo <b>Secretário-Geral</b>, que envia cópias ao Conselho. <span class=\"fund\">Art. 16 (2) do PIDESC</span></li><li><span class=\"err\">Os relatórios são examinados sem envio de cópias.</span> <b class=\"ok\">Certo:</b> As <b>cópias</b> vão ao Conselho Econômico e Social. <span class=\"fund\">Art. 16 (2) do PIDESC</span></li><li><span class=\"err\">Os relatórios \"deverão\" indicar dificuldades.</span> <b class=\"ok\">Certo:</b> Eles <b>poderão</b> indicar. <span class=\"fund\">Art. 17 (2) do PIDESC</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Natureza, sede e território de atuação do Tribunal"
+     },
+     "confere": "732:uo60zu",
+     "html": "<ul><li>O Tribunal é <b>permanente</b> e <b>independente</b> e tem personalidade jurídica internacional.</li><li>Ele <b>não faz parte da ONU</b>. Só coopera com ela.</li><li>A sede fica em <b>Haia</b>, nos Países Baixos. Ele pode funcionar em <b>outro local</b> quando entender conveniente.</li><li>Ele atua em qualquer Estado Parte. Em outro Estado, ele só atua por <b>acordo especial</b>.</li><li>Ele é <b>complementar</b>. Só julga se o Estado não tiver <b>vontade ou capacidade</b> de julgar.</li></ul><p><b>Juízes e penas</b></p><ul><li>Ele tem <b>18 juízes</b>, com mandato de <b>9 anos</b>.</li><li>A pena de prisão é de até <b>30 anos</b>.</li><li>A <b>prisão perpétua</b> cabe se for justificada pela gravidade do fato e pelas condições pessoais do condenado.</li><li>O Estatuto <b>não prevê</b> pena de morte.</li></ul><p class=\"obs\"><b>Cuidado.</b> Roma é o nome do tratado. A sede fica em Haia.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Tribunal não possui personalidade jurídica internacional.</span> <b class=\"ok\">Certo:</b> Ele <b>possui</b> personalidade jurídica internacional. <span class=\"fund\">Art. 4 (1) do Estatuto de Roma</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Crimes da competência do Tribunal"
+     },
+     "confere": "963:2pt3ed",
+     "html": "<p>São só <b>quatro</b> crimes, os mais graves para a comunidade internacional, e todos são <b>imprescritíveis</b>.</p><ul><li><b>G</b>enocídio.</li><li>Crimes contra a <b>Hu</b>manidade.</li><li>Crimes de <b>G</b>uerra.</li><li>Crime de <b>A</b>gressão.</li></ul><p class=\"obs\"><b>Macete.</b> GHUGA.</p><p class=\"obs\"><b>Agressão.</b> O texto original do Estatuto deixou a definição desse crime para depois. Ela foi aprovada em 2010, e o Tribunal pode julgá-lo desde 17/07/2018.</p><p><b>Como separar genocídio de crime contra a humanidade</b></p><ul><li><b class=\"pista\">Genocídio:</b> há <b>intenção de destruir</b>, no todo ou em parte, um grupo nacional, étnico, racial ou religioso.</li><li><b class=\"pista\">Crime contra a humanidade:</b> são atos desumanos em ataque generalizado ou sistemático contra a <b>população civil</b>. Não precisa haver a intenção de destruir um grupo.</li></ul><p class=\"obs\"><b>Exemplo.</b> Presidente que se recusa a enfrentar uma pandemia, com muitas mortes evitáveis e vulneráveis mais atingidos, responde por crime contra a humanidade. Falta a intenção de destruir um grupo.</p><p class=\"obs\"><b>Na banca.</b> Ficam fora do rol o tráfico de drogas, o tráfico de pessoas, o terrorismo, o bioterrorismo e os crimes contra o sistema financeiro internacional.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">São da competência do Tribunal, exclusivamente, os crimes contra a humanidade, o crime de genocídio e os crimes de guerra.</span> <b class=\"ok\">Certo:</b> Falta o crime de <b>agressão</b>. <span class=\"fund\">Art. 5 do Estatuto de Roma</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Aplicação no tempo, coisa julgada"
+     },
+     "confere": "1384:574zji",
+     "html": "<p><b>Aplicação no tempo</b></p><ul><li>O Tribunal só julga crimes cometidos <b>depois da entrada em vigor</b> do Estatuto.</li><li>Se um Estado adere mais tarde, só são julgados os crimes posteriores à vigência <b>para ele</b>. O Estado pode declarar que aceita a competência antes disso (Art. 12, § 3º).</li><li>Se o direito muda antes da sentença definitiva, aplica-se o <b>mais favorável</b> à pessoa.</li></ul><p><b>Coisa julgada (ne bis in idem)</b></p><ul><li>Quem o Tribunal já condenou ou absolveu <b>não é julgado de novo</b> por ele pelos mesmos atos, <b>salvo se o Estatuto dispuser o contrário</b>.</li><li>Outro tribunal também não pode julgar a pessoa pelo crime que ele já decidiu.</li></ul><p><b>Quem responde</b></p><ul><li>As <b>pessoas físicas</b> respondem <b>individualmente</b>. O Tribunal não julga Estados.</li><li>Quem tinha <b>menos de 18 anos</b> na data do crime <b>não</b> é julgado por ele.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O Tribunal terá competência relativamente aos crimes cometidos antes e após a entrada em vigor do Estatuto de Roma, desde que manifestada expressamente a concordância do Estado-Parte.</span> <b class=\"ok\">Certo:</b> Ele só julga os crimes cometidos <b>após</b> a entrada em vigor. <span class=\"fund\">Art. 11 do Estatuto de Roma</span></li><li><span class=\"err\">Uma pessoa poderá ser considerada criminalmente responsável por uma conduta anterior à entrada em vigor do Estatuto.</span> <b class=\"ok\">Certo:</b> <b>Ninguém</b> responde por conduta anterior. <span class=\"fund\">Art. 24 (1) do Estatuto de Roma</span></li><li><span class=\"err\">Se o direito aplicável for modificado antes ou depois de proferida sentença definitiva, aplicar-se-á sempre a nova regra.</span> <b class=\"ok\">Certo:</b> Vale a mudança <b>antes</b> da sentença definitiva, e aplica-se o direito <b>mais favorável</b>. <span class=\"fund\">Art. 24 (2) do Estatuto de Roma</span></li><li><span class=\"err\">O Tribunal não será competente para julgar as pessoas físicas que praticarem crimes previstos no Estatuto.</span> <b class=\"ok\">Certo:</b> Ele julga <b>pessoas físicas</b>, que respondem individualmente. <span class=\"fund\">Art. 25 (1) do Estatuto de Roma</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Petições à Comissão Interamericana"
+     },
+     "confere": "145:gp341n",
+     "html": "<ul><li>Pode apresentar petição <b>qualquer pessoa, grupo de pessoas ou entidade não governamental</b> reconhecida em um Estado-membro.</li><li>A vítima <b>não leva</b> o caso diretamente à Corte. Quem leva é a <b>Comissão</b>, depois de terminar a sua atuação, ou um Estado-parte (CADH, Art. 61).</li></ul>"
+    },
+    {
+     "tipo": "trocar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Protocolo de São Salvador"
+     },
+     "confere": "258:jms2j2",
+     "html": "<ul><li>O direito de greve e o de sindicalização só podem ser restringidos por <b>lei</b>.</li><li>Os membros das <b>forças armadas</b> e da <b>polícia</b> e os trabalhadores de <b>serviços essenciais</b> se sujeitam aos limites da lei.</li><li>O menor de 18 anos não pode fazer trabalho <b>noturno, insalubre ou perigoso</b>.</li><li>O Estado não pode restringir direito que já garante, alegando que o Protocolo o prevê em <b>menor grau</b>.</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-da": [
