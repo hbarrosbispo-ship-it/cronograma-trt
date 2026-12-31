@@ -20880,6 +20880,48 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DA Lei 11.416 tabela FC e CJ",
+   "titulo": "DA Lei 11.416: tabela nova de função comissionada x cargo em comissão, trocas da banca e contagem por questões distintas (10)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Funções comissionadas e cargos em comissão (Art. 5"
+     },
+     "confere": "328:jg3qju",
+     "html": "<table class=\"esq\"><tbody><tr><td></td><td>Função comissionada (FC)</td><td>Cargo em comissão (CJ)</td></tr><tr><td>Quem pode ocupar</td><td>Só quem já é <b>concursado</b>: servidor efetivo ou, nas vagas restantes, titular de emprego público</td><td>Servidor efetivo ou pessoa <b>sem vínculo</b>, respeitado o mínimo de efetivos</td></tr><tr><td>Vínculo com o órgão</td><td>O servidor continua no cargo efetivo e recebe <b>atribuições a mais</b></td><td>É uma <b>posição própria</b> na estrutura. O efetivo que a ocupa costuma se afastar por um tempo das funções do cargo de origem</td></tr><tr><td>Reserva mínima</td><td><b>80%</b> para as carreiras do Poder Judiciário da União</td><td><b>50%</b> para efetivos do quadro do próprio órgão</td></tr><tr><td>Vagas restantes</td><td>Servidor <b>efetivo</b> de outra carreira ou titular de <b>emprego público</b></td><td>A lei não limita a efetivos</td></tr><tr><td>Formação superior</td><td><b>Preferencial</b>, nas FC gerenciais</td><td><b>Exigida</b>, ressalvadas as situações constituídas</td></tr><tr><td>Remuneração</td><td>Em regra, é uma gratificação <b>somada</b> ao vencimento do cargo efetivo</td><td>Tem <b>valor próprio</b>. O efetivo pode optar pela remuneração do cargo efetivo mais <b>65%</b> do valor do cargo em comissão</td></tr><tr><td>Entrada e saída</td><td><b>Designação</b> e <b>dispensa</b> livres, sem estabilidade na função</td><td><b>Nomeação</b> e <b>exoneração</b> livres (ad nutum), sem caráter de punição</td></tr><tr><td>Níveis</td><td>FC-1 a FC-6</td><td>CJ-1 a CJ-4</td></tr></tbody></table><p class=\"obs\"><b>Cuidado.</b> Pela Constituição Federal, a função de confiança é exclusiva de servidor efetivo (Art. 37, V). A Lei 11.416/2006 também admite o titular de emprego público nas FC que sobram da reserva de 80% (Art. 5º, § 1º).</p>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Funções comissionadas e cargos em comissão (Art. 5"
+     },
+     "confere": "547:29hrw3",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">As FC restantes podem ir para pessoas não concursadas.</span> <b class=\"ok\">Certo:</b> Só para <b>efetivos</b> de outras carreiras ou titulares de <b>emprego público</b>. <span class=\"fund\">Art. 5º, § 1º, da Lei 11.416/2006</span></li><li><span class=\"err\">As FC restantes são só para servidores de outros órgãos do Judiciário.</span> <b class=\"ok\">Certo:</b> Podem ser de <b>qualquer</b> carreira efetiva ou emprego público. <span class=\"fund\">Art. 5º, § 1º, da Lei 11.416/2006</span></li><li><span class=\"err\">Pelo menos 70% dos cargos em comissão são de servidores efetivos do quadro.</span> <b class=\"ok\">Certo:</b> São <b>50%</b>. <span class=\"fund\">Art. 5º, § 7º, da Lei 11.416/2006</span></li><li><span class=\"err\">A FC gerencial só pode ser exercida por quem tem curso superior.</span> <b class=\"ok\">Certo:</b> O curso superior é <b>preferencial</b>. Exigido, só no cargo em comissão. <span class=\"fund\">Art. 5º, §§ 2º e 8º, da Lei 11.416/2006</span></li><li><span class=\"err\">As funções comissionadas são exercidas apenas por servidores das carreiras do Poder Judiciário da União.</span> <b class=\"ok\">Certo:</b> Essas carreiras têm <b>no mínimo 80%</b> das funções, e não todas. <span class=\"fund\">Art. 5º, § 1º, da Lei 11.416/2006</span></li><li><span class=\"err\">A autoridade escolhe livremente os critérios para o exercício da FC não gerencial.</span> <b class=\"ok\">Certo:</b> Os critérios são fixados em <b>regulamento</b>. <span class=\"fund\">Art. 5º, § 6º, da Lei 11.416/2006</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Carreiras, áreas de atividade e atribuições"
+     },
+     "confere": "445:1ypgq8c",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O técnico judiciário executa atividades básicas de apoio operacional.</span> <b class=\"ok\">Certo:</b> Essas são do <b>auxiliar</b>. O técnico dá suporte técnico e administrativo. <span class=\"fund\">Art. 4º, II e III, da Lei 11.416/2006</span></li><li><span class=\"err\">A área administrativa exige registro no órgão fiscalizador da profissão.</span> <b class=\"ok\">Certo:</b> Essa é a área de <b>apoio especializado</b>. <span class=\"fund\">Art. 3º, II, da Lei 11.416/2006</span></li><li><span class=\"err\">As carreiras são analista administrativo, técnico judiciário e auxiliar administrativo.</span> <b class=\"ok\">Certo:</b> São analista, técnico e auxiliar <b>judiciário</b>. <span class=\"fund\">Art. 2º da Lei 11.416/2006</span></li><li><span class=\"err\">A área de apoio especializado exige nível superior de escolaridade.</span> <b class=\"ok\">Certo:</b> Ela exige <b>registro no órgão fiscalizador</b> da profissão ou domínio de <b>habilidades específicas</b>. <span class=\"fund\">Art. 3º, II, da Lei 11.416/2006</span></li></ul></div>"
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Carreiras dos servidores do Poder Judiciário da União"
+     },
+     "soma": 10
+    }
+   ]
   }
  ],
  "tudao-dco": [
