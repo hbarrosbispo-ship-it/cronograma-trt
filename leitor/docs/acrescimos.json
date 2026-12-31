@@ -2530,6 +2530,77 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPT contagem por questoes distintas",
+   "titulo": "DPT: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Competência material da Justiça do Trabalho (CF, Art. 114)"
+     },
+     "soma": 11
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Ministério Público do Trabalho (LC 75/1993, Arts. 83 a 112)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Atos processuais"
+     },
+     "soma": 18
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Reclamação trabalhista: petição inicial, audiência, defesa e provas (CLT, Arts. 840 a 850)"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Procedimentos trabalhistas (CLT, Arts. 616, 853 e 855-B a 855-E)"
+     },
+     "soma": 20
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Homologação de acordo extrajudicial, jurisdição voluntária (CLT, Arts. 855-B a 855-E)"
+     },
+     "soma": 9
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Liquidação e execução trabalhista (CLT, Arts. 876 a 892)"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Recursos trabalhistas (CLT, Arts. 893 a 899, e jurisprudência do TST)"
+     },
+     "soma": 55
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -8245,6 +8316,293 @@
      "html": "<p class=\"obs\"><b>Na banca.</b> A questão pode explorar a diferença entre a Lei de Mediação e o CPC. Pela Lei 13.140, o mediador judicial não depende da aceitação prévia das partes (art. 25). Pelo CPC, as partes podem escolher, de comum acordo, o conciliador, o mediador ou a câmara privada (art. 168). Veja qual das duas leis o enunciado manda considerar.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DPC contagem por questoes distintas",
+   "titulo": "DPC: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Princípios e normas fundamentais do processo civil"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Competência (CPC, Arts. 42 a 66)"
+     },
+     "soma": 16
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Competência interna: fixação e foros"
+     },
+     "soma": 10
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conexão, continência e prevenção"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Modificação da competência e incompetência"
+     },
+     "soma": 8
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Sujeitos do processo"
+     },
+     "soma": 34
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Capacidade processual e representação em juízo (CPC, Arts. 72 a 76)"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Despesas, honorários e gratuidade da justiça (CPC, Arts. 83 a 98)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Intervenção de terceiros (CPC, Arts. 119 a 138)"
+     },
+     "soma": 11
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Responsabilidade, impedimento e suspeição do juiz (CPC, Arts. 140 a 148)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ministério Público, Advocacia Pública e Defensoria (CPC, Arts. 178 a 186)"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Atos processuais (CPC, Arts. 188 a 293)"
+     },
+     "soma": 17
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos processuais (CPC, Arts. 218 a 225)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Citação (CPC, Arts. 238 a 259)"
+     },
+     "soma": 8
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Tutela provisória (CPC, Arts. 294 a 311)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Formação, suspensão e extinção do processo (CPC, Arts. 312 a 317)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Suspensão do processo (CPC, Arts. 313 a 315)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Procedimento comum (CPC, Arts. 318 a 512)"
+     },
+     "soma": 30
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contestação"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Julgamento conforme o estado do processo"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Provas"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sentença e coisa julgada"
+     },
+     "soma": 9
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Liquidação e cumprimento de sentença (CPC, Arts. 509 a 538)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Disposições gerais do cumprimento de sentença"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cumprimento definitivo da obrigação de pagar quantia certa"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Procedimentos especiais"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ações possessórias"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos de terceiro: regras gerais (CPC, Arts. 674 a 678)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ação monitória"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Execução (CPC, Arts. 771 a 925)"
+     },
+     "soma": 33
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Execução por quantia certa (CPC, Arts. 824 a 909)"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Juizados Especiais Cíveis"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Ação Civil Pública (Lei 7.347/1985)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Mandado de Segurança (Lei 12.016/2009)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Mediação (Lei 13.140/2015)"
+     },
+     "soma": 7
+    }
+   ]
   }
  ],
  "tudao-dci": [
@@ -11712,6 +12070,205 @@
       "texto": "Direito das sucessões"
      },
      "html": "<h3 data-inc=\"2\">Direito de representação: netos no lugar do filho que já morreu (CC, Arts. 1.833, 1.835 e 1.851 a 1.855)</h3><ul><li>Entre os descendentes, o grau mais próximo exclui o mais remoto. A exceção é o <b>direito de representação</b>.</li><li>Na representação, os filhos do herdeiro que morreu antes ocupam o lugar dele e recebem <b>só o que ele receberia</b> se estivesse vivo.</li><li>O quinhão do representado é dividido <b>por igual</b> entre os representantes.</li><li>A representação ocorre na linha <b>descendente</b> e nunca na ascendente. Entre colaterais, só os filhos de irmãos do falecido representam, quando concorrem com irmãos dele.</li></ul><p><b>Por cabeça ou por estirpe</b></p><ul><li><b class=\"pista\">Por cabeça:</b> os herdeiros estão no mesmo grau e cada um herda por direito próprio.</li><li><b class=\"pista\">Por estirpe:</b> os herdeiros estão em graus diferentes, e os mais distantes herdam por representação.</li></ul><p class=\"obs\"><b>Exemplo.</b> O avô viúvo teve quatro filhos, e uma filha morreu antes dele, deixando dois filhos. Cada quinhão é de 25%. Os dois netos dividem os 25% da mãe, e cada um recebe 12,5%.</p><p class=\"obs\"><b>Cuidado.</b> Se todos os filhos já tiverem morrido, os netos estão no mesmo grau e herdam por cabeça, e não por estirpe.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Os netos não têm direito à herança do avô quando há filhos vivos dele.</span> <b class=\"ok\">Certo:</b> Os netos herdam por <b>representação</b> do pai ou da mãe que morreu antes. <span class=\"fund\">Arts. 1.833 e 1.851 do CC</span></li><li><span class=\"err\">Os netos cujo pai já morreu herdam por cabeça, em partes iguais com os tios.</span> <b class=\"ok\">Certo:</b> Eles herdam <b>por estirpe</b> e dividem entre si apenas o quinhão do pai. <span class=\"fund\">Arts. 1.835, 1.854 e 1.855 do CC</span></li></ul></div><h3>Testamento (CC, Arts. 1.857 a 1.975)</h3><h4 data-inc=\"3\">Quem pode testar e o que o testamento pode conter (CC, Arts. 1.789 e 1.857 a 1.861)</h4><ul><li>O testamento é ato <b>personalíssimo</b> e pode ser mudado a qualquer tempo.</li><li>Podem testar os <b>maiores de 16 anos</b> que tenham pleno discernimento no momento do ato.</li><li>A capacidade é verificada <b>na data do testamento</b>. Ficar incapaz depois não o invalida, e adquirir capacidade depois não valida o que foi feito por incapaz.</li><li>O testamento pode tratar <b>só de assunto não patrimonial</b>, e essas disposições são válidas.</li><li>Se houver herdeiros necessários, o testador só pode dispor da <b>metade</b> da herança. A legítima deles não pode ser incluída no testamento.</li></ul><p class=\"obs\"><b>Na banca.</b> A FCC já considerou errada a frase \"a herança não pode ser disposta integralmente por testamento quando existirem herdeiros necessários\" (Q1969745). Ela aplicou o Art. 1.857, que fala em dispor da totalidade dos bens. A questão recebeu muitos recursos e foi mantida, porque outra alternativa era a cópia da lei.</p><p class=\"obs\"><b>Divergência.</b> O STJ admite que o testamento trate também da legítima, desde que não reduza a parte dos herdeiros necessários. Na FCC, siga a letra da lei.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O testamento é ato personalíssimo e irrevogável.</span> <b class=\"ok\">Certo:</b> Ele é personalíssimo, mas pode ser <b>mudado a qualquer tempo</b>. <span class=\"fund\">Art. 1.858 do CC</span></li><li><span class=\"err\">Não podem testar os menores de dezoito anos.</span> <b class=\"ok\">Certo:</b> Podem testar os <b>maiores de 16 anos</b>. <span class=\"fund\">Art. 1.860, parágrafo único, do CC</span></li><li><span class=\"err\">A incapacidade superveniente do testador invalida o testamento.</span> <b class=\"ok\">Certo:</b> A incapacidade que surge depois <b>não invalida</b> o testamento. <span class=\"fund\">Art. 1.861 do CC</span></li><li><span class=\"err\">A legítima dos herdeiros necessários pode ser incluída no testamento.</span> <b class=\"ok\">Certo:</b> A legítima <b>não pode</b> ser incluída. <span class=\"fund\">Art. 1.857, § 1º, do CC</span></li></ul></div><h4 data-inc=\"1\">Formas de testamento: ordinários e especiais (CC, Arts. 1.862, 1.876 e 1.886)</h4><table class=\"esq\"><tbody><tr><td>Ordinário</td><td>Quem escreve</td><td>Testemunhas</td></tr><tr><td>Público</td><td>O tabelião, conforme as declarações do testador</td><td>2</td></tr><tr><td>Cerrado</td><td>O testador ou outra pessoa a seu pedido, com aprovação do tabelião e em sigilo</td><td>2</td></tr><tr><td>Particular</td><td>O próprio testador, à mão ou por processo mecânico</td><td><b>3, no mínimo</b></td></tr></tbody></table><ul><li>O testamento particular escrito à mão deve ser <b>lido e assinado</b> por quem o escreveu, na presença de pelo menos três testemunhas, que também o assinam.</li><li>Se for feito por processo mecânico, o testamento particular não pode ter rasuras nem espaços em branco.</li></ul><p><b>Testamentos especiais</b></p><ul><li>A lei só admite três: <b>marítimo</b>, <b>aeronáutico</b> e <b>militar</b>.</li><li>O marítimo é feito a bordo de navio nacional, perante o comandante e duas testemunhas.</li><li>O militar é feito por quem está a serviço das Forças Armadas em campanha e não pode testar pela forma ordinária. Exige duas testemunhas, ou três se o testador não puder assinar.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O testamento escrito de próprio punho, lido e assinado na presença de três testemunhas é o testamento cerrado.</span> <b class=\"ok\">Certo:</b> Esse é o testamento <b>particular</b>. O cerrado é aprovado pelo tabelião diante de duas testemunhas. <span class=\"fund\">Arts. 1.862 e 1.876, § 1º, do CC</span></li></ul></div><h4 data-inc=\"1\">Revogação e rompimento do testamento (CC, Arts. 1.970 a 1.975)</h4><p><b>Revogação</b></p><ul><li>A revogação pode ser <b>total ou parcial</b>. Se for parcial, o testamento anterior continua valendo no que não contrariar o novo.</li><li>O testamento novo sem cláusula expressa de revogação também mantém o anterior no que não for contrário.</li><li>O testamento cerrado é considerado <b>revogado</b> quando o testador o abre ou rasga, ou quando isso é feito com o consentimento dele.</li></ul><p><b>Rompimento</b></p><ul><li>O testamento <b>se rompe</b> quando o testador não sabia que existiam outros herdeiros necessários.</li><li>Ele <b>não se rompe</b> quando o testador sabia desses herdeiros, dispôs só da sua metade e não os contemplou nela.</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DCI contagem por questoes distintas",
+   "titulo": "DCI: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Lei de Introdução às Normas do Direito Brasileiro (LINDB, DL 4.657/1942)"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Decisões no direito público (LINDB, Arts. 20 a 24)"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Pessoas"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Personalidade e capacidade da pessoa natural (CC, Arts. 1º a 5º)"
+     },
+     "soma": 8
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos da personalidade (CC, Arts. 11 a 19)"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Bens (CC, Arts. 79 a 103)"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Fatos jurídicos, negócio jurídico e atos ilícitos (CC, Arts. 104 a 188)"
+     },
+     "soma": 20
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Negócio jurídico: validade, forma e interpretação (CC, Arts. 104 a 114)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Prescrição e decadência (CC, Arts. 189 a 211)"
+     },
+     "soma": 11
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Obrigações (CC, Arts. 233 a 420)"
+     },
+     "soma": 20
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Contratos (CC, Arts. 421 a 853)"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contratos em geral (CC, Arts. 421 a 480)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Compra e venda (CC, Arts. 481 a 532)"
+     },
+     "soma": 9
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Responsabilidade civil (CC, Arts. 927 a 954)"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direito de Empresa (CC, Arts. 966 e seguintes)"
+     },
+     "soma": 30
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sociedade limitada (CC, Arts. 1.052 a 1.087)"
+     },
+     "soma": 13
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direitos reais"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Garantias reais: penhor, hipoteca e anticrese (CC, Arts. 1.419 a 1.510)"
+     },
+     "soma": 10
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direito de família"
+     },
+     "soma": 22
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Casamento (CC, Arts. 1.517 a 1.566)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime de bens no casamento (CC, Arts. 1.639 a 1.656)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Bem de família: legal (Lei 8.009/1990) e convencional (CC, Arts. 1.711 a 1.722)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direito das sucessões"
+     },
+     "soma": 15
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Testamento (CC, Arts. 1.857 a 1.975)"
+     },
+     "soma": 4
     }
    ]
   }
@@ -15413,6 +15970,173 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DT contagem por questoes distintas",
+   "titulo": "DT: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Princípios do Direito do Trabalho"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Princípios e fontes subsidiárias do processo do trabalho"
+     },
+     "soma": 9
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Empregador: grupo econômico, sucessão e sócio retirante"
+     },
+     "soma": 31
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Contrato individual de trabalho"
+     },
+     "soma": 50
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Remuneração e salário (CLT, Arts. 457 a 467)"
+     },
+     "soma": 20
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Terceirização de serviços (Lei 6.019/1974)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Trabalho temporário (Lei 6.019/1974)"
+     },
+     "soma": 6
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Trabalho avulso na movimentação de mercadorias (Lei 12.023/2009)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Extinção do contrato de trabalho"
+     },
+     "soma": 25
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "FGTS (Lei 8.036/1990)"
+     },
+     "soma": 17
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Adicionais"
+     },
+     "soma": 22
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Férias (CLT, Arts. 129 a 145)"
+     },
+     "soma": 15
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Dano moral ou extrapatrimonial (CLT, Arts. 223-A a 223-G)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Duração do trabalho (CLT, Arts. 4º e 58 a 75; Lei 605/1949)"
+     },
+     "soma": 39
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Proteção do trabalho da mulher (CLT, Arts. 372 a 400; Lei 14.457/2022)"
+     },
+     "soma": 11
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Proteção do trabalho do menor (CLT, Arts. 402 a 441)"
+     },
+     "soma": 2
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Prescrição"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Estabilidade"
+     },
+     "soma": 28
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Liberdade sindical (Conv. 87 da OIT; CF, Art. 8º)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Negociado sobre o legislado (CLT, Arts. 611-A e 611-B)"
+     },
+     "soma": 17
+    }
+   ]
   }
  ],
  "tudao-dh": [
@@ -15890,6 +16614,45 @@
        "Art. 25 (1) do Estatuto de Roma"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DH contagem por questoes distintas",
+   "titulo": "DH: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Teoria geral dos direitos humanos"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direitos humanos no ordenamento brasileiro"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Sistema global de proteção (ONU)"
+     },
+     "soma": 14
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Tribunal Penal Internacional (Estatuto de Roma, Dec. 4.388/2002)"
+     },
+     "soma": 6
     }
    ]
   }
@@ -22756,6 +23519,269 @@
      "html": "<ul><li>Para fins de remoção, o quadro é a estrutura de <b>cada Justiça Especializada</b>.</li><li>A remoção é possível dentro da Justiça Federal, do Trabalho, Eleitoral e Militar.</li><li>Cada órgão fixa a lotação em <b>ato próprio</b>.</li><li>O órgão pode transformar FC em outras FC, e cargos em comissão em outros cargos, <b>sem aumento de despesa</b>.</li><li>O órgão <b>não pode</b> transformar função em cargo, nem cargo em função.</li></ul><p class=\"obs\"><b>Exemplo.</b> Extinguir FC vagas e usar o valor para elevar outras FC é transformação permitida.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">O órgão pode transformar função comissionada em cargo em comissão, sem aumento de despesa.</span> <b class=\"ok\">Certo:</b> Ele <b>não pode</b> transformar função em cargo nem o contrário. <span class=\"fund\">Art. 24, parágrafo único, da Lei 11.416/2006</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DA contagem por questoes distintas",
+   "titulo": "DA: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Princípios da Administração Pública"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Organização da Administração Pública (CF, Arts. 37, 84 e 88)"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Órgãos públicos"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Entidades da administração indireta"
+     },
+     "soma": 18
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Terceiro setor"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Estatuto dos servidores públicos federais (Lei 8.112/1990)"
+     },
+     "soma": 65
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Provimento e vacância do cargo"
+     },
+     "soma": 27
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos e vantagens"
+     },
+     "soma": 17
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Regime disciplinar"
+     },
+     "soma": 16
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Sindicância e processo administrativo disciplinar"
+     },
+     "soma": 9
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Atos administrativos"
+     },
+     "soma": 24
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Anulação, revogação e convalidação"
+     },
+     "soma": 19
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Decadência e proteção da confiança na anulação"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Poderes administrativos"
+     },
+     "soma": 16
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Poder de polícia"
+     },
+     "soma": 10
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Responsabilidade civil do Estado (CF, Art. 37, § 6º)"
+     },
+     "soma": 13
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Controle da Administração Pública (CF, Arts. 49, 70 e 71)"
+     },
+     "soma": 14
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Bens públicos (CC, Arts. 98 a 103)"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Intervenção do Estado na propriedade"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Serviços públicos"
+     },
+     "soma": 44
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Concessão comum: regras do contrato (Lei 8.987/1995)"
+     },
+     "soma": 11
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Parcerias público-privadas (Lei 11.079/2004)"
+     },
+     "soma": 17
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Licitações (Lei 14.133/2021)"
+     },
+     "soma": 63
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Modalidades de licitação e critérios de julgamento"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Contratação direta: sem licitação"
+     },
+     "soma": 13
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Contratos administrativos (Lei 14.133/2021)"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Improbidade administrativa (Lei 8.429/1992)"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Os três tipos de ato de improbidade (Arts. 9º, 10 e 11)"
+     },
+     "soma": 10
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Abuso de autoridade (Lei 13.869/2019)"
+     },
+     "soma": 16
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Acesso à informação (Lei 12.527/2011)"
+     },
+     "soma": 20
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Processo administrativo federal (Lei 9.784/1999)"
+     },
+     "soma": 30
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Administração Pública: gestão, qualidade e processos"
+     },
+     "soma": 33
+    }
+   ]
   }
  ],
  "tudao-dco": [
@@ -26928,6 +27954,205 @@
      "html": "<p><b>Regime geral</b></p><ul><li>O regime geral cobre, entre outros, a <b>incapacidade</b> temporária ou permanente, a idade avançada, a <b>maternidade</b>, o <b>desemprego involuntário</b> e a morte.</li><li>Ele deve manter o equilíbrio financeiro e atuarial.</li><li>Em regra, é proibido adotar critérios diferenciados para conceder benefícios. A lei complementar pode prevê-los para a pessoa com deficiência e para quem trabalha exposto a agentes nocivos.</li></ul><p><b>Previdência complementar</b></p><ul><li>A previdência complementar é <b>privada, autônoma e facultativa</b>.</li><li>Ela se baseia na formação de <b>reservas</b> e é regulada por <b>lei complementar</b>.</li></ul><p class=\"obs\"><b>Termos antigos.</b> A banca ainda escreveu \"doença\" e \"invalidez\". Desde a EC 103/2019, o texto fala em incapacidade.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A adesão à previdência complementar é automática.</span> <b class=\"ok\">Certo:</b> A adesão é <b>facultativa</b>. <span class=\"fund\">Art. 202, caput, da CF</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-DCO contagem por questoes distintas",
+   "titulo": "DCO: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Princípios fundamentais (Título I da CF)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direitos e garantias fundamentais (Título II da CF)"
+     },
+     "soma": 81
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos e deveres individuais e coletivos (Art. 5º)"
+     },
+     "soma": 26
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos sociais (Arts. 6º a 11)"
+     },
+     "soma": 17
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Nacionalidade (Art. 12)"
+     },
+     "soma": 19
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Direitos políticos (Arts. 14 a 16)"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Organização do Estado (Título III da CF)"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Repartição de competências: exclusiva, privativa, comum e concorrente (Arts. 21 a 24)"
+     },
+     "soma": 19
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Administração pública (Arts. 37 a 41)"
+     },
+     "soma": 15
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Disposições gerais da Administração pública: concurso, cargos, remuneração, acumulação e improbidade (Art. 37)"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Servidores públicos: remuneração, vantagens e devolução de valores (Art. 39; Temas 531 e 1009 do STJ)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Poder Legislativo (Título IV, Capítulo I da CF)"
+     },
+     "soma": 16
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Atribuições do Congresso Nacional, da Câmara e do Senado (Arts. 48, 49, 51 e 52)"
+     },
+     "soma": 3
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Processo legislativo (Arts. 59 a 69)"
+     },
+     "soma": 14
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Poder Executivo (Título IV, Capítulo II da CF)"
+     },
+     "soma": 10
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Responsabilidade do Presidente da República (Arts. 85 e 86)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Poder Judiciário (Título IV, Capítulo III da CF)"
+     },
+     "soma": 42
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Competências do STF e do STJ (Arts. 102 e 105)"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Justiça do Trabalho (Arts. 111 a 116)"
+     },
+     "soma": 21
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Funções essenciais à Justiça (Título IV, Capítulo IV da CF)"
+     },
+     "soma": 14
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Ministério Público (Arts. 127 a 130-A)"
+     },
+     "soma": 12
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Controle de constitucionalidade (Arts. 102 e 103 da CF; Leis 9.868/1999 e 9.882/1999)"
+     },
+     "soma": 9
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Legitimados para ADI, ADC, ADO e ADPF (Art. 103)"
+     },
+     "soma": 8
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Efeitos das decisões em ADI e ADC (Art. 102, § 2º; Lei 9.868/1999, arts. 21 e 24)"
+     },
+     "soma": 2
+    }
+   ]
   }
  ],
  "tudao-port": [
@@ -30009,6 +31234,29 @@
      "html": "<h3>Por que, por quê, porque e porquê</h3><p>Troque a expressão por outra e veja qual cabe.</p><ul><li><b class=\"pista\">Por que, separado e sem acento:</b> cabe \"por qual motivo\" ou \"pelo qual\". Pode estar em pergunta ou no meio de uma frase comum. <span class=\"exq\"><b>Exemplo.</b> \"<b>Por que</b> saiu?\" \"Não sei <b>por que</b> saiu.\" \"A causa <b>por que</b> luto.\"</span></li><li><b class=\"pista\">Por quê, separado e com acento:</b> é o mesmo caso, mas vem antes de uma pausa ou no fim da frase. <span class=\"exq\"><b>Exemplo.</b> \"Saiu <b>por quê</b>?\"</span></li><li><b class=\"pista\">Porque, junto e sem acento:</b> cabe \"pois\" ou \"já que\". <span class=\"exq\"><b>Exemplo.</b> \"Saiu <b>porque</b> chovia.\"</span></li><li><b class=\"pista\">Porquê, junto e com acento:</b> cabe \"o motivo\". Tem \"o\" ou \"um\" antes. <span class=\"exq\"><b>Exemplo.</b> \"Não sei <b>o porquê</b> da saída.\"</span></li></ul><p><b>Quando pedem o mesmo uso de \"por que\"</b></p><ol><li>Teste \"<b>pelo qual</b>\", \"<b>pela qual</b>\", \"<b>pelos quais</b>\" ou \"<b>pelas quais</b>\" na frase do enunciado. Se couber, o \"que\" retoma um nome. É pronome relativo.</li><li>Se não couber, teste \"<b>por qual motivo</b>\". Se couber, é uma pergunta, direta ou indireta.</li><li>Faça os mesmos testes nas opções e marque a que tem o mesmo resultado.</li></ol><p class=\"obs\"><b>Dois casos que confundem.</b> Em \"sei <b>por que razão</b> ele saiu\", o sentido é \"por <b>qual</b> razão\". O \"que\" acompanha \"razão\" e não retoma nada. Em \"torço <b>por que</b> ele volte\", o sentido é \"torço por <b>isso</b>\". O \"por\" é pedido pelo verbo.</p>"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-PORT contagem por questoes distintas",
+   "titulo": "PORT: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Reescritura de texto"
+     },
+     "soma": 41
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Erros de gramática que eliminam a opção"
+     },
+     "soma": 13
+    }
+   ]
   }
  ],
  "tudao-leg": [
@@ -30486,6 +31734,53 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-31-LEG contagem por questoes distintas",
+   "titulo": "LEG: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Código de Ética dos Servidores do TRT8 (Res. 88/2012)"
+     },
+     "soma": 4
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "RI do TRT8"
+     },
+     "soma": 23
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Programa de Equidade de Raça, Gênero e Diversidade (Res. CSJT nº 368/2023)"
+     },
+     "soma": 7
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Julgamento com Perspectiva de Gênero (Res. CNJ nº 492/2023)"
+     },
+     "soma": 5
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Prevenção e Enfrentamento da Violência, do Assédio e da Discriminação (Res. TRT8 nº 65/2025)"
+     },
+     "soma": 11
+    }
+   ]
   }
  ],
  "tudao-dct": [
@@ -30705,6 +32000,21 @@
        "Art. 17 da Lei 7.783/1989"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-DCT contagem por questoes distintas",
+   "titulo": "DCT: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Greve (Lei 7.783/1989)"
+     },
+     "soma": 7
     }
    ]
   }
@@ -30942,6 +32252,37 @@
        "Art. 39 da Convenção sobre os Direitos das Pessoas com Deficiência"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-PCD contagem por questoes distintas",
+   "titulo": "PCD: cada título passa a mostrar o número de questões distintas (o texto não muda)",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Conceitos e capacidade civil (Estatuto, Lei 13.146/2015)"
+     },
+     "soma": 16
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Direitos fundamentais da pessoa com deficiência"
+     },
+     "soma": 26
+    },
+    {
+     "tipo": "inc",
+     "ancora": {
+      "tag": "h2",
+      "texto": "Reservas e percentuais"
+     },
+     "soma": 13
     }
    ]
   }
