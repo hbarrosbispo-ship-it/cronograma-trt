@@ -10,6 +10,7 @@
 // trocar_explicacao troca o texto entre o título e a primeira questão (div.ecq) ou o próximo título; as questões e os cortes ficam.
 // trocar_resolucao (sem âncora) troca só a resolução da questão de código op.questao.
 // Operação com "flex": true: se o trecho foi editado ou grifado, só ela fica de fora.
+// tirar_secao retira o título e todo o conteúdo dele, conferido por op.confere (só a pedido do usuário).
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Pacote com "parcial": true: o trecho que o usuário editou ou grifou fica de fora e os demais entram.
 (function () {
@@ -62,6 +63,11 @@
     if (op.tipo === 'inc') { h.dataset.inc = String((parseInt(h.dataset.inc, 10) || 0) + (op.soma || 0)); return; }
     const t = document.createElement('template'); t.innerHTML = op.html || '';
     const editado = 'o trecho ' + nome + ' foi editado depois da minha leitura, então não mexi nele', grifado = 'o trecho ' + nome + ' tem grifos seus, então não mexi nele';
+    if (op.tipo === 'tirar_secao') { // retira o título e o conteúdo dele
+      if (!op.confere || marcaSecao(h) !== op.confere) return editado;
+      if (nosDaSecao(h).some(temGrifo)) return grifado;
+      nosDaSecao(h).forEach(n => n.remove()); h.remove(); return;
+    }
     if (op.tipo === 'trocar_secao') {
       if (!op.confere || !op.html || marcaSecao(h) !== op.confere) return editado;
       if (nosDaSecao(h).some(temGrifo)) return grifado;
