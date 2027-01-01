@@ -1591,7 +1591,7 @@ const PLANO_REVISAO = [
 {"rid":"z042","date":"15/01/2027","mins":60,"subj":"-","type":"Leitura","desc":"Revisão geral, 2: as demais matérias, pelos tópicos mais cobrados e pelo que você marcou com [NL]","amount":null,"unit":"","inst":"instrucoes/revisao-15-01.html"},
 {"rid":"z007","date":"31/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPC, Mediação (Lei nº 13.140/2015)","amount":4,"unit":"páginas","bib":"tudao-dpc"},
 {"rid":"z008","date":"31/12/2026","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA, Carreiras do Judiciário (Lei nº 11.416/2006)","amount":3,"unit":"páginas","bib":"tudao-da"},
-{"rid":"z009","date":"31/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA, Administração Pública (TJAA)","amount":4,"unit":"páginas","bib":"tudao-da"}
+{"rid":"z009","date":"31/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA, Administração Pública (TJAA)","amount":8,"unit":"páginas","bib":"tudao-da"}
 ];
 PLANO_REVISAO.forEach(n=>{
   const molde = n.de ? BUILTIN_TASKS.find(t=>t.id===n.de) : null;
@@ -1641,7 +1641,7 @@ function loadDeletedIds(){
 function saveDeletedIds(set){
   lsSet('deletedTasks', JSON.stringify(Array.from(set)));
 }
-const TUDAO_PAGINAS = {da:131, dci:79, dco:60, dh:11, dpc:90, dpt:46, dt:75, port:76, inf:16, leg:25, pcd:15, rlm:1, dct:5};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
+const TUDAO_PAGINAS = {da:131, dci:79, dco:60, dh:11, dpc:90, dpt:46, dt:75, port:77, inf:16, leg:25, pcd:15, rlm:1, dct:5};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
 try{ if(localStorage.getItem('pgnVer')!=='2027-01-01'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-01'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
 function rebuildTasks(){
   const custom = loadCustomTasks();
