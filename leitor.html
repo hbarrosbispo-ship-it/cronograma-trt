@@ -913,7 +913,7 @@ $('#mNov').querySelector('button').onclick=()=>{const el=novAlvo&&novAlvo._el;fe
 $('#margem').addEventListener('contextmenu',e=>{const b=e.target.closest('.rec-badge');if(!b)return;e.preventDefault();e.stopPropagation();novAlvo=b;menuEm('mNov',e.clientX,e.clientY)});
 $('#mNov').insertAdjacentHTML('afterend','<div class="menu" id="mUpd"><button data-x="visto"></button></div>');
 let updAlvo=null;$('#mUpd').onmousedown=e=>e.preventDefault();
-$('#mUpd').querySelector('button').onclick=()=>{const el=updAlvo;fechaMenus();updAlvo=null;if(!el)return;if(el.hasAttribute('data-visto'))el.removeAttribute('data-visto');else el.setAttribute('data-visto','1');marcar()};
+$('#mUpd').querySelector('button').onclick=()=>{const el=updAlvo;fechaMenus();updAlvo=null;if(!el)return;if(el.hasAttribute('data-visto'))el.removeAttribute('data-visto');else el.setAttribute('data-visto','1');atualizarIncidencia();marcar()};
 folha.addEventListener('contextmenu',e=>{const u=e.target.closest&&e.target.closest('.upd');if(!u||!folha.contains(u))return;e.preventDefault();e.stopPropagation();updAlvo=u;
   $('#mUpd').querySelector('button').innerHTML='<span class="sw">&#10003;</span>'+(u.hasAttribute('data-visto')?'Marcar esta correção como não vista':'Marcar esta correção como vista');menuEm('mUpd',e.clientX,e.clientY)},true);
 let seloAlvo=null;$('#mSelo').onmousedown=e=>e.preventDefault();
@@ -1359,8 +1359,18 @@ let INC=null,BARRAS=[],BARRAS_TR=[],LEISECA=false,REC=[],RECJ=null;
 // ---- alterações legislativas recentes (selo roxo na margem): vêm do próprio PDF (rótulo "Alteração recente", "Atualização (Lei ...)", texto em azul de dispositivo incluído/alterado) e da lista leitor/docs/alteracoes-recentes.json (PDF de atualizações do TRTeiros) ----
 async function carregarRec(){if(RECJ)return RECJ;try{RECJ=await (await fetch('leitor/docs/alteracoes-recentes.json',{cache:'no-cache'})).json()}catch(e){RECJ={}}return RECJ}
 function achaRecentes(){
-  const out=new Map(),curtos=new Set(),fins=new Map(),blocos=blocosFolha();
-  const put=(el,rot)=>{if(el&&!out.has(el)&&!(el.dataset&&el.dataset.semNov))out.set(el,rot)};
+  const out=new Map(),curtos=new Set(),fins=new Map(),blocos=blocosFolha(),selos=new Set(),dentro=new Set(),mudos=new Set();
+  // trechos em azul (.upd) de mudança na lei: um selo no começo de cada sequência e a linha roxa até o fim dela (o quadro "Atualização" vizinho entra junto)
+  const updLei=el=>[...el.querySelectorAll('.upd:not([data-visto])'),...(el.matches('.upd:not([data-visto])')?[el]:[])].filter(u=>/(Lei|Emenda|Resolu|Ato |Decreto|Medida).{0,60}?\b20\d\d/i.test(u.title)&&!/TRTeiros/.test(u.title));
+  const eAviso=el=>{const c=el.closest('.call')||el;return /^Atualiza[çc][ãa]o (\(|de \d)/i.test(c.textContent.trim())};
+  for(let i=0;i<blocos.length;){
+    let j=i;const us=[];for(;j<blocos.length;j++){const u=updLei(blocos[j]);if(u.length)us.push(...u);else if(!eAviso(blocos[j]))break}
+    if(us.length){const g=blocos.slice(i,j);
+      if(g[0].dataset.semNov)g.forEach(x=>mudos.add(x));
+      else{const rot='Alteração recente. '+[...new Set(us.map(u=>u.title.replace(/\s*Antes:[\s\S]*$/,'').trim()))].join(' ');
+        g.forEach((x,k)=>{out.set(x,rot);if(k)dentro.add(x)});selos.add(g[0]);if(g.length>1)fins.set(g[0],g[g.length-1])}}
+    i=Math.max(j,i+1)}
+  const put=(el,rot)=>{if(el&&!out.has(el)&&!mudos.has(el)&&!(el.dataset&&el.dataset.semNov))out.set(el,rot)};
   blocos.forEach(el=>{
     const t=el.textContent.replace(/\s+/g,' ').trim();
     if(/^Altera[çc][ãa]o recente\b/i.test(t))return put(el,'Alteração recente (marcada no PDF): '+t.replace(/^Altera[çc][ãa]o recente:?\s*/i,'').slice(0,220)+(t.length>260?'…':''));
@@ -1375,7 +1385,7 @@ function achaRecentes(){
         if(a.ate){const ate=ND(a.ate);let fim=el;for(let j=blocos.indexOf(el)+1;j<blocos.length;j++){if(ND(blocos[j].textContent).startsWith(ate))break;fim=blocos[j]}if(fim!==el)fins.set(el,fim)}
         if(!a.todos)break}}});
   blocos.forEach(el=>{if(el.dataset&&el.dataset.nov)put(el,'Novidade marcada por você')});
-  return [...out].map(([el,rot])=>({el,rot,curto:curtos.has(el),fim:fins.get(el)}))}
+  return [...out].map(([el,rot])=>({el,rot,curto:curtos.has(el),fim:fins.get(el),selo:selos.has(el),dentro:dentro.has(el)}))}
 // quadros (Caiu em prova, Anotação, Atenção...): o PDF junta tudo com <br>; separa em parágrafos para dar respiro entre os itens
 function separarCaixas(){
   [...folha.children].filter(el=>el.tagName==='DIV'&&!el.classList.contains('band')&&el.querySelector(':scope>br')&&!el.querySelector(':scope>p,:scope>div,:scope>ul,:scope>ol,:scope>table')).forEach(el=>{
@@ -1547,13 +1557,13 @@ function posicionarMargem(){
   // onde há linha roxa cobrindo uma sequência, os selos dessa sequência ficam de fora (seria redundante)
   const cobertoRec=new Set();REC.forEach(g=>{if(!g.fim)return;const bl=blocosFolha();for(let i=bl.indexOf(g.el);i>=0&&i<bl.length;i++){cobertoRec.add(bl[i]);if(bl[i]===g.fim)break}});
   REC.forEach(g=>{
-    if(!g.el.isConnected||g.el.closest('[data-fo]'))return;
+    if(g.dentro||!g.el.isConnected||g.el.closest('[data-fo]'))return;
     if(cobertoRec.has(g.el)&&!g.fim){return}
     let t=(g.el.getBoundingClientRect().top-pr.top)/z+3;
     const alt=g.curto?13:24;while(ocup.some(y=>t>y-(g.curto?13:22)&&t<y+14)||recs.some(y=>Math.abs(y-t)<alt))t+=g.curto?13:14;
     recs.push(t);
     if(g.fim&&g.fim.isConnected){const a=g.el.getBoundingClientRect(),f=g.fim.getBoundingClientRect(),r=document.createElement('div');r.className='rec-barra';r.title=g.rot;r.style.top=((a.top-pr.top)/z)+'px';r.style.height=Math.max(6,(f.bottom-a.top)/z)+'px';mg.appendChild(r)}
-    if(g.fim&&g.fim.isConnected)return;
+    if(g.fim&&g.fim.isConnected&&!g.selo)return;
     const b=document.createElement('span');b.className='rec-badge';b._el=g.el;b.innerHTML=g.curto?'Novidade':'Alteração<br>recente';b.title=g.rot;b.style.top=t+'px';mg.appendChild(b)});
 }
 let _pm=null;function agendarMargem(){clearTimeout(_pm);_pm=setTimeout(()=>{posicionarMargem();posicionarLembrar()},120)}
@@ -1687,7 +1697,7 @@ async function atualizarIncidencia(){
     el.querySelectorAll('.trs[data-tr]').forEach(sp=>{const q=+sp.dataset.tr;if(!!sp.dataset.trm?!usaComp:(!usaTR||ehTudao()))return;if(q)BARRAS_TR.push({el:sp,n:q,man:!!sp.dataset.trm})})});
   await carregarRec();REC=achaRecentes();
   const comBarra=BARRAS.filter(b=>b.n).length;
-  const partes=[];if(total)partes.push(LEISECA?`${total} selos de artigo`:`${total} citações`);if(comBarra)partes.push(`${comBarra} ${porItem?'itens':'artigos'} pelo compilado`);{const nm=BARRAS_TR.filter(x=>x.man).length,nt=BARRAS_TR.length-nm;if(nm)partes.push(`${nm} linhas postas por você`);if(nt)partes.push(`${nt} trechos pela legenda TRTeiros`)}if(REC.length)partes.push(`${REC.length} alterações recentes`);
+  const partes=[];if(total)partes.push(LEISECA?`${total} selos de artigo`:`${total} citações`);if(comBarra)partes.push(`${comBarra} ${porItem?'itens':'artigos'} pelo compilado`);{const nm=BARRAS_TR.filter(x=>x.man).length,nt=BARRAS_TR.length-nm;if(nm)partes.push(`${nm} linhas postas por você`);if(nt)partes.push(`${nt} trechos pela legenda TRTeiros`)}{const nr=REC.filter(g=>!g.dentro).length;if(nr)partes.push(nr===1?'1 alteração recente':`${nr} alterações recentes`)};
   info.textContent=partes.length?partes.join(' · '):(LEISECA&&usaComp&&!leiBase&&!MULTI?'lei ainda não está no compilado':'nenhuma incidência encontrada');
   const nf=aplicarFiltroInc();if(nf!==null)info.textContent=(nf?nf+' trechos com incidência':'nenhum trecho com incidência')+' (filtro ligado)';
   posicionarMargem();
