@@ -223,7 +223,7 @@
     const curto = abreviarTudo(html, slug); // depois dos pacotes, para valer também para o que eles trouxeram
     if (res.feitos.length || curto) {
       await gravar('doc:' + slug, curto || html);
-      if (res.feitos.length) await gravar(kApl, JSON.stringify(apl));
+      if (res.feitos.length) { await gravar(kApl, JSON.stringify(apl)); try { localStorage.removeItem('pgn:' + slug); } catch (e) {} }   // o total de páginas mudou: vale o do index.html até abrir o Tudão
       res.html = curto || html;
     }
     return res;

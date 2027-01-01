@@ -438,7 +438,7 @@ body.tud #folha [data-lbt]{padding-right:130px}
   <button data-a="restaurar">Restaurar o texto original</button>
 </div>
 
-<script src="leitor/acrescimos.js?v=10"></script>
+<script src="leitor/acrescimos.js?v=11"></script>
 <script src="leitor/dicionario.js?v=2" defer></script>
 <script>
 const $=s=>document.querySelector(s);
@@ -1330,7 +1330,7 @@ function blocoNoMeio(){
 function guardarPos(){if(!meta||!folha.children.length)return;const b=blocoNoMeio();LS.set('pos:'+slug,{i:[...folha.children].indexOf(b),off:Math.round(altFixo()-b.getBoundingClientRect().top)})}
 function aoRolar(){
   if(!meta||!folha.children.length)return;
-  if(ehTudao()){const [p,n]=paginasTudao();$('#pgAtual').textContent=p;$('#pgTotal').textContent=n;if(pronto&&slug.startsWith('tudao-')&&LS.get('pgn:'+slug)!==n)LS.set('pgn:'+slug,n)}   // a biblioteca mostra esse total
+  if(ehTudao()){const [p,n]=paginasTudao();$('#pgAtual').textContent=p;$('#pgTotal').textContent=n;if(pronto&&slug.startsWith('tudao-')&&folha.offsetWidth>700&&LS.get('pgn:'+slug)!==n)LS.set('pgn:'+slug,n)}   // a biblioteca mostra esse total
   else{const p=pagDoBloco(blocoNoMeio());if(p!==pgAtual){pgAtual=p;pintaPaginas(p)}}
   const hs=titulos();let at=-1;hs.forEach((h,i)=>{if(h.getBoundingClientRect().top<altFixo()+80)at=i});
   document.querySelectorAll('#sumLista a').forEach((a,i)=>a.classList.toggle('atual',i===at));
