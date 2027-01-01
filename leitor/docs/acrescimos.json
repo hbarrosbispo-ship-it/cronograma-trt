@@ -9473,6 +9473,22 @@
      "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 143, de 11/12/2026, retirou o <b>Distrito Federal</b> dos foros das causas contra a União (art. 109, § 2º, da CF). O art. 51, p. único, do CPC não foi alterado e ainda traz essa opção. Se a questão pedir a regra da Constituição, o DF não entra. Se ela pedir o texto do CPC, ele ainda aparece.</p>"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-DPC Quadros em lista",
+   "titulo": "DPC: 1 quadro sem comparação real passou para lista",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Presença de advogado ou defensor público"
+     },
+     "confere": "253:1yoqxyd",
+     "flex": true,
+     "html": "<ul><li>Na mediação <b>extrajudicial</b>, o advogado ou defensor público é <b>facultativo</b>. A lei diz que as partes \"<b>poderão</b> ser assistidas\".</li><li>Na mediação <b>judicial</b>, o advogado ou defensor público é <b>obrigatório</b>. A lei diz que as partes \"<b>deverão</b> ser assistidas\", salvo nos Juizados Especiais (Leis 9.099 e 10.259).</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dci": [
@@ -19512,6 +19528,72 @@
      "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A base é a remuneração ou o salário mínimo.</span> <b class=\"ok\">Certo:</b> A base é o <b>salário base</b>. <span class=\"fund\">Art. 193, § 1º, da CLT</span></li><li><span class=\"err\">Prêmio ou gratificação de função entram na conta.</span> <b class=\"ok\">Certo:</b> Eles <b>ficam de fora</b>. <span class=\"fund\">Art. 193, § 1º, da CLT</span></li><li><span class=\"err\">Violência moral ou trabalho de bancário dão direito ao adicional.</span> <b class=\"ok\">Certo:</b> Só dá direito a violência <b>física</b>, na segurança pessoal ou patrimonial. <span class=\"fund\">Art. 193, II, da CLT</span></li><li><span class=\"err\">Trabalho em altura é perigoso.</span> <b class=\"ok\">Certo:</b> Ele <b>não está</b> na lista da CLT. <span class=\"fund\">Art. 193 da CLT</span></li><li><span class=\"err\">O adicional é proporcional ao tempo de exposição.</span> <b class=\"ok\">Certo:</b> Ele é <b>integral</b>. <span class=\"fund\">Súmula 364, II, do TST</span></li><li><span class=\"err\">O doméstico tem direito ao adicional.</span> <b class=\"ok\">Certo:</b> Ele <b>não tem</b>. <span class=\"fund\">Art. 7º, § 1º, da CF</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-DT Quadros em lista",
+   "titulo": "DT: 6 quadros sem comparação real passaram para lista",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Fontes materiais e formais, autônomas e heterônomas"
+     },
+     "confere": "322:gowbn4",
+     "flex": true,
+     "html": "<ul><li>A fonte <b>material</b> reúne os fatores sociais, políticos ou econômicos que <b>inspiram</b> o legislador a criar ou alterar a norma. Ela vem <b>antes</b> da norma pronta. São exemplos as greves, as pressões e os movimentos sindicais e o capitalismo surgido com a Revolução Industrial.</li><li>A fonte <b>formal</b> é a <b>norma já pronta</b>, de observância obrigatória. São exemplos a CF, a CLT, o regulamento empresarial, a convenção coletiva (CCT) e o acordo coletivo (ACT).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Fontes materiais e formais, autônomas e heterônomas"
+     },
+     "confere": "247:1er2a0l",
+     "flex": true,
+     "html": "<ul><li>A fonte <b>autônoma</b> é feita diretamente pelas <b>próprias partes</b> da relação de emprego ou do conflito. São exemplos a CCT, o ACT, o costume (art. 8º da CLT) e o contrato individual de emprego.</li><li>A fonte <b>heterônoma</b> é feita pelo <b>Estado</b>, sem participação direta de quem vai cumprir a norma. São exemplos a CF, as leis, as medidas provisórias e a sentença normativa.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Dispositivo, inquisitivo e extrapetição"
+     },
+     "confere": "343:140yui8",
+     "flex": true,
+     "html": "<ul><li>Pelo princípio <b>dispositivo</b>, também chamado de inércia ou demanda, a jurisdição precisa ser <b>provocada pela parte</b>. É a regra geral, com as exceções abaixo.</li><li>Pelo princípio <b>inquisitivo</b>, o processo começa pela parte, mas avança por <b>impulso oficial</b>. No sumaríssimo, por exemplo, o juiz dirige o processo com liberdade para determinar as provas (art. 852-D).</li><li>Pelo princípio da <b>extrapetição</b>, o juiz condena em pedido que <b>não estava na inicial</b>. Isso só vale nos casos previstos em lei.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Equiparação salarial"
+     },
+     "confere": "350:1q1go9g",
+     "flex": true,
+     "html": "<ul><li>Se os cargos têm <b>nomes diferentes</b>, o que importa é a identidade de <b>tarefas</b>, e não o nome do cargo (Súmula 6, III).</li><li>Na <b>cessão a órgão governamental</b>, a equiparação <b>cabe</b> se a cedente paga os salários dos dois (Súmula 6, V).</li><li>Na <b>sociedade de economia mista</b>, a equiparação <b>cabe</b> entre celetistas (Súmula 455).</li><li>Na <b>administração direta, autárquica e fundacional</b>, a equiparação <b>não cabe</b>, porque há vedação.</li><li>No cargo <b>vago em definitivo</b>, o novo ocupante <b>não</b> tem direito ao salário do antecessor (Súmula 159, II).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Extinção por acordo (CLT, Art. 484-A)"
+     },
+     "confere": "128:gqm1or",
+     "flex": true,
+     "html": "<ul><li>O aviso prévio indenizado e a multa do FGTS são pagos pela <b>metade</b>. A multa fica em 20%.</li><li>As demais verbas são pagas por <b>inteiro</b>.</li><li>O empregado pode sacar até <b>80%</b> dos depósitos do FGTS.</li><li>O empregado <b>não</b> recebe seguro-desemprego.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Garantia de emprego da gestante"
+     },
+     "confere": "501:ofrq7v",
+     "flex": true,
+     "html": "<ul><li>Há garantia se a gravidez é <b>anterior à dispensa</b>, sem exigir comunicação ao empregador (Tema 497 de repercussão geral do STF).</li><li>Há garantia no cargo em comissão e no contrato por tempo determinado, em <b>qualquer regime</b> (Tema 542 de repercussão geral do STF).</li><li>Há garantia no contrato de experiência e no trabalho temporário.</li><li>Há garantia quando a gravidez ocorre no aviso prévio, trabalhado ou indenizado.</li><li>A <b>adotante</b> com guarda provisória também tem a garantia (CLT, Art. 391-A).</li><li>A dúvida razoável sobre o início da gravidez <b>não afasta</b> a garantia (Tema 119 do TST).</li><li>Recusar o retorno ao emprego <b>não é renúncia</b> à garantia (Tema 134 do TST).</li><li>O <b>pedido de demissão</b> da gestante exige a <b>assistência</b> do sindicato ou de autoridade competente (Tema 55 do TST e CLT, Art. 500).</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
@@ -27416,6 +27498,42 @@
      "flex": true
     }
    ]
+  },
+  {
+   "id": "2027-01-01-DA Quadros em lista",
+   "titulo": "DA: 3 quadros sem comparação real passaram para lista",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Os cinco procedimentos e as diferenças entre eles"
+     },
+     "confere": "438:jv5jc3",
+     "flex": true,
+     "html": "<ul><li>O <b>credenciamento</b> serve para <b>chamar todos</b> os interessados, que executam <b>quando convocados</b>. A pista na questão são as contratações <b>simultâneas</b> e padronizadas.</li><li>A <b>pré-qualificação</b> serve para <b>selecionar antes</b> os licitantes ou os bens de uma licitação <b>futura</b>. A pista é ser um procedimento <b>prévio</b> à licitação.</li><li>O <b>procedimento de manifestação de interesse</b> serve para pedir <b>estudos e projetos</b> à iniciativa privada. A pista é o <b>chamamento</b> para estudos.</li><li>O <b>sistema de registro de preços</b> serve para <b>registrar preços</b> para contratações <b>futuras</b>. A pista é a <b>ata</b>.</li><li>O <b>registro cadastral</b> serve para manter o <b>cadastro</b> de licitantes. A pista é a própria palavra cadastro.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Gestão por resultados e a ideia de cidadão-cliente"
+     },
+     "confere": "111:oxc9sm",
+     "flex": true,
+     "html": "<ul><li>O Estado <b>patrimonialista</b> vê a pessoa como súdito.</li><li>O Estado <b>burocrático</b> vê a pessoa como administrado, que cumpre regras.</li><li>O Estado <b>gerencial</b> vê a pessoa como <b>cidadão-cliente</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Monitoramento e avaliação de políticas públicas"
+     },
+     "confere": "168:ezjgsj",
+     "flex": true,
+     "html": "<ul><li>O <b>monitoramento</b> acontece <b>durante</b> a implementação. Ele serve para achar problemas a tempo e alcançar as <b>metas prioritárias</b>.</li><li>A <b>avaliação</b> acontece <b>depois</b> do encerramento. Ela serve para analisar os resultados e dar subsídios para <b>ajustes</b>.</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dco": [
@@ -31999,6 +32117,42 @@
      "confere": "698:18cemsg",
      "html": "<h4>Competência (Art. 102, § 1º)</h4><ul><li>A ADPF é julgada pelo <b>STF</b>.</li></ul><h4 data-inc=\"1\">Objeto (Lei 9.882/1999, art. 1º)</h4><ul><li>A ADPF serve para <b>evitar ou reparar</b> lesão a <b>preceito fundamental</b>, causada por <b>ato do Poder Público</b>.</li><li>Ela também cabe quando há controvérsia constitucional relevante sobre lei ou ato normativo federal, estadual ou <b>municipal</b>, inclusive <b>anterior</b> à Constituição.</li></ul><h4>Cabimento: contra o que cabe e contra o que não cabe (Lei 9.882/1999, art. 1º, p. único)</h4><table class=\"esq\"><tbody><tr><td>O que se questiona no STF</td><td>ADI</td><td>ADC</td><td>ADPF</td></tr><tr><td>Lei <b>federal</b> posterior à Constituição</td><td>Cabe</td><td>Cabe</td><td>Só se não houver outro meio eficaz</td></tr><tr><td>Lei <b>estadual</b> posterior à Constituição</td><td>Cabe</td><td>Não cabe</td><td>Só se não houver outro meio eficaz</td></tr><tr><td>Lei <b>municipal</b> contrária à CF</td><td>Não cabe</td><td>Não cabe</td><td><b>Cabe</b></td></tr><tr><td>Lei <b>anterior</b> à Constituição de 1988</td><td>Não cabe</td><td>Não cabe</td><td><b>Cabe</b>. O STF diz se ela foi recepcionada.</td></tr><tr><td>Lei posterior à Constituição, mas já <b>revogada</b> ou com efeitos esgotados</td><td>Não cabe</td><td>Não cabe</td><td><b>Cabe</b></td></tr><tr><td><b>Interpretação judicial</b> que viola preceito fundamental</td><td>Não cabe</td><td>Não cabe</td><td><b>Cabe</b></td></tr></tbody></table><p><b>Não cabe ADPF contra</b></p><ul><li>Decisão judicial transitada em julgado. O caminho é a ação rescisória.</li><li>Súmula vinculante, que tem procedimento próprio de revisão e cancelamento (art. 103-A, § 2º).</li><li>Proposta de emenda à Constituição.</li></ul><h4>Subsidiariedade e fungibilidade (Lei 9.882/1999, art. 4º, § 1º)</h4><ul><li>A ADPF é <b>subsidiária</b>: só cabe quando não há <b>outro meio eficaz</b> para resolver o problema.</li><li>A ADPF é <b>fungível</b>: o STF pode recebê-la como ADI, e vice-versa, quando houver dúvida razoável sobre a ação correta.</li></ul><h4 data-inc=\"1\">Legitimados (Lei 9.882/1999, art. 2º, I)</h4><ul><li>Podem propor a ADPF <b>os mesmos legitimados da ADI</b>, inclusive a confederação sindical e a entidade de classe de âmbito nacional. A lista completa está no tópico do rol de legitimados.</li></ul><h4>Liminar e decisão (Lei 9.882/1999, arts. 5º, 8º e 10 a 13)</h4><ul><li>A liminar depende da <b>maioria absoluta</b> dos ministros. Em caso de extrema urgência, perigo de lesão grave ou recesso, o <b>relator</b> pode concedê-la sozinho, e o Plenário confirma ou não depois.</li><li>O julgamento exige a presença de pelo menos <b>2/3</b> dos ministros (8).</li><li>A decisão vale contra todos e vincula os demais órgãos do Poder Público. Contra o descumprimento dela cabe reclamação.</li><li>A decisão é <b>irrecorrível</b> e não admite ação rescisória, seja procedente ou improcedente o pedido.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A ADPF pode ser proposta mesmo quando cabe ADI capaz de resolver o problema.</span> <b class=\"ok\">Certo:</b> A ADPF é <b>subsidiária</b>. Ela não é admitida quando há outro meio eficaz de sanar a lesão. <span class=\"fund\">Art. 4º, § 1º, da Lei 9.882/1999</span></li><li><span class=\"err\">A ADPF não alcança lei anterior à Constituição.</span> <b class=\"ok\">Certo:</b> A ADPF alcança lei federal, estadual ou municipal, <b>inclusive anterior</b> à Constituição. <span class=\"fund\">Art. 1º, parágrafo único, I, da Lei 9.882/1999</span></li><li><span class=\"err\">Cabe ação rescisória contra a decisão que julga a ADPF.</span> <b class=\"ok\">Certo:</b> A decisão é <b>irrecorrível</b> e <b>não</b> admite ação rescisória. <span class=\"fund\">Art. 12 da Lei 9.882/1999</span></li></ul></div>",
      "flex": true
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-DCO Quadros em lista",
+   "titulo": "DCO: 3 quadros sem comparação real passaram para lista",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Estabilidade: se ela pode ser alterada"
+     },
+     "confere": "325:k1w1jt",
+     "flex": true,
+     "html": "<ul><li>A Constituição <b>imutável</b> não admite nenhuma alteração.</li><li>A Constituição <b>fixa</b> só pode ser alterada pelo poder constituinte <b>originário</b>.</li><li>A Constituição <b>super-rígida</b> tem uma parte imutável e outra rígida.</li><li>A Constituição <b>rígida</b> pode ser alterada, mas por processo <b>mais difícil</b> que o das leis comuns.</li><li>A Constituição <b>semirrígida</b> tem uma parte rígida e outra flexível, como a Constituição brasileira de 1824.</li><li>A Constituição <b>flexível</b> é alterada pelo <b>mesmo</b> processo das leis comuns.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Direito de greve do servidor público e da iniciativa privada"
+     },
+     "confere": "214:1gcc3rf",
+     "flex": true,
+     "html": "<ul><li>Na <b>iniciativa privada</b>, a greve está em norma de eficácia <b>contida</b> (art. 9º). A Constituição assegura o direito, e a lei define os serviços essenciais e pune os abusos.</li><li>No <b>serviço público</b>, a greve está em norma de eficácia <b>limitada</b> (art. 37, VII). O direito será exercido nos termos e nos limites de <b>lei específica</b>.</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Normas limitadas institutivas e programáticas"
+     },
+     "confere": "397:8sofmy",
+     "flex": true,
+     "html": "<ul><li>A norma <b>institutiva</b>, ou organizativa, manda <b>organizar</b> órgãos, entidades ou institutos, que a lei vai estruturar. É o caso da criação, da transformação em Estado e da reintegração de Territórios, reguladas em lei complementar (art. 18, § 2º).</li><li>A norma <b>programática</b> traça <b>diretrizes e objetivos</b> para o poder público, sem comando direto e imediato. É o caso de erradicar a pobreza (art. 3º, III), da integração da América Latina (art. 4º, parágrafo único) e da colaboração entre os sistemas de ensino (art. 211).</li></ul>"
     }
    ]
   }

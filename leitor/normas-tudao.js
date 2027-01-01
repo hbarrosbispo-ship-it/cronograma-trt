@@ -1,4 +1,5 @@
-// Tudões: ler o artigo, a súmula, a OJ ou a tese citada ao parar o mouse em cima (no celular, tocando).
+// Tudões: ler o artigo, a súmula, a OJ ou a tese citada com um clique do botão esquerdo (no celular, um toque).
+// Passar o mouse só muda o cursor, sem abrir nada (pedido do usuário em 01/01/2027).
 // O reconhecimento está em citacoes.js; os textos, em leitor/normas/ (gerados por Sistema do cronograma/normas-tudao/gerar_normas.py).
 // O sublinhado é só visual (CSS Highlight API): nada é escrito no Tudão, então não entra no que é salvo nem atrapalha grifo, edição ou pacotes.
 (function () {
@@ -16,6 +17,7 @@
   const css = document.createElement('style');
   css.textContent = `
 ::highlight(cit){text-decoration:underline dotted #7d9cc4 1.3px;text-underline-offset:3px}
+#folha.cit-mao{cursor:pointer}
 #citPop{position:fixed;z-index:890;box-sizing:border-box;width:min(560px,calc(100vw - 20px));max-height:min(60vh,520px);display:flex;flex-direction:column;background:#fff;color:#1f2937;border:1px solid #b9c4d6;border-top:4px solid #305496;border-radius:8px;box-shadow:0 8px 28px rgba(20,35,60,.28);font:15px/1.5 Arial,sans-serif;text-align:left}
 #citPop[hidden],#citMenu[hidden]{display:none}
 #citPop .cab{display:flex;gap:8px;align-items:center;padding:9px 14px 7px;border-bottom:1px solid #e3e9f2}
@@ -137,8 +139,8 @@
   }
 
   // ---- janela
-  let atual = null, fixo = false, tAbre = null, tFecha = null, vez = 0;
-  const fechar = () => { clearTimeout(tAbre); clearTimeout(tFecha); tFecha = null; vez++; pop.hidden = true; atual = null; fixo = false; };
+  let atual = null, vez = 0;
+  const fechar = () => { vez++; pop.hidden = true; atual = null; };
   function lugar(x, y, rs) {
     const q = rs.find(q => y >= q.top - 2 && y <= q.bottom + 2) || rs[0], w = pop.offsetWidth, h = pop.offsetHeight, emb = innerHeight - q.bottom - 14, cima = q.top - 14;
     pop.style.left = Math.max(10, Math.min(x - 60, document.documentElement.clientWidth - w - 10)) + 'px';
@@ -146,8 +148,7 @@
     if (h <= emb || emb >= cima) { pop.style.top = q.bottom + 5 + 'px'; pop.style.bottom = ''; if (h > emb) pop.style.maxHeight = emb + 'px'; }
     else { pop.style.top = ''; pop.style.bottom = innerHeight - q.top + 5 + 'px'; if (h > cima) pop.style.maxHeight = cima + 'px'; }
   }
-  async function abrir(s, x, y, prende) {
-    clearTimeout(tAbre); clearTimeout(tFecha); tFecha = null; if (prende) fixo = true;
+  async function abrir(s, x, y) {
     if (atual === s && !pop.hidden) return;
     atual = s; const v = ++vez, rs = [...s.r.getClientRects()]; let c;
     try { c = await conteudo(s.alvo); } catch (e) { c = { tit: 'Sem conexão', txt: '<p>Não consegui carregar o texto agora. Tente de novo.</p>', pe: '' }; }
@@ -156,29 +157,19 @@
     pop.hidden = false; lugar(x, y, rs);
     const a = pop.querySelector('.alvo'), t = pop.querySelector('.txt'); if (a && a.offsetTop - t.offsetTop + a.offsetHeight > t.clientHeight) t.scrollTop = a.offsetTop - t.offsetTop - 30;
   }
-  const sair = () => { clearTimeout(tAbre); if (!pop.hidden && !fixo && !tFecha) tFecha = setTimeout(fechar, 350); };
   let q = null;
-  folha.addEventListener('pointermove', e => {
+  folha.addEventListener('pointermove', e => { // mãozinha em cima da citação
     if (e.pointerType === 'touch' || e.buttons) return;
-    if (q) { q = e; return; } q = e;
-    requestAnimationFrame(() => {
-      const e = q; q = null; const s = noPonto(e.clientX, e.clientY);
-      if (!s) { abrir.alvo = null; return sair(); }
-      if (s === atual && !pop.hidden) { clearTimeout(tFecha); tFecha = null; return; }
-      if (fixo || s === abrir.alvo) return;
-      clearTimeout(tAbre); abrir.alvo = s; tAbre = setTimeout(() => { abrir.alvo = null; abrir(s, e.clientX, e.clientY); }, 280);
-    });
+    const espera = q; q = e; if (espera) return;
+    requestAnimationFrame(() => { folha.classList.toggle('cit-mao', !!noPonto(q.clientX, q.clientY)); q = null; });
   });
-  folha.addEventListener('pointerleave', () => { abrir.alvo = null; sair(); });
-  pop.addEventListener('pointerenter', () => { clearTimeout(tFecha); tFecha = null; clearTimeout(tAbre); abrir.alvo = null; });
-  pop.addEventListener('pointerleave', sair);
   folha.addEventListener('click', e => {
     const sel = getSelection(); if (sel && !sel.isCollapsed) return; // selecionando para grifar
-    const s = noPonto(e.clientX, e.clientY); if (s) { if (fixo && s !== atual) fechar(); abrir(s, e.clientX, e.clientY, true); } else fechar();
+    const s = noPonto(e.clientX, e.clientY); if (s) abrir(s, e.clientX, e.clientY); else fechar();
   });
   pop.addEventListener('click', async e => {
     if (e.target.closest('[data-fecha]')) return fechar();
-    if (e.target.closest('.mais') && atual) { fixo = true; const c = await conteudo(atual.alvo, true); pop.querySelector('.txt').innerHTML = c.txt; const a = pop.querySelector('.alvo'); if (a) a.scrollIntoView({ block: 'nearest' }); }
+    if (e.target.closest('.mais') && atual) { const c = await conteudo(atual.alvo, true); pop.querySelector('.txt').innerHTML = c.txt; const a = pop.querySelector('.alvo'); if (a) a.scrollIntoView({ block: 'nearest' }); }
   });
   folha.addEventListener('keydown', e => { if (!/^(Control|Shift|Alt|Meta)$/.test(e.key)) fechar(); });
   addEventListener('keydown', e => { if (e.key === 'Escape') { fechar(); menu.hidden = true; } });
