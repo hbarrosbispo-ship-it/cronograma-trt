@@ -9445,6 +9445,20 @@
      "soma": 17
     }
    ]
+  },
+  {
+   "id": "2027-01-01-DPC Leis de 2026",
+   "titulo": "Foro nas causas da União: o Distrito Federal saiu da Constituição (EC 143/2026)",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Foro nas causas da União, de Estado e do DF"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 143, de 11/12/2026, retirou o <b>Distrito Federal</b> dos foros das causas contra a União (art. 109, § 2º, da CF). O art. 51, p. único, do CPC não foi alterado e ainda traz essa opção. Se a questão pedir a regra da Constituição, o DF não entra. Se ela pedir o texto do CPC, ele ainda aparece.</p>"
+    }
+   ]
   }
  ],
  "tudao-dci": [
@@ -14322,6 +14336,20 @@
      "confere": "493:46aee8",
      "html": "<ul><li>1º, os créditos <b>trabalhistas</b>, até <b>150 salários mínimos por credor</b>, e os de acidente de trabalho.</li><li>2º, os créditos com <b>garantia real</b>, como a hipoteca, até o valor do bem dado em garantia.</li><li>3º, os créditos <b>tributários</b>, exceto as multas e os extraconcursais.</li><li>4º, os créditos <b>quirografários</b>, que não têm garantia nem preferência. Entra aqui a parte do crédito trabalhista que passar de 150 salários mínimos.</li><li>5º, as multas, inclusive as tributárias.</li><li>6º, os créditos subordinados, como os dos sócios.</li><li>7º, os juros vencidos depois da decretação da falência.</li></ul><p class=\"obs\"><b>Extraconcursais.</b> Eles são pagos antes de todos estes. São exemplos as dívidas assumidas depois da falência ou durante a recuperação judicial (Art. 84).</p>",
      "flex": true
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-DCI Leis de 2026",
+   "titulo": "Prescrição: novo prazo de 20 anos (Lei 15.579/2026)",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Prazos de prescrição: regra geral e prazos especiais"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A Lei 15.579 criou o prazo de <b>20 anos</b> para a reparação civil da criança ou do adolescente vítima de <b>crime contra a dignidade sexual</b>. O prazo começa quando a vítima completa <b>18 anos</b> (art. 206, § 6º, do CC). Nas demais reparações civis, o prazo continua de 3 anos.</p>"
     }
    ]
   }
@@ -19424,6 +19452,20 @@
      "confere": "286:o1gfnc",
      "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Pelo princípio dispositivo, o processo avança por impulso oficial.</span> <b class=\"ok\">Certo:</b> Esse é o princípio <b>inquisitivo</b>. No dispositivo, a parte provoca a jurisdição. <span class=\"fund\">Art. 2º do CPC</span></li><li><span class=\"err\">Pelo princípio inquisitivo, o juiz só age se a parte provocar.</span> <b class=\"ok\">Certo:</b> Esse é o princípio <b>dispositivo</b>. No inquisitivo, há impulso oficial. <span class=\"fund\">Art. 2º do CPC</span></li></ul></div>",
      "flex": true
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-DT Leis de 2026",
+   "titulo": "Contrato de primeiro emprego (CLT, arts. 441-A a 441-M, Lei 15.601/2026)",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Trabalho intermitente (CLT, Arts. 443, § 3º, e 452-A)"
+     },
+     "html": "<h3>Contrato de primeiro emprego (CLT, Arts. 441-A a 441-M, da Lei 15.601/2026)</h3><p class=\"obs\"><b>Lei nova.</b> A lei vale desde 29/12/2026, e ainda não há questões sobre ela.</p><p><b>Quem pode ser contratado</b></p><ul><li>Pode ser contratada a pessoa de <b>18 a 29 anos</b> que nunca teve vínculo formal de emprego.</li><li>O contrato de experiência, o trabalho intermitente e o trabalho avulso <b>não contam</b> como vínculo anterior.</li><li>A pessoa pode estar estudando, já ter concluído o ensino superior ou técnico, ou estar fora da escola.</li><li>Quem está fora da escola tem <b>2 meses</b> para apresentar a matrícula e voltar a estudar. Se não voltar, a empresa perde os benefícios.</li></ul><p><b>Limites para a empresa</b></p><ul><li>O contrato só serve para <b>novos postos</b> de trabalho.</li><li>Os contratados nessa modalidade não podem passar de <b>10%</b> dos empregados da empresa.</li><li>A empresa com até 10 empregados pode contratar <b>1</b>, e a que tem de 11 a 20 pode contratar <b>2</b>.</li></ul><p><b>Prazo</b></p><ul><li>O contrato é por prazo determinado, de no mínimo <b>6 meses</b> e no máximo <b>24 meses</b>.</li><li>Ele pode ser renovado até <b>3 vezes</b>, desde que a soma não passe de 24 meses.</li><li>As partes podem, de comum acordo, transformá-lo em contrato por prazo indeterminado a qualquer momento.</li></ul><p><b>FGTS e extinção</b></p><ul><li>O depósito do FGTS é de <b>2%</b> na microempresa.</li><li>O depósito é de <b>4%</b> na empresa de pequeno porte, na entidade sem fins lucrativos ou filantrópica, na associação e no sindicato.</li><li>O depósito é de <b>6%</b> nas demais empresas.</li><li>Na extinção, são devidas a indenização sobre o saldo do FGTS e as demais verbas trabalhistas.</li><li><b>Não</b> se aplica a indenização do art. 479 da CLT. Aplica-se a cláusula que dá às duas partes o direito de rescindir antes do fim (art. 481).</li></ul><p><b>Jornada e proibições</b></p><ul><li>O empregado pode fazer até 2 horas extras por dia, se houver acordo individual ou norma coletiva.</li><li>O banco de horas deve ser compensado em até <b>6 meses</b>.</li><li>O contrato <b>não pode</b> ser usado para trabalho intermitente.</li><li>Ele também não pode ser usado para os trabalhadores do art. 7º da CLT, como o doméstico e o rural.</li></ul><p class=\"obs\"><b>Cuidado.</b> O art. 441-E fala em 44 horas semanais, mas a EC 141/2026 já reduziu o limite da semana na Constituição.</p><p class=\"obs\"><b>Compare.</b> No contrato por prazo determinado comum, o máximo é de 2 anos e só cabe <b>1</b> prorrogação. No de primeiro emprego, cabem até <b>3</b> renovações.</p>"
     }
    ]
   }
@@ -31777,6 +31819,108 @@
      "flex": true
     }
    ]
+  },
+  {
+   "id": "2027-01-01-DCO Leis de 2026",
+   "titulo": "Constituição: o que mudou com as EC 140, 142 e 143 de 2026 (competências, partidos, CNJ, foro da União e outros)",
+   "ops": [
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Crimes inafiançáveis e limites da pena"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 incluiu o inciso XLVI-A. Ele manda a lei prever regime <b>mais grave</b> para os integrantes e líderes de organizações criminosas de alta periculosidade e para os autores de crimes violentos de alta lesividade. A lei pode restringir ou proibir a progressão de regime e a liberdade provisória.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Duração razoável do processo e proteção de dados"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 incluiu dois incisos sobre a vítima. O LXXX garante à <b>vítima</b> de infração penal proteção, informação, assistência, acesso à justiça e participação no processo penal. O LXXXI diz que a pena deve ser imposta e executada com o rigor necessário para fazer justiça à vítima, reparar o dano e proteger a sociedade.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Partidos políticos (Art. 17)"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 143, de 11/12/2026, incluiu o § 10. A Constituição passou a permitir, nos termos da lei, que pessoas físicas <b>e jurídicas</b> façam doações para campanhas eleitorais. O partido continua proibido de receber recursos de entidade ou governo estrangeiros.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência legislativa privativa da União"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 incluiu na competência privativa as normas gerais da <b>atividade de inteligência</b> (XXXI). O inciso XXII agora cita só a polícia federal e a polícia rodoviária federal. A polícia <b>ferroviária</b> federal saiu do texto.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência comum: com Município"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 incluiu a <b>segurança pública</b> na competência comum. Todos os entes devem prover os meios para mantê-la (XIII), instituir conselhos de segurança pública, que são permanentes e consultivos (XIV), e estabelecer as políticas e os planos da área (XV).</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Competência legislativa concorrente"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 incluiu quatro assuntos na competência concorrente: segurança pública e defesa social (XVII), forças-tarefa (XVIII), organização das polícias e das <b>guardas municipais</b> (XIX) e órgãos do sistema socioeducativo (XX). As normas gerais sobre polícias militares e corpos de bombeiros militares continuam <b>privativas</b> da União (art. 22, XXI).</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Remuneração: efeito cascata e súmulas do STF"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 143 incluiu o inciso X-A. Todo valor recebido por agente público deve ser divulgado de forma <b>individualizada</b>, inclusive o pagamento extraordinário. A divulgação é feita no portal da transparência do ente e em um portal nacional gerido pela <b>União</b>.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Idade e tempo diferenciados por lei complementar"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A própria Constituição, e não a lei complementar, fixou a idade do <b>agente comunitário de saúde</b> e do <b>agente de combate às endemias</b>: 57 anos para a mulher e 60 anos para o homem. Eles precisam comprovar 25 anos de contribuição e de efetivo exercício na atividade (§ 5º-A, EC 140).</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Matérias de lei com sanção e competência exclusiva do Congresso"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 incluiu duas competências no art. 49. O Congresso pode sustar atos normativos do <b>CNJ</b> e do <b>CNMP</b> que ultrapassem o poder regulamentar, mas só em segurança pública, direito penal, direito processual penal e direito penitenciário (V-A). Ele também fiscaliza e controla a atividade de inteligência (X-A).</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h4",
+      "texto": "Atribuições privativas: Congresso Nacional ou Senado Federal"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A EC 142 deu ao Presidente a atribuição de fixar a <b>Política Nacional de Inteligência</b> (XXIX). Ela não pode ser delegada, porque não está no parágrafo único do art. 84.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Conselho Nacional de Justiça: composição"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> O CNJ continua podendo expedir atos regulamentares e recomendar providências. A EC 142 <b>proibiu</b> que ele adote medidas que atentem contra as competências do Congresso Nacional (§ 4º, I). A mesma regra vale para o CNMP (art. 130-A, § 2º, I).</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Juízes federais: crimes contra a organização do trabalho"
+     },
+     "html": "<p><b>Onde propor a ação contra a União (§ 2º)</b></p><ul><li>O autor pode propor a ação na seção judiciária do <b>seu domicílio</b>.</li><li>Ele pode propor a ação onde ocorreu o <b>ato ou o fato</b> que deu origem à causa.</li><li>Ele pode propor a ação onde está situada a <b>coisa</b>.</li></ul><p class=\"obs\"><b>Mudança de 2026.</b> A EC 143 retirou o <b>Distrito Federal</b> dessa lista. Questões anteriores a 11/12/2026 ainda trazem essa opção como certa.</p>"
+    }
+   ]
   }
  ],
  "tudao-port": [
@@ -36268,6 +36412,28 @@
      "confere": "196:1imuedo",
      "html": "<ul><li>Os <b>programas públicos de habitação</b> reservam no mínimo <b>3%</b> das unidades.</li><li>Os <b>hotéis e pousadas já existentes</b> têm <b>10%</b> dos dormitórios acessíveis, no mínimo 1. Fica dispensado o que comprovar <b>impossibilidade técnica</b> por risco estrutural, com laudo renovado a cada <b>5 anos</b> (Art. 45, § 3º).</li><li>O <b>concurso público federal</b> reserva <b>até 20%</b> das vagas (Lei 8.112, art. 5º, § 2º).</li></ul>",
      "flex": true
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-PCD Leis de 2026",
+   "titulo": "Estatuto: investigação do desaparecimento e cordão de girassóis (Leis 15.602 e 15.619/2026)",
+   "ops": [
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Consentimento, tratamento e pesquisa científica"
+     },
+     "html": "<h3>Direito à vida e desaparecimento da pessoa com deficiência (Lei 13.146/2015, Arts. 10 e 10-A)</h3><ul><li>O Poder Público garante a dignidade da pessoa com deficiência durante toda a vida.</li><li>Em situação de risco, emergência ou calamidade pública, ela é considerada <b>vulnerável</b>, e o Poder Público deve protegê-la.</li><li>A investigação do desaparecimento começa <b>imediatamente</b> depois da notificação aos órgãos competentes.</li><li>Os órgãos avisam os portos, os aeroportos, a Polícia Rodoviária e as empresas de transporte interestadual e internacional.</li><li>As empresas de telefonia móvel enviam alerta <b>imediato e gratuito</b> aos usuários da região do desaparecimento.</li></ul><p class=\"obs\"><b>Mudança de 2026.</b> A regra do desaparecimento (art. 10-A) foi incluída pela Lei 15.619, de 29/12/2026. Ainda não há questões sobre ela.</p>"
+    },
+    {
+     "tipo": "fim_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Cordão de girassol"
+     },
+     "html": "<p class=\"obs\"><b>Mudança de 2026.</b> A Lei 15.602, de 28/12/2026, incluiu o cordão de girassóis entre os itens que o <b>SUS</b> deve oferecer, ao lado de órteses, próteses e medicamentos (art. 18, § 4º, XI, da Lei 13.146/2015).</p>"
     }
    ]
   }
