@@ -119,10 +119,12 @@ body.tool-on #folha{cursor:cell}
 @media(max-width:700px){#folha{padding:22px 16px 22px 44px}#margem{width:40px}#margem .inc-badge{left:2px;font-size:7.5pt;padding:0 3px}}
 #folha p{margin:0 0 .9em}
 #folha p.ind{margin-left:35px}
-#folha h2{font-size:11pt;margin:1.6em 0 .6em}
-#folha h3{font-size:11pt;margin:1.3em 0 .5em}
+#folha h2{font-size:11pt;margin:3.4em 0 .7em}
+#folha h3{font-size:11pt;margin:2.1em 0 .55em}
 #folha .band{background:#002161;color:#fff;font-weight:700;text-align:center;padding:14px 12px;margin:0 0 1.4em}
 #folha .band *{color:#fff}
+#folha>h2:first-child,#folha .band+h2,#folha h2+h2{margin-top:1.2em}
+#folha>h3:first-child,#folha h2+h3,#folha .band+h3{margin-top:.9em}
 #folha .call,#folha>div:not(.band){background:#D6DBE3;border:2px dashed #002161;padding:6px 8px;margin:.4em 0 1em}
 #folha mark{color:inherit}
 #folha table{border-collapse:collapse;width:100%;margin:.6em 0 1em}
@@ -225,14 +227,16 @@ body:not(.ver-ult) .upd[data-visto]::after{display:none}
 body.tud-h #folha p[data-tit="linha"][data-tn="9"]{border-top:0;padding-top:0}
 /* Tudões com títulos de verdade (Título / Subtítulo / Subtítulo 2): numeração 1, 1.1, 1.1.1 automática */
 body.tud #folha h2[data-num],body.tud #folha h3[data-num],body.tud #folha h4[data-num]{position:relative;text-align:left}
-body.tud #folha h2[data-num]{font-size:13pt;color:#111;border-top:2.5px solid #305496;padding-top:.55em;margin:1.8em 0 .7em}
-body.tud #folha h3[data-num]{font-size:12pt;color:#111;border-top:1px solid #b9c7e0;padding-top:.6em;margin:1.9em 0 .55em}
+body.tud #folha h2[data-num]{font-size:13pt;color:#111;border-top:2.5px solid #305496;padding-top:.7em;margin:4.4em 0 .8em}
+body.tud #folha h3[data-num]{font-size:12pt;color:#111;border-top:1px solid #b9c7e0;padding-top:.7em;margin:3.1em 0 .6em}
 body.tud #folha h2[data-num]+h3[data-num]{margin-top:1.1em}
+body.tud #folha>h2[data-num]:first-child,body.tud #folha>.band+h2[data-num],body.tud #folha>nav+h2[data-num]{margin-top:1.4em}
 body.tud #folha h4[data-num]{font-size:11pt;color:#111;margin:1.7em 0 .45em}
 body.tud #folha h3[data-num]+h4[data-num]{margin-top:.8em}
 body.tud #folha [data-num]::before{content:attr(data-num) "\00a0\00a0";color:#111}
 body.tud #folha [data-incv]::after{content:attr(data-incv) "×";position:absolute;left:-64px;top:var(--inc-top,.62em);font:700 8.5pt Arial,sans-serif;line-height:1.25;padding:0 5px;border-radius:9px;border:1px solid transparent;user-select:none;pointer-events:none}
-body.tud #folha h4[data-incv]::after{--inc-top:.1em;top:.1em}
+body.tud #folha h2[data-incv]{--inc-top:1.5em}body.tud #folha h3[data-incv]{--inc-top:1.25em}
+body.tud #folha h4[data-incv]::after{display:none} /* incidência só nos tópicos grandes (h2 e h3); a dos menores continua guardada e somada */
 body.tud #folha [data-incf="1"]::after{background:#E3F6DA;color:#2a6b12;border-color:#7ED957}
 body.tud #folha [data-incf="2"]::after{background:#DDE3FF;color:#2a3fb0;border-color:#5271FF}
 body.tud #folha [data-incf="3"]::after{background:#FFF3CC;color:#7a5b00;border-color:#FFD966}
@@ -256,9 +260,7 @@ body.tud #folha>div.ecq.tq{margin:.9em 0 1.3em;padding:10px 16px 12px;border:1px
 @media print{#folha>div.ecq.tq>ol>li::before{display:none}}
 #folha>div.ecq.tq .ec-gab-c>ul{margin:.3em 0 .6em}
 #folha>div.ecq.tq p.obs{margin:.5em 0 .2em;color:#374151;font-size:1em}
-body.tud #folha>div:not(.band)+h2[data-num]{margin-top:1em}
-body.tud #folha>div:not(.band)+h3[data-num]{margin-top:.8em}
-body.tud #folha>div:not(.band)+h4[data-num]{margin-top:.7em}
+body.tud #folha>div:not(.band)+h4[data-num]{margin-top:1.3em}
 body.tud #folha li{margin-bottom:.45em}
 body.tud #folha li:last-child{margin-bottom:0}
 /* quadro: nada sobrando depois da última linha */
@@ -440,6 +442,8 @@ body.tud #folha [data-lbt]{padding-right:130px}
 
 <script src="leitor/acrescimos.js?v=11"></script>
 <script src="leitor/dicionario.js?v=2" defer></script>
+<script src="leitor/citacoes.js?v=1" defer></script>
+<script src="leitor/normas-tudao.js?v=1" defer></script>
 <script>
 const $=s=>document.querySelector(s);
 const semAcento=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();

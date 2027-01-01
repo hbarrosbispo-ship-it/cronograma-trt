@@ -1650,7 +1650,7 @@ function loadDeletedIds(){
 function saveDeletedIds(set){
   lsSet('deletedTasks', JSON.stringify(Array.from(set)));
 }
-const TUDAO_PAGINAS = {da:131, dci:79, dco:60, dh:11, dpc:90, dpt:46, dt:75, port:83, inf:16, leg:25, pcd:15, rlm:11, dct:5};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
+const TUDAO_PAGINAS = {da:137, dci:83, dco:64, dh:11, dpc:94, dpt:49, dt:79, port:85, inf:17, leg:26, pcd:16, rlm:12, dct:6};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
 try{ if(localStorage.getItem('pgnVer')!=='2027-01-01b'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-01b'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
 function rebuildTasks(){
   const custom = loadCustomTasks();
@@ -2584,6 +2584,14 @@ const LEI_URL = {
   LAI:['LAI (Lei 12.527)','https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm'],
   LGPD:['LGPD (Lei 13.709)','https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm'],
   L13460:['Lei 13.460 (Usuários de serviços públicos)','https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm'],
+  L9868:['Lei 9.868 (ADI e ADC)','https://www.planalto.gov.br/ccivil_03/leis/l9868.htm'],
+  L9882:['Lei 9.882 (ADPF)','https://www.planalto.gov.br/ccivil_03/leis/l9882.htm'],
+  L6019:['Lei 6.019 (Terceirização)','https://www.planalto.gov.br/ccivil_03/leis/l6019.htm'],
+  LC150:['LC 150 (Domésticos)','https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm'],
+  L11416:['Lei 11.416 (Carreiras do PJU)','https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11416.htm'],
+  DL3365:['DL 3.365 (Desapropriação)','https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm'],
+  CNJ400:['Res. CNJ 400','https://atos.cnj.jus.br/atos/detalhar/3986'],
+  L13140:['Lei 13.140 (Mediação)','https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13140.htm'],
   L13019:['Lei 13.019 (OSCs)','https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm']
 };
 // Regras pela descrição (valem primeiro); se nenhuma casar, usa a matéria (LEI_POR_MATERIA).
@@ -2612,6 +2620,26 @@ const LEI_POR_DESC = [
   [/Processo Administrativo/i,['L9784']],
   [/Conven[cç][aã]o 87|Instru[cç][aã]o Normativa|^IN \d|Seguro Garantia/i,[]]
 ];
+// Leituras do Tudão ("trechos" e revisões): a norma da matéria de cada Tudão aparece na própria tarefa. Com um Tudão só, entram também as leis citadas na descrição.
+const LEI_TUDAO = {'tudao-dco':['CF'],'tudao-dci':['CC'],'tudao-dpc':['CPC'],'tudao-dpt':['CLT'],'tudao-dt':['CLT'],'tudao-dct':['CLT','GREVE'],'tudao-pcd':['LBI'],'tudao-da':['CF'],'tudao-leg':['L11416']};
+const LEI_TRECHO = [
+  [/ADPF|9\.882/i,['L9882']],[/Controle de Constitucionalidade|ADI\b|ADC\b|9\.868/i,['L9868','L9882']],[/Servidor|8\.112|Agentes p/i,['L8112']],[/Licita|Contratos? administrativos?|14\.133/i,['L14133']],
+  [/Processo administrativo|Atos administrativos|Controle da Administra|9\.784/i,['L9784']],[/Bens p[uú]blicos/i,['CC']],[/Interven[cç][aã]o na propriedade|Desapropria/i,['DL3365']],[/CNJ (n[ºo.]* ?)?400/i,['CNJ400']],[/Improbidade|8\.429/i,['L8429']],[/Abuso de autoridade/i,['L13869']],[/LGPD/i,['LGPD']],[/\bLAI\b|Acesso [àa] informa/i,['LAI']],[/Terceiro setor|OSC/i,['L13019']],[/Usu[aá]rios/i,['L13460']],
+  [/FGTS/i,['FGTS']],[/Greve/i,['GREVE']],[/Terceiriza|Trabalho tempor[aá]rio/i,['L6019']],[/Dom[eé]stic/i,['LC150']],[/Processo eletr[oô]nico|11\.419/i,['L11419']],[/Minist[eé]rio P[uú]blico|MPT\b/i,['LC75']],
+  [/Mandado de seguran/i,['MS']],[/A[cç][aã]o civil p[uú]blica|ACP\b/i,['ACP']],[/Juizado|9\.099/i,['L9099']],[/Media[cç][aã]o|13\.140/i,['L13140']],[/LINDB/i,['LINDB']],[/Bem de fam[ií]lia/i,['L8009']],[/11\.416|Carreiras/i,['L11416']]
+];
+function leisDoTudao(t){
+  if(t.type!=='Leitura' || !/tudao-/.test(t.bib||'')) return [];
+  const sl = t.bib.split(','), ks = [], poe = k => { if(LEI_URL[k] && !ks.includes(k)) ks.push(k); };
+  if(sl.length>1) sl.forEach(x => (LEI_TUDAO[x]||[]).slice(0,1).forEach(poe)); // revisão de várias matérias: uma norma de cada
+  else {
+    const esp = []; LEI_TRECHO.forEach(([re,l]) => { if(re.test(t.desc)) esp.push(...l); });
+    if(!(sl[0]==='tudao-leg' && esp.length)) (LEI_TUDAO[sl[0]]||[]).forEach(poe);
+    esp.forEach(poe);
+    if(sl[0]==='tudao-da' && !esp.length) ['L9784','L8112','L14133'].forEach(poe);
+  }
+  return ks.map(k => k==='CF' ? ['CF',LEI_URL.CF[1]] : k==='CC' ? ['CC',LEI_URL.CC[1]] : LEI_URL[k]);
+}
 const LEI_POR_MATERIA = {DCO:['CF'],DCI:['CC'],DPC:['CPC'],DPT:['CLT'],DT:['CLT'],DCT:['CLT'],PCD:['LBI']};
 function leisDaTarefa(t){
   if(t.type==='Flashcards') return [];
@@ -2620,7 +2648,7 @@ function leisDaTarefa(t){
   if(!/^Jurisprud/i.test(t.desc)){
     for(const [re,esp] of LEI_POR_DESC){ if(re.test(t.desc)){ esp.forEach(k=>{ if(!ks.includes(k)) ks.push(k); }); break; } }
   }
-  return ks.map(k=>LEI_URL[k]);
+  return ks.map(k => k==='CF' ? ['CF',LEI_URL.CF[1]] : k==='CC' ? ['CC',LEI_URL.CC[1]] : LEI_URL[k]);
 }
 
 function rowHtml(t, firstCol, draggableRow){
@@ -2638,9 +2666,10 @@ function rowHtml(t, firstCol, draggableRow){
   const fileHtml0 = !t.file ? bibHtml : bibHtml + ` <a href="${fileUriChrome(t.file)}" class="file-link-chrome" title="Abrir o PDF no Google Chrome (só funciona neste computador)">Chrome ↗</a>`;
   const leiP = (LEI_POR_MATERIA[t.subj]||[]).filter(()=>t.type!=='Flashcards').map(k=>LEI_URL[k]);
   const leiHtml = leiP.map(([nome,url])=>` <a href="${url}" target="_blank" rel="noopener" class="lei-link" title="Abrir ${nome} (legislação principal da matéria)">${nome} ↗</a>`).join('');
+  const normaHtml = leisDoTudao(t).map(([nome,url])=>` <a href="${url}" target="_blank" rel="noopener" class="lei-link" title="Abrir ${nome} no site oficial">${nome} ↗</a>`).join('');
   const fileHtml = fileHtml0;
   const topicsHtml = '';
-  const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito na tarefa: duplicar, PDF, leis, Tudão)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${instHtml}${fileHtml}${topicsHtml}`;
+  const descHtml = `<span class="descedit" data-id="${t.id}" title="Clique duas vezes para editar o nome (botão direito na tarefa: duplicar, PDF, leis, Tudão)">${escapeHtml(effectiveDesc(t))}</span>${linkHtml}${offHtml}${instHtml}${fileHtml}${normaHtml}${topicsHtml}`;
   const amt = effectiveAmount(t);
   const qtdHtml = isQ
     ? `<input type="number" min="1" class="qtdedit" data-id="${t.id}" value="${amt}" title="Ajuste conforme a quantidade real de questões no filtro"> ${t.unit}`
