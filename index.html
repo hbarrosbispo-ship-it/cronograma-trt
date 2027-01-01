@@ -2648,7 +2648,7 @@ function leisDaTarefa(t){
   if(!/^Jurisprud/i.test(t.desc)){
     for(const [re,esp] of LEI_POR_DESC){ if(re.test(t.desc)){ esp.forEach(k=>{ if(!ks.includes(k)) ks.push(k); }); break; } }
   }
-  return ks.map(k => k==='CF' ? ['CF',LEI_URL.CF[1]] : k==='CC' ? ['CC',LEI_URL.CC[1]] : LEI_URL[k]);
+  return ks.map(k=>LEI_URL[k]);
 }
 
 function rowHtml(t, firstCol, draggableRow){
