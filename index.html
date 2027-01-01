@@ -1508,9 +1508,9 @@ const PLANO_REVISAO = [
 {"rid":"w020","de":null,"date":"14/01/2027","mins":50,"subj":"DCO","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Constitucional (montar em janeiro)","amount":24,"unit":"questões"},
 {"rid":"w021","de":null,"date":"12/01/2027","mins":33,"subj":"LEG","type":"Questões","desc":"Caderno geral por incidência, 2ª rodada: Legislação (montar em janeiro)","amount":16,"unit":"questões"},
 {"rid":"w101","de":null,"date":"05/01/2027","mins":145,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCI","amount":null,"unit":"","bib":"tudao-dci"},
-{"rid":"w102","de":null,"date":"04/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"Leitura do tudão: RLM","amount":null,"unit":"","bib":"tudao-rlm"},
+{"rid":"w102","de":null,"date":"04/01/2027","mins":25,"subj":"-","type":"Leitura","desc":"Leitura do tudão: RLM","amount":null,"unit":"","bib":"tudao-rlm"},
 {"rid":"w103","de":null,"date":"10/01/2027","mins":112,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DCO","amount":null,"unit":"","bib":"tudao-dco"},
-{"rid":"w104","de":null,"date":"06/01/2027","mins":150,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português","amount":null,"unit":"","bib":"tudao-port"},
+{"rid":"w104","de":null,"date":"06/01/2027","mins":160,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Português","amount":null,"unit":"","bib":"tudao-port"},
 {"rid":"w105","de":null,"date":"04/01/2027","mins":50,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Legislação","amount":null,"unit":"","bib":"tudao-leg"},
 {"rid":"w106","de":null,"date":"11/01/2027","mins":172,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPC","amount":null,"unit":"","bib":"tudao-dpc"},
 {"rid":"w107","de":null,"date":"08/01/2027","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: Direitos Humanos","amount":null,"unit":"","bib":"tudao-dh"},
@@ -1540,7 +1540,7 @@ const PLANO_REVISAO = [
 {"rid":"w140","de":null,"date":"08/01/2027","mins":110,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DA (2ª metade dos temas)","amount":null,"unit":"","bib":"tudao-da"},
 {"rid":"v020","de":null,"date":"08/01/2027","mins":25,"subj":"DA","type":"Questões","desc":"Caderno geral por incidência: Administrativo, 2ª parte (temas da 2ª metade do Tudão) (montar em janeiro)","amount":12,"unit":"questões"},
 {"rid":"x026","de":null,"date":"31/12/2026","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou todos os filtros? Pedir ao Claude para escolher os cadernos a refazer em 01/01, 02/01 e 03/01 (texto pronto em Sistema do cronograma\\LEMBRETE_31-12_escolher_cadernos.md)","amount":null,"unit":""},
-{"rid":"x027","de":null,"date":"04/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: montar os cadernos de incidência com o Claude. Decidir antes: priorizar as questões dos simulados cortados (TRT-6 e TRT-20)?","amount":null,"unit":"","inst":"instrucoes/cadernos-de-incidencia.html"},
+{"rid":"x027","de":null,"date":"04/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: montar os cadernos de incidência com o Claude. Decidir antes: incluir as 2 questões que sobraram dos simulados cortados (TRT-6 e TRT-20)?","amount":null,"unit":"","inst":"instrucoes/cadernos-de-incidencia.html"},
 {"rid":"x025","de":null,"date":"13/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou de ler todos os tudões? Pedir ao Claude a folha da véspera, para ler no sábado 16/01","amount":null,"unit":"","inst":"instrucoes/folha-da-vespera.html"},
 {"rid":"x028","de":null,"date":"16/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Folha da véspera: primeiro o que você não lembrou [NL], depois o resto. Tudões só para consulta, se surgir dúvida","amount":null,"unit":"","inst":"instrucoes/folha-da-vespera.html","bib":"tudao-dt,tudao-dct,tudao-dpt,tudao-dpc,tudao-da,tudao-dco,tudao-dci,tudao-port,tudao-dh,tudao-leg,tudao-pcd,tudao-inf,tudao-rlm"},
 // Depois do TRT-8 (17/01): inscrições e datas da PGE-BA e do TRT-23
@@ -1650,8 +1650,8 @@ function loadDeletedIds(){
 function saveDeletedIds(set){
   lsSet('deletedTasks', JSON.stringify(Array.from(set)));
 }
-const TUDAO_PAGINAS = {da:131, dci:79, dco:60, dh:11, dpc:90, dpt:46, dt:75, port:77, inf:16, leg:25, pcd:15, rlm:1, dct:5};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
-try{ if(localStorage.getItem('pgnVer')!=='2027-01-01'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-01'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
+const TUDAO_PAGINAS = {da:131, dci:79, dco:60, dh:11, dpc:90, dpt:46, dt:75, port:83, inf:16, leg:25, pcd:15, rlm:11, dct:5};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
+try{ if(localStorage.getItem('pgnVer')!=='2027-01-01b'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-01b'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
 function rebuildTasks(){
   const custom = loadCustomTasks();
   custom.forEach(t=>{ if(t.effort===undefined) t.effort = computeEffort(t); });
