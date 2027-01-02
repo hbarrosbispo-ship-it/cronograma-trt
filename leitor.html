@@ -23,6 +23,13 @@ header.topo-site h1{margin:0 0 12px;font-size:22px}
 .abas button{background:none;border:none;padding:10px 16px;font-size:13px;font-weight:bold;color:#c9d7ec;cursor:pointer;border-bottom:3px solid transparent;font-family:inherit}
 .abas button.on{color:#fff;border-bottom-color:#fff}
 #busca{width:100%;margin:16px 0 0;border-radius:8px;border:1px solid var(--line);padding:9px 12px;background:#fff}
+#buscaInfo{margin:8px 2px 0;color:var(--mute);font-size:13px}
+.achados{margin:0;padding:2px 18px 12px 56px;list-style:none;font-size:13.5px}
+.achados li{padding:5px 0;border-top:1px dotted #dfe4ec}.achados li:first-child{border-top:none}
+.achados a{color:var(--ink);text-decoration:none}.achados a:hover{text-decoration:underline}
+.achados mark{background:#fff176;color:inherit;font-weight:bold}.achados small{color:var(--mute);white-space:nowrap}
+.achados button{border:1px solid var(--line);background:#fff;color:var(--g);border-radius:999px;font-size:12px;padding:3px 11px;cursor:pointer}
+::highlight(busca){background-color:#ffd54f}
 details.mat{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin:16px 0;overflow:hidden}
 details.mat>summary{background:var(--gd);color:#fff;padding:11px 16px;font-size:15px;font-weight:bold;cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center}
 details.mat>summary::before{content:"▸";color:#c9d7ec}
@@ -343,7 +350,8 @@ body.tud #folha [data-lbt]{padding-right:130px}
     <h1>Biblioteca de leitura</h1>
   </header>
   <div class="wrap">
-    <input id="busca" type="search" placeholder="Buscar capítulo ou tópico (funciona sem acento)">
+    <input id="busca" type="search" placeholder="Buscar em toda a Biblioteca: capítulo, tópico ou qualquer trecho do texto (funciona sem acento)">
+    <p id="buscaInfo" hidden></p>
     <div id="mats"></div>
   </div>
 </div>
@@ -440,6 +448,7 @@ body.tud #folha [data-lbt]{padding-right:130px}
   <button data-a="restaurar">Restaurar o texto original</button>
 </div>
 
+<script src="leitor/busca.js?v=1"></script>
 <script src="leitor/acrescimos.js?v=12"></script>
 <script src="leitor/dicionario.js?v=2" defer></script>
 <script src="leitor/citacoes.js?v=1" defer></script>
@@ -585,10 +594,54 @@ async function biblioteca(){
   const nomes=Object.keys(mats).sort((a,b)=>{const i=ORDEM.indexOf(a),j=ORDEM.indexOf(b);return (i<0?99:i)-(j<0?99:j)||a.localeCompare(b)});
   const alvo=d=>semAcento(d.nome+' '+d.titulo+' '+d.codigo+' '+d.sumario.map(s=>s.t).join(' ')+' '+(d.busca||''));
   const abertos=new Set();
+  // ---- busca no texto: lê cada capítulo uma vez (a versão salva neste navegador, se houver) quando a caixa de busca é usada ----
+  const B=window.BuscaTexto,IDX=new Map(),FALHAS=new Set(),tudo=new Set();let lendo=null;
+  const pega=async s=>{const r=await fetch('leitor/docs/'+s+'.html',{cache:'no-cache'});if(!r.ok)throw new Error(s);return r.text()};
+  const salvoDe=async s=>{try{return await Cofre.ler('doc:'+s)}catch(e){return null}};
+  async function textoDe(d){
+    const atual=async x=>{const s=await salvoDe(x.slug);if(!s)return semMarcas(await pega(x.slug));
+      if(x.ver&&LS.get('dv:'+x.slug)!==x.ver)try{return fundirAtualizacao(s,await pega(x.slug),(DIFF[x.slug]||{}).rm)}catch(e){}
+      return s};
+    const g=GRUPOS[d.slug];if(!g)return atual(d);
+    const s=await salvoDe(d.slug);if(s)return s;
+    let off=0;const ps=g.partes.map(x=>docs.find(y=>y.slug===x)),hs=await Promise.all(ps.map(atual));
+    return ps.map((x,i)=>{const o=off;off+=x.paginas||0;return `<h2 data-pg="${o+1}">${x.num?esc(x.num)+' - ':''}${esc(x.nome)}</h2>`+hs[i].replace(/data-pg="(\d+)"/g,(m,n)=>`data-pg="${+n+o}"`)}).join('')}
+  function lerTudo(){
+    if(lendo)return lendo;
+    const fila=todos.filter(d=>!IDX.has(d.slug));if(!fila.length)return Promise.resolve();
+    FALHAS.clear();let ult=0;
+    const um=async()=>{for(let d;d=fila.shift();){try{IDX.set(d.slug,B.indexar(await textoDe(d)))}catch(e){FALHAS.add(d.slug)}
+      if(Date.now()-ult>500){ult=Date.now();if(termoTexto())render()}}};
+    lendo=carregarDiff().then(()=>Promise.all(Array.from({length:8},um))).then(()=>{lendo=null;render()});
+    return lendo}
+  if(CANAL)CANAL.addEventListener('message',e=>IDX.delete(e.data));   // capítulo editado em outra aba: relido na próxima busca
+  const termoAtual=()=>B.norm(B.limpa($('#busca').value)),termoTexto=()=>{const t=termoAtual();return t.length>2?t:''};
+  const urlBase=s=>'?doc='+encodeURIComponent(s);
+  function achadosTexto(t){   // expressão exata; só se ela não existir em nenhum capítulo, trechos que têm todas as palavras
+    const r=new Map();if(!t)return {r,modo:'frase'};
+    for(const modo of t.includes(' ')?['frase','palavras']:['frase']){
+      if(modo==='palavras'&&lendo)break;
+      todos.forEach(d=>{const ix=IDX.get(d.slug);if(!ix)return;
+        const tops=d.sumario.map(s=>B.norm(s.t).trim());
+        const l=B.achar(ix,t,modo).filter(o=>!(o.t.tit&&tops.includes(o.t.n)));   // título que já aparece na lista de tópicos
+        if(l.length)r.set(d.slug,l)});
+      if(r.size||modo==='palavras')return {r,modo}}
+    return {r,modo:'frase'}}
+  function listaAchados(d,l,t,modo){
+    const max=tudo.has(d.slug)?l.length:5;
+    return '<ul class="achados">'+l.slice(0,max).map(o=>`<li><a href="${urlBase(d.slug)}&amp;busca=${encodeURIComponent(t)}&amp;n=${o.k}&amp;ini=${encodeURIComponent(o.t.n.slice(0,40))}">${B.amostra(o.t,t,modo)}</a>${o.t.pg&&!d.slug.startsWith('tudao-')?` <small>pág. ${o.t.pg}</small>`:''}</li>`).join('')+
+      (l.length>max?`<li><button type="button" data-mais="${d.slug}">Mostrar mais ${l.length-max} trecho(s)</button></li>`:'')+'</ul>'}
+  function info(t,modo,r){
+    const p=$('#buscaInfo');p.hidden=!t;if(!t)return;
+    const n=[...r.values()].reduce((z,l)=>z+l.length,0);
+    p.textContent=(n?`${n} trecho(s) em ${r.size} capítulo(s)`+(modo==='palavras'?'. A expressão exata não aparece; estes trechos têm todas as palavras':''):lendo?'':'Nenhum trecho do texto com esse termo')+
+      (lendo?`${n?' · ':''}procurando no texto: ${IDX.size} de ${todos.length} capítulos lidos…`:'')+
+      (!lendo&&FALHAS.size?` · ${FALHAS.size} capítulo(s) não puderam ser lidos; confira a internet e busque de novo`:'')}
   function render(){
-    const t=semAcento($('#busca').value);let h='';
+    const t=termoAtual();let h='';
+    const {r:AC,modo}=achadosTexto(termoTexto());info(termoTexto(),modo,AC);
     nomes.forEach(m=>{
-      const lista=mats[m].filter(d=>!t||alvo(d).includes(t));if(!lista.length)return;
+      const lista=mats[m].filter(d=>!t||alvo(d).includes(t)||AC.has(d.slug));if(!lista.length)return;
       const grupos={};lista.forEach(d=>(grupos[d.grupo]=grupos[d.grupo]||[]).push(d));
       const uni=UNI[chave(m)];
       h+=`<details class="mat" ${t?'open':''}><summary><span class="ic">${ICONE[m]||'📘'}</span>${esc(m)}<span class="n">${lista.length} capítulo(s) · ${lista.reduce((z,d)=>z+(+d.paginas||0),0)} pág.</span>${mats[m].length>1&&!/extras|estudo de caso|tud[õo]es/i.test(m)?`<a class="uni" href="?doc=${encodeURIComponent('uni:'+m)}" title="Todos os PDFs desta matéria em um só texto, na ordem dos capítulos">Unificar PDFs</a>`:''}</summary>`;
@@ -599,18 +652,24 @@ async function biblioteca(){
           const andando=false;
           const tituloBate=!t||semAcento(d.nome+' '+d.titulo+' '+d.codigo).includes(t);
           const tops=d.sumario.map((x,i)=>({x,i})).filter(o=>tituloBate||semAcento(o.x.t).includes(t));
-          const aberto=!!t&&!tituloBate||abertos.has(d.slug);
+          const aberto=!!t&&!tituloBate&&tops.length>0||abertos.has(d.slug);
           h+=`<div class="item${aberto?' open':''}" data-s="${d.slug}"><div class="linha"><a class="cap" href="?doc=${d.slug}"><span class="num">${esc(d._ns)}</span><span class="t">${esc(d.nome)}</span></a><span class="topc">${d.sumario.length?`<button class="top" type="button" data-top="${d.slug}">${d.sumario.length} tópicos ▾</button>`:''}</span><span class="meta">${d.paginas} pág.</span></div>`+
-            (d.sumario.length?`<ul class="sum">${tops.map(o=>`<li class="${o.x.n}"><a href="?doc=${d.slug}&h=${o.i}">${esc(o.x.t)}</a> <small>pág. ${o.x.pg}</small></li>`).join('')}</ul>`:'')+`</div>`;
+            (AC.has(d.slug)?listaAchados(d,AC.get(d.slug),t,modo):'')+(d.sumario.length?`<ul class="sum">${tops.map(o=>`<li class="${o.x.n}"><a href="?doc=${d.slug}&h=${o.i}">${esc(o.x.t)}</a> <small>pág. ${o.x.pg}</small></li>`).join('')}</ul>`:'')+`</div>`;
         });
       });
       h+='</details>';
     });
-    $('#mats').innerHTML=h||'<p style="color:var(--mute)">Nada encontrado.</p>';
+    $('#mats').innerHTML=h||(lendo?'':'<p style="color:var(--mute)">Nada encontrado.</p>');
   }
-  $('#mats').addEventListener('click',e=>{const b=e.target.closest('button.top');if(!b)return;const it=b.closest('.item');it.classList.toggle('open');
+  $('#mats').addEventListener('click',e=>{const mb=e.target.closest('button[data-mais]');if(mb){tudo.add(mb.dataset.mais);render();return}const b=e.target.closest('button.top');if(!b)return;const it=b.closest('.item');it.classList.toggle('open');
     if(it.classList.contains('open'))abertos.add(b.dataset.top);else abertos.delete(b.dataset.top)});
-  $('#busca').oninput=render;render();
+  // o termo fica no endereço: voltar do capítulo para a Biblioteca mantém a busca
+  let espera=null;
+  const buscar=()=>{tudo.clear();const v=$('#busca').value.trim();history.replaceState(null,'',v?'?busca='+encodeURIComponent(v):location.pathname);if(termoTexto())lerTudo();render()};
+  $('#busca').onfocus=()=>{lerTudo()};
+  $('#busca').oninput=()=>{clearTimeout(espera);espera=setTimeout(buscar,150)};
+  const ini=new URLSearchParams(location.search).get('busca');
+  if(ini){$('#busca').value=ini;buscar()}else render();
 }
 
 // =================== EDITOR ===================
@@ -1360,7 +1419,21 @@ function aoRolar(){
 }
 addEventListener('scroll',aoRolar,{passive:true});
 addEventListener('beforeunload',guardarPos);
+// ?busca=termo&n=N&ini=começo: veio da busca da Biblioteca; abre no trecho e realça o termo (o realce não entra no texto salvo e sai no primeiro clique ou tecla)
+function irParaBusca(params){
+  const a=BuscaTexto.localizar(folha,params.get('busca'),+params.get('n')||0,params.get('ini')||'');if(!a)return false;
+  const el=a.alvo.el,g=el.closest('.ec-gab');if(g)g.classList.add('aberto');
+  const mostra=()=>{const f=el.closest('[data-fo]');if(f)f.removeAttribute('data-fo');   // escondido pelo filtro "só incidência"
+    const q=(a.faixas[0]||el).getBoundingClientRect();window.scrollTo(0,q.top+scrollY-altFixo()-90)};
+  if(window.Highlight&&CSS.highlights&&a.faixas.length)CSS.highlights.set('busca',new Highlight(...a.faixas));
+  mostra();
+  let mexeu=false;const fim=()=>{mexeu=true};
+  ['wheel','touchstart','mousedown','keydown'].forEach(x=>addEventListener(x,fim,{once:true,passive:true}));
+  ['mousedown','keydown'].forEach(x=>folha.addEventListener(x,()=>{if(window.Highlight&&CSS.highlights)CSS.highlights.delete('busca')},{once:true}));
+  setTimeout(()=>{if(!mexeu&&el.isConnected)mostra()},900);   // a incidência carrega depois e empurra o texto
+  return true}
 function restaurarPosicao(params){
+  if(params.get('busca')&&irParaBusca(params))return;
   const h=params.get('h');
   // ?parte=N: veio de um link para uma das partes do grupo
   const parte=params.get('parte');
