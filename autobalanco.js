@@ -78,7 +78,7 @@
       const ach = casar(j.capturas||[], tasks).filter(x=>aceita(x.t)), antes = JSON.stringify(parciais); parciais = {};
       const novos = ach.filter(x=>{
         if(!x.alvo || x.r.n<x.alvo || timerTaskId===x.t.id){ const au = autoDe(x.t.id); if(!au) parciais[x.t.id] = x; return false; }
-        const au = autoDe(x.t.id); return !au || au.t!==x.r.t || au.n!==x.r.n;
+        const au = autoDe(x.t.id); return !au || au.t!==x.r.t || au.n!==x.r.n || (au.a!==null && (au.a!==x.r.a || au.d!==x.r.d));
       });
       if(novos.length){
         // confere no servidor antes de escrever: você pode ter digitado em outro aparelho com esta página aberta

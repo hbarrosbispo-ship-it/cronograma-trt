@@ -1,19 +1,20 @@
 // Respostas captadas pela extensão (e pela página Questões offline), lidas direto do backend.
 // Usado pelo cronograma (index.html, incidencia.js) e por todas as páginas do compilado, para que erros, dúvidas e
 // acertos apareçam sem esperar uma nova geração do compilado. Regra única, igual à de sincronizar.py:
-//   vale a ÚLTIMA resposta de cada questão; dúvida = acertou com alguma riscada e 2+ vivas NA HORA da resposta
+//   vale a ÚLTIMA resposta de cada questão; dúvida = acertou com 2+ vivas NA HORA da resposta, inclusive
+//   sem riscar nenhuma, que é "não sabia" (decisão de 02/01/2027)
 //   (nas capturas antigas, sem esse dado, vale como a tesourinha ficou no fim).
 (function () {
   if (window.AoVivo) return;
   var URL_ = 'https://script.google.com/macros/s/AKfycbwrbaghAE1EsQzcvOCsTLn-B6lYzT29bXtrA_hPVM5A0qMlxBl_dfJ4P-zFi6VjdXuVqA/exec';
-  var CACHE = 'aoVivoV1', pedido = null;
+  var CACHE = 'aoVivoV2', pedido = null;
   var p2 = function (n) { return String(n).padStart(2, '0'); };
   // "2027-01-02T15:44" no horário daqui; o compilado guarda a data da última resposta no mesmo formato
   function local(ts) { var d = new Date(ts); return isNaN(d) ? '' : d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()) + 'T' + p2(d.getHours()) + ':' + p2(d.getMinutes()); }
   function classe(acertou, nAlt, riscadas) {
     if (!acertou) return 'erro';
     var n = !riscadas || riscadas === 'nenhuma' ? 0 : riscadas.split(',').length;
-    return n && nAlt - n >= 2 ? 'duvida' : 'certeza';
+    return nAlt - n >= 2 ? 'duvida' : 'certeza';
   }
   // linhas cruas de ?action=respostas, com o código Q completado nas primeiras capturas, que vieram sem ele
   function linhas() {

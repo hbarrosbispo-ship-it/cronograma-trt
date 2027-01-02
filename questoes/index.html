@@ -132,7 +132,7 @@ function showSync(){const e=document.getElementById('sY');if(!e)return;e.textCon
 function enqueue(q,noflush){const s=S[q.key]||{};if(s.res!=='ok'&&s.res!=='er')return;
  const nb=DATA.find(n=>n.id===q.nb),cut=s.cut||[],vivas=q.alts.length-cut.length;
  const id=String(q.code||'').replace(/\D/g,'')||String(q.key);
- const item={id,codigo:q.code||id,ts:new Date().toISOString(),sessao:SESSAO,resultado:s.res==='ok'?'acerto':'erro',marcada:s.sel||null,gabarito:q.g||(s.res==='ok'?s.sel:''),duvida:cut.length>0&&vivas>=2,vivas,riscadas_ini:s.ini||'',tipo:s.res==='er'?(s.tipo||''):'',disciplina:(q.disc||[]).join(' › '),info:q.info||'',enunciado:plain(eEn(q)),alternativas:q.alts.map(([l,t])=>({l,t:eAl(q,l,t),d:cut.includes(l)})),pagina:'/cronograma-trt/questoes/#nb'+q.nb,filtro:nb?nb.desc+(nb.subj?' · '+nb.subj:''):'Filtro não identificado'};
+ const item={id,codigo:q.code||id,ts:new Date().toISOString(),sessao:SESSAO,resultado:s.res==='ok'?'acerto':'erro',marcada:s.sel||null,gabarito:q.g||(s.res==='ok'?s.sel:''),duvida:vivas>=2,vivas,riscadas_ini:s.ini||'',tipo:s.res==='er'?(s.tipo||''):'',disciplina:(q.disc||[]).join(' › '),info:q.info||'',enunciado:plain(eEn(q)),alternativas:q.alts.map(([l,t])=>({l,t:eAl(q,l,t),d:cut.includes(l)})),pagina:'/cronograma-trt/questoes/#nb'+q.nb,filtro:nb?nb.desc+(nb.subj?' · '+nb.subj:''):'Filtro não identificado'};
  const com={id,codigo:item.codigo,comentarios:(q.c||[]).slice(0,5).map(c=>({autor:c.a,data:c.d,curtidas:c.l,texto:c.t})),ts:item.ts};
  SQ=SQ.filter(x=>!(x.item.id===id&&x.item.sessao===SESSAO));SQ.push({item,com});saveQ();showSync();if(!noflush)flush()}
 async function flush(){if(fl||!SQ.length||!navigator.onLine){showSync();return}fl=true;
@@ -214,7 +214,7 @@ list.addEventListener('contextmenu',e=>{const alt=e.target.closest('.alt');if(!a
 const MOT=['Lei seca','Doutrina','Jurisprudência'];const NAOJUR=/portugu|\bport\b|inform|\binf\b|racioc|\brlm\b|matem/i;const jur=q=>!NAOJUR.test((q.disc||[]).join(' ')+' '+(DATA.find(n=>n.id===q.nb)||{}).subj);
 function balHtml(nb){const qs=Q.filter(q=>q.nb===nb.id);if(!qs.length||!qs.every(q=>st(q).res))return '';
  let ce=0,cd=[],er=[],nf=0;
- qs.forEach(q=>{const s=st(q);if(s.res==='nf'){nf++;return}if(s.res==='er'){er.push(q);return}const cut=s.ini?(s.ini==='nenhuma'?[]:s.ini.split(',')):(s.cut||[]);if(cut.length>0&&q.alts.length-cut.length>=2)cd.push(q);else ce++});
+ qs.forEach(q=>{const s=st(q);if(s.res==='nf'){nf++;return}if(s.res==='er'){er.push(q);return}const cut=s.ini?(s.ini==='nenhuma'?[]:s.ini.split(',')):(s.cut||[]);if(q.alts.length-cut.length>=2)cd.push(q);else ce++});
  const num=a=>a.map(q=>q.idx).join(', ');
  const erj=er.filter(jur);const sem=erj.filter(q=>!st(q).tipo).length;
  return `<section class="bal" id="bal"><h3>Balanço do caderno · ${esc(nb.desc)}</h3><div class="bb">
