@@ -18,6 +18,7 @@
 // grifo, e o item editado fica sem a fonte e entra no aviso, sem travar o pacote.
 // A fonte entre parênteses que fecha cada informação fica em letra menor (span.fonte), como o fundamento das trocas (marcarFontes). Isso vale
 // sozinho para todo Tudão jurídico, a cada abertura: os pacotes não precisam trazer o span.
+// trocar_tudo (sem âncora) troca o documento inteiro, se o texto dele for um dos conferidos em op.confere; op.novo é o seletor que só existe no formato novo.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Súmulas, temas e afins ficam sempre abreviados na tela (SV 53, S. 331 do TST, p. único), no texto e no fundamento (span.fund); a forma
 // por extenso vai em data-cheio e a conferência aceita as duas. Os pacotes podem continuar trazendo tudo por extenso.
@@ -135,6 +136,13 @@
     }
   }
   function aplicarOp(tmp, op) {
+    if (op.tipo === 'trocar_tudo') { // documento inteiro em formato novo (folha da véspera): só se o texto for o que eu li e não houver grifo
+      if (op.novo && tmp.querySelector(op.novo)) return; // já está no formato novo
+      const nos = [...tmp.childNodes];
+      if (!op.html || !(op.confere || []).some(c => bate(nos, c))) return 'o documento foi editado depois da minha leitura, então não mexi nele';
+      if (nos.some(temGrifo)) return 'o documento tem grifos seus, então não mexi nele';
+      tmp.innerHTML = op.html; return;
+    }
     if (op.tipo === 'limpar_fim') { // tira parágrafos e quebras de página vazios do fim do documento
       let n; while ((n = tmp.lastChild) && (n.nodeType !== 1 ? !n.textContent.trim() : /^(P|HR|BR)$/.test(n.tagName) && !n.textContent.trim() && !n.querySelector('img,svg'))) n.remove();
       return;
