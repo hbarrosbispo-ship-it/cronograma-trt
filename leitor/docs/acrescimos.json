@@ -27534,6 +27534,133 @@
      "html": "<ul><li>O <b>monitoramento</b> acontece <b>durante</b> a implementação. Ele serve para achar problemas a tempo e alcançar as <b>metas prioritárias</b>.</li><li>A <b>avaliação</b> acontece <b>depois</b> do encerramento. Ela serve para analisar os resultados e dar subsídios para <b>ajustes</b>.</li></ul>"
     }
    ]
+  },
+  {
+   "id": "2027-01-02-DA Controle com fontes",
+   "titulo": "DA Controle da Administração: a fonte no fim de cada informação",
+   "parcial": true,
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle interno e externo"
+     },
+     "confere": "136:1o2y87w",
+     "flex": true,
+     "html": "<table class=\"esq\"><tbody><tr><td>Controle</td><td>Examina a legalidade</td><td>Examina o mérito</td><td>Age de ofício</td></tr><tr><td><b>Administrativo</b> (Súmula 473 do STF)</td><td>sim</td><td>sim</td><td>sim</td></tr><tr><td><b>Legislativo</b> (Arts. 49, X, e 70 da CF)</td><td>sim</td><td>sim, nos casos da CF</td><td>sim</td></tr><tr><td><b>Judicial</b> (Art. 5º, XXXV, da CF; Art. 2º do CPC)</td><td>sim</td><td><b>não</b></td><td><b>não</b>, só provocado</td></tr></tbody></table>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle interno e externo"
+     },
+     "confere": "217:180vhbj",
+     "flex": true,
+     "html": "<ul><li>O controle <b>interno</b> é feito pelo próprio órgão ou por outro do <b>mesmo Poder</b> (Arts. 70 e 74 da CF).</li><li>O controle <b>externo</b> é feito por <b>outro Poder</b>. Ele cabe ao Legislativo, com o Tribunal de Contas, e ao Judiciário (Arts. 70 e 71 da CF; Art. 5º, XXXV, da CF).</li><li>Os atos vinculados e os discricionários estão sujeitos aos <b>dois</b> controles (Art. 70 da CF; Art. 5º, XXXV, da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle legislativo: político"
+     },
+     "confere": "246:1ra2fk4",
+     "flex": true,
+     "html": "<ul><li>O Legislativo só controla a Administração nas hipóteses <b>previstas na Constituição</b> (Art. 2º da CF; Doutrina).</li><li>O controle <b>político</b> examina a legalidade e, em algum grau, o <b>mérito</b> (Art. 49, V e X, da CF; Doutrina).</li><li>O controle <b>financeiro</b> examina a legalidade e a <b>economicidade</b> (Art. 70 da CF).</li><li>O controle legislativo é <b>mais amplo</b> que o judicial, porque alcança o mérito (Arts. 49 e 70 da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle legislativo: político"
+     },
+     "confere": "161:wmoht0",
+     "flex": true,
+     "html": "<ul><li>Ele <b>susta</b> o ato normativo do Executivo que ultrapassa o poder regulamentar ou a delegação legislativa (Art. 49, V, da CF).</li><li>Ele fiscaliza e controla os atos do Executivo, <b>inclusive os da administração indireta</b> (Art. 49, X, da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle legislativo: político"
+     },
+     "confere": "288:dndqyu",
+     "flex": true,
+     "html": "<ul><li>Ela examina a <b>legalidade</b>, a <b>legitimidade</b> e a <b>economicidade</b> dos gastos (Art. 70, caput, da CF).</li><li>Ela examina também a aplicação das subvenções e a renúncia de receitas (Art. 70, caput, da CF).</li><li>Economicidade é a relação entre custo e benefício. Ela envolve o <b>mérito</b> (Doutrina).</li><li>Deve prestar contas <b>qualquer pessoa</b>, física ou jurídica, pública ou privada, que lide com dinheiro, bens ou valores públicos (Art. 70, parágrafo único, da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Tribunal de Contas: competências"
+     },
+     "confere": "217:1th771s",
+     "flex": true,
+     "html": "<ul><li>O Tribunal de Contas <b>auxilia</b> o Congresso Nacional no controle externo (Art. 71, caput, da CF).</li><li>Ele <b>não é subordinado</b> ao Legislativo. As competências dele vêm da própria Constituição (Art. 71 da CF; Doutrina).</li><li>O que atrai a fiscalização é a <b>origem pública dos recursos</b>, e não a natureza da pessoa que os recebe (Art. 70, parágrafo único, da CF; STF, MS 24.379).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Tribunal de Contas: competências"
+     },
+     "confere": "297:3ktt1f",
+     "flex": true,
+     "html": "<ul><li>Ele <b>aprecia</b> as contas do Presidente da República, por <span style=\"font-weight: bold;\">parecer</span> prévio que <span style=\"font-weight: bold;\">não vincula</span>. O Congresso é quem julga essas contas (Art. 71, I, da CF; Art. 49, IX, da CF).</li><li>Ele <b>julga</b> as contas dos administradores e de quem causa prejuízo ao erário (Art. 71, II, da CF).</li><li>Ele <b>aprecia a legalidade</b> da admissão de pessoal, das aposentadorias, das reformas e das pensões, para fins de registro. Ele não concede esses benefícios (Art. 71, III, da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Tribunal de Contas: competências"
+     },
+     "confere": "372:1ukqf7t",
+     "flex": true,
+     "html": "<ul><li>Ele pode aplicar <b>multa</b> por ilegalidade de despesa ou irregularidade de contas, <b>proporcional ao dano</b> (Art. 71, VIII, da CF).</li><li>A decisão que impõe <span style=\"font-weight: bold;\">débito</span> ou <span style=\"font-weight: bold;\">multa</span> já é <b>título executivo</b>. A cobrança não precisa esperar a apuração de outros prejuízos (Art. 71, § 3º, da CF).</li><li>Por <span style=\"font-weight: bold;\">infração grave</span>, a <b>maioria absoluta</b> do TCU pode declarar a pessoa <b>inabilitada</b> para cargo em comissão ou função de confiança por <b>5 a 8 anos</b> (Lei 8.443/1992, art. 60).</li><li>Ele <b>não</b> conduz processo disciplinar contra servidor (Art. 71, VIII, da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle externo dos contratos"
+     },
+     "confere": "225:16v0n83",
+     "flex": true,
+     "html": "<ul><li>O controle externo examina a <b>legalidade</b> da licitação, do contrato original e das alterações, <b>inclusive das alterações unilaterais</b> (Art. 71, § 1º, da CF; Art. 169, III, da Lei 14.133/2021).</li><li>O vício na licitação <b>atinge</b> também o contrato (Art. 147 da Lei 14.133/2021).</li><li>O controle externo <b>não serve</b> para autorizar previamente a Administração a contratar (Art. 71 da CF; Doutrina).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle externo dos contratos"
+     },
+     "confere": "262:vk5vcc",
+     "flex": true,
+     "html": "<ul><li>O <b>Tribunal de Contas</b> susta o <b>ato</b> administrativo, se o órgão não corrigir a ilegalidade no prazo (Art. 71, IX e X, da CF).</li><li>O <b>Congresso Nacional</b> susta diretamente o <b>contrato</b> e pede as medidas cabíveis ao Executivo (Art. 71, § 1º, da CF).</li><li>No caso do contrato, se o Congresso <b>ou</b> o Executivo não tomarem as medidas em <b>90 dias</b>, o Tribunal de Contas <b>decide</b> (Art. 71, § 2º).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle judicial: provocação"
+     },
+     "confere": "452:1jfn5q6",
+     "flex": true,
+     "html": "<ul><li>O Judiciário pode controlar atos de <b>qualquer natureza</b>, para verificar se estão conforme o Direito (Art. 5º, XXXV, da CF).</li><li>No ato discricionário, ele controla a legalidade e respeita a <b>margem de escolha</b> dada pela lei (Doutrina).</li><li>Ele só age <b>se for provocado</b> (Art. 2º do CPC).</li><li>A anulação judicial <b>retroage</b> à data do ato (Súmula 473 do STF; Doutrina).</li><li>Ele pode examinar os <b>motivos</b> do ato. Motivo falso ou inexistente é problema de <b>legalidade</b>, e não de mérito (Doutrina: teoria dos motivos determinantes).</li><li>Ele só controla os <b>atos políticos</b> que <b>lesarem direitos</b> individuais ou coletivos (Doutrina).</li><li>Em regra, a pessoa <b>não precisa esgotar</b> a via administrativa antes de ir ao Judiciário (Art. 5º, XXXV, da CF).</li></ul>"
+    },
+    {
+     "tipo": "trocar_no",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Controle judicial: provocação"
+     },
+     "confere": "54:19ce2dq",
+     "flex": true,
+     "html": "<p class=\"obs\"><b>Exceção.</b> O habeas data exige recusa ou demora da Administração (Súmula 2 do STJ).</p>"
+    }
+   ]
   }
  ],
  "tudao-dco": [
