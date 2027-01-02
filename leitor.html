@@ -627,9 +627,11 @@ async function biblioteca(){
         if(l.length)r.set(d.slug,l)});
       if(r.size||modo==='palavras')return {r,modo}}
     return {r,modo:'frase'}}
+  // resultados da busca abrem em outra aba (clique esquerdo ou do meio), já no trecho citado
+  const linkAchado=(d,o,t)=>`${urlBase(d.slug)}&amp;busca=${encodeURIComponent(t)}&amp;n=${o.k}&amp;ini=${encodeURIComponent(o.t.n.slice(0,40))}`;
   function listaAchados(d,l,t,modo){
     const max=tudo.has(d.slug)?l.length:5;
-    return '<ul class="achados">'+l.slice(0,max).map(o=>`<li><a href="${urlBase(d.slug)}&amp;busca=${encodeURIComponent(t)}&amp;n=${o.k}&amp;ini=${encodeURIComponent(o.t.n.slice(0,40))}">${B.amostra(o.t,t,modo)}</a>${o.t.pg&&!d.slug.startsWith('tudao-')?` <small>pág. ${o.t.pg}</small>`:''}</li>`).join('')+
+    return '<ul class="achados">'+l.slice(0,max).map(o=>`<li><a target="_blank" href="${linkAchado(d,o,t)}">${B.amostra(o.t,t,modo)}</a>${o.t.pg&&!d.slug.startsWith('tudao-')?` <small>pág. ${o.t.pg}</small>`:''}</li>`).join('')+
       (l.length>max?`<li><button type="button" data-mais="${d.slug}">Mostrar mais ${l.length-max} trecho(s)</button></li>`:'')+'</ul>'}
   function info(t,modo,r){
     const p=$('#buscaInfo');p.hidden=!t;if(!t)return;
@@ -653,8 +655,8 @@ async function biblioteca(){
           const tituloBate=!t||semAcento(d.nome+' '+d.titulo+' '+d.codigo).includes(t);
           const tops=d.sumario.map((x,i)=>({x,i})).filter(o=>tituloBate||semAcento(o.x.t).includes(t));
           const aberto=!!t&&!tituloBate&&tops.length>0||abertos.has(d.slug);
-          h+=`<div class="item${aberto?' open':''}" data-s="${d.slug}"><div class="linha"><a class="cap" href="?doc=${d.slug}"><span class="num">${esc(d._ns)}</span><span class="t">${esc(d.nome)}</span></a><span class="topc">${d.sumario.length?`<button class="top" type="button" data-top="${d.slug}">${d.sumario.length} tópicos ▾</button>`:''}</span><span class="meta">${d.paginas} pág.</span></div>`+
-            (AC.has(d.slug)?listaAchados(d,AC.get(d.slug),t,modo):'')+(d.sumario.length?`<ul class="sum">${tops.map(o=>`<li class="${o.x.n}"><a href="?doc=${d.slug}&h=${o.i}">${esc(o.x.t)}</a> <small>pág. ${o.x.pg}</small></li>`).join('')}</ul>`:'')+`</div>`;
+          h+=`<div class="item${aberto?' open':''}" data-s="${d.slug}"><div class="linha"><a class="cap"${t?' target="_blank"':''} href="${!tituloBate&&AC.has(d.slug)?linkAchado(d,AC.get(d.slug)[0],t):'?doc='+d.slug}"><span class="num">${esc(d._ns)}</span><span class="t">${esc(d.nome)}</span></a><span class="topc">${d.sumario.length?`<button class="top" type="button" data-top="${d.slug}">${d.sumario.length} tópicos ▾</button>`:''}</span><span class="meta">${d.paginas} pág.</span></div>`+
+            (AC.has(d.slug)?listaAchados(d,AC.get(d.slug),t,modo):'')+(d.sumario.length?`<ul class="sum">${tops.map(o=>`<li class="${o.x.n}"><a${t?' target="_blank"':''} href="?doc=${d.slug}&h=${o.i}">${esc(o.x.t)}</a> <small>pág. ${o.x.pg}</small></li>`).join('')}</ul>`:'')+`</div>`;
         });
       });
       h+='</details>';
