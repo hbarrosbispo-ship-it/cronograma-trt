@@ -1195,11 +1195,11 @@ function montarSumarioTudao(hs){
     const t=folha.firstElementChild;if(t&&t.tagName==='H2')t.after(nav);else folha.prepend(nav)}
   const f=folha.getBoundingClientRect(),H=f.width*297/210||1;
   const pag=el=>Math.max(1,Math.floor((el.getBoundingClientRect().top-f.top)/H)+1);
-  const html='<div class="ts-t">Sumário</div>'+(itens.length?itens.map((x,i)=>`<a class="l${x.nv}" data-i="${i}"><span class="n">${esc(x.n||'')}</span><span class="x">${esc(x.t.replace(/\s+/g,' ').trim())}</span><span class="d"></span><span class="p">${pag(x.el)}</span></a>`).join(''):'<div class="vazio">Os títulos aparecem aqui quando você usar Título ou Subtítulo (botão direito).</div>');
+  const html='<div class="ts-t">Sumário</div>'+(itens.length?itens.map((x,i)=>`<a class="l${x.nv}" href="${esc(linkTopico('t',i))}" data-i="${i}"><span class="n">${esc(x.n||'')}</span><span class="x">${esc(x.t.replace(/\s+/g,' ').trim())}</span><span class="d"></span><span class="p">${pag(x.el)}</span></a>`).join(''):'<div class="vazio">Os títulos aparecem aqui quando você usar Título ou Subtítulo (botão direito).</div>');
   if(nav.innerHTML!==html)nav.innerHTML=html;
   nav._itens=itens.map(x=>x.el);
 }
-folha.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('nav.tud-sum a');if(!a)return;e.preventDefault();const nav=a.closest('nav');irPara(nav._itens&&nav._itens[+a.dataset.i])});
+folha.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('nav.tud-sum a');if(!a||cliqueNovaAba(e))return;e.preventDefault();const nav=a.closest('nav');irPara(nav._itens&&nav._itens[+a.dataset.i])});
 // ---- Tudões: modo lembrar. Cobre as respostas do tópico e deixa só as pistas (título, rótulos, 1ª coluna e cabeçalho das tabelas) ----
 // nada disso é salvo: data-lb e data-lbt saem no htmlLimpo. Em teste: só nos tópicos listados aqui (começo do título)
 const LEMBRAR={'tudao-dt':['Equiparação salarial']};
@@ -1246,7 +1246,7 @@ function aparaFimTudao(raiz){
 function marcar(){$('#status').textContent='salvando…';clearTimeout(timer);pendente=true;timer=setTimeout(()=>{pendente=false;marcarTitulos();salvar();if(ehTudao())aoRolar()},500);montarSumario()}
 // fechar ou trocar de aba logo depois de digitar: grava na hora
 // ao fechar, só a gravação imediata (localStorage) é garantida; na próxima abertura ela passa para o IndexedDB
-function salvarJa(){if(!pendente||!pronto)return;clearTimeout(timer);pendente=false;try{localStorage.setItem('doc:'+slug,htmlLimpo())}catch(e){salvar()}}
+function salvarJa(){if(!pendente||!pronto)return;clearTimeout(timer);pendente=false;try{localStorage.setItem('doc:'+slug,htmlLimpo());avisaAbas()}catch(e){salvar()}}
 addEventListener('pagehide',salvarJa);document.addEventListener('visibilitychange',()=>{if(document.hidden)salvarJa()});
 function aviso(txt){let a=$('#avisoSalvar');if(!txt){if(a)a.remove();return}
   if(!a){a=document.createElement('div');a.id='avisoSalvar';a.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:200;background:#b42318;color:#fff;font-weight:bold;padding:10px 16px;border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.3);max-width:92vw';document.body.appendChild(a)}
@@ -1255,9 +1255,23 @@ function htmlLimpo(){const c=folha.cloneNode(true);c.querySelectorAll('.inc-anc,
 async function salvar(){
   if(!pronto)return;
   const k='doc:'+slug,h=htmlLimpo();
-  try{await Cofre.gravar(k,h);$('#status').textContent='salvo neste navegador';aviso('');agendarEnvioTudao()}
+  try{await Cofre.gravar(k,h);avisaAbas();$('#status').textContent='salvo neste navegador';aviso('');agendarEnvioTudao()}
   catch(e){$('#status').textContent='não foi possível salvar';aviso('Não foi possível salvar. Não feche a aba: use ⋯ Mais › Baixar este capítulo.')}}
 folha.addEventListener('input',marcar);
+// ---- mesmo capítulo aberto em mais de uma aba: o que é salvo em uma aparece nas outras, para uma não gravar texto antigo por cima da outra ----
+const CANAL='BroadcastChannel' in window?new BroadcastChannel('trt-biblioteca'):null;
+function avisaAbas(){if(CANAL)CANAL.postMessage(slug)}
+if(CANAL)CANAL.onmessage=async e=>{
+  if(!slug||e.data!==slug||!pronto||pendente)return;
+  let h=null;try{h=await Cofre.ler('doc:'+slug)}catch(x){return}
+  if(h===null){location.reload();return}   // a outra aba restaurou o original
+  if(pendente||h===htmlLimpo())return;
+  const b=blocoNoMeio(),i=[...folha.children].indexOf(b),y=b?b.getBoundingClientRect().top:0;
+  folha.innerHTML=h;
+  [HL_UNDO,HL_REDO,TR_UNDO,TR_REDO,QD_UNDO,QD_REDO].forEach(l=>l.length=0);   // o desfazer antigo apontava para o texto que saiu
+  marcarTitulos();montarSumario();marcarLeiSeca();atualizarIncidencia();agendarMargem();
+  const n=folha.children[i];if(n)window.scrollTo(0,n.getBoundingClientRect().top+scrollY-y);
+  aoRolar()};
 // Estudos de Caso: clique no rótulo abre/fecha o padrão de resposta (o estado aberto não é salvo)
 // o mousedown é barrado para cliques seguidos (duplo, triplo) não selecionarem o texto da resolução
 folha.addEventListener('mousedown',e=>{if(e.target.closest('.ec-gab-t')||alternativaNoCorte(e))e.preventDefault()});
@@ -1284,7 +1298,7 @@ async function original(comSalvos){
   const r=await fetch('leitor/docs/'+slug+'.html',{cache:'no-cache'});if(!r.ok)throw 0;return r.text()}
 $('#mMais').querySelector('[data-a=restaurar]').onclick=async()=>{fechaMenus();if(!confirm('Voltar ao texto original e perder suas edições deste capítulo?'))return;
   const o=semMarcas(await original());clearTimeout(timer);pendente=false;
-  try{await Cofre.apagar('doc:'+slug)}catch(e){aviso('Não foi possível restaurar. Recarregue a página.');return}
+  try{await Cofre.apagar('doc:'+slug);avisaAbas()}catch(e){aviso('Não foi possível restaurar. Recarregue a página.');return}
   folha.innerHTML=o;pronto=true;$('#status').textContent='original restaurado';marcarTitulos();montarSumario();marcarLeiSeca();atualizarIncidencia()};
 $('#mMais').querySelector('[data-a=baixar]').onclick=()=>{fechaMenus();const a=document.createElement('a');
   a.href=URL.createObjectURL(new Blob(['<!doctype html><meta charset="utf-8"><body style="font-family:Arial;max-width:800px;margin:auto">'+htmlLimpo()],{type:'text/html'}));
@@ -1292,12 +1306,16 @@ $('#mMais').querySelector('[data-a=baixar]').onclick=()=>{fechaMenus();const a=d
 
 // ---- sumário do capítulo: só aparece se houver títulos ----
 function titulos(){return [...folha.querySelectorAll('h2,h3,h4')].filter(h=>!h.closest('nav.tud-sum'))}
+// os tópicos são links de verdade: botão do meio, Ctrl+clique e Shift+clique abrem o tópico em outra aba ou janela, como no navegador
+// h = posição entre os títulos da página; t = posição no sumário do começo do Tudão
+function linkTopico(tipo,i){return '?doc='+encodeURIComponent(slug)+'&'+tipo+'='+i}
+const cliqueNovaAba=e=>e.ctrlKey||e.metaKey||e.shiftKey;
 function montarSumario(){
   const hs=titulos();
   $('#btnSum').hidden=!hs.length;
   if(!hs.length){$('#sumario').classList.remove('on');$('#sumLista').innerHTML='';return}
-  $('#sumLista').innerHTML=hs.map((h,i)=>`<a class="${h.tagName.toLowerCase()}" data-i="${i}">${h.dataset.num?esc(h.dataset.num)+' ':''}${esc(Array.from(h.childNodes).map(n=>n.nodeName==='BR'?' – ':n.textContent).join('').replace(/\s+/g,' ').trim())}</a>`).join('');
-  $('#sumLista').querySelectorAll('a').forEach(a=>a.onclick=()=>irPara(titulos()[+a.dataset.i]));
+  $('#sumLista').innerHTML=hs.map((h,i)=>`<a class="${h.tagName.toLowerCase()}" href="${esc(linkTopico('h',i))}" data-i="${i}">${h.dataset.num?esc(h.dataset.num)+' ':''}${esc(Array.from(h.childNodes).map(n=>n.nodeName==='BR'?' – ':n.textContent).join('').replace(/\s+/g,' ').trim())}</a>`).join('');
+  $('#sumLista').querySelectorAll('a').forEach(a=>a.onclick=e=>{if(cliqueNovaAba(e))return;e.preventDefault();irPara(titulos()[+a.dataset.i])});
   if(LS.get('sumOn')&&!montarSumario.ini){montarSumario.ini=1;$('#sumario').classList.add('on')}
 }
 $('#btnSum').onclick=()=>{$('#sumario').classList.toggle('on');LS.set('sumOn',$('#sumario').classList.contains('on'))};
@@ -1348,6 +1366,8 @@ function restaurarPosicao(params){
   const parte=params.get('parte');
   if(parte!==null&&!params.get('pg')){const el=folha.querySelectorAll('h2.unif')[+parte];if(el){window.scrollTo(0,el.getBoundingClientRect().top+scrollY-altFixo());return}}
   if(h!==null){const el=titulos()[+h];if(el){window.scrollTo(0,el.getBoundingClientRect().top+scrollY-altFixo());return}}
+  const t=params.get('t');
+  if(t!==null){const nav=folha.querySelector(':scope>nav.tud-sum'),el=nav&&nav._itens&&nav._itens[+t];if(el){window.scrollTo(0,el.getBoundingClientRect().top+scrollY-altFixo());return}}
   // ?pg=N&q=trecho: abre na página N do PDF, no bloco que contém o trecho (vem do Mapa temático)
   const pg=params.get('pg');
   if(pg){const bl=[...folha.querySelectorAll('[data-pg="'+pg+'"]')];const q=(params.get('q')||'').replace(/\s+/g,' ').trim().slice(0,40);
@@ -1870,7 +1890,10 @@ async function editor(){
   atualizarIncidencia();prepararBotoes();agendarMargem();
   const z=LS.get('zoom');if(z)setZoom(z);
   faixa(LS.get('ribOn')!==false);$('#btnInc').classList.toggle('on',LS.get('incOn')!==false);
-  requestAnimationFrame(()=>{fixoAltura();restaurarPosicao(params);aoRolar()});
+  // aba aberta em segundo plano (botão do meio) não recebe requestAnimationFrame: posiciona já e confere de novo quando ela for aberta
+  const posiciona=()=>{fixoAltura();restaurarPosicao(params);aoRolar()};
+  if(document.hidden)setTimeout(posiciona,0);
+  requestAnimationFrame(posiciona);
 }
 
 // ---- Tudão: pacotes de acréscimo e cópia no backend (código comum em leitor/acrescimos.js) ----
