@@ -17,7 +17,7 @@
       const n = m[3].replace(/\D/g, ''), org = (m[2] || m[4] || '').replace('-', '').toLowerCase(), T = m[1];
       if (/^(Lei C|LC)/.test(T)) return 'lc-' + n; if (T === 'Lei') return n === '10406' ? 'cc-2002' : n === '13105' ? 'cpc-2015' : 'lei-' + n;
       if (/^(Decreto-Lei|DL)/.test(T)) return n === '4657' ? 'lindb' : n === '5452' ? 'clt' : 'dl-' + n; if (/^Dec/.test(T)) return 'dec-' + n;
-      if (/^Res/.test(T)) return n === '88' ? 'ce-trt8' : 'res-' + org + '-' + n; if (/^(IN|Instr)/.test(T)) return 'in-' + n; if (/^Ato/.test(T)) return 'ato-' + n; if (/^Conv/.test(T)) return 'oit-' + n;
+      if (/^Res/.test(T)) return n === '88' ? 'ce-trt8' : 'res-' + org + '-' + n; if (/^(IN|Instr)/.test(T)) return 'in-' + n; if (/^Ato/.test(T)) return 'ato-' + n; if (/^Conv/.test(T)) return 'oit-' + n; if (/^(EC|Emenda)/.test(T) && n === '141') return 'ec-141';
       return 'x';
     }
     for (const [r, k] of NOMES) if (new RegExp('^(?:' + r.source + ')(?![\\wÀ-ú])').test(t)) return k;
@@ -93,7 +93,7 @@
         if (a && /^\s*,(?!\s*d[aoe]s?\s)/.test(a[0]) && !tem1(chaveLei(a[1]))) a = null; // "Art. 9º, Lei 10.048": são duas citações
         if (a && !(b0 && !tem1(chaveLei(a[1])) && tem1(chaveLei(b0[1])))) { lei = chaveLei(a[1]); como = 'depois'; fim = l.fim + a[0].length; }
         else if (b0) { lei = chaveLei(b0[1]); como = 'antes'; }
-        if (lei === 'x' && /^(EC|Emenda)/.test(b0 && b0[1] || '') && /\($/.test(t.slice(0, ini)) && l.arts.every(x => ctx.tem('cf-1988', x.art, x.subs))) lei = 'cf-1988'; // "EC 141/2026 (Art. 7º, § 2º)": o artigo é o da CF
+        if ((lei === 'x' || lei === 'ec-141') && /^(EC|Emenda)/.test(b0 && b0[1] || '') && /\($/.test(t.slice(0, ini)) && l.arts.every(x => ctx.tem('cf-1988', x.art, x.subs))) lei = 'cf-1988'; // "EC 141/2026 (Art. 7º, § 2º)": o artigo é o da CF
         if (!lei && /^\s+d(?:a|esta|essa)\s+(?:pr[oó]pria\s+)?[Ll]ei(?![\wÀ-ú])(?!\s+(?:Complementar|n?[.º°o]*\s*\d))/.test(t.slice(l.fim))) { const k = (ctx.cadeia || []).flat().find(x => /^lei-/.test(x.lei) && tem1(x.lei)); lei = k ? k.lei : 'x'; como = 'titulo'; }
         out.push({ tipo: 'art', ini, fim, lista: l.fim, arts: l.arts, lei, como });
         if (como === 'depois') { // "art. 769 da CLT e 15 do CPC"
