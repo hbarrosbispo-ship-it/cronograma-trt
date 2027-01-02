@@ -664,7 +664,7 @@ body > .wrap > .tab-bar{display:none}
   </div>
 </div>
 
-<script src="leitor/acrescimos.js?v=12"></script>
+<script src="leitor/acrescimos.js?v=13"></script>
 <script src="editais.js?v=3"></script>
 <script>
 // ---------- Dados ----------
@@ -1657,8 +1657,8 @@ function loadDeletedIds(){
 function saveDeletedIds(set){
   lsSet('deletedTasks', JSON.stringify(Array.from(set)));
 }
-const TUDAO_PAGINAS = {da:145, dci:82, dco:64, dh:11, dpc:98, dpt:51, dt:77, port:84, inf:16, leg:26, pcd:15, rlm:12, dct:6};   // todos medidos no leitor em 02/01/2027; atualizar quando um pacote aumentar o Tudão
-try{ if(localStorage.getItem('pgnVer')!=='2027-01-02b'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-02b'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
+const TUDAO_PAGINAS = {da:144, dci:82, dco:64, dh:12, dpc:97, dpt:51, dt:77, port:84, inf:16, leg:26, pcd:17, rlm:12, dct:6};   // todos medidos no leitor em 02/01/2027; atualizar quando um pacote aumentar o Tudão
+try{ if(localStorage.getItem('pgnVer')!=='2027-01-02c'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-02c'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
 function rebuildTasks(){
   const custom = loadCustomTasks();
   custom.forEach(t=>{ if(t.effort===undefined) t.effort = computeEffort(t); });

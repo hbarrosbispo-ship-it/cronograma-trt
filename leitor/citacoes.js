@@ -7,7 +7,7 @@
     [/RI do (?:TST|STF|STJ)/, 'x'], [/Regimento(?= ?,)/, 'ri-trt8'], [/EC(?= ?,)/, 'x'], [/C[oó]digo de Defesa do Consumidor|CDC/, 'lei-8078'], [/C[oó]digo de Processo Civil|CPC(?:\/2015| de 2015)?/, 'cpc-2015'],
     [/C[oó]digo Civil|CC(?:\/2002| de 2002)?/, 'cc-2002'], [/C[oó]digo Penal|CP/, 'cp'], [/CTN/, 'ctn'], [/CPP|CTB/, 'x'], [/Consolida[cç][aã]o das Leis do Trabalho|CLT/, 'clt'],
     [/ADCT/, 'adct'], [/Constitui[cç][aã]o Federal|Constitui[cç][aã]o(?! Estadual| de 18| de 19[0-7])|CF(?:\/(?:19)?88| de 1988)?/, 'cf-1988'], [/LINDB/, 'lindb'], [/LBI|Estatuto da Pessoa com Defici[eê]ncia|EPD/, 'lei-13146'],
-    [/PIDCP/, 'pidcp'], [/PIDESC/, 'pidesc'], [/CADH|Pacto de (?:San|S[aã]o) Jos[eé](?: da Costa Rica)?/, 'cadh'], [/DUDH/, 'dudh'], [/Estatuto de Roma/, 'roma'], [/CDPD/, 'cdpd'], [/LGPD/, 'lei-13709'], [/LAI(?![a-z])/, 'lei-12527']
+    [/PIDCP/, 'pidcp'], [/PIDESC/, 'pidesc'], [/CADH|Pacto de (?:San|S[aã]o) Jos[eé](?: da Costa Rica)?/, 'cadh'], [/DUDH/, 'dudh'], [/Estatuto de Roma/, 'roma'], [/CDPD/, 'cdpd'], [/Protocolo de S[aã]o Salvador/, 'prot-ss'], [/LGPD/, 'lei-13709'], [/LAI(?![a-z])/, 'lei-12527']
   ];
   const NUMERADA = /(Lei Complementar|LC|Lei|Decreto-Lei|DL|Decreto|Dec\.|Resolu[cç][aã]o|Res\.|Instru[cç][aã]o Normativa|IN|Ato Conjunto|Conven[cç][aã]o|Conv\.|Emenda Constitucional|EC|MP)(?:\s+(?:do\s+|da\s+)?(CNJ|CSJT|TRT-?8|TST\.CSJT\.CGJT|TST))?(?:\s+n[.º°o]+)?\s+(\d[\d.]*)(?:\/\d{2,4})?(?:\s+(?:do|da)\s+(CNJ|CSJT|TRT-?8|TST|OIT))?/;
   const LEI = new RegExp('(?:' + NUMERADA.source + '|' + NOMES.map(n => '(?<![\\wÀ-ú])(?:' + n[0].source + ')(?![\\wÀ-ú])').join('|') + ')');

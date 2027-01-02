@@ -16,6 +16,8 @@
 // fontes (sem âncora) põe a fonte entre parênteses no fim de cada informação (item de lista, parágrafo ou 1ª célula da linha do quadro), antes
 // do ponto final, em op.itens ([[marcaTexto, fonte, 1 se troca o parêntese que já fecha o item], ...]); também só acrescenta, então vale com
 // grifo, e o item editado fica sem a fonte e entra no aviso, sem travar o pacote.
+// A fonte entre parênteses que fecha cada informação fica em letra menor (span.fonte), como o fundamento das trocas (marcarFontes). Isso vale
+// sozinho para todo Tudão jurídico, a cada abertura: os pacotes não precisam trazer o span.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Súmulas, temas e afins ficam sempre abreviados na tela (SV 53, S. 331 do TST, p. único), no texto e no fundamento (span.fund); a forma
 // por extenso vai em data-cheio e a conferência aceita as duas. Os pacotes podem continuar trazendo tudo por extenso.
@@ -77,6 +79,29 @@
       }
     }
     return n ? tmp.innerHTML : null;
+  }
+  // Põe em span.fonte o último parêntese de cada informação, se ele for uma fonte (artigo, súmula, tema, doutrina...); o texto não muda.
+  const RE_FONTE = /^(?:Arts?\.|SVs? |S\. ?\d|Súmula|Temas? |OJs? |Doutrina|Jurisprudência|ADIs? |ADPF|ADCs? |ADO |AREs? |REs? |REsp|RMS|MS |HC |IAC|IRR|Info|Informativo|Res\.|Resolução|IN |Conv|Opinião|Casos? |Corte|Dec|DL |Lei |LC |EC |CF|CLT|CPC|CC|CDC|CADH|DUDH|PIDCP|PIDESC|STF|STJ|TST|TCU|PN |Precedente|Enunciado)/i;
+  const SEM_FONTE = ['tudao-port', 'tudao-inf', 'tudao-rlm'];
+  function marcarFontes(html, slug) {
+    if (SEM_FONTE.includes(slug)) return null;
+    const tmp = document.createElement('div'); tmp.innerHTML = html; let feitos = 0;
+    for (const e of tmp.querySelectorAll('li,tr,p')) {
+      if (e.closest('ul.trocas,nav,p.obs,.ecq') || e.tagName === 'P' && e.closest('li,td') || e.querySelector('ul,ol,table,.fonte')) continue;
+      const alvo = e.tagName === 'TR' ? e.cells[0] : e; if (!alvo) continue;
+      const m = /\(([^()]*(?:\([^()]*\)[^()]*)*)\)(?=\.?\s*$)/.exec(alvo.textContent);
+      if (e.tagName === 'P' && !/\.\s*$/.test(alvo.textContent)) continue; // rótulo de grupo, não é informação
+      if (!m || !RE_FONTE.test(m[1].trim()) || !alvo.textContent.slice(0, m.index).trim()) continue;
+      const w = document.createTreeWalker(alvo, 4), r = document.createRange(), ini = m.index, fim = ini + m[0].length; let t, i = 0, ok = 0; // 4 = só texto
+      while ((t = w.nextNode())) {
+        if (ini >= i && ini < i + t.length) { r.setStart(t, ini - i); ok++; }
+        if (fim > i && fim <= i + t.length) { r.setEnd(t, fim - i); ok++; break; }
+        i += t.length;
+      }
+      if (ok !== 2) continue;
+      const s = document.createElement('span'); s.className = 'fonte'; s.append(r.extractContents()); r.insertNode(s); feitos++; // o grifo que passa pela fonte é dividido e continua nela
+    }
+    return feitos ? tmp.innerHTML : null;
   }
   // Texto com as abreviações de volta à forma por extenso; a que o usuário mudou à mão conta como está escrita.
   function textoCheio(n, sel) {
@@ -147,7 +172,7 @@
         const [fonte, troca] = base.get(marca).shift(), alvo = e.tagName === 'TR' ? e.cells[0] : e;
         const fim = /\s*(\.?)\s*$/.exec(alvo.textContent); cortarFim(alvo, fim[0].length);
         if (troca) { const par = /\s*\([^()]*(?:\([^()]*\)[^()]*)*\)$/.exec(alvo.textContent); if (par) cortarFim(alvo, par[0].length); }
-        alvo.append(' (' + fonte + ')' + fim[1]);
+        const s = document.createElement('span'); s.className = 'fonte'; s.textContent = '(' + fonte + ')'; alvo.append(' ', s, fim[1]);
       }
       const falta = [...base.values()].reduce((n, l) => n + l.length, 0);
       return falta ? { aviso: falta + ' item(ns) sem a fonte no fim, porque o texto foi editado depois da minha leitura' } : undefined;
@@ -247,7 +272,7 @@
       html = r.html; apl.push(p.id); res.feitos.push(p.titulo || p.id);
       [...new Set(r.pulados)].forEach(e => res.falhas.push((p.titulo || p.id) + ': ' + e));
     }
-    const curto = abreviarTudo(html, slug); // depois dos pacotes, para valer também para o que eles trouxeram
+    const ab = abreviarTudo(html, slug), curto = marcarFontes(ab || html, slug) || ab; // depois dos pacotes, para valer também para o que eles trouxeram
     if (res.feitos.length || curto) {
       await gravar('doc:' + slug, curto || html);
       if (res.feitos.length) { await gravar(kApl, JSON.stringify(apl)); try { localStorage.removeItem('pgn:' + slug); } catch (e) {} }   // o total de páginas mudou: vale o do index.html até abrir o Tudão
@@ -304,5 +329,5 @@
     if (!falhas.length) setTimeout(() => a.remove(), 15000);
   }
 
-  window.TudaoAcrescimos = { pacotes, aplicarPacote, abreviarTudo, acharTitulo, marcaSecao, marcaTexto, aplicarPendentes, enviarCopia, sincronizarTudo, aviso };
+  window.TudaoAcrescimos = { pacotes, aplicarPacote, abreviarTudo, marcarFontes, acharTitulo, marcaSecao, marcaTexto, aplicarPendentes, enviarCopia, sincronizarTudo, aviso };
 })();
