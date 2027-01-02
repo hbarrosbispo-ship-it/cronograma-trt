@@ -1650,8 +1650,8 @@ function loadDeletedIds(){
 function saveDeletedIds(set){
   lsSet('deletedTasks', JSON.stringify(Array.from(set)));
 }
-const TUDAO_PAGINAS = {da:137, dci:83, dco:64, dh:11, dpc:94, dpt:49, dt:79, port:85, inf:17, leg:26, pcd:16, rlm:12, dct:6};   // todos medidos no leitor em 01/01/2027; atualizar quando um pacote aumentar o Tudão
-try{ if(localStorage.getItem('pgnVer')!=='2027-01-01b'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-01b'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
+const TUDAO_PAGINAS = {da:145, dci:82, dco:64, dh:11, dpc:93, dpt:48, dt:77, port:84, inf:16, leg:26, pcd:15, rlm:12, dct:6};   // todos medidos no leitor em 02/01/2027; atualizar quando um pacote aumentar o Tudão
+try{ if(localStorage.getItem('pgnVer')!=='2027-01-02'){ Object.keys(localStorage).filter(k=>/^pgn:tudao-/.test(k)).forEach(k=>localStorage.removeItem(k)); localStorage.setItem('pgnVer','2027-01-02'); } }catch(e){}   // contagens antigas, de quando os Tudões eram menores
 function rebuildTasks(){
   const custom = loadCustomTasks();
   custom.forEach(t=>{ if(t.effort===undefined) t.effort = computeEffort(t); });
