@@ -97,8 +97,8 @@
   // texto pequeno sob os acertos: o que o site preencheu, ou o andamento do caderno
   window.autoBalancoHtml = t=>{
     const p = parciais[t.id];
-    if(p && timerTaskId===t.id) return `<div class="auto-bal"><span>${p.r.n} de ${p.alvo||'?'} respondidas</span>${p.alvo && p.r.n>=p.alvo ? '<br>Salve o tempo no cronômetro para o site lançar os acertos.' : ''}</div>`;   // concluir agora tiraria a tarefa da lista do cronômetro
-    if(p) return `<div class="auto-bal"><span title="${p.r.a} com certeza, ${p.r.d} com dúvida, ${p.r.e} erros">${p.r.n} de ${p.alvo||'?'} respondidas</span> <button type="button" data-lancar="${t.id}" title="Lançar com as ${p.r.n} respondidas e marcar como concluída">lançar assim</button></div>`;
+    if(p && timerTaskId===t.id) return `<div class="auto-bal"><span>${p.r.n}/${p.alvo||'?'} respondidas</span>${p.alvo && p.r.n>=p.alvo ? '<br>Salve o tempo no cronômetro para o site lançar os acertos.' : ''}</div>`;   // concluir agora tiraria a tarefa da lista do cronômetro
+    if(p) return `<div class="auto-bal"><span title="${p.r.a} com certeza, ${p.r.d} com dúvida, ${p.r.e} erros">${p.r.n}/${p.alvo||'?'} respondidas</span> <button type="button" data-lancar="${t.id}" title="Lançar com as ${p.r.n} respondidas e marcar como concluída">lançar assim</button></div>`;
     const au = autoDe(t.id); if(!au) return '';
     const s = au.a!==null && String(au.a)===lsGet('acertosSeguros_'+t.id,'') && String(au.d)===lsGet('acertosDuvida_'+t.id,''), m = au.m!==null && String(au.m)===lsGet('min_'+t.id,'');
     return s || m ? `<div class="auto-bal" title="Preenchido com as respostas captadas pela extensão. Para corrigir, digite por cima.">${s && m ? 'acertos e minutos automáticos' : s ? 'acertos automáticos' : 'minutos automáticos'}</div>` : '';
