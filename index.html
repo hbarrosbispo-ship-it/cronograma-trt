@@ -1589,10 +1589,10 @@ const PLANO_REVISAO = [
 {"rid":"z055","date":"03/01/2027","mins":13,"subj":"-","type":"Leitura","desc":"Leitura do tudão (trechos): DPC Procedimentos especiais","amount":7,"unit":"páginas","bib":"tudao-dpc"},
 {"rid":"z060","date":"13/01/2027","mins":29,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 01, Apostas de temas","amount":29,"unit":"minutos"},
 {"rid":"z061","date":"13/01/2027","mins":27,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 02, Apostas de temas","amount":27,"unit":"minutos"},
-{"rid":"z062","date":"15/01/2027","mins":29,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 03, Execução 1","amount":29,"unit":"minutos"},
-{"rid":"z063","date":"15/01/2027","mins":32,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 04, Execução 2","amount":32,"unit":"minutos"},
-{"rid":"z064","date":"15/01/2027","mins":27,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 05, IDPJ","amount":27,"unit":"minutos"},
-{"rid":"z065","date":"15/01/2027","mins":27,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 06, Alteração do contrato de trabalho","amount":27,"unit":"minutos"},
+{"rid":"z062","date":"16/01/2027","mins":29,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 03, Execução 1","amount":29,"unit":"minutos"},
+{"rid":"z063","date":"16/01/2027","mins":32,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 04, Execução 2","amount":32,"unit":"minutos"},
+{"rid":"z064","date":"16/01/2027","mins":27,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 05, IDPJ","amount":27,"unit":"minutos"},
+{"rid":"z065","date":"16/01/2027","mins":27,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 06, Alteração do contrato de trabalho","amount":27,"unit":"minutos"},
 {"rid":"z036","date":"10/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"Ler o padrão de resposta do Estudo de Caso TRT-15 (2018) AJAJ, questão 1: justa causa por perda da habilitação e verbas rescisórias","amount":null,"unit":"","bib":"estudos-de-caso-fcc"},
 {"rid":"z043","date":"12/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Ler o documento Mudanças que podem cair no TRT-8","amount":10,"unit":"páginas","bib":"mudancas-trt8"},
 {"rid":"z040","date":"15/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Revisão geral, 1: DT e DPT, lei seca e súmulas para a objetiva e o Estudo de Caso","amount":null,"unit":"","inst":"instrucoes/revisao-15-01.html"},
@@ -2341,6 +2341,10 @@ function taskSortKey(t){
   const m = manualOrder(t);
   return m===null ? (TYPE_RANK[t.type]??9)*1000 : m;
 }
+// Regra do usuário (02/01/2027): os flashcards são sempre a última tarefa do dia, mesmo quando há posição manual.
+function cmpNoDia(a, b){
+  return ((a.type==='Flashcards')-(b.type==='Flashcards')) || (taskSortKey(a)-taskSortKey(b));
+}
 function groupByDate(list){
   const map = {};
   DATE_ORDER.forEach(d=>{ map[d]=[]; });
@@ -2348,7 +2352,7 @@ function groupByDate(list){
   // ordem dentro do dia: posição manual (arrastar-e-soltar) se existir, senão leituras,
   // depois questões, depois flashcards por último
   Object.keys(map).forEach(d=>{
-    map[d].sort((a,b)=>taskSortKey(a)-taskSortKey(b));
+    map[d].sort(cmpNoDia);
   });
   return map;
 }
