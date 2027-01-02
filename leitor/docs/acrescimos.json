@@ -3313,6 +3313,2150 @@
      "html": "<h3>Justiça gratuita: quem tem direito e como provar (CLT, Art. 790, §§ 3º e 4º, e ADC 80 do STF)</h3><p>O STF mudou a regra na ADC 80. O que vale agora depende de quanto a pessoa recebe.</p><p><b>Quem pede e o que precisa provar</b></p><ul><li>Quem recebe salário de <b>até R$ 5.000,00</b> comprova a renda e tem a seu favor a <b>presunção relativa</b> de insuficiência de recursos.</li><li>Quem é assistido pela <b>Defensoria Pública</b> tem a mesma presunção. O STF não a estendeu a quem é assistido pelo sindicato.</li><li>Quem recebe <b>mais de R$ 5.000,00</b> precisa provar, no caso concreto, que não pode pagar o processo.</li><li>A <b>pessoa jurídica</b> também precisa provar a insuficiência de recursos.</li></ul><p><b>Regras que valem para todos</b></p><ul><li>A simples <b>declaração</b> de hipossuficiência não basta mais. O STF declarou inconstitucional a Súmula 463, I, do TST.</li><li>O <b>ônus</b> de provar a renda ou a insuficiência é de <b>quem pede</b> o benefício.</li><li>A presunção é relativa. O juiz pode negar o benefício se constatar patrimônio ou renda familiar incompatível.</li></ul><p><b>A partir de quando vale</b></p><ul><li>A decisão vale para os processos ajuizados <b>a partir de 16/09/2026</b>. Os anteriores seguem a regra antiga.</li></ul><p class=\"obs\"><b>O que caiu.</b> A CLT presumia a insuficiência de quem recebia até 40% do teto do RGPS. O STF declarou esse critério inconstitucional.</p><p class=\"obs\"><b>No Estudo de Caso.</b> Diga o salário da pessoa, compare com os R$ 5.000,00 e cite a data do ajuizamento. Foi o que faltou no simulado 5 do Rezende.</p><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Basta a declaração de pobreza para a pessoa natural obter a justiça gratuita.</span> <b class=\"ok\">Certo:</b> É preciso <b>comprovar</b> a renda ou a insuficiência de recursos. <span class=\"fund\">ADC 80 do STF</span></li><li><span class=\"err\">Presume-se a insuficiência de quem recebe até 40% do teto do RGPS.</span> <b class=\"ok\">Certo:</b> Presume-se a de quem recebe até <b>R$ 5.000,00</b>. <span class=\"fund\">Art. 790, § 3º, da CLT; ADC 80 do STF</span></li></ul></div>"
     }
    ]
+  },
+  {
+   "id": "2027-01-02-DPT fontes em cada informacao",
+   "titulo": "DPT inteiro: a fonte no fim de cada informação",
+   "ops": [
+    {
+     "tipo": "fontes",
+     "itens": [
+      [
+       "43:uz86jq",
+       "Art. 769 da CLT; Art. 15 do CPC; Art. 1º, caput, da IN 39/2016 do TST"
+      ],
+      [
+       "73:1ozlveg",
+       "Art. 769 da CLT; Art. 1º, caput, da IN 39/2016 do TST"
+      ],
+      [
+       "44:16a8q5s",
+       "Art. 3º, caput, da IN 39/2016 do TST"
+      ],
+      [
+       "53:1uje51u",
+       "Art. 893, § 1º, da CLT; Art. 1º, § 1º, da IN 39/2016 do TST"
+      ],
+      [
+       "81:8ga24x",
+       "Art. 6º da Lei 5.584/1970; Art. 1º, § 2º, da IN 39/2016 do TST"
+      ],
+      [
+       "44:1v8rjtb",
+       "Art. 897-A, caput, da CLT; Art. 1º, § 2º, da IN 39/2016 do TST"
+      ],
+      [
+       "42:1octtog",
+       "Art. 15, I, \"a\", da IN 39/2016 do TST"
+      ],
+      [
+       "52:qvimxy",
+       "Art. 15, I, \"b\", da IN 39/2016 do TST"
+      ],
+      [
+       "56:bneomq",
+       "Art. 15, I, \"c\", da IN 39/2016 do TST"
+      ],
+      [
+       "61:s6hdj1",
+       "Art. 15, I, \"d\", da IN 39/2016 do TST"
+      ],
+      [
+       "131:1j8nncz",
+       "Art. 15, I, \"e\", da IN 39/2016 do TST"
+      ],
+      [
+       "13:f6iifo",
+       "Art. 15, II, da IN 39/2016 do TST"
+      ],
+      [
+       "17:1yqbucb",
+       "Art. 15, II, da IN 39/2016 do TST"
+      ],
+      [
+       "45:1az1oj",
+       "Art. 15, II, da IN 39/2016 do TST"
+      ],
+      [
+       "93:11v092j",
+       "Art. 15, II, da IN 39/2016 do TST"
+      ],
+      [
+       "39:1guwaw0",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "62:1s0osv9",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "78:e4ouri",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "79:1ne4th9",
+       "Art. 111-A, I, da CF"
+      ],
+      [
+       "59:1qpdt5j",
+       "Art. 111-A, II, da CF"
+      ],
+      [
+       "50:1avol5b",
+       "Art. 111-A, § 2º, I, da CF"
+      ],
+      [
+       "101:1kkihvi",
+       "Art. 111-A, § 2º, II, da CF"
+      ],
+      [
+       "34:1d7jrts",
+       "Art. 112 da CF"
+      ],
+      [
+       "115:bk1ghy",
+       "Art. 112 da CF"
+      ],
+      [
+       "52:hlg7et",
+       "Art. 116, caput, da CF"
+      ],
+      [
+       "109:5llrn4",
+       "Art. 715 da CLT"
+      ],
+      [
+       "57:zxtib4",
+       "ADI 3.395 do STF"
+      ],
+      [
+       "97:1uisqcp",
+       "Tema 1143 de repercussão geral do STF",
+       1
+      ],
+      [
+       "93:1kjka1f",
+       "Tema 994 de repercussão geral do STF",
+       1
+      ],
+      [
+       "94:ng3kd7",
+       "Tema 544 de repercussão geral do STF",
+       1
+      ],
+      [
+       "53:1xhbbsn",
+       "Art. 114, II, da CF"
+      ],
+      [
+       "85:ddu3b4",
+       "Tema 74 de repercussão geral do STF",
+       1
+      ],
+      [
+       "82:po0xfj",
+       "Tema 36 de repercussão geral do STF; Súmula 368, I, do TST"
+      ],
+      [
+       "88:1kuklwb",
+       "Tema 36 de repercussão geral do STF"
+      ],
+      [
+       "100:1l6h5cg",
+       "Art. 114, VIII, da CF; Súmula Vinculante 53",
+       1
+      ],
+      [
+       "127:mbcx2n",
+       "Art. 114, III, da CF",
+       1
+      ],
+      [
+       "81:1rpsj5i",
+       "Tema 1143 de repercussão geral do STF",
+       1
+      ],
+      [
+       "58:h0pdhn",
+       "Art. 114, I, da CF"
+      ],
+      [
+       "50:i2qeyi",
+       "Art. 114, I, da CF"
+      ],
+      [
+       "71:1vw60p8",
+       "ADI 3.395 do STF",
+       1
+      ],
+      [
+       "133:6yykcm",
+       "ARE 1.179.455 do STF",
+       1
+      ],
+      [
+       "118:aqrhoz",
+       "Tema 853 de repercussão geral do STF",
+       1
+      ],
+      [
+       "140:1xmg7l8",
+       "Art. 114, VII, da CF"
+      ],
+      [
+       "94:6zza8",
+       "Art. 114, VIII, da CF; Súmula Vinculante 53",
+       1
+      ],
+      [
+       "61:jdt1ah",
+       "Súmula 454 do TST",
+       1
+      ],
+      [
+       "79:kxyjdl",
+       "Súmula 368, I, do TST"
+      ],
+      [
+       "63:1bgxu39",
+       "Tema 36 de repercussão geral do STF"
+      ],
+      [
+       "68:gfsenw",
+       "ADI 3.395 do STF"
+      ],
+      [
+       "131:1hduizm",
+       "Art. 114, III, da CF"
+      ],
+      [
+       "58:5vo79z",
+       "Art. 643, caput, da CLT"
+      ],
+      [
+       "98:3z5uo4",
+       "Art. 643, § 3º, da CLT"
+      ],
+      [
+       "74:1xbl375",
+       "Art. 114, I, da CF"
+      ],
+      [
+       "52:1msv8av",
+       "Art. 114, I, da CF"
+      ],
+      [
+       "116:czzakz",
+       "Art. 652, \"a\", III, da CLT"
+      ],
+      [
+       "94:y4emk5",
+       "Art. 800, caput, da CLT"
+      ],
+      [
+       "63:pkdaa2",
+       "Art. 800, caput, da CLT"
+      ],
+      [
+       "109:13p0ta8",
+       "Art. 800, caput, da CLT; Art. 65 do CPC"
+      ],
+      [
+       "70:s2w93r",
+       "Art. 800, § 1º, da CLT"
+      ],
+      [
+       "87:14m5b7h",
+       "Art. 800, § 2º, da CLT"
+      ],
+      [
+       "117:1i0upkg",
+       "Art. 800, § 3º, da CLT"
+      ],
+      [
+       "52:g7hfgu",
+       "Art. 800, § 4º, da CLT"
+      ],
+      [
+       "31:eym4rf",
+       "Art. 799, § 2º, da CLT"
+      ],
+      [
+       "87:tqz572",
+       "Art. 799, § 2º, da CLT"
+      ],
+      [
+       "109:xxho4q",
+       "Art. 651, caput, da CLT"
+      ],
+      [
+       "156:fquq2s",
+       "Art. 651, § 1º, da CLT"
+      ],
+      [
+       "121:ln0jd2",
+       "Art. 651, § 2º, da CLT"
+      ],
+      [
+       "125:1iar4dd",
+       "Art. 651, § 3º, da CLT"
+      ],
+      [
+       "115:1nuchoi",
+       "Art. 808, \"a\", da CLT"
+      ],
+      [
+       "64:r0cbbz",
+       "Art. 808, \"b\", da CLT"
+      ],
+      [
+       "138:1iml4vz",
+       "Art. 105, I, \"d\", da CF"
+      ],
+      [
+       "45:lp5skk",
+       "Art. 102, I, \"o\", da CF"
+      ],
+      [
+       "124:spz3j1",
+       "Art. 83, III, da LC 75/1993"
+      ],
+      [
+       "145:1chqol7",
+       "Art. 83, IV, da LC 75/1993"
+      ],
+      [
+       "80:f3cluy",
+       "Art. 83, V, da LC 75/1993"
+      ],
+      [
+       "88:sv9092",
+       "Art. 83, VIII, da LC 75/1993"
+      ],
+      [
+       "105:5sxqw5",
+       "Art. 83, II, da LC 75/1993"
+      ],
+      [
+       "121:1lz5s2l",
+       "Art. 83, VII, da LC 75/1993"
+      ],
+      [
+       "116:sry3mt",
+       "OJ 237, II, da SDI-1"
+      ],
+      [
+       "109:s3rkp5",
+       "OJ 237, I, da SDI-1"
+      ],
+      [
+       "93:6nn5x",
+       "OJ 130 da SDI-1"
+      ],
+      [
+       "112:inxwy9",
+       "Art. 85, I, VI, VII e VIII, da LC 75/1993"
+      ],
+      [
+       "97:c21cq3",
+       "Art. 85, II a V, da LC 75/1993"
+      ],
+      [
+       "17:1pizte7",
+       "Art. 87 da LC 75/1993"
+      ],
+      [
+       "43:1lno911",
+       "Art. 88, caput, da LC 75/1993"
+      ],
+      [
+       "97:3989zh",
+       "Art. 88, caput, da LC 75/1993"
+      ],
+      [
+       "80:1kjq2ij",
+       "Art. 88, caput, da LC 75/1993"
+      ],
+      [
+       "73:1ogqope",
+       "Art. 88, caput, da LC 75/1993"
+      ],
+      [
+       "57:1g77kg4",
+       "Art. 88, caput, da LC 75/1993"
+      ],
+      [
+       "44:172v86c",
+       "Art. 95, caput, da LC 75/1993"
+      ],
+      [
+       "62:139s1s7",
+       "Art. 95, I, da LC 75/1993"
+      ],
+      [
+       "51:4rh648",
+       "Art. 95, II, da LC 75/1993"
+      ],
+      [
+       "53:1pjspdi",
+       "Art. 95, III, da LC 75/1993"
+      ],
+      [
+       "49:8q4le",
+       "Art. 95, II e III, da LC 75/1993"
+      ],
+      [
+       "54:1qkvmqu",
+       "Art. 104 da LC 75/1993"
+      ],
+      [
+       "33:rv8zke",
+       "Art. 104 da LC 75/1993"
+      ],
+      [
+       "75:jwv12c",
+       "Art. 107, caput, da LC 75/1993"
+      ],
+      [
+       "46:17su3yg",
+       "Art. 110, caput, da LC 75/1993"
+      ],
+      [
+       "115:1nb6g7e",
+       "Art. 112, caput, da LC 75/1993"
+      ],
+      [
+       "57:eureoz",
+       "Art. 791, caput, da CLT"
+      ],
+      [
+       "87:1iaypsa",
+       "Art. 791, caput, da CLT"
+      ],
+      [
+       "69:199estf",
+       "Súmula 425 do TST"
+      ],
+      [
+       "95:pjj0zb",
+       "Art. 791, caput, da CLT; Súmula 425 do TST"
+      ],
+      [
+       "17:cw57j7",
+       "Súmula 425 do TST"
+      ],
+      [
+       "21:75hwpf",
+       "Súmula 425 do TST"
+      ],
+      [
+       "15:1334r9y",
+       "Súmula 425 do TST"
+      ],
+      [
+       "30:1oy1hyz",
+       "Súmula 425 do TST"
+      ],
+      [
+       "77:1adaxdb",
+       "Art. 855-B, caput, da CLT"
+      ],
+      [
+       "41:1qdavhz",
+       "Art. 793-B, III, da CLT"
+      ],
+      [
+       "24:1ux32fm",
+       "Art. 793-B, II, da CLT"
+      ],
+      [
+       "46:1q8ga00",
+       "Art. 793-B, IV, da CLT"
+      ],
+      [
+       "51:1m47hfj",
+       "Art. 793-B, V, da CLT"
+      ],
+      [
+       "31:6rrjcp",
+       "Art. 793-B, VII, da CLT"
+      ],
+      [
+       "36:175kphm",
+       "Art. 793-C, caput, da CLT"
+      ],
+      [
+       "55:l3o0mo",
+       "Art. 793-C, caput, da CLT"
+      ],
+      [
+       "71:1ggg7mo",
+       "Art. 793-C, § 2º, da CLT"
+      ],
+      [
+       "59:193q3f8",
+       "Art. 793-C, caput, da CLT"
+      ],
+      [
+       "48:qb2aue",
+       "Art. 793-C, § 1º, da CLT"
+      ],
+      [
+       "65:14zzs29",
+       "Art. 793-C, § 1º, da CLT"
+      ],
+      [
+       "59:5zmgnk",
+       "Art. 156, § 2º, do CPC"
+      ],
+      [
+       "56:rjcb51",
+       "Art. 156, § 2º, do CPC"
+      ],
+      [
+       "37:1cq5q79",
+       "Art. 8º, § 3º, da Resolução CSJT 247/2019"
+      ],
+      [
+       "98:ana04v",
+       "Art. 13 da Resolução CSJT 247/2019"
+      ],
+      [
+       "93:103uydw",
+       "Art. 13, § 3º, da Resolução CSJT 247/2019"
+      ],
+      [
+       "78:g15u3x",
+       "Art. 17, II, da Resolução CSJT 247/2019"
+      ],
+      [
+       "79:hoqyii",
+       "Art. 791-A, caput, da CLT; Art. 85, § 2º, do CPC"
+      ],
+      [
+       "43:1wu6zhu",
+       "Art. 791-A, caput, da CLT"
+      ],
+      [
+       "58:1j9cz2h",
+       "Art. 791-A, § 1º, da CLT"
+      ],
+      [
+       "69:1gclgvk",
+       "Art. 791-A, § 1º, da CLT"
+      ],
+      [
+       "76:t0836r",
+       "Art. 775, caput, da CLT"
+      ],
+      [
+       "53:17x04l9",
+       "Súmula 1 do TST",
+       1
+      ],
+      [
+       "103:12dky0m",
+       "Súmula 262, I, do TST",
+       1
+      ],
+      [
+       "111:wv3y6f",
+       "Art. 775, § 1º, da CLT"
+      ],
+      [
+       "72:y036dj",
+       "Art. 775, § 2º, da CLT"
+      ],
+      [
+       "61:tle2p0",
+       "Art. 775, caput, da CLT"
+      ],
+      [
+       "49:c4y5sd",
+       "Art. 775, caput, da CLT; Art. 775-A, caput, da CLT"
+      ],
+      [
+       "63:7afw29",
+       "Art. 3º, parágrafo único, da Lei 11.419/2006",
+       1
+      ],
+      [
+       "96:12yxxss",
+       "Art. 10, § 3º, da Lei 11.419/2006",
+       1
+      ],
+      [
+       "55:ip0yik",
+       "Art. 4º, § 3º, da Lei 11.419/2006"
+      ],
+      [
+       "54:vescw1",
+       "Art. 4º, § 4º, da Lei 11.419/2006"
+      ],
+      [
+       "92:1xfuurq",
+       "Art. 4º, § 2º, da Lei 11.419/2006"
+      ],
+      [
+       "110:143pnnq",
+       "Art. 5º, § 3º, da Lei 11.419/2006"
+      ],
+      [
+       "59:kb2jms",
+       "Art. 5º, § 2º, da Lei 11.419/2006"
+      ],
+      [
+       "45:1kkfhsk",
+       "Art. 5º, § 6º, da Lei 11.419/2006"
+      ],
+      [
+       "69:scydg3",
+       "Art. 6º da Lei 11.419/2006"
+      ],
+      [
+       "87:vxk37s",
+       "Art. 7º da Lei 11.419/2006"
+      ],
+      [
+       "49:j6r3z1",
+       "Art. 7º da Lei 11.419/2006"
+      ],
+      [
+       "78:zjfn22",
+       "Art. 10, § 2º, da Lei 11.419/2006"
+      ],
+      [
+       "85:18mt1ow",
+       "Art. 11, caput, da Lei 11.419/2006"
+      ],
+      [
+       "142:16ndh9i",
+       "Art. 11, § 5º, da Lei 11.419/2006"
+      ],
+      [
+       "49:13s6co7",
+       "Art. 11, § 5º, da Lei 11.419/2006"
+      ],
+      [
+       "47:1qhfcpv",
+       "Art. 5º, § 3º, da Lei 11.419/2006"
+      ],
+      [
+       "61:pyi1qk",
+       "Art. 11, § 5º, da Lei 11.419/2006"
+      ],
+      [
+       "84:g3n44w",
+       "Art. 4º, § 5º, da Lei 11.419/2006",
+       1
+      ],
+      [
+       "32:1olhvb",
+       "Lei 11.419/2006"
+      ],
+      [
+       "61:tgj8po",
+       "Art. 4º, caput, da Lei 11.419/2006"
+      ],
+      [
+       "70:767x3o",
+       "Art. 4º, § 3º, da Lei 11.419/2006"
+      ],
+      [
+       "59:9jxu4b",
+       "Art. 4º, § 4º, da Lei 11.419/2006"
+      ],
+      [
+       "91:iipepa",
+       "Art. 4º, §§ 3º e 4º, da Lei 11.419/2006"
+      ],
+      [
+       "70:1mhs8fx",
+       "Súmula 1 do TST",
+       1
+      ],
+      [
+       "69:1fdua1p",
+       "Art. 794 da CLT"
+      ],
+      [
+       "116:1cz8sep",
+       "Art. 795, caput, da CLT"
+      ],
+      [
+       "84:1l4wcph",
+       "Art. 795, § 1º, da CLT"
+      ],
+      [
+       "36:5a6bl5",
+       "Art. 796, \"b\", da CLT"
+      ],
+      [
+       "36:jiw23x",
+       "Art. 796, \"a\", da CLT"
+      ],
+      [
+       "87:3ze5nz",
+       "Art. 798 da CLT"
+      ],
+      [
+       "80:nb8q35",
+       "Súmula 74, I, do TST"
+      ],
+      [
+       "67:1wc9i6t",
+       "Súmula 74, II, do TST"
+      ],
+      [
+       "74:ccekw2",
+       "OJ 36 da SDI-1"
+      ],
+      [
+       "53:byq28m",
+       "Art. 770, caput, da CLT"
+      ],
+      [
+       "39:1pyuc5o",
+       "Art. 813, caput, da CLT",
+       1
+      ],
+      [
+       "109:1kkug8",
+       "Art. 770, parágrafo único, da CLT; Art. 212, § 2º, do CPC"
+      ],
+      [
+       "73:1275saw",
+       "Art. 770, caput, da CLT"
+      ],
+      [
+       "32:15bstix",
+       "Art. 62, I, da Lei 5.010/1966"
+      ],
+      [
+       "82:8kn0c3",
+       "Art. 775-A, caput, da CLT"
+      ],
+      [
+       "75:n9r4w6",
+       "Art. 775-A, § 2º, da CLT"
+      ],
+      [
+       "47:1ji7qct",
+       "Art. 221, caput, do CPC"
+      ],
+      [
+       "35:y7o2f6",
+       "Doutrina"
+      ],
+      [
+       "65:p70vwp",
+       "ADC 80 do STF"
+      ],
+      [
+       "103:1zwh7l",
+       "ADC 80 do STF"
+      ],
+      [
+       "99:1ni1wpb",
+       "ADC 80 do STF"
+      ],
+      [
+       "80:38mt1q",
+       "ADC 80 do STF"
+      ],
+      [
+       "59:5ikoo8",
+       "Súmula 463, II, do TST"
+      ],
+      [
+       "92:1h529nk",
+       "ADC 80 do STF"
+      ],
+      [
+       "57:1umxm8e",
+       "ADC 80 do STF"
+      ],
+      [
+       "93:1ydxa6m",
+       "ADC 80 do STF"
+      ],
+      [
+       "87:p7hcvu",
+       "ADC 80 do STF"
+      ],
+      [
+       "33:j10lza",
+       "Art. 790-A, caput, da CLT"
+      ],
+      [
+       "5:1r15ak",
+       "Art. 790-A, II, da CLT"
+      ],
+      [
+       "99:a048kg",
+       "Art. 790-A, I, da CLT"
+      ],
+      [
+       "76:1l8arau",
+       "Art. 790-A, parágrafo único, da CLT"
+      ],
+      [
+       "42:1ldcahf",
+       "Art. 790-A, I, da CLT; Súmula 170 do TST"
+      ],
+      [
+       "68:1n5kk36",
+       "Art. 790-A, parágrafo único, da CLT"
+      ],
+      [
+       "61:aztaly",
+       "Art. 789, caput, da CLT"
+      ],
+      [
+       "68:1sqbhh0",
+       "Art. 789, I, da CLT"
+      ],
+      [
+       "91:1l9erpa",
+       "Art. 789, II, da CLT"
+      ],
+      [
+       "73:sptkl8",
+       "Art. 789, III, da CLT"
+      ],
+      [
+       "52:vga6nk",
+       "Art. 789, IV, da CLT"
+      ],
+      [
+       "63:1vz209b",
+       "Súmula 36 do TST",
+       1
+      ],
+      [
+       "85:1fl55y5",
+       "Art. 789, § 1º, da CLT"
+      ],
+      [
+       "59:1id7oxb",
+       "Art. 789, § 3º, da CLT"
+      ],
+      [
+       "57:1i1nhka",
+       "Art. 789, § 4º, da CLT"
+      ],
+      [
+       "107:1tsbr50",
+       "Art. 790, § 1º, da CLT"
+      ],
+      [
+       "45:a9kvob",
+       "Art. 789-A, caput, da CLT"
+      ],
+      [
+       "87:1eh7o2b",
+       "Súmula 25, I, do TST",
+       1
+      ],
+      [
+       "111:5a4fdz",
+       "Art. 11, caput, da CLT; Art. 132, § 3º, do CC"
+      ],
+      [
+       "36:1x0cwaw",
+       "Art. 487, § 1º, da CLT"
+      ],
+      [
+       "41:1e44tft",
+       "Art. 840, § 1º, da CLT"
+      ],
+      [
+       "26:1nqfrij",
+       "Art. 840, § 1º, da CLT"
+      ],
+      [
+       "45:12blkt9",
+       "Art. 840, § 1º, da CLT"
+      ],
+      [
+       "18:12m1ct8",
+       "Art. 840, § 1º, da CLT"
+      ],
+      [
+       "64:181s7n5",
+       "Art. 840, § 3º, da CLT"
+      ],
+      [
+       "66:4uq9bb",
+       "Art. 12, § 2º, da IN 41/2018 do TST"
+      ],
+      [
+       "74:10w3vpv",
+       "Art. 841, caput, da CLT"
+      ],
+      [
+       "56:1frmjtq",
+       "Art. 841, caput, da CLT; Doutrina"
+      ],
+      [
+       "116:1nw53t8",
+       "Art. 841, § 3º, da CLT"
+      ],
+      [
+       "97:1n6o39l",
+       "Art. 843, § 1º, da CLT"
+      ],
+      [
+       "32:ah5vug",
+       "Art. 843, § 3º, da CLT"
+      ],
+      [
+       "41:1f7s5w1",
+       "OJ 245 da SDI-1"
+      ],
+      [
+       "57:yc14n",
+       "Art. 815, § 1º, da CLT"
+      ],
+      [
+       "89:1qhf6vh",
+       "Art. 815, § 2º, da CLT"
+      ],
+      [
+       "93:13qn7yf",
+       "Art. 815, § 3º, da CLT"
+      ],
+      [
+       "61:1ep6ykk",
+       "Art. 815, §§ 1º e 2º, da CLT"
+      ],
+      [
+       "41:1qdswzz",
+       "Art. 844, caput, da CLT"
+      ],
+      [
+       "64:1f3rq97",
+       "Art. 844, caput, da CLT"
+      ],
+      [
+       "70:1d5i7h0",
+       "Art. 844, § 5º, da CLT"
+      ],
+      [
+       "56:1n2ykfn",
+       "Art. 844, § 2º, da CLT"
+      ],
+      [
+       "61:1e8f5r8",
+       "Art. 844, § 2º, da CLT"
+      ],
+      [
+       "59:vob166",
+       "Art. 844, § 3º, da CLT",
+       1
+      ],
+      [
+       "39:17xco20",
+       "Art. 844, § 4º, I, da CLT"
+      ],
+      [
+       "40:nu3trp",
+       "Art. 844, § 4º, II, da CLT"
+      ],
+      [
+       "55:g8qxk2",
+       "Art. 844, § 4º, III, da CLT"
+      ],
+      [
+       "60:jzfr1u",
+       "Art. 844, § 4º, IV, da CLT"
+      ],
+      [
+       "133:b7992g",
+       "Súmula 74, I, do TST"
+      ],
+      [
+       "108:nghdu2",
+       "Arts. 791, caput, e 847 da CLT"
+      ],
+      [
+       "98:1ntmhbi",
+       "Art. 800, caput, da CLT"
+      ],
+      [
+       "102:5xjr98",
+       "Art. 791-A, § 5º, da CLT; Art. 343, caput, do CPC"
+      ],
+      [
+       "82:1tgn1gr",
+       "Art. 374 do CPC"
+      ],
+      [
+       "84:ephuva",
+       "Art. 374 do CPC"
+      ],
+      [
+       "124:wofcz5",
+       "Súmula 212 do TST"
+      ],
+      [
+       "89:9ovscr",
+       "Art. 828, caput, da CLT; Art. 457, § 1º, do CPC"
+      ],
+      [
+       "93:e95jyy",
+       "Art. 829 da CLT"
+      ],
+      [
+       "134:1m6sojp",
+       "Arts. 793-C, caput, e 793-D da CLT"
+      ],
+      [
+       "79:idx90j",
+       "Art. 790-B, caput, da CLT"
+      ],
+      [
+       "48:j4igfm",
+       "Art. 790-B, § 1º, da CLT",
+       1
+      ],
+      [
+       "36:26incw",
+       "Art. 790-B, § 2º, da CLT",
+       1
+      ],
+      [
+       "82:zp1re8",
+       "Art. 790-B, § 3º, da CLT; OJ 98 da SDI-2",
+       1
+      ],
+      [
+       "66:jx2juy",
+       "Súmula 457 do TST; ADI 5766 do STF",
+       1
+      ],
+      [
+       "92:1h17cod",
+       "Súmula 341 do TST",
+       1
+      ],
+      [
+       "93:964w50",
+       "Súmula 414, I, do TST"
+      ],
+      [
+       "62:dj024b",
+       "Súmula 414, II, do TST"
+      ],
+      [
+       "58:vcwa1k",
+       "Súmula 414, III, do TST"
+      ],
+      [
+       "70:gmm7r1",
+       "Art. 852-A, caput, da CLT"
+      ],
+      [
+       "81:r7xdqk",
+       "Art. 852-A, parágrafo único, da CLT"
+      ],
+      [
+       "98:1cre6sy",
+       "Art. 852-A da CLT"
+      ],
+      [
+       "53:z7nick",
+       "Art. 852-B, I, da CLT"
+      ],
+      [
+       "66:tizpoa",
+       "Art. 852-B, II, da CLT"
+      ],
+      [
+       "99:1z0iqk3",
+       "Arts. 852-B, III, 852-C e 852-I, § 3º, da CLT"
+      ],
+      [
+       "73:hswuue",
+       "Art. 852-D da CLT"
+      ],
+      [
+       "71:1dl6rpf",
+       "Arts. 821 e 852-H, § 2º, da CLT"
+      ],
+      [
+       "62:1wo9wur",
+       "Art. 852-H, § 3º, da CLT"
+      ],
+      [
+       "48:lw5j2f",
+       "Art. 852-H, § 3º, da CLT"
+      ],
+      [
+       "58:x75ga6",
+       "Art. 855-B, caput, da CLT"
+      ],
+      [
+       "46:kx8vgv",
+       "Art. 855-B, caput, da CLT"
+      ],
+      [
+       "63:w9vj13",
+       "Art. 855-B, § 1º, da CLT"
+      ],
+      [
+       "56:nz3c30",
+       "Art. 855-B, § 2º, da CLT"
+      ],
+      [
+       "126:1t49wzp",
+       "Arts. 444, parágrafo único, e 507-A da CLT",
+       1
+      ],
+      [
+       "113:djlfoc",
+       "Arts. 477, § 6º, e 855-C da CLT"
+      ],
+      [
+       "91:ac7s97",
+       "Arts. 477, § 8º, e 855-C da CLT"
+      ],
+      [
+       "42:19f5bhn",
+       "Art. 855-D da CLT"
+      ],
+      [
+       "38:1o0hxw",
+       "Art. 855-D da CLT"
+      ],
+      [
+       "47:1rkovgl",
+       "Art. 855-D da CLT; Súmula 418 do TST"
+      ],
+      [
+       "31:zs9eyz",
+       "Súmula 418 do TST"
+      ],
+      [
+       "65:b4eob0",
+       "Doutrina"
+      ],
+      [
+       "67:9fxv3o",
+       "Doutrina"
+      ],
+      [
+       "60:1ufbox5",
+       "Arts. 893, § 1º, e 895, I, da CLT"
+      ],
+      [
+       "71:ea93tz",
+       "Art. 831, parágrafo único, da CLT"
+      ],
+      [
+       "97:k9zwb6",
+       "Art. 855-E, caput, da CLT",
+       1
+      ],
+      [
+       "92:7anai3",
+       "Art. 855-E, parágrafo único, da CLT"
+      ],
+      [
+       "160:47ynk7",
+       "Art. 11, § 3º, da CLT",
+       1
+      ],
+      [
+       "123:6ez9yp",
+       "Arts. 494 e 543, § 3º, da CLT; Súmula 379 do TST"
+      ],
+      [
+       "39:1os9sah",
+       "Art. 853 da CLT"
+      ],
+      [
+       "83:1jr9psx",
+       "Art. 853 da CLT; Súmula 403 do STF"
+      ],
+      [
+       "75:tidwso",
+       "Súmula 62 do TST"
+      ],
+      [
+       "73:iivt1v",
+       "Arts. 821 e 852-H, § 2º, da CLT"
+      ],
+      [
+       "82:n6jtxd",
+       "Art. 494 da CLT"
+      ],
+      [
+       "39:39afib",
+       "Art. 494, caput, da CLT"
+      ],
+      [
+       "91:17xs5yj",
+       "Art. 495 da CLT"
+      ],
+      [
+       "112:15guc44",
+       "Art. 114, § 2º, da CF; Tema 841 de repercussão geral do STF",
+       1
+      ],
+      [
+       "78:1hk89oc",
+       "Art. 114, § 2º, da CF"
+      ],
+      [
+       "78:11fbwki",
+       "Art. 114, § 2º, da CF; Doutrina"
+      ],
+      [
+       "65:eqvkr9",
+       "OJ 7 da SDC"
+      ],
+      [
+       "92:1kf0ely",
+       "Art. 857 da CLT"
+      ],
+      [
+       "114:3i4w1f",
+       "Art. 616, § 3º, da CLT"
+      ],
+      [
+       "71:1k5gg70",
+       "Art. 616, § 3º, da CLT"
+      ],
+      [
+       "145:8gqn4",
+       "Art. 869 da CLT"
+      ],
+      [
+       "67:1dx8gkr",
+       "Art. 869, caput, da CLT"
+      ],
+      [
+       "83:w1y4j9",
+       "Art. 870, caput, da CLT"
+      ],
+      [
+       "45:1fbyne8",
+       "Art. 870, § 1º, da CLT"
+      ],
+      [
+       "46:1tuz8hz",
+       "Art. 871 da CLT"
+      ],
+      [
+       "49:q51hpi",
+       "Art. 872, parágrafo único, da CLT"
+      ],
+      [
+       "83:1r25jmd",
+       "Art. 872, parágrafo único, da CLT"
+      ],
+      [
+       "57:chlmd0",
+       "Súmula 286 do TST",
+       1
+      ],
+      [
+       "50:9sptdn",
+       "Art. 872, parágrafo único, da CLT"
+      ],
+      [
+       "72:1avu2lc",
+       "Art. 872, parágrafo único, da CLT"
+      ],
+      [
+       "53:16knt7q",
+       "Súmula 246 do TST",
+       1
+      ],
+      [
+       "69:o6b8a6",
+       "Súmula 350 do TST",
+       1
+      ],
+      [
+       "98:1i3qpi9",
+       "Súmula 397 do TST",
+       1
+      ],
+      [
+       "97:roaiwu",
+       "Art. 873 da CLT"
+      ],
+      [
+       "113:unhqlj",
+       "Art. 874, caput, da CLT"
+      ],
+      [
+       "39:nv2mlt",
+       "Art. 874, parágrafo único, da CLT"
+      ],
+      [
+       "55:1lqvn07",
+       "Art. 875 da CLT"
+      ],
+      [
+       "74:1dimp3w",
+       "Art. 878 da CLT"
+      ],
+      [
+       "57:1q3zkj",
+       "Art. 877 da CLT"
+      ],
+      [
+       "72:xrnknm",
+       "Art. 880, caput, da CLT"
+      ],
+      [
+       "118:p4ezxi",
+       "Art. 878-A da CLT"
+      ],
+      [
+       "58:1f3ivmi",
+       "Art. 879, caput, da CLT"
+      ],
+      [
+       "56:h824ze",
+       "Art. 879, caput, da CLT"
+      ],
+      [
+       "47:wjp5qi",
+       "Art. 879, § 1º-A, da CLT"
+      ],
+      [
+       "55:1lx67pb",
+       "Art. 879, § 1º, da CLT"
+      ],
+      [
+       "91:1mlm3di",
+       "Art. 879, § 1º-B, da CLT"
+      ],
+      [
+       "122:har2qb",
+       "Art. 879, § 2º, da CLT"
+      ],
+      [
+       "41:aq1n8m",
+       "Art. 879, § 3º, da CLT"
+      ],
+      [
+       "40:1vwxjjn",
+       "Art. 882 da CLT"
+      ],
+      [
+       "24:17nr36e",
+       "Art. 882 da CLT"
+      ],
+      [
+       "45:znw9dp",
+       "Art. 882 da CLT"
+      ],
+      [
+       "44:sutgj9",
+       "Art. 883-A da CLT"
+      ],
+      [
+       "94:hx18hy",
+       "Art. 883-A da CLT"
+      ],
+      [
+       "35:tpdfct",
+       "Art. 1º, caput, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "65:vsthw9",
+       "Art. 899, § 11, da CLT; Art. 1º, caput, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "39:1x0jzt1",
+       "Art. 1º, parágrafo único, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "79:fgzipn",
+       "Art. 3º, I, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "62:137oxe1",
+       "Art. 3º, II, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "54:5qx7cx",
+       "Art. 3º, caput, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "47:11ww2w3",
+       "Art. 3º, VII e X, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "49:12cutr9",
+       "Art. 3º, IV, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "79:1ickakh",
+       "Art. 3º, § 1º, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "61:1icy37v",
+       "Art. 3º, § 1º, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "73:1q9vdbx",
+       "Art. 5º, I a III, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "47:141c7sj",
+       "Art. 5º, § 2º, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "51:125gdgp",
+       "Art. 5º, § 4º, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "73:sfv7f2",
+       "Art. 6º, I, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "68:5brq80",
+       "Art. 6º, II, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "102:6d8jr1",
+       "Art. 6º, parágrafo único, do Ato Conjunto TST.CSJT.CGJT 1/2019"
+      ],
+      [
+       "113:1j5c77n",
+       "Art. 899, §§ 9º e 11, da CLT"
+      ],
+      [
+       "121:qdje42",
+       "Art. 899, § 10, da CLT"
+      ],
+      [
+       "60:11cu6mz",
+       "Art. 841, caput, do CPC"
+      ],
+      [
+       "62:1apj1qp",
+       "Art. 841, § 1º, do CPC"
+      ],
+      [
+       "76:1ua23xc",
+       "Art. 841, § 2º, do CPC"
+      ],
+      [
+       "65:z1xzg0",
+       "Art. 916, caput, do CPC"
+      ],
+      [
+       "64:1hh7xul",
+       "Art. 916, caput, do CPC"
+      ],
+      [
+       "74:6d14p0",
+       "Art. 916, caput, do CPC"
+      ],
+      [
+       "59:gwaej8",
+       "Art. 884, caput, da CLT; Doutrina"
+      ],
+      [
+       "81:hv4c1i",
+       "Art. 884, caput, da CLT"
+      ],
+      [
+       "36:79kcn4",
+       "Art. 884, caput, da CLT"
+      ],
+      [
+       "98:12f7zad",
+       "Art. 884, § 3º, da CLT"
+      ],
+      [
+       "32:1ohzali",
+       "Art. 884, § 1º, da CLT"
+      ],
+      [
+       "18:1g6yhx8",
+       "Art. 884, § 1º, da CLT"
+      ],
+      [
+       "20:14q3rck",
+       "Art. 884, § 1º, da CLT"
+      ],
+      [
+       "75:1ddh3ku",
+       "Art. 884, § 2º, da CLT"
+      ],
+      [
+       "94:o4br0",
+       "Art. 884, § 6º, da CLT"
+      ],
+      [
+       "87:15gxfk8",
+       "Art. 100 da CF; Art. 535 do CPC",
+       1
+      ],
+      [
+       "25:lh98me",
+       "Art. 888, caput, da CLT"
+      ],
+      [
+       "41:1fdzwej",
+       "Art. 888, caput, da CLT"
+      ],
+      [
+       "20:qdub0z",
+       "Art. 888, § 2º, da CLT"
+      ],
+      [
+       "35:1y9stl2",
+       "Art. 888, § 4º, da CLT"
+      ],
+      [
+       "71:txdkun",
+       "Art. 888, caput, da CLT"
+      ],
+      [
+       "88:1aij853",
+       "Art. 888, § 1º, da CLT"
+      ],
+      [
+       "125:9lwio7",
+       "Art. 888, § 4º, da CLT"
+      ],
+      [
+       "75:1edrzhc",
+       "Art. 721, § 2º, da CLT"
+      ],
+      [
+       "27:1fiwe1u",
+       "Arts. 721, § 3º, e 888, caput, da CLT"
+      ],
+      [
+       "68:15gs426",
+       "Art. 826 do CPC"
+      ],
+      [
+       "52:1x0cnjz",
+       "Art. 826 do CPC"
+      ],
+      [
+       "109:1agamox",
+       "Art. 674, § 2º, I, do CPC"
+      ],
+      [
+       "95:167ltr5",
+       "Art. 675, caput, do CPC"
+      ],
+      [
+       "61:1l4kerb",
+       "Art. 675, caput, do CPC"
+      ],
+      [
+       "144:8w2xuq",
+       "Súmula 419 do TST",
+       1
+      ],
+      [
+       "77:1lragov",
+       "Doutrina"
+      ],
+      [
+       "15:5wwsi4",
+       "Art. 11-A, caput, da CLT"
+      ],
+      [
+       "98:15wh6mq",
+       "Art. 11-A, § 1º, da CLT; Art. 132 do CC"
+      ],
+      [
+       "70:gko3nx",
+       "Art. 11-A, § 2º, da CLT"
+      ],
+      [
+       "43:7g5lji",
+       "Art. 11-A, § 1º, da CLT"
+      ],
+      [
+       "92:1n45n3x",
+       "Art. 895, I e II, da CLT"
+      ],
+      [
+       "77:ni4nuy",
+       "Art. 896, caput, da CLT"
+      ],
+      [
+       "42:qxdin7",
+       "Art. 897, \"a\", da CLT"
+      ],
+      [
+       "62:1rb8j",
+       "Art. 897, \"b\", da CLT"
+      ],
+      [
+       "104:ak6u0e",
+       "Súmula 283 do TST"
+      ],
+      [
+       "80:kp5em4",
+       "Art. 897-A da CLT"
+      ],
+      [
+       "81:6qsbp7",
+       "Art. 884, caput, da CLT"
+      ],
+      [
+       "73:11wazd3",
+       "Art. 893 da CLT"
+      ],
+      [
+       "118:1bjinf2",
+       "Art. 893 da CLT"
+      ],
+      [
+       "58:y427x0",
+       "Arts. 775, caput, e 897-A, caput, da CLT; Art. 6º da Lei 5.584/1970"
+      ],
+      [
+       "89:1r6v4eo",
+       "Arts. 775, caput, e 893 da CLT; OJ 310 da SDI-1"
+      ],
+      [
+       "141:1k7551o",
+       "Art. 893, § 1º, da CLT"
+      ],
+      [
+       "134:z6ank1",
+       "Art. 893, § 1º, da CLT; Súmula 418 do TST"
+      ],
+      [
+       "154:173524c",
+       "Art. 855-A, § 1º, I, e § 2º, da CLT"
+      ],
+      [
+       "62:11l7rzr",
+       "Art. 939 do CPC"
+      ],
+      [
+       "44:1b7bg25",
+       "Súmula 214, a, do TST"
+      ],
+      [
+       "57:17e4vip",
+       "Súmula 214, b, do TST"
+      ],
+      [
+       "90:5t7tpd",
+       "Súmula 214, c, do TST"
+      ],
+      [
+       "132:1a2ecg9",
+       "Art. 895, I, da CLT"
+      ],
+      [
+       "92:bsyrgw",
+       "Art. 895, II, da CLT"
+      ],
+      [
+       "124:4r4t0h",
+       "Art. 895, II, da CLT"
+      ],
+      [
+       "61:1e2wuo6",
+       "Art. 852-A, parágrafo único, da CLT"
+      ],
+      [
+       "56:d7lg8s",
+       "Arts. 775, caput, e 852-B, II, da CLT"
+      ],
+      [
+       "34:5tu4ug",
+       "Art. 895, § 1º, II, da CLT"
+      ],
+      [
+       "27:s29j70",
+       "Art. 895, § 1º, II, da CLT"
+      ],
+      [
+       "23:bnfxe1",
+       "Art. 895, § 1º, II, da CLT"
+      ],
+      [
+       "67:hvxwov",
+       "Art. 896-A, caput, da CLT"
+      ],
+      [
+       "113:ea4de1",
+       "Art. 896, \"a\" e \"c\", da CLT"
+      ],
+      [
+       "63:14x7p89",
+       "Art. 896, § 9º, da CLT"
+      ],
+      [
+       "104:jjeyg4",
+       "Art. 896, § 10, da CLT"
+      ],
+      [
+       "150:19r58sk",
+       "Art. 896, \"a\" e \"b\", da CLT"
+      ],
+      [
+       "116:173945f",
+       "Art. 896, § 7º, da CLT"
+      ],
+      [
+       "94:16sjrrb",
+       "Art. 896, caput, da CLT"
+      ],
+      [
+       "59:8ot41b",
+       "Art. 896, § 1º, da CLT"
+      ],
+      [
+       "56:3uckca",
+       "Art. 896, § 1º, da CLT"
+      ],
+      [
+       "74:hh615w",
+       "Súmula 221 do TST",
+       1
+      ],
+      [
+       "107:14rqqfn",
+       "Art. 896, § 1º-A, IV, da CLT"
+      ],
+      [
+       "70:zzldpc",
+       "Súmula 218 do TST",
+       1
+      ],
+      [
+       "116:13tb3sq",
+       "Súmula 23 do TST",
+       1
+      ],
+      [
+       "60:9jarv",
+       "Art. 897, \"b\", da CLT"
+      ],
+      [
+       "73:1xap6fx",
+       "Art. 1º, caput, da IN 40/2016 do TST"
+      ],
+      [
+       "104:1oz5706",
+       "Art. 1º, § 1º, da IN 40/2016 do TST; Súmula 184 do TST",
+       1
+      ],
+      [
+       "32:1j39ok4",
+       "Art. 896-A, § 1º, I, da CLT"
+      ],
+      [
+       "64:h5663q",
+       "Art. 896-A, § 1º, II, da CLT"
+      ],
+      [
+       "59:8lis76",
+       "Art. 896-A, § 1º, III, da CLT"
+      ],
+      [
+       "65:1sy8pr5",
+       "Art. 896-A, § 1º, IV, da CLT"
+      ],
+      [
+       "57:51jqlv",
+       "Art. 896-A, § 2º, da CLT"
+      ],
+      [
+       "53:1ce7grc",
+       "Art. 896-A, § 4º, da CLT"
+      ],
+      [
+       "73:1wgy9x6",
+       "Art. 1º, § 1º, da IN 40/2016 do TST"
+      ],
+      [
+       "107:1ysiccp",
+       "Art. 1º, §§ 2º e 3º, da IN 40/2016 do TST"
+      ],
+      [
+       "84:y9l6ov",
+       "Art. 1º, caput, da IN 40/2016 do TST"
+      ],
+      [
+       "121:1o2j30u",
+       "Art. 1º-A, caput, da IN 40/2016 do TST"
+      ],
+      [
+       "113:dro65o",
+       "Art. 1º-A, §§ 1º e 2º, da IN 40/2016 do TST"
+      ],
+      [
+       "65:1a3arhu",
+       "Art. 899, § 7º, da CLT"
+      ],
+      [
+       "86:1ycfj1f",
+       "Art. 894, I, \"a\", da CLT"
+      ],
+      [
+       "118:142alji",
+       "Art. 894, II, da CLT"
+      ],
+      [
+       "85:1mj7kz",
+       "Art. 1.022, I, do CPC"
+      ],
+      [
+       "41:1wyr2ku",
+       "Art. 897-A, § 1º, da CLT"
+      ],
+      [
+       "70:56f6fc",
+       "Art. 897-A, caput, da CLT"
+      ],
+      [
+       "61:1530bd2",
+       "Art. 897-A, § 3º, da CLT"
+      ],
+      [
+       "86:1sp04z",
+       "Art. 897-A, § 3º, da CLT"
+      ],
+      [
+       "32:1hsn5c1",
+       "Art. 897, \"a\", da CLT"
+      ],
+      [
+       "104:1lx0qhn",
+       "Art. 897, \"a\", da CLT"
+      ],
+      [
+       "105:vu56ow",
+       "Art. 855-A, § 1º, II, da CLT"
+      ],
+      [
+       "114:1opvngm",
+       "Art. 897, § 1º, da CLT"
+      ],
+      [
+       "19:13xe6h3",
+       "Art. 899, caput, da CLT"
+      ],
+      [
+       "82:6gzue5",
+       "Art. 897, \"b\", da CLT"
+      ],
+      [
+       "49:1vs778a",
+       "Art. 897, § 4º, da CLT"
+      ],
+      [
+       "67:p77jy",
+       "Art. 899, § 7º, da CLT"
+      ],
+      [
+       "84:772bba",
+       "Arts. 897, § 2º, e 899, caput, da CLT"
+      ],
+      [
+       "63:1n8judh",
+       "Arts. 893, § 1º, e 897, \"b\", da CLT"
+      ],
+      [
+       "74:63wktn",
+       "Art. 997, § 1º, do CPC"
+      ],
+      [
+       "120:1b5kh60",
+       "Súmula 283 do TST"
+      ],
+      [
+       "38:isvbp",
+       "Súmula 283 do TST"
+      ],
+      [
+       "58:17ytv0v",
+       "Súmula 283 do TST"
+      ],
+      [
+       "54:uktaw8",
+       "Art. 997, § 2º, do CPC"
+      ],
+      [
+       "89:cmzuw7",
+       "Art. 1.007, caput, do CPC"
+      ],
+      [
+       "33:j10lza",
+       "Art. 790-A, caput, da CLT"
+      ],
+      [
+       "5:1r15ak",
+       "Art. 790-A, II, da CLT"
+      ],
+      [
+       "99:a048kg",
+       "Art. 790-A, I, da CLT"
+      ],
+      [
+       "13:10qdnot",
+       "Súmula 86 do TST"
+      ],
+      [
+       "33:j10lza",
+       "Art. 899, § 10, da CLT"
+      ],
+      [
+       "25:q7p782",
+       "Art. 899, § 10, da CLT"
+      ],
+      [
+       "59:19wo4lt",
+       "Art. 899, § 10, da CLT"
+      ],
+      [
+       "13:10qdnot",
+       "Súmula 86 do TST"
+      ],
+      [
+       "29:16tupzo",
+       "Art. 899, § 9º, da CLT"
+      ],
+      [
+       "25:z1egjs",
+       "Art. 899, § 9º, da CLT"
+      ],
+      [
+       "74:m6f8z6",
+       "Art. 899, § 9º, da CLT"
+      ],
+      [
+       "61:1ye1tun",
+       "Súmula 86 do TST"
+      ],
+      [
+       "54:hxdjcv",
+       "Súmula 86 do TST"
+      ],
+      [
+       "52:1lq5e7n",
+       "Art. 789, caput e § 1º, da CLT"
+      ],
+      [
+       "85:11nucu8",
+       "Súmula 245 do TST",
+       1
+      ],
+      [
+       "56:xq44qw",
+       "Súmula 128, I, do TST"
+      ],
+      [
+       "91:1i5hnqq",
+       "Art. 899, §§ 9º e 11, da CLT"
+      ],
+      [
+       "104:z9mpcs",
+       "Art. 899, §§ 7º e 10, da CLT"
+      ],
+      [
+       "79:tlb6nh",
+       "OJ 140 da SDI-1"
+      ],
+      [
+       "50:1t3s97u",
+       "OJ 140 da SDI-1"
+      ],
+      [
+       "92:8qkm0a",
+       "Súmula 128, III, do TST",
+       1
+      ],
+      [
+       "64:3euv0d",
+       "Tema 267 de IRR do TST",
+       1
+      ],
+      [
+       "60:1mjf5v8",
+       "OJ 409 da SDI-1",
+       1
+      ],
+      [
+       "104:1im8rnm",
+       "Súmula 99 do TST"
+      ],
+      [
+       "116:8abp7y",
+       "Art. 899, § 8º, da CLT"
+      ],
+      [
+       "36:1ylj2mw",
+       "Art. 1º, II, do DL 779/1969"
+      ],
+      [
+       "82:1mcmv57",
+       "Art. 1º, III, do DL 779/1969"
+      ],
+      [
+       "89:wvznf5",
+       "Art. 1º, caput, do DL 779/1969"
+      ],
+      [
+       "50:qvyd5d",
+       "Súmula 170 do TST"
+      ],
+      [
+       "41:1cnl39x",
+       "Art. 2º, § 3º, da Lei 5.584/1970"
+      ],
+      [
+       "51:db4w4",
+       "Art. 2º, § 4º, da Lei 5.584/1970"
+      ],
+      [
+       "75:1rwyubr",
+       "Art. 896-C, caput, da CLT"
+      ],
+      [
+       "67:ksctd4",
+       "Art. 896-C, caput, da CLT"
+      ],
+      [
+       "51:915xka",
+       "Art. 896-C, caput, da CLT"
+      ],
+      [
+       "74:1g2v8zn",
+       "Art. 896-C, caput, da CLT"
+      ],
+      [
+       "49:cdslwj",
+       "Art. 896-C, § 3º, da CLT"
+      ],
+      [
+       "69:9dx4sz",
+       "Art. 896-C, §§ 7º e 9º, da CLT"
+      ],
+      [
+       "74:1vftxy9",
+       "Art. 896-C, § 8º, da CLT"
+      ],
+      [
+       "75:1r7s98q",
+       "Art. 896-C, § 13, da CLT"
+      ],
+      [
+       "80:1hbyyrf",
+       "Art. 10 da IN 38/2015 do TST"
+      ],
+      [
+       "57:1tgjdga",
+       "Art. 2º, § 4º, da IN 38/2015 do TST"
+      ],
+      [
+       "73:1qmpwfb",
+       "Art. 11 da IN 38/2015 do TST"
+      ],
+      [
+       "50:196qcmq",
+       "Art. 173, I, do RI do TST"
+      ],
+      [
+       "32:1r0jgzu",
+       "Art. 173, II, do RI do TST"
+      ],
+      [
+       "99:1dkkymd",
+       "Art. 173, III, do RI do TST"
+      ],
+      [
+       "63:ji9vrp",
+       "Art. 173, § 1º, do RI do TST"
+      ],
+      [
+       "74:mzyk3c",
+       "Art. 173, § 2º, do RI do TST; Art. 60, VII, do RI do TST"
+      ],
+      [
+       "86:oiotvf",
+       "Art. 174, § 1º, do RI do TST"
+      ],
+      [
+       "69:ct29hr",
+       "Art. 174, § 2º, do RI do TST"
+      ],
+      [
+       "37:1wx4ja",
+       "Art. 68, caput, do RI do TST"
+      ],
+      [
+       "65:51c7ez",
+       "Art. 68, § 2º, do RI do TST"
+      ],
+      [
+       "38:1msbuo1",
+       "Art. 174, § 3º, do RI do TST"
+      ],
+      [
+       "119:awe8xe",
+       "Art. 831, parágrafo único, da CLT"
+      ],
+      [
+       "44:14jgemm",
+       "Súmula 100, V, do TST"
+      ],
+      [
+       "43:1mi1ck9",
+       "Súmula 259 do TST"
+      ],
+      [
+       "79:1yixx2c",
+       "Súmula 100, I, do TST"
+      ],
+      [
+       "136:1f2yw0",
+       "Súmula 100, II, do TST"
+      ],
+      [
+       "41:7xaz6j",
+       "Súmula 100, V, do TST"
+      ],
+      [
+       "98:1xexohp",
+       "Súmula 100, VI, do TST"
+      ],
+      [
+       "59:ealj1h",
+       "Súmula 100, III, do TST"
+      ],
+      [
+       "59:j5lp2",
+       "Súmula 100, VIII, do TST"
+      ],
+      [
+       "82:1m2g3a0",
+       "Súmula 100, IX, do TST"
+      ],
+      [
+       "101:dezh10",
+       "Súmula 100, VII, do TST"
+      ],
+      [
+       "100:8fbevv",
+       "Súmula 407 do TST"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "tudao-dpc": [
@@ -9487,6 +11631,4220 @@
      "confere": "253:1yoqxyd",
      "flex": true,
      "html": "<ul><li>Na mediação <b>extrajudicial</b>, o advogado ou defensor público é <b>facultativo</b>. A lei diz que as partes \"<b>poderão</b> ser assistidas\".</li><li>Na mediação <b>judicial</b>, o advogado ou defensor público é <b>obrigatório</b>. A lei diz que as partes \"<b>deverão</b> ser assistidas\", salvo nos Juizados Especiais (Leis 9.099 e 10.259).</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-DPC fontes em cada informacao",
+   "titulo": "DPC inteiro: a fonte no fim de cada informação",
+   "ops": [
+    {
+     "tipo": "fontes",
+     "itens": [
+      [
+       "95:iprmu2",
+       "Art. 2º do CPC"
+      ],
+      [
+       "67:1ir0ww7",
+       "Art. 2º do CPC"
+      ],
+      [
+       "110:1j389uy",
+       "Art. 2º do CPC"
+      ],
+      [
+       "123:1ngyywz",
+       "Doutrina"
+      ],
+      [
+       "49:17fjkfs",
+       "Art. 141 do CPC"
+      ],
+      [
+       "91:1jmwrh4",
+       "Art. 141 do CPC"
+      ],
+      [
+       "124:wio3qx",
+       "Art. 492, caput, do CPC"
+      ],
+      [
+       "67:ojxb4d",
+       "Art. 9º, caput, do CPC"
+      ],
+      [
+       "29:6nybbx",
+       "Art. 9º, parágrafo único, I, do CPC"
+      ],
+      [
+       "131:1oqwktn",
+       "Art. 9º, parágrafo único, II, do CPC"
+      ],
+      [
+       "86:z4j2q0",
+       "Art. 9º, parágrafo único, III, do CPC"
+      ],
+      [
+       "114:1qj0eyn",
+       "Art. 10 do CPC"
+      ],
+      [
+       "132:oijjqs",
+       "Art. 10 do CPC"
+      ],
+      [
+       "129:15hgyed",
+       "Art. 371 do CPC"
+      ],
+      [
+       "140:1p0rjet",
+       "Art. 336 do CPC"
+      ],
+      [
+       "155:1mnshv7",
+       "Art. 12, caput, do CPC"
+      ],
+      [
+       "109:1go6pca",
+       "Art. 12, § 1º, do CPC"
+      ],
+      [
+       "74:friqqv",
+       "Art. 14 do CPC"
+      ],
+      [
+       "127:15lfaxb",
+       "Art. 14 do CPC"
+      ],
+      [
+       "125:uy4fv1",
+       "Art. 15 do CPC"
+      ],
+      [
+       "70:15xrxx5",
+       "Doutrina"
+      ],
+      [
+       "85:pjdn91",
+       "Doutrina"
+      ],
+      [
+       "143:zd2clg",
+       "Art. 769 da CLT"
+      ],
+      [
+       "72:1k3l6tc",
+       "Art. 19 do CPC"
+      ],
+      [
+       "81:1r6y2ou",
+       "Art. 19, I, do CPC"
+      ],
+      [
+       "67:1uhhx3x",
+       "Art. 19, caput, do CPC"
+      ],
+      [
+       "61:b2xg6t",
+       "Art. 20 do CPC"
+      ],
+      [
+       "71:s0st5j",
+       "Art. 43 do CPC"
+      ],
+      [
+       "90:1xr35m7",
+       "Art. 43 do CPC"
+      ],
+      [
+       "52:8xfnte",
+       "Art. 43 do CPC"
+      ],
+      [
+       "36:181cyj6",
+       "Art. 43 do CPC"
+      ],
+      [
+       "177:1v53xse",
+       "Art. 45, caput, do CPC"
+      ],
+      [
+       "20:1n6wfut",
+       "Art. 45, I, do CPC"
+      ],
+      [
+       "17:1p1oe1u",
+       "Art. 45, I, do CPC"
+      ],
+      [
+       "9:vzpzyl",
+       "Art. 45, I, do CPC"
+      ],
+      [
+       "19:wm4ndx",
+       "Art. 45, I, do CPC"
+      ],
+      [
+       "76:j0la45",
+       "Art. 45, II, do CPC"
+      ],
+      [
+       "105:czbfja",
+       "Art. 46, caput, do CPC"
+      ],
+      [
+       "80:k15vjc",
+       "Art. 46, § 3º, do CPC"
+      ],
+      [
+       "100:1l92x3x",
+       "Art. 46, § 3º, do CPC"
+      ],
+      [
+       "100:ry38e8",
+       "Art. 46, § 2º, do CPC"
+      ],
+      [
+       "95:ow13c9",
+       "Art. 47, caput, do CPC"
+      ],
+      [
+       "110:usv1yj",
+       "Art. 47, § 2º, do CPC"
+      ],
+      [
+       "130:1nauvnc",
+       "Art. 47, § 1º, do CPC"
+      ],
+      [
+       "12:7si9ua",
+       "Art. 47, § 1º, do CPC"
+      ],
+      [
+       "11:124wghg",
+       "Art. 47, § 1º, do CPC"
+      ],
+      [
+       "9:1vtikcc",
+       "Art. 47, § 1º, do CPC"
+      ],
+      [
+       "27:1st7zqd",
+       "Art. 47, § 1º, do CPC"
+      ],
+      [
+       "20:18l0iv6",
+       "Art. 47, § 1º, do CPC"
+      ],
+      [
+       "98:pz9xrs",
+       "Doutrina"
+      ],
+      [
+       "53:1rsqgt6",
+       "Art. 48, caput, do CPC"
+      ],
+      [
+       "39:urp1jo",
+       "Art. 48, caput, do CPC"
+      ],
+      [
+       "63:1kr1o72",
+       "Art. 48, parágrafo único, I, do CPC"
+      ],
+      [
+       "63:p8sqwc",
+       "Art. 48, parágrafo único, II, do CPC"
+      ],
+      [
+       "66:gsyvje",
+       "Art. 48, parágrafo único, III, do CPC"
+      ],
+      [
+       "84:17oj45m",
+       "Art. 48, caput, do CPC"
+      ],
+      [
+       "54:1pz1nmn",
+       "Art. 48, caput, do CPC"
+      ],
+      [
+       "40:ehl87s",
+       "Art. 48, caput, do CPC"
+      ],
+      [
+       "45:12o2rs5",
+       "Art. 48, caput, do CPC"
+      ],
+      [
+       "56:fa8suh",
+       "Art. 49 do CPC"
+      ],
+      [
+       "76:1yiptwr",
+       "Art. 50 do CPC"
+      ],
+      [
+       "70:94xzfc",
+       "Arts. 51, caput, e 52, caput, do CPC"
+      ],
+      [
+       "18:n18tg9",
+       "Arts. 51, parágrafo único, e 52, parágrafo único, do CPC"
+      ],
+      [
+       "38:1glf0lb",
+       "Arts. 51, parágrafo único, e 52, parágrafo único, do CPC"
+      ],
+      [
+       "24:730c41",
+       "Arts. 51, parágrafo único, e 52, parágrafo único, do CPC"
+      ],
+      [
+       "87:1dpl064",
+       "Arts. 51, parágrafo único, e 52, parágrafo único, do CPC"
+      ],
+      [
+       "132:1o7xoqu",
+       "Art. 53, II, do CPC"
+      ],
+      [
+       "136:1hw46aa",
+       "Art. 53, III, \"f\", do CPC"
+      ],
+      [
+       "59:19zmvu",
+       "Art. 53, IV, \"a\", do CPC"
+      ],
+      [
+       "122:1fxcovz",
+       "Art. 53, V, do CPC"
+      ],
+      [
+       "64:1rsvuq2",
+       "Art. 55, caput, do CPC"
+      ],
+      [
+       "94:pkgdqd",
+       "Art. 55, § 2º, I, do CPC"
+      ],
+      [
+       "58:3exl97",
+       "Art. 55, § 2º, II, do CPC"
+      ],
+      [
+       "58:159wj9i",
+       "Art. 58 do CPC"
+      ],
+      [
+       "57:fhg0cx",
+       "Art. 55, § 1º, do CPC"
+      ],
+      [
+       "106:trbl0a",
+       "Art. 55, § 3º, do CPC"
+      ],
+      [
+       "104:186obwn",
+       "Art. 56 do CPC"
+      ],
+      [
+       "67:1pa3cpo",
+       "Art. 57 do CPC"
+      ],
+      [
+       "84:1sywuwh",
+       "Art. 57 do CPC"
+      ],
+      [
+       "68:91knig",
+       "Art. 57 do CPC"
+      ],
+      [
+       "115:rczhvl",
+       "Art. 312 do CPC"
+      ],
+      [
+       "97:vfqwa2",
+       "Art. 59 do CPC"
+      ],
+      [
+       "103:1u18k3b",
+       "Art. 240, § 1º, do CPC"
+      ],
+      [
+       "67:16ep2ff",
+       "Art. 240, caput, do CPC"
+      ],
+      [
+       "34:42xrza",
+       "Art. 240, caput, do CPC"
+      ],
+      [
+       "35:8455yb",
+       "Art. 240, caput, do CPC"
+      ],
+      [
+       "38:bbv2b1",
+       "Art. 240, caput, do CPC"
+      ],
+      [
+       "102:1q4jsks",
+       "Art. 62 do CPC"
+      ],
+      [
+       "98:1nhf2x6",
+       "Art. 63, caput, do CPC"
+      ],
+      [
+       "64:16akyyz",
+       "Art. 63, caput, do CPC"
+      ],
+      [
+       "30:150uccg",
+       "Art. 63, § 1º, do CPC"
+      ],
+      [
+       "51:1rqpx02",
+       "Art. 63, § 1º, do CPC"
+      ],
+      [
+       "123:a956du",
+       "Art. 63, § 1º, do CPC, com redação da Lei 14.879/2024",
+       1
+      ],
+      [
+       "82:o75iu9",
+       "Art. 63, § 1º, do CPC"
+      ],
+      [
+       "64:1jptkhs",
+       "Art. 63, caput, do CPC"
+      ],
+      [
+       "53:jge5bp",
+       "Art. 63, § 2º, do CPC"
+      ],
+      [
+       "99:7d35cd",
+       "Art. 63, § 3º, do CPC"
+      ],
+      [
+       "70:6p2c3f",
+       "Art. 63, § 4º, do CPC"
+      ],
+      [
+       "147:5o0ijf",
+       "Art. 63, § 5º, do CPC",
+       1
+      ],
+      [
+       "50:1py1cnm",
+       "Arts. 64, caput, e 337, II, do CPC"
+      ],
+      [
+       "61:aoot95",
+       "Art. 340, caput, do CPC"
+      ],
+      [
+       "81:1ngqrjk",
+       "Art. 64, § 3º, do CPC"
+      ],
+      [
+       "98:1sj6tri",
+       "Art. 64, § 1º, do CPC"
+      ],
+      [
+       "149:1itpouc",
+       "Arts. 65, caput, e 337, § 5º, do CPC; Súmula 33 do STJ",
+       1
+      ],
+      [
+       "78:1hruct8",
+       "Doutrina"
+      ],
+      [
+       "123:1f8uj69",
+       "Art. 72, I, do CPC"
+      ],
+      [
+       "53:wklhu1",
+       "Art. 72, II, do CPC"
+      ],
+      [
+       "153:2saqpj",
+       "Art. 72, II, do CPC"
+      ],
+      [
+       "28:w693wl",
+       "Art. 72, parágrafo único, do CPC"
+      ],
+      [
+       "51:1yrixj1",
+       "Art. 75, caput, do CPC"
+      ],
+      [
+       "82:1vxq8nb",
+       "Art. 75, I, do CPC"
+      ],
+      [
+       "60:i4uy0v",
+       "Art. 75, II, do CPC"
+      ],
+      [
+       "193:19vo1c1",
+       "Art. 75, III, do CPC, com redação da Lei 14.341/2022",
+       1
+      ],
+      [
+       "85:1l87g00",
+       "Art. 75, IV, do CPC"
+      ],
+      [
+       "51:1qreiyz",
+       "Art. 75, V, do CPC"
+      ],
+      [
+       "51:1emyrpf",
+       "Art. 75, VI, do CPC"
+      ],
+      [
+       "39:15neg8u",
+       "Art. 75, VII, do CPC"
+      ],
+      [
+       "51:7re512",
+       "Art. 75, XI, do CPC"
+      ],
+      [
+       "112:xciyoe",
+       "Art. 75, VIII, do CPC"
+      ],
+      [
+       "117:1prrhte",
+       "Art. 75, X, do CPC"
+      ],
+      [
+       "80:1vcautp",
+       "Art. 75, § 3º, do CPC"
+      ],
+      [
+       "119:yreti7",
+       "Art. 75, IX, do CPC"
+      ],
+      [
+       "86:1mgotkw",
+       "Art. 75, § 2º, do CPC"
+      ],
+      [
+       "115:1xggfgm",
+       "Art. 73, § 1º, I, do CPC"
+      ],
+      [
+       "147:1doy6yp",
+       "Art. 76, caput, do CPC"
+      ],
+      [
+       "29:ixyxxy",
+       "Art. 77, I, do CPC"
+      ],
+      [
+       "53:145rhfv",
+       "Art. 77, II, do CPC"
+      ],
+      [
+       "40:17zsyok",
+       "Art. 77, III, do CPC"
+      ],
+      [
+       "57:1oojxaq",
+       "Art. 77, V, do CPC"
+      ],
+      [
+       "71:51307g",
+       "Art. 77, IV, do CPC",
+       1
+      ],
+      [
+       "70:bhms9z",
+       "Art. 77, VI, do CPC",
+       1
+      ],
+      [
+       "93:1c39a0l",
+       "Art. 77, § 2º, do CPC"
+      ],
+      [
+       "100:gtgv52",
+       "Art. 83, caput, do CPC"
+      ],
+      [
+       "102:1aca747",
+       "Art. 83, caput, do CPC"
+      ],
+      [
+       "80:1vugwxt",
+       "Art. 83, caput, do CPC"
+      ],
+      [
+       "79:1kpzrl",
+       "Art. 83, § 1º, I, do CPC"
+      ],
+      [
+       "56:1ne79o8",
+       "Art. 83, § 1º, II, do CPC"
+      ],
+      [
+       "14:4xzreo",
+       "Art. 83, § 1º, III, do CPC"
+      ],
+      [
+       "62:6xc0kn",
+       "Art. 85, caput, do CPC"
+      ],
+      [
+       "14:4xzrf1",
+       "Art. 85, § 1º, do CPC"
+      ],
+      [
+       "47:xe4dfo",
+       "Art. 85, § 1º, do CPC"
+      ],
+      [
+       "31:1miygdv",
+       "Art. 85, § 1º, do CPC"
+      ],
+      [
+       "12:1q570k2",
+       "Art. 85, § 1º, do CPC"
+      ],
+      [
+       "157:1b1cgsa",
+       "Art. 85, § 3º, do CPC"
+      ],
+      [
+       "90:1n6bkta",
+       "Art. 85, § 7º, do CPC"
+      ],
+      [
+       "33:u2nmdx",
+       "Art. 85, § 14, do CPC"
+      ],
+      [
+       "94:1qvj5pt",
+       "Art. 85, § 14, do CPC"
+      ],
+      [
+       "89:1abfq4",
+       "Art. 85, § 16, do CPC"
+      ],
+      [
+       "79:1toa8ly",
+       "Art. 85, § 18, do CPC"
+      ],
+      [
+       "110:15spht2",
+       "Art. 90, § 4º, do CPC"
+      ],
+      [
+       "73:fgftgq",
+       "Art. 98, §§ 2º e 4º, do CPC"
+      ],
+      [
+       "65:mmzu9e",
+       "Art. 98, § 2º, do CPC"
+      ],
+      [
+       "69:1tz006n",
+       "Art. 98, § 4º, do CPC"
+      ],
+      [
+       "63:gim0om",
+       "Art. 103, caput, do CPC"
+      ],
+      [
+       "92:dn0sxo",
+       "Art. 104, caput, do CPC"
+      ],
+      [
+       "100:wnezt5",
+       "Art. 104, § 1º, do CPC"
+      ],
+      [
+       "68:p5zwdc",
+       "Art. 105, § 2º, do CPC"
+      ],
+      [
+       "28:b1mgxz",
+       "Art. 105, § 1º, do CPC"
+      ],
+      [
+       "132:1mnoggx",
+       "Art. 105, § 4º, do CPC"
+      ],
+      [
+       "85:oqnd2w",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "15:x031mf",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "10:c20u5l",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "9:ro016i",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "18:j2gl2b",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "45:bdwbfd",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "121:dlndu9",
+       "Art. 105, caput, do CPC"
+      ],
+      [
+       "70:16lautu",
+       "Art. 113, caput, do CPC"
+      ],
+      [
+       "181:1ruekb8",
+       "Art. 113, caput, do CPC; Doutrina"
+      ],
+      [
+       "181:12zpyw0",
+       "Art. 113, § 1º, do CPC"
+      ],
+      [
+       "100:g25fkh",
+       "Art. 114 do CPC"
+      ],
+      [
+       "85:iz7ni1",
+       "Art. 116 do CPC"
+      ],
+      [
+       "90:1htk3zi",
+       "Art. 117 do CPC"
+      ],
+      [
+       "75:bvn9i5",
+       "Art. 118 do CPC"
+      ],
+      [
+       "158:143j69o",
+       "Art. 229, caput, do CPC"
+      ],
+      [
+       "49:1vlans3",
+       "Art. 229, § 2º, do CPC",
+       1
+      ],
+      [
+       "86:tnagcb",
+       "Art. 229, § 1º, do CPC",
+       1
+      ],
+      [
+       "110:1lhwc4",
+       "Art. 119, caput, do CPC"
+      ],
+      [
+       "66:2gqcsw",
+       "Art. 119, parágrafo único, do CPC"
+      ],
+      [
+       "86:fszuy1",
+       "Art. 119, parágrafo único, do CPC"
+      ],
+      [
+       "59:zvnzjq",
+       "Art. 121, caput, do CPC"
+      ],
+      [
+       "73:15ov2zq",
+       "Art. 121, parágrafo único, do CPC"
+      ],
+      [
+       "108:oa2aow",
+       "Art. 122 do CPC"
+      ],
+      [
+       "125:8fhhvg",
+       "Art. 124 do CPC"
+      ],
+      [
+       "103:1jqvx15",
+       "Art. 18, parágrafo único, do CPC"
+      ],
+      [
+       "140:16i63fn",
+       "Arts. 125, II, e 130 do CPC"
+      ],
+      [
+       "53:lxbi1r",
+       "Arts. 125, caput, e 130, caput, do CPC"
+      ],
+      [
+       "147:11o4b8w",
+       "Arts. 125, I e II, e 130 do CPC"
+      ],
+      [
+       "89:8zrfi2",
+       "Arts. 126 e 131, caput, do CPC"
+      ],
+      [
+       "99:1ts7kza",
+       "Art. 125, § 1º, do CPC"
+      ],
+      [
+       "89:7qsxz8",
+       "Art. 125, § 2º, do CPC"
+      ],
+      [
+       "97:g1qsw1",
+       "Art. 128, II, do CPC"
+      ],
+      [
+       "113:1g8otek",
+       "Art. 129, parágrafo único, do CPC"
+      ],
+      [
+       "122:1to9vlk",
+       "Art. 130 do CPC"
+      ],
+      [
+       "77:pcljin",
+       "Art. 131, caput, do CPC"
+      ],
+      [
+       "74:eww0kx",
+       "Art. 131, parágrafo único, do CPC"
+      ],
+      [
+       "85:kdf9fi",
+       "Art. 133, caput e § 2º, do CPC"
+      ],
+      [
+       "92:1d6ucdr",
+       "Art. 135 do CPC"
+      ],
+      [
+       "76:hx89p4",
+       "Arts. 125 e 133 do CPC"
+      ],
+      [
+       "97:14llvk8",
+       "Art. 138, caput, do CPC"
+      ],
+      [
+       "69:eqmhzh",
+       "Art. 138, caput, do CPC"
+      ],
+      [
+       "101:1ydob4e",
+       "Art. 138, caput, do CPC"
+      ],
+      [
+       "96:6sms58",
+       "Art. 139, III, do CPC"
+      ],
+      [
+       "184:19fy2nc",
+       "Art. 139, IV, do CPC; Tema 1137 dos repetitivos do STJ"
+      ],
+      [
+       "67:149cl17",
+       "Art. 139, VI e parágrafo único, do CPC"
+      ],
+      [
+       "64:1qiyues",
+       "Art. 139, VI, do CPC"
+      ],
+      [
+       "159:15mb1du",
+       "Art. 139, VIII, do CPC"
+      ],
+      [
+       "139:qzex1f",
+       "Art. 140, parágrafo único, do CPC"
+      ],
+      [
+       "134:1ddyh1j",
+       "Art. 141 do CPC"
+      ],
+      [
+       "154:1xp3ff2",
+       "Art. 143, I, do CPC"
+      ],
+      [
+       "122:4m8apo",
+       "Doutrina"
+      ],
+      [
+       "112:1jzwwof",
+       "Art. 144, III, do CPC"
+      ],
+      [
+       "56:1cm3k1x",
+       "Art. 144, V, do CPC"
+      ],
+      [
+       "57:1vhwg27",
+       "Art. 144, VII, do CPC"
+      ],
+      [
+       "45:12de7wg",
+       "Art. 144, IX, do CPC"
+      ],
+      [
+       "53:ez39qf",
+       "Art. 145, I, do CPC"
+      ],
+      [
+       "75:1mxzpmt",
+       "Art. 145, II, do CPC"
+      ],
+      [
+       "34:w9468m",
+       "Art. 145, III, do CPC"
+      ],
+      [
+       "48:l48abx",
+       "Art. 145, IV, do CPC"
+      ],
+      [
+       "78:10q91lr",
+       "Art. 145, § 1º, do CPC"
+      ],
+      [
+       "75:1le2k41",
+       "Art. 146, § 1º, do CPC"
+      ],
+      [
+       "79:8o96xb",
+       "Art. 148, I e II, do CPC"
+      ],
+      [
+       "75:isle5t",
+       "Art. 154, I, do CPC"
+      ],
+      [
+       "109:fj3hqk",
+       "Arts. 143, I, e 155, II, do CPC"
+      ],
+      [
+       "97:ygskqv",
+       "Art. 255 do CPC"
+      ],
+      [
+       "84:1d22rtu",
+       "Art. 244, I, do CPC"
+      ],
+      [
+       "140:u51tfq",
+       "Art. 245 do CPC"
+      ],
+      [
+       "27:xzzeu0",
+       "Art. 178, I, do CPC"
+      ],
+      [
+       "21:1an4430",
+       "Art. 178, II, do CPC"
+      ],
+      [
+       "47:1lqlysn",
+       "Art. 178, III, do CPC"
+      ],
+      [
+       "79:1i8pvqm",
+       "Art. 178, parágrafo único, do CPC"
+      ],
+      [
+       "43:1j1stm8",
+       "Art. 178, caput, do CPC"
+      ],
+      [
+       "32:1yklkr2",
+       "Art. 179, I, do CPC"
+      ],
+      [
+       "33:1125rh6",
+       "Art. 179, I, do CPC"
+      ],
+      [
+       "28:28ckt9",
+       "Art. 179, II, do CPC"
+      ],
+      [
+       "97:shyfd2",
+       "Art. 180, caput e § 2º, do CPC"
+      ],
+      [
+       "157:su8xn7",
+       "Art. 183, caput e § 2º, do CPC"
+      ],
+      [
+       "58:1cictgd",
+       "Art. 186, caput, do CPC"
+      ],
+      [
+       "108:1g5cbz6",
+       "Art. 186, § 3º, do CPC"
+      ],
+      [
+       "88:1mhw0r7",
+       "Art. 182 do CPC"
+      ],
+      [
+       "72:1y1wclu",
+       "Art. 190, caput, do CPC"
+      ],
+      [
+       "38:99paxn",
+       "Art. 190, caput, do CPC"
+      ],
+      [
+       "101:1b9xz97",
+       "Art. 190, caput, do CPC"
+      ],
+      [
+       "44:4sbil1",
+       "Art. 190, caput, do CPC"
+      ],
+      [
+       "75:ej29gq",
+       "Art. 190, caput, do CPC"
+      ],
+      [
+       "89:1gzvu07",
+       "Art. 218, § 2º, do CPC"
+      ],
+      [
+       "33:1me787r",
+       "Art. 218, § 3º, do CPC"
+      ],
+      [
+       "82:mjmckg",
+       "Art. 218, § 4º, do CPC"
+      ],
+      [
+       "60:3bqqhe",
+       "Art. 219, caput, do CPC"
+      ],
+      [
+       "31:tu2t85",
+       "Art. 224, caput, do CPC"
+      ],
+      [
+       "32:1szdqw5",
+       "Art. 224, caput, do CPC"
+      ],
+      [
+       "83:lbiuvq",
+       "Art. 224, caput, do CPC"
+      ],
+      [
+       "109:1bii4y8",
+       "Art. 224, § 2º, do CPC"
+      ],
+      [
+       "67:10w0w8i",
+       "Doutrina"
+      ],
+      [
+       "86:wf3don",
+       "Art. 222, § 1º, do CPC"
+      ],
+      [
+       "89:p9yha2",
+       "Art. 225 do CPC"
+      ],
+      [
+       "31:1jgbrfx",
+       "Art. 225 do CPC"
+      ],
+      [
+       "62:luandj",
+       "Art. 1.000, caput, do CPC"
+      ],
+      [
+       "51:rgvv1s",
+       "Art. 239, caput, do CPC"
+      ],
+      [
+       "97:a7j1cf",
+       "Art. 239, caput, do CPC"
+      ],
+      [
+       "128:130oigr",
+       "Art. 239, § 1º, do CPC"
+      ],
+      [
+       "78:orb25q",
+       "Art. 280 do CPC"
+      ],
+      [
+       "112:169ek9m",
+       "Art. 244, caput, do CPC"
+      ],
+      [
+       "42:ydiaqp",
+       "Art. 244, I, do CPC"
+      ],
+      [
+       "155:5tj674",
+       "Art. 244, II, do CPC"
+      ],
+      [
+       "58:1eup1a2",
+       "Art. 244, III, do CPC"
+      ],
+      [
+       "44:yapiqv",
+       "Art. 244, IV, do CPC"
+      ],
+      [
+       "91:tzpp8i",
+       "Art. 245, § 1º, do CPC"
+      ],
+      [
+       "167:1odrtcm",
+       "Art. 245, §§ 2º e 3º, do CPC"
+      ],
+      [
+       "109:1ixv3bo",
+       "Art. 245, §§ 4º e 5º, do CPC"
+      ],
+      [
+       "47:105opu3",
+       "Art. 246, caput, do CPC"
+      ],
+      [
+       "116:1m4fepa",
+       "Art. 246, § 1º-A, do CPC"
+      ],
+      [
+       "135:wpf08n",
+       "Art. 249 do CPC"
+      ],
+      [
+       "39:nyqif2",
+       "Art. 247, I, do CPC"
+      ],
+      [
+       "23:1jzo522",
+       "Art. 247, II, do CPC"
+      ],
+      [
+       "38:1nj3p5m",
+       "Art. 247, III, do CPC"
+      ],
+      [
+       "63:27v1er",
+       "Art. 247, IV, do CPC"
+      ],
+      [
+       "44:1s248vf",
+       "Art. 247, V, do CPC"
+      ],
+      [
+       "127:1tfum54",
+       "Art. 248, § 2º, do CPC"
+      ],
+      [
+       "187:qsqb9a",
+       "Art. 248, § 4º, do CPC"
+      ],
+      [
+       "104:6igx3d",
+       "Art. 248, § 4º, do CPC"
+      ],
+      [
+       "76:unl56h",
+       "Arts. 243, caput, e 251 do CPC"
+      ],
+      [
+       "109:1lp574c",
+       "Art. 252, caput, do CPC"
+      ],
+      [
+       "114:1ejl1nl",
+       "Art. 252, caput, do CPC"
+      ],
+      [
+       "134:1psbb3a",
+       "Art. 252, parágrafo único, do CPC"
+      ],
+      [
+       "155:1bf6sk5",
+       "Art. 255 do CPC"
+      ],
+      [
+       "135:n4weha",
+       "Art. 269, § 1º, do CPC"
+      ],
+      [
+       "116:1oqu37u",
+       "Art. 269, § 3º, do CPC"
+      ],
+      [
+       "90:utg6b3",
+       "Art. 271 do CPC"
+      ],
+      [
+       "131:1s6160j",
+       "Art. 272, § 6º, do CPC"
+      ],
+      [
+       "68:1qd9nru",
+       "Art. 275, § 2º, do CPC"
+      ],
+      [
+       "90:1vr9wks",
+       "Art. 278, caput, do CPC"
+      ],
+      [
+       "61:1wcg4u",
+       "Art. 278, parágrafo único, do CPC"
+      ],
+      [
+       "68:ubo0be",
+       "Art. 278, parágrafo único, do CPC"
+      ],
+      [
+       "53:19yz5tf",
+       "Art. 276 do CPC"
+      ],
+      [
+       "53:1qtncbg",
+       "Art. 277 do CPC"
+      ],
+      [
+       "65:5l2j70",
+       "Art. 282, § 1º, do CPC"
+      ],
+      [
+       "75:1cro5dy",
+       "Art. 282, § 2º, do CPC"
+      ],
+      [
+       "60:tdue6m",
+       "Art. 281 do CPC"
+      ],
+      [
+       "71:8vjv0y",
+       "Art. 291 do CPC"
+      ],
+      [
+       "80:1c4hnf1",
+       "Art. 292, V, do CPC"
+      ],
+      [
+       "51:1yxns28",
+       "Art. 292, III, do CPC"
+      ],
+      [
+       "67:td9cny",
+       "Art. 292, VI, do CPC"
+      ],
+      [
+       "74:bagpxs",
+       "Art. 292, VII, do CPC"
+      ],
+      [
+       "73:160qj43",
+       "Art. 292, VIII, do CPC"
+      ],
+      [
+       "95:1o922p4",
+       "Art. 292, § 3º, do CPC"
+      ],
+      [
+       "67:1bjgmvg",
+       "Art. 293 do CPC"
+      ],
+      [
+       "110:1v336uv",
+       "Doutrina"
+      ],
+      [
+       "63:n99sau",
+       "Art. 294, caput, do CPC"
+      ],
+      [
+       "130:4qt6p2",
+       "Art. 294, parágrafo único, do CPC"
+      ],
+      [
+       "92:1peju1j",
+       "Arts. 294, parágrafo único, e 295 do CPC"
+      ],
+      [
+       "111:1kknsgv",
+       "Arts. 297, parágrafo único, 300, § 2º, e 1.012, § 1º, V, do CPC"
+      ],
+      [
+       "51:146x6x",
+       "Art. 296, caput, do CPC",
+       1
+      ],
+      [
+       "77:pxyq9c",
+       "Art. 296, parágrafo único, do CPC"
+      ],
+      [
+       "49:3102n",
+       "Doutrina"
+      ],
+      [
+       "97:1c70bdz",
+       "Art. 304, caput e § 1º, do CPC",
+       1
+      ],
+      [
+       "135:1aecx07",
+       "Art. 297, caput e parágrafo único, do CPC"
+      ],
+      [
+       "82:f915se",
+       "Art. 298 do CPC"
+      ],
+      [
+       "38:ttf8ey",
+       "Art. 299, caput, do CPC"
+      ],
+      [
+       "71:1w9kz8",
+       "Art. 299, caput, do CPC"
+      ],
+      [
+       "104:l3w1m0",
+       "Art. 299, parágrafo único, do CPC"
+      ],
+      [
+       "59:1cvem35",
+       "Art. 300, caput, do CPC"
+      ],
+      [
+       "85:1bwwnjs",
+       "Art. 300, caput, do CPC"
+      ],
+      [
+       "98:1i3rw46",
+       "Doutrina"
+      ],
+      [
+       "98:18d44lv",
+       "Doutrina"
+      ],
+      [
+       "131:yjvpyw",
+       "Arts. 303, caput, e 305, caput, do CPC"
+      ],
+      [
+       "51:1nyizjd",
+       "Art. 301 do CPC; Doutrina"
+      ],
+      [
+       "63:vsgo66",
+       "Art. 294, parágrafo único, do CPC"
+      ],
+      [
+       "42:1fs5yf2",
+       "Art. 304, caput, do CPC"
+      ],
+      [
+       "142:2gz2bs",
+       "Art. 301 do CPC"
+      ],
+      [
+       "175:fdwiu7",
+       "Art. 305, parágrafo único, do CPC"
+      ],
+      [
+       "85:9rp6a2",
+       "Art. 300, § 2º, do CPC"
+      ],
+      [
+       "99:5j3fa6",
+       "Art. 300, § 2º, do CPC"
+      ],
+      [
+       "102:1k6bojr",
+       "Art. 300, § 1º, do CPC"
+      ],
+      [
+       "84:1a69vnw",
+       "Art. 300, § 1º, do CPC"
+      ],
+      [
+       "87:1s497dc",
+       "Art. 300, § 3º, do CPC"
+      ],
+      [
+       "101:nr1qn5",
+       "Art. 303, § 1º, I, do CPC"
+      ],
+      [
+       "62:1atdqky",
+       "Art. 303, § 6º, do CPC"
+      ],
+      [
+       "33:17wybrw",
+       "Art. 306 do CPC"
+      ],
+      [
+       "110:1lrayqf",
+       "Art. 308, caput, do CPC"
+      ],
+      [
+       "100:sepgqf",
+       "Art. 304, caput, §§ 1º e 3º, do CPC"
+      ],
+      [
+       "94:16dhn39",
+       "Art. 304, §§ 2º e 5º, do CPC"
+      ],
+      [
+       "39:108qf6q",
+       "Art. 304, § 6º, do CPC"
+      ],
+      [
+       "46:9t4u4z",
+       "Doutrina"
+      ],
+      [
+       "137:8o8sl2",
+       "Art. 311, caput, do CPC"
+      ],
+      [
+       "83:ar9esd",
+       "Art. 311, I, do CPC"
+      ],
+      [
+       "91:x6quq2",
+       "Art. 311, II, do CPC"
+      ],
+      [
+       "143:nrfekx",
+       "Art. 311, III, do CPC"
+      ],
+      [
+       "103:1a1obo6",
+       "Art. 311, IV, do CPC"
+      ],
+      [
+       "121:o8mpxd",
+       "Arts. 9º, parágrafo único, II, e 311, parágrafo único, do CPC"
+      ],
+      [
+       "59:4n16cf",
+       "Art. 312 do CPC"
+      ],
+      [
+       "128:as1nwq",
+       "Arts. 240, caput, e 312 do CPC"
+      ],
+      [
+       "87:1wuoyd5",
+       "Art. 313, I, do CPC"
+      ],
+      [
+       "39:1q1sj5e",
+       "Art. 313, III, do CPC"
+      ],
+      [
+       "62:s6ggqx",
+       "Art. 313, IV, do CPC"
+      ],
+      [
+       "22:8z6x2x",
+       "Art. 313, VI, do CPC"
+      ],
+      [
+       "85:1lvxpd6",
+       "Art. 313, VII, do CPC"
+      ],
+      [
+       "66:9ik2pg",
+       "Art. 313, II e § 4º, do CPC"
+      ],
+      [
+       "114:108hjzi",
+       "Art. 313, V e § 4º, do CPC"
+      ],
+      [
+       "52:7fxx6p",
+       "Art. 313, § 5º, do CPC"
+      ],
+      [
+       "48:4vu2hj",
+       "Art. 313, § 3º, do CPC"
+      ],
+      [
+       "74:1hdbhb7",
+       "Art. 313, § 3º, do CPC"
+      ],
+      [
+       "60:10o8m8i",
+       "Art. 313, § 3º, do CPC"
+      ],
+      [
+       "68:13ca3tj",
+       "Art. 313, IX e X, do CPC"
+      ],
+      [
+       "45:1lqytn2",
+       "Art. 313, IX e § 6º, do CPC"
+      ],
+      [
+       "41:4p5bmb",
+       "Art. 313, X e § 7º, do CPC"
+      ],
+      [
+       "104:pjonft",
+       "Art. 313, §§ 6º e 7º, do CPC"
+      ],
+      [
+       "63:pwbssg",
+       "Art. 314 do CPC"
+      ],
+      [
+       "67:1o4l08u",
+       "Art. 314 do CPC"
+      ],
+      [
+       "103:1flbqru",
+       "Art. 314 do CPC"
+      ],
+      [
+       "100:1d4dbi4",
+       "Art. 315, caput, do CPC"
+      ],
+      [
+       "84:vsieyz",
+       "Art. 315, § 1º, do CPC"
+      ],
+      [
+       "51:1nanmbt",
+       "Art. 315, § 2º, do CPC"
+      ],
+      [
+       "97:1eqi8sc",
+       "Art. 315, §§ 1º e 2º, do CPC"
+      ],
+      [
+       "29:l3hk07",
+       "Art. 316 do CPC"
+      ],
+      [
+       "117:2mwyce",
+       "Art. 317 do CPC"
+      ],
+      [
+       "78:h7ss2y",
+       "Art. 324, caput, do CPC"
+      ],
+      [
+       "96:4s9ne7",
+       "Art. 324, § 1º, I, do CPC"
+      ],
+      [
+       "62:h0bawn",
+       "Art. 324, § 1º, II, do CPC"
+      ],
+      [
+       "56:1xrf08l",
+       "Art. 324, § 1º, III, do CPC"
+      ],
+      [
+       "70:3dtlvc",
+       "Art. 330, I e § 1º, IV, do CPC"
+      ],
+      [
+       "31:1tqmvqi",
+       "Art. 330, II, do CPC"
+      ],
+      [
+       "32:qatit",
+       "Art. 330, III, do CPC"
+      ],
+      [
+       "108:2wv5pb",
+       "Art. 330, IV, do CPC"
+      ],
+      [
+       "122:a3elh0",
+       "Art. 332, § 1º, do CPC"
+      ],
+      [
+       "130:1vkt6nj",
+       "Art. 332, §§ 3º e 4º, do CPC"
+      ],
+      [
+       "95:j5q5js",
+       "Arts. 330 e 485, I, do CPC"
+      ],
+      [
+       "128:1141kvp",
+       "Art. 334, § 4º, I, do CPC"
+      ],
+      [
+       "58:b0nutk",
+       "Art. 335, caput, do CPC"
+      ],
+      [
+       "94:3m8kkv",
+       "Art. 335, I, do CPC"
+      ],
+      [
+       "96:zsisab",
+       "Art. 335, II, do CPC"
+      ],
+      [
+       "51:qxrbvl",
+       "Art. 335, III, do CPC"
+      ],
+      [
+       "85:m80v2p",
+       "Art. 337, caput, do CPC"
+      ],
+      [
+       "34:13vsety",
+       "Art. 337, I, do CPC"
+      ],
+      [
+       "25:vxg2x2",
+       "Art. 337, IV, do CPC"
+      ],
+      [
+       "79:rn02ll",
+       "Art. 337, II, do CPC"
+      ],
+      [
+       "26:wvjfbi",
+       "Art. 337, III, do CPC"
+      ],
+      [
+       "41:1tffqgi",
+       "Art. 337, V, VI e VII, do CPC"
+      ],
+      [
+       "9:353e4s",
+       "Art. 337, VIII, do CPC"
+      ],
+      [
+       "64:1rv18iv",
+       "Art. 487, II, do CPC"
+      ],
+      [
+       "75:u3ggv9",
+       "Art. 485, V, do CPC"
+      ],
+      [
+       "79:gxiwct",
+       "Art. 487, II, do CPC"
+      ],
+      [
+       "67:63ma5y",
+       "Art. 338, caput, do CPC"
+      ],
+      [
+       "51:16dt37z",
+       "Art. 338, caput, do CPC"
+      ],
+      [
+       "91:vuj0xp",
+       "Art. 338, parágrafo único, do CPC"
+      ],
+      [
+       "84:1g3630j",
+       "Art. 338, parágrafo único, do CPC"
+      ],
+      [
+       "50:1h12kiv",
+       "Art. 341, caput, do CPC"
+      ],
+      [
+       "49:196s9lk",
+       "Art. 341, caput, do CPC"
+      ],
+      [
+       "87:1rnz7ze",
+       "Art. 341, I, do CPC"
+      ],
+      [
+       "103:1ws43bk",
+       "Art. 342, caput, do CPC"
+      ],
+      [
+       "66:z0z9mj",
+       "Art. 342, I, do CPC"
+      ],
+      [
+       "35:1y3p5ka",
+       "Art. 342, II, do CPC"
+      ],
+      [
+       "80:qr4l44",
+       "Art. 342, III, do CPC"
+      ],
+      [
+       "73:1ucer80",
+       "Art. 343, caput, do CPC"
+      ],
+      [
+       "38:otsgar",
+       "Art. 343, caput, do CPC"
+      ],
+      [
+       "77:1wfaz70",
+       "Art. 343, caput, do CPC"
+      ],
+      [
+       "39:1ohnti9",
+       "Art. 343, § 6º, do CPC"
+      ],
+      [
+       "60:i278s8",
+       "Art. 343, § 1º, do CPC"
+      ],
+      [
+       "96:10vod0j",
+       "Art. 343, § 2º, do CPC"
+      ],
+      [
+       "33:1gbaor6",
+       "Art. 344 do CPC"
+      ],
+      [
+       "128:ghmtt9",
+       "Art. 344 do CPC"
+      ],
+      [
+       "35:1rjj8wy",
+       "Art. 345, I, do CPC"
+      ],
+      [
+       "38:jkl797",
+       "Art. 345, II, do CPC"
+      ],
+      [
+       "76:1k2t9mx",
+       "Art. 345, III, do CPC"
+      ],
+      [
+       "64:56ds90",
+       "Art. 345, IV, do CPC"
+      ],
+      [
+       "81:sswzfc",
+       "Art. 346, caput, do CPC"
+      ],
+      [
+       "78:1jly28r",
+       "Art. 346, parágrafo único, do CPC"
+      ],
+      [
+       "114:gjgur8",
+       "Art. 349 do CPC; Súmula 231 do STF",
+       1
+      ],
+      [
+       "59:umh5o0",
+       "Art. 355, caput, do CPC"
+      ],
+      [
+       "37:eta36v",
+       "Art. 355, I, do CPC"
+      ],
+      [
+       "87:t5yvug",
+       "Art. 355, II, do CPC"
+      ],
+      [
+       "67:jizab7",
+       "Arts. 355, caput, e 1.009, caput, do CPC"
+      ],
+      [
+       "70:1oqqbmp",
+       "Art. 356, caput, do CPC"
+      ],
+      [
+       "92:150t4jm",
+       "Art. 356, I e II, do CPC"
+      ],
+      [
+       "49:dttmk7",
+       "Art. 356, § 1º, do CPC"
+      ],
+      [
+       "86:vaq6ei",
+       "Art. 356, § 2º, do CPC"
+      ],
+      [
+       "88:u1s8yi",
+       "Art. 356, § 4º, do CPC"
+      ],
+      [
+       "37:1597pi5",
+       "Art. 356, § 5º, do CPC"
+      ],
+      [
+       "104:39wy9k",
+       "Art. 369 do CPC"
+      ],
+      [
+       "58:h0nzcx",
+       "Art. 370, caput, do CPC"
+      ],
+      [
+       "73:7vlpxi",
+       "Art. 370, parágrafo único, do CPC"
+      ],
+      [
+       "72:i9fjq",
+       "Art. 371 do CPC"
+      ],
+      [
+       "131:1et3u8v",
+       "Art. 372 do CPC"
+      ],
+      [
+       "54:1rotnkm",
+       "Doutrina"
+      ],
+      [
+       "72:1jykjlq",
+       "Art. 373, I, do CPC"
+      ],
+      [
+       "78:1p0yhz4",
+       "Art. 373, II, do CPC"
+      ],
+      [
+       "148:ywomu8",
+       "Art. 373, § 1º, do CPC"
+      ],
+      [
+       "92:1s9f2tt",
+       "Art. 373, § 1º, do CPC"
+      ],
+      [
+       "51:1twg0ce",
+       "Art. 357, III, do CPC"
+      ],
+      [
+       "52:g9kk4l",
+       "Art. 373, § 4º, do CPC"
+      ],
+      [
+       "113:ux4duy",
+       "Art. 373, § 3º, do CPC"
+      ],
+      [
+       "42:13l14wo",
+       "Art. 374, I, do CPC"
+      ],
+      [
+       "49:4w15n1",
+       "Art. 374, II, do CPC"
+      ],
+      [
+       "52:77lhl2",
+       "Art. 374, III, do CPC"
+      ],
+      [
+       "64:92cl3z",
+       "Art. 374, IV, do CPC"
+      ],
+      [
+       "72:1nf0gvc",
+       "Doutrina"
+      ],
+      [
+       "62:1sh1wu4",
+       "Art. 381, I, do CPC"
+      ],
+      [
+       "64:otw2zl",
+       "Art. 381, II, do CPC"
+      ],
+      [
+       "56:jo8s11",
+       "Art. 381, III, do CPC"
+      ],
+      [
+       "66:n2ruxq",
+       "Art. 381, § 2º, do CPC"
+      ],
+      [
+       "68:dx4qd3",
+       "Art. 381, § 3º, do CPC"
+      ],
+      [
+       "95:l3dd6v",
+       "Art. 382, § 1º, do CPC"
+      ],
+      [
+       "111:1pdk98r",
+       "Art. 382, § 4º, do CPC"
+      ],
+      [
+       "73:vjv9g6",
+       "Art. 385, caput, do CPC"
+      ],
+      [
+       "49:b1qtoi",
+       "Art. 385, caput, do CPC"
+      ],
+      [
+       "61:1xfczb8",
+       "Art. 385, § 2º, do CPC"
+      ],
+      [
+       "52:xskyiq",
+       "Art. 385, § 2º, do CPC"
+      ],
+      [
+       "59:h5rrsc",
+       "Art. 396 do CPC"
+      ],
+      [
+       "117:1tz45m6",
+       "Tema 1.000 dos repetitivos do STJ"
+      ],
+      [
+       "59:1aegkc0",
+       "Tema 1.000 dos repetitivos do STJ"
+      ],
+      [
+       "75:szh4t8",
+       "Tema 1.000 dos repetitivos do STJ"
+      ],
+      [
+       "128:vo8fba",
+       "Art. 407 do CPC"
+      ],
+      [
+       "62:1ry9uyb",
+       "Art. 429, I, do CPC"
+      ],
+      [
+       "60:1965nlt",
+       "Art. 429, II, do CPC"
+      ],
+      [
+       "95:6i3nbo",
+       "Art. 452, I, do CPC"
+      ],
+      [
+       "72:p3u7uy",
+       "Art. 452, II, do CPC"
+      ],
+      [
+       "100:12h5cy7",
+       "Art. 465, § 4º, do CPC"
+      ],
+      [
+       "63:zfex3s",
+       "Arts. 148, II, e 467, caput, do CPC"
+      ],
+      [
+       "84:1fx2xj7",
+       "Art. 466, § 1º, do CPC"
+      ],
+      [
+       "114:rojvvn",
+       "Art. 472 do CPC"
+      ],
+      [
+       "141:fcprb5",
+       "Art. 481 do CPC"
+      ],
+      [
+       "57:1hjc50d",
+       "Art. 485, II, do CPC"
+      ],
+      [
+       "37:1f3hnsj",
+       "Art. 485, III, do CPC"
+      ],
+      [
+       "57:u4xtmg",
+       "Art. 485, V, do CPC"
+      ],
+      [
+       "33:vuth02",
+       "Art. 485, VIII, do CPC"
+      ],
+      [
+       "37:sy80la",
+       "Art. 485, § 5º, do CPC"
+      ],
+      [
+       "75:jez9q2",
+       "Art. 485, § 4º, do CPC"
+      ],
+      [
+       "97:1orvkqb",
+       "Art. 485, § 6º, do CPC; Súmula 240 do STJ",
+       1
+      ],
+      [
+       "77:1yuzs1s",
+       "Art. 485, § 7º, do CPC"
+      ],
+      [
+       "49:1rffqf4",
+       "Art. 487, I, do CPC"
+      ],
+      [
+       "59:in32kw",
+       "Art. 487, II, do CPC"
+      ],
+      [
+       "90:14e3jra",
+       "Art. 487, III, do CPC"
+      ],
+      [
+       "104:slsvwv",
+       "Arts. 487, II, e 502 do CPC"
+      ],
+      [
+       "74:80dtj3",
+       "Art. 494, I, do CPC"
+      ],
+      [
+       "30:1i73xtc",
+       "Art. 494, II, do CPC"
+      ],
+      [
+       "69:18lvr8r",
+       "Art. 495, caput, do CPC"
+      ],
+      [
+       "84:wl33tt",
+       "Art. 495, caput, do CPC"
+      ],
+      [
+       "74:d9ozm2",
+       "Art. 495, § 1º, III, do CPC"
+      ],
+      [
+       "141:g9n0cf",
+       "Art. 495, § 5º, do CPC"
+      ],
+      [
+       "133:1i1kfpb",
+       "Art. 496, caput, do CPC"
+      ],
+      [
+       "109:19w802h",
+       "Art. 496, I, do CPC"
+      ],
+      [
+       "74:pj2y2c",
+       "Art. 496, II, do CPC"
+      ],
+      [
+       "107:r3xcxx",
+       "Art. 496, § 3º, do CPC"
+      ],
+      [
+       "34:k14n8m",
+       "Art. 496, § 3º, I, do CPC"
+      ],
+      [
+       "62:je6zou",
+       "Art. 496, § 3º, II, do CPC"
+      ],
+      [
+       "43:11b2um5",
+       "Art. 496, § 3º, III, do CPC"
+      ],
+      [
+       "39:107ejh",
+       "Art. 496, § 4º, I, do CPC"
+      ],
+      [
+       "55:58llwe",
+       "Art. 496, § 4º, II, do CPC"
+      ],
+      [
+       "76:1thksyt",
+       "Art. 496, § 4º, III, do CPC"
+      ],
+      [
+       "75:10277r0",
+       "Art. 496, § 4º, IV, do CPC"
+      ],
+      [
+       "62:1jx0rs4",
+       "Art. 513, § 2º, do CPC"
+      ],
+      [
+       "100:utkrng",
+       "Art. 513, § 2º, I, do CPC"
+      ],
+      [
+       "137:sag1l6",
+       "Art. 513, § 2º, II, do CPC"
+      ],
+      [
+       "114:xatwsh",
+       "Art. 513, § 2º, III, do CPC"
+      ],
+      [
+       "83:1b7a4ip",
+       "Art. 513, § 2º, IV, do CPC"
+      ],
+      [
+       "87:qq5msy",
+       "Art. 513, § 1º, do CPC"
+      ],
+      [
+       "83:d2ukk5",
+       "Arts. 536, caput, e 538, § 3º, do CPC"
+      ],
+      [
+       "109:lwfyh1",
+       "Art. 513, § 5º, do CPC"
+      ],
+      [
+       "74:ats4wj",
+       "Art. 516, I, do CPC"
+      ],
+      [
+       "112:t4dxkh",
+       "Art. 518 do CPC"
+      ],
+      [
+       "108:1y8twcv",
+       "Art. 523, caput, do CPC"
+      ],
+      [
+       "150:16u8ghi",
+       "Art. 526, caput, do CPC"
+      ],
+      [
+       "54:1gmsink",
+       "Art. 525, caput, do CPC"
+      ],
+      [
+       "87:1axy76c",
+       "Art. 525, caput, do CPC"
+      ],
+      [
+       "78:snn58u",
+       "Art. 525, caput, do CPC"
+      ],
+      [
+       "50:14enpm3",
+       "Art. 525, § 1º, VI, do CPC"
+      ],
+      [
+       "58:1ru5sge",
+       "Art. 525, § 1º, V, do CPC"
+      ],
+      [
+       "136:1vcfoz4",
+       "Art. 525, § 1º, VII, do CPC"
+      ],
+      [
+       "82:1i5bil7",
+       "Art. 525, § 4º, do CPC"
+      ],
+      [
+       "80:f2fh1f",
+       "Art. 525, § 5º, do CPC"
+      ],
+      [
+       "89:1b42l8c",
+       "Art. 525, § 5º, do CPC"
+      ],
+      [
+       "164:zn23cl",
+       "Art. 525, § 11, do CPC"
+      ],
+      [
+       "70:awnp15",
+       "Art. 525, § 6º, do CPC"
+      ],
+      [
+       "13:df2ts6",
+       "Art. 525, § 6º, do CPC"
+      ],
+      [
+       "53:864gab",
+       "Art. 525, § 6º, do CPC"
+      ],
+      [
+       "32:zyuj5c",
+       "Art. 525, § 6º, do CPC"
+      ],
+      [
+       "66:1posze6",
+       "Art. 525, § 6º, do CPC"
+      ],
+      [
+       "75:1vvf8vv",
+       "Art. 525, § 7º, do CPC"
+      ],
+      [
+       "88:1qz09hw",
+       "Art. 525, § 9º, do CPC"
+      ],
+      [
+       "68:11ubxcq",
+       "Art. 525, § 10, do CPC"
+      ],
+      [
+       "69:i27dxe",
+       "Art. 525, § 6º, do CPC"
+      ],
+      [
+       "63:axsxtr",
+       "Art. 535, caput, do CPC"
+      ],
+      [
+       "111:1e4zrpn",
+       "Art. 535, § 2º, do CPC"
+      ],
+      [
+       "112:rdxsif",
+       "Art. 539, caput, do CPC; Art. 335 do CC"
+      ],
+      [
+       "33:1x6hjbt",
+       "Art. 540 do CPC"
+      ],
+      [
+       "97:frgvcn",
+       "Art. 540 do CPC"
+      ],
+      [
+       "52:1gsmaqd",
+       "Art. 542, I, do CPC"
+      ],
+      [
+       "50:12w7wc9",
+       "Art. 542, II, do CPC"
+      ],
+      [
+       "95:zqrd6c",
+       "Art. 542, parágrafo único, do CPC"
+      ],
+      [
+       "168:1balhe7",
+       "Art. 541 do CPC"
+      ],
+      [
+       "65:1fisoaa",
+       "Art. 546, caput, do CPC"
+      ],
+      [
+       "52:19clgfj",
+       "Art. 546, parágrafo único, do CPC"
+      ],
+      [
+       "67:1qfl2am",
+       "Art. 560 do CPC"
+      ],
+      [
+       "84:166sa36",
+       "Art. 560 do CPC"
+      ],
+      [
+       "62:ceoa0n",
+       "Art. 567 do CPC"
+      ],
+      [
+       "172:ab21dm",
+       "Art. 554, caput, do CPC"
+      ],
+      [
+       "13:10mxepx",
+       "Art. 555, I, do CPC"
+      ],
+      [
+       "21:8ph3cw",
+       "Art. 555, II, do CPC"
+      ],
+      [
+       "75:5rkj79",
+       "Art. 555, parágrafo único, do CPC"
+      ],
+      [
+       "120:x4xxzb",
+       "Art. 556 do CPC"
+      ],
+      [
+       "71:cine6w",
+       "Art. 554, § 1º, do CPC"
+      ],
+      [
+       "88:iigkme",
+       "Art. 554, §§ 1º e 2º, do CPC"
+      ],
+      [
+       "36:ds9zxp",
+       "Art. 554, §§ 1º e 2º, do CPC"
+      ],
+      [
+       "114:kluex6",
+       "Art. 554, § 1º, do CPC"
+      ],
+      [
+       "114:1xod1ju",
+       "Art. 554, § 3º, do CPC"
+      ],
+      [
+       "76:1qmxvjw",
+       "Doutrina"
+      ],
+      [
+       "142:1ialltc",
+       "Art. 557, caput, do CPC"
+      ],
+      [
+       "96:foaarz",
+       "Art. 557, parágrafo único, do CPC"
+      ],
+      [
+       "62:1m0pdyw",
+       "Art. 558, caput, do CPC"
+      ],
+      [
+       "23:wx77xd",
+       "Art. 558, caput, do CPC"
+      ],
+      [
+       "123:12op96h",
+       "Art. 562, caput, do CPC"
+      ],
+      [
+       "54:wtx82e",
+       "Art. 558, parágrafo único, do CPC"
+      ],
+      [
+       "81:1pq5x65",
+       "Arts. 300, 311 e 558, parágrafo único, do CPC"
+      ],
+      [
+       "130:4j3vtf",
+       "Art. 564, caput, do CPC"
+      ],
+      [
+       "27:1j0mk6l",
+       "Art. 564, caput, do CPC"
+      ],
+      [
+       "139:h1e2gb",
+       "Art. 565, caput, do CPC"
+      ],
+      [
+       "110:121qugg",
+       "Arts. 562, caput, e 565, caput, do CPC"
+      ],
+      [
+       "52:pb3fyx",
+       "Art. 565, § 2º, do CPC"
+      ],
+      [
+       "81:1yxpdmu",
+       "Art. 565, § 2º, do CPC"
+      ],
+      [
+       "55:1fcacyi",
+       "Art. 567 do CPC"
+      ],
+      [
+       "100:11pok1u",
+       "Art. 567 do CPC"
+      ],
+      [
+       "60:15fn0xh",
+       "Art. 567 do CPC"
+      ],
+      [
+       "93:amxw1w",
+       "Art. 567 do CPC"
+      ],
+      [
+       "79:1s9gqg4",
+       "Art. 674, caput, do CPC"
+      ],
+      [
+       "175:g2o93x",
+       "Art. 674, caput, do CPC"
+      ],
+      [
+       "66:vot59r",
+       "Art. 674, § 1º, do CPC"
+      ],
+      [
+       "69:21t78o",
+       "Art. 674, § 2º, I, do CPC"
+      ],
+      [
+       "88:1284kq1",
+       "Art. 674, § 2º, II, do CPC"
+      ],
+      [
+       "89:1s5xwpg",
+       "Art. 674, § 2º, III, do CPC"
+      ],
+      [
+       "67:15l8ia0",
+       "Art. 674, § 2º, IV, do CPC"
+      ],
+      [
+       "72:q7dggr",
+       "Art. 996, caput, do CPC; Tema 236 dos repetitivos do STJ",
+       1
+      ],
+      [
+       "87:1celusr",
+       "Art. 675, caput, do CPC"
+      ],
+      [
+       "160:1b3upp6",
+       "Art. 675, caput, do CPC"
+      ],
+      [
+       "73:lk7qia",
+       "Art. 676, caput, do CPC"
+      ],
+      [
+       "50:1wf49p7",
+       "Art. 676, caput, do CPC"
+      ],
+      [
+       "69:odhqv4",
+       "Doutrina"
+      ],
+      [
+       "46:1dz4ram",
+       "Art. 676, parágrafo único, do CPC"
+      ],
+      [
+       "89:1tgg5j0",
+       "Art. 676, parágrafo único, do CPC"
+      ],
+      [
+       "89:1eldh3u",
+       "Art. 677, caput, do CPC"
+      ],
+      [
+       "69:y2ntnn",
+       "Art. 677, caput e § 1º, do CPC"
+      ],
+      [
+       "168:1yd0mz5",
+       "Art. 678, caput, do CPC"
+      ],
+      [
+       "120:1eyq7k6",
+       "Art. 674, § 2º, I, do CPC"
+      ],
+      [
+       "56:1gclbwi",
+       "Súmula 134 do STJ"
+      ],
+      [
+       "73:iyskqg",
+       "Art. 700, caput, do CPC"
+      ],
+      [
+       "112:n7u448",
+       "Art. 700, caput e § 1º, do CPC"
+      ],
+      [
+       "65:bqh03t",
+       "Art. 700, caput e § 6º, do CPC"
+      ],
+      [
+       "63:j55m4w",
+       "Art. 700, § 7º, do CPC"
+      ],
+      [
+       "140:m397rl",
+       "Art. 700, § 5º, do CPC"
+      ],
+      [
+       "30:11ngpoj",
+       "Art. 700, I, do CPC"
+      ],
+      [
+       "57:1c13ezs",
+       "Art. 700, II, do CPC"
+      ],
+      [
+       "43:ew248y",
+       "Art. 700, III, do CPC"
+      ],
+      [
+       "74:18m2ik0",
+       "Art. 701, caput, do CPC"
+      ],
+      [
+       "70:1caf4vc",
+       "Art. 701, caput, do CPC"
+      ],
+      [
+       "37:1kjdsgi",
+       "Art. 701, caput, do CPC"
+      ],
+      [
+       "48:1qjw8ks",
+       "Art. 701, § 1º, do CPC"
+      ],
+      [
+       "51:1i236tt",
+       "Art. 702, caput, do CPC"
+      ],
+      [
+       "77:1d4avdf",
+       "Art. 702, caput, do CPC"
+      ],
+      [
+       "30:1ehgkuj",
+       "Art. 702, § 6º, do CPC"
+      ],
+      [
+       "42:pfr63n",
+       "Art. 702, § 6º, do CPC"
+      ],
+      [
+       "84:1x7tk2r",
+       "Art. 789 do CPC"
+      ],
+      [
+       "108:l9owhj",
+       "Art. 829, § 1º, do CPC; Doutrina"
+      ],
+      [
+       "42:1kppgm2",
+       "Art. 778, § 1º, I, do CPC"
+      ],
+      [
+       "43:1lbnwoa",
+       "Art. 778, § 1º, II, do CPC"
+      ],
+      [
+       "41:1nkc54c",
+       "Art. 778, § 1º, III, do CPC"
+      ],
+      [
+       "85:1b97mxw",
+       "Art. 778, § 1º, IV, do CPC"
+      ],
+      [
+       "81:1wpdbqp",
+       "Art. 778, § 2º, do CPC; Tema 1 dos repetitivos do STJ, quanto ao cessionário",
+       1
+      ],
+      [
+       "29:bwi9zk",
+       "Art. 781, I, do CPC"
+      ],
+      [
+       "33:oek0uh",
+       "Art. 781, I, do CPC"
+      ],
+      [
+       "41:npl86p",
+       "Art. 781, I, do CPC"
+      ],
+      [
+       "60:3bl2ga",
+       "Art. 775, caput, do CPC"
+      ],
+      [
+       "122:1biyxpy",
+       "Art. 775, parágrafo único, I, do CPC"
+      ],
+      [
+       "110:18tmadl",
+       "Art. 775, parágrafo único, II, do CPC"
+      ],
+      [
+       "100:vol8g3",
+       "Art. 773, caput, do CPC"
+      ],
+      [
+       "142:ittj1o",
+       "Art. 81, caput e § 2º, do CPC",
+       1
+      ],
+      [
+       "95:1d3s5ii",
+       "Art. 523, § 1º, do CPC",
+       1
+      ],
+      [
+       "110:yaieuf",
+       "Art. 1.026, §§ 2º e 3º, do CPC",
+       1
+      ],
+      [
+       "75:1jghmll",
+       "Art. 702, §§ 10 e 11, do CPC",
+       1
+      ],
+      [
+       "134:i6baca",
+       "Art. 1.021, § 4º, do CPC",
+       1
+      ],
+      [
+       "107:1q6vbqy",
+       "Art. 246, §§ 1º-C e 4º, do CPC",
+       1
+      ],
+      [
+       "106:fsm2p9",
+       "Art. 774, parágrafo único, do CPC",
+       1
+      ],
+      [
+       "92:6ikfd3",
+       "Art. 896, § 2º, do CPC",
+       1
+      ],
+      [
+       "137:1m761yh",
+       "Art. 77, §§ 2º, 3º e 5º, do CPC",
+       1
+      ],
+      [
+       "119:mkhpni",
+       "Art. 334, § 8º, do CPC",
+       1
+      ],
+      [
+       "81:tooeg7",
+       "Arts. 774, parágrafo único, e 896, § 2º, do CPC"
+      ],
+      [
+       "103:hu25h8",
+       "Arts. 77, § 2º, 246, § 4º, 334, § 8º, e 774, parágrafo único, do CPC"
+      ],
+      [
+       "81:18sesf",
+       "Arts. 77, § 3º, e 334, § 8º, do CPC"
+      ],
+      [
+       "72:1qnff17",
+       "Art. 774, parágrafo único, do CPC"
+      ],
+      [
+       "16:ev1f2i",
+       "Art. 774, I, do CPC"
+      ],
+      [
+       "56:fp25gi",
+       "Art. 774, II, do CPC"
+      ],
+      [
+       "18:ybz9ri",
+       "Art. 774, III, do CPC"
+      ],
+      [
+       "41:1kyirvj",
+       "Art. 774, IV, do CPC"
+      ],
+      [
+       "43:1l6lls6",
+       "Art. 774, V, do CPC"
+      ],
+      [
+       "115:ejfbnh",
+       "Art. 792, IV, do CPC"
+      ],
+      [
+       "98:1e7h4j0",
+       "Art. 792, § 1º, do CPC"
+      ],
+      [
+       "107:1jhc0i9",
+       "Art. 828, § 4º, do CPC",
+       1
+      ],
+      [
+       "81:19oduia",
+       "Art. 798, II, \"a\", do CPC"
+      ],
+      [
+       "112:179l8mf",
+       "Art. 801 do CPC"
+      ],
+      [
+       "50:1vh83fa",
+       "Art. 252, caput, do CC"
+      ],
+      [
+       "74:1dsakwe",
+       "Art. 800, caput, do CPC"
+      ],
+      [
+       "59:1tgrfgi",
+       "Art. 800, § 2º, do CPC"
+      ],
+      [
+       "60:a4zrns",
+       "Art. 803, I, do CPC"
+      ],
+      [
+       "41:1cmz1o8",
+       "Art. 803, II, do CPC"
+      ],
+      [
+       "49:1nu2qb7",
+       "Art. 803, III, do CPC"
+      ],
+      [
+       "70:xy0kxz",
+       "Art. 803, parágrafo único, do CPC"
+      ],
+      [
+       "85:wwnsm3",
+       "Art. 805, caput, do CPC"
+      ],
+      [
+       "64:hxyib5",
+       "Doutrina"
+      ],
+      [
+       "35:1y3p5ka",
+       "Súmula 393 do STJ"
+      ],
+      [
+       "66:chyw1b",
+       "Súmula 393 do STJ"
+      ],
+      [
+       "64:jchgb9",
+       "Súmula 393 do STJ"
+      ],
+      [
+       "28:1h1jjaa",
+       "Doutrina"
+      ],
+      [
+       "72:utheim",
+       "Doutrina"
+      ],
+      [
+       "115:2zfl3n",
+       "Doutrina"
+      ],
+      [
+       "93:1lx0b10",
+       "Art. 803, parágrafo único, do CPC"
+      ],
+      [
+       "118:2ufx3w",
+       "Súmula 393 do STJ"
+      ],
+      [
+       "69:11e0mgd",
+       "Art. 814, caput, do CPC"
+      ],
+      [
+       "58:larssa",
+       "Art. 814, parágrafo único, do CPC"
+      ],
+      [
+       "94:1af1lfb",
+       "Arts. 816, caput, e 817, caput, do CPC"
+      ],
+      [
+       "36:l53212",
+       "Art. 816, caput, do CPC"
+      ],
+      [
+       "24:19t92c5",
+       "Art. 829, caput, do CPC"
+      ],
+      [
+       "35:c6ss68",
+       "Art. 800, caput, do CPC"
+      ],
+      [
+       "26:dykgxx",
+       "Art. 806, caput, do CPC"
+      ],
+      [
+       "97:e02a3k",
+       "Art. 815 do CPC"
+      ],
+      [
+       "69:1mqpakm",
+       "Art. 825, caput, do CPC"
+      ],
+      [
+       "57:1o0xlau",
+       "Art. 825, I, do CPC"
+      ],
+      [
+       "45:1rgz629",
+       "Art. 825, II, do CPC"
+      ],
+      [
+       "91:xxlnws",
+       "Art. 825, III, do CPC"
+      ],
+      [
+       "34:150y0pp",
+       "Art. 829, caput, do CPC"
+      ],
+      [
+       "57:1hfdkbn",
+       "Art. 827, caput, do CPC"
+      ],
+      [
+       "56:4zebz8",
+       "Art. 827, § 1º, do CPC"
+      ],
+      [
+       "72:7dtbu9",
+       "Art. 827, § 2º, do CPC"
+      ],
+      [
+       "92:jgewik",
+       "Art. 830, caput, do CPC"
+      ],
+      [
+       "136:1ai4283",
+       "Art. 830, § 1º, do CPC"
+      ],
+      [
+       "81:lbbmtm",
+       "Art. 830, § 2º, do CPC"
+      ],
+      [
+       "79:1ok0xw4",
+       "Art. 830, § 3º, do CPC"
+      ],
+      [
+       "49:1yciumc",
+       "Art. 826 do CPC"
+      ],
+      [
+       "64:1yru08i",
+       "Art. 826 do CPC"
+      ],
+      [
+       "64:1ppv8tc",
+       "Art. 826 do CPC"
+      ],
+      [
+       "86:1nnk1u6",
+       "Arts. 833, I, e 834 do CPC"
+      ],
+      [
+       "87:61po0m",
+       "Art. 833, II e III, do CPC"
+      ],
+      [
+       "72:o7yhg3",
+       "Art. 833, IV, do CPC"
+      ],
+      [
+       "52:6k9bd4",
+       "Art. 833, V, do CPC"
+      ],
+      [
+       "14:6vg2lt",
+       "Art. 833, VI, do CPC"
+      ],
+      [
+       "40:oxa4bo",
+       "Art. 833, X, do CPC"
+      ],
+      [
+       "55:14y59il",
+       "Art. 833, XI, do CPC"
+      ],
+      [
+       "46:1hxrjh6",
+       "Art. 833, VIII, do CPC"
+      ],
+      [
+       "110:1qzhjyo",
+       "Tema 961 de repercussão geral do STF",
+       1
+      ],
+      [
+       "73:knqm7e",
+       "Tema 1234 dos repetitivos do STJ",
+       1
+      ],
+      [
+       "82:1ra7742",
+       "Art. 833, § 1º, do CPC"
+      ],
+      [
+       "99:1sg52y3",
+       "Art. 833, § 2º, do CPC"
+      ],
+      [
+       "76:m2kfhe",
+       "Art. 833, § 2º, do CPC"
+      ],
+      [
+       "223:1id67v5",
+       "Tema 1230 dos repetitivos do STJ"
+      ],
+      [
+       "61:1wehyo4",
+       "Jurisprudência do STJ anterior ao Tema 1235"
+      ],
+      [
+       "88:lheeas",
+       "Tema 1235 dos repetitivos do STJ; Informativo 828 do STJ",
+       1
+      ],
+      [
+       "89:17piwq4",
+       "Tema 1235 dos repetitivos do STJ"
+      ],
+      [
+       "79:u4sazm",
+       "Tema 1235 dos repetitivos do STJ"
+      ],
+      [
+       "68:ik0p74",
+       "Art. 835, caput, do CPC"
+      ],
+      [
+       "91:1v5onli",
+       "Art. 835, § 1º, do CPC"
+      ],
+      [
+       "99:1jmfdfq",
+       "Tema 769 dos repetitivos do STJ"
+      ],
+      [
+       "87:xieicp",
+       "Tema 769 dos repetitivos do STJ"
+      ],
+      [
+       "133:ih9dmu",
+       "Art. 835, § 2º, do CPC"
+      ],
+      [
+       "78:1y6johv",
+       "Art. 850 do CPC"
+      ],
+      [
+       "26:deo8pi",
+       "Art. 851, I, do CPC"
+      ],
+      [
+       "64:1n74s31",
+       "Art. 851, II, do CPC"
+      ],
+      [
+       "107:1x66rhk",
+       "Art. 851, III, do CPC"
+      ],
+      [
+       "104:ykl27",
+       "Art. 836, caput, do CPC"
+      ],
+      [
+       "66:1mvge0m",
+       "Art. 845, caput, do CPC"
+      ],
+      [
+       "98:1sswbz5",
+       "Art. 846, caput, do CPC"
+      ],
+      [
+       "118:y6bk9f",
+       "Art. 836, § 1º, do CPC"
+      ],
+      [
+       "70:1463mu7",
+       "Art. 836, § 2º, do CPC"
+      ],
+      [
+       "37:1rw770b",
+       "Art. 840, II, do CPC"
+      ],
+      [
+       "42:1t1hjaw",
+       "Art. 840, § 1º, do CPC"
+      ],
+      [
+       "81:1oukbz2",
+       "Art. 840, § 2º, do CPC"
+      ],
+      [
+       "44:wc4ph",
+       "Art. 852 do CPC"
+      ],
+      [
+       "85:1fbb6lo",
+       "Art. 837 do CPC"
+      ],
+      [
+       "75:lttx6",
+       "Art. 854, caput, do CPC"
+      ],
+      [
+       "153:1dv1g7i",
+       "Art. 854, §§ 2º e 3º, do CPC"
+      ],
+      [
+       "59:l0kfgr",
+       "Art. 856, caput, do CPC"
+      ],
+      [
+       "48:9cbr7v",
+       "Art. 870, caput, do CPC"
+      ],
+      [
+       "139:46qgvx",
+       "Art. 870, parágrafo único, do CPC"
+      ],
+      [
+       "110:s4unpl",
+       "Art. 871, I e parágrafo único, do CPC"
+      ],
+      [
+       "40:cs11fd",
+       "Art. 871, II, do CPC"
+      ],
+      [
+       "96:1vj0xt8",
+       "Art. 871, III, do CPC"
+      ],
+      [
+       "89:lx5zxc",
+       "Art. 871, IV, do CPC"
+      ],
+      [
+       "62:1u5f06z",
+       "Art. 876, caput, do CPC"
+      ],
+      [
+       "54:7kt1kv",
+       "Art. 876, caput, do CPC"
+      ],
+      [
+       "113:t3ugi2",
+       "Art. 876, § 6º, do CPC"
+      ],
+      [
+       "54:1d3slys",
+       "Arts. 877, § 3º, e 902, caput, do CPC"
+      ],
+      [
+       "77:1youhr8",
+       "Art. 877, § 3º, do CPC",
+       1
+      ],
+      [
+       "84:mnqcym",
+       "Art. 877, § 3º, do CPC"
+      ],
+      [
+       "96:11cb2j4",
+       "Art. 902, caput, do CPC",
+       1
+      ],
+      [
+       "35:5z0clg",
+       "Art. 881, caput, do CPC"
+      ],
+      [
+       "99:1sapod5",
+       "Arts. 890, caput, e 891, parágrafo único, do CPC"
+      ],
+      [
+       "131:yi354n",
+       "Art. 891, caput e parágrafo único, do CPC"
+      ],
+      [
+       "77:hh6iu4",
+       "Doutrina"
+      ],
+      [
+       "53:e4rc46",
+       "Doutrina"
+      ],
+      [
+       "85:1981m1v",
+       "Doutrina"
+      ],
+      [
+       "75:jo8a4i",
+       "Doutrina"
+      ],
+      [
+       "59:ppazuy",
+       "Art. 914, caput, do CPC"
+      ],
+      [
+       "59:cctsz0",
+       "Art. 914, § 1º, do CPC"
+      ],
+      [
+       "109:i40ely",
+       "Art. 917, VI, do CPC"
+      ],
+      [
+       "90:1bmeppa",
+       "Art. 915, § 1º, do CPC"
+      ],
+      [
+       "85:120e7i9",
+       "Art. 915, § 1º, do CPC"
+      ],
+      [
+       "42:1t30wzn",
+       "Art. 919, caput, do CPC"
+      ],
+      [
+       "137:c7egx1",
+       "Art. 919, § 1º, do CPC"
+      ],
+      [
+       "103:7crwhf",
+       "Arts. 1.003, § 5º, e 1.023, caput, do CPC"
+      ],
+      [
+       "35:172n6hq",
+       "Art. 1.001 do CPC"
+      ],
+      [
+       "107:17c75x4",
+       "Art. 998, caput, do CPC"
+      ],
+      [
+       "65:1a71efw",
+       "Art. 999 do CPC"
+      ],
+      [
+       "84:1omsb5b",
+       "Art. 1.007, caput, do CPC"
+      ],
+      [
+       "56:uk7n9n",
+       "Art. 1.007, caput, do CPC"
+      ],
+      [
+       "140:ri9vp1",
+       "Art. 1.007, §§ 4º e 5º, do CPC"
+      ],
+      [
+       "100:1noedzc",
+       "Art. 1.007, § 2º, do CPC"
+      ],
+      [
+       "86:4ugoy1",
+       "Art. 1.007, § 3º, do CPC"
+      ],
+      [
+       "70:19zzxty",
+       "Art. 331 do CPC"
+      ],
+      [
+       "45:1hmlf6w",
+       "Art. 331, caput, do CPC"
+      ],
+      [
+       "58:186jn94",
+       "Art. 331, § 1º, do CPC"
+      ],
+      [
+       "87:1swwtl1",
+       "Art. 331, § 2º, do CPC"
+      ],
+      [
+       "110:1ytxvpw",
+       "Art. 1.009, § 1º, do CPC"
+      ],
+      [
+       "63:1ae9wj8",
+       "Art. 1.009, § 1º, do CPC"
+      ],
+      [
+       "87:u3ac01",
+       "Art. 1.012, caput, do CPC"
+      ],
+      [
+       "98:1uj0y3m",
+       "Art. 1.012, § 1º, do CPC"
+      ],
+      [
+       "23:1e4wk8v",
+       "Art. 1.012, § 1º, VI, do CPC"
+      ],
+      [
+       "45:1mqbrtf",
+       "Art. 1.012, § 1º, V, do CPC"
+      ],
+      [
+       "27:1v13f9m",
+       "Art. 1.012, § 1º, II, do CPC"
+      ],
+      [
+       "74:lsx08g",
+       "Art. 1.012, § 1º, III, do CPC"
+      ],
+      [
+       "52:1g6s14",
+       "Art. 1.012, § 1º, IV, do CPC"
+      ],
+      [
+       "40:1icvrt7",
+       "Art. 1.012, § 1º, I, do CPC"
+      ],
+      [
+       "93:5zqepd",
+       "Art. 1.015, caput, do CPC"
+      ],
+      [
+       "30:j4gnnt",
+       "Art. 1.015, VII, do CPC"
+      ],
+      [
+       "64:1gc94tv",
+       "Art. 1.015, IV, do CPC"
+      ],
+      [
+       "42:7gnwn8",
+       "Art. 1.015, V, do CPC"
+      ],
+      [
+       "70:1movkuu",
+       "Art. 1.015, X, do CPC"
+      ],
+      [
+       "121:1ykrezy",
+       "Art. 1.015, parágrafo único, do CPC"
+      ],
+      [
+       "146:q1ytuu",
+       "Art. 1.037, § 9º, do CPC"
+      ],
+      [
+       "46:vlqu6e",
+       "Art. 1.037, § 13, I, do CPC"
+      ],
+      [
+       "35:1alns6o",
+       "Art. 1.037, § 13, II, do CPC"
+      ],
+      [
+       "44:1u0orzv",
+       "Art. 1.021, caput, do CPC"
+      ],
+      [
+       "43:1pm0tyt",
+       "Art. 1.021, caput, do CPC"
+      ],
+      [
+       "112:853nok",
+       "Art. 1.030, III e § 2º, do CPC"
+      ],
+      [
+       "64:2use59",
+       "Art. 1.027, II, \"a\", do CPC"
+      ],
+      [
+       "90:haztm4",
+       "Art. 1.027, II, \"a\", do CPC; Doutrina"
+      ],
+      [
+       "73:19jjga2",
+       "Art. 1.022 do CPC"
+      ],
+      [
+       "36:1fs5rdc",
+       "Art. 1.023, caput, do CPC"
+      ],
+      [
+       "14:14r1lj6",
+       "Art. 1.023, caput, do CPC"
+      ],
+      [
+       "96:iyfyof",
+       "Art. 1.023, § 2º, do CPC"
+      ],
+      [
+       "103:12y9k82",
+       "Art. 1.026, caput, do CPC"
+      ],
+      [
+       "53:1nug18j",
+       "Art. 1.026, § 2º, do CPC"
+      ],
+      [
+       "136:aoyvcu",
+       "Art. 1.026, § 3º, do CPC"
+      ],
+      [
+       "122:nyogty",
+       "Art. 1.030, caput, do CPC"
+      ],
+      [
+       "82:1g0bv65",
+       "Art. 1.030, III e § 2º, do CPC"
+      ],
+      [
+       "116:ye5swy",
+       "Art. 1.030, I e § 2º, do CPC"
+      ],
+      [
+       "64:1ni56tr",
+       "Art. 1.030, V e § 1º, do CPC"
+      ],
+      [
+       "104:1is1vk4",
+       "Art. 1.043 do CPC"
+      ],
+      [
+       "68:r8wlg7",
+       "Art. 1.043, I, do CPC"
+      ],
+      [
+       "111:m0hs5h",
+       "Art. 1.043, § 3º, do CPC"
+      ],
+      [
+       "37:9m0an4",
+       "Art. 1.043, caput, do CPC"
+      ],
+      [
+       "49:vuzzes",
+       "Art. 966, caput, do CPC"
+      ],
+      [
+       "126:eivzir",
+       "Art. 966, IV, do CPC"
+      ],
+      [
+       "108:1wx4tar",
+       "Art. 966, § 2º, do CPC"
+      ],
+      [
+       "41:s87tqd",
+       "Art. 966, § 3º, do CPC"
+      ],
+      [
+       "98:18021t1",
+       "Art. 966, § 4º, do CPC"
+      ],
+      [
+       "61:1u4goes",
+       "Art. 967, I, do CPC"
+      ],
+      [
+       "44:mikxhv",
+       "Art. 967, I, do CPC"
+      ],
+      [
+       "86:6jnmj9",
+       "Art. 967, II, do CPC"
+      ],
+      [
+       "149:16ehcas",
+       "Art. 967, III, do CPC"
+      ],
+      [
+       "57:1dsgxa1",
+       "Art. 968, II, do CPC"
+      ],
+      [
+       "94:14f1lec",
+       "Art. 975, caput, do CPC"
+      ],
+      [
+       "86:1rp1nxa",
+       "Art. 969 do CPC"
+      ],
+      [
+       "98:1lbfhww",
+       "Art. 970 do CPC"
+      ],
+      [
+       "123:1fatd5",
+       "Art. 968, §§ 5º e 6º, do CPC"
+      ],
+      [
+       "78:9vgwb0",
+       "Arts. 976 e 985 do CPC"
+      ],
+      [
+       "67:1kelz5a",
+       "Art. 976, I, do CPC"
+      ],
+      [
+       "44:1k9uzii",
+       "Art. 976, II, do CPC"
+      ],
+      [
+       "71:1jg48z8",
+       "Art. 976, § 4º, do CPC"
+      ],
+      [
+       "107:1wn4vnj",
+       "Art. 982, I, do CPC"
+      ],
+      [
+       "148:1brod9c",
+       "Art. 976, § 2º, do CPC"
+      ],
+      [
+       "73:gbg28v",
+       "Art. 976, § 1º, do CPC"
+      ],
+      [
+       "66:1s69sl1",
+       "Art. 985, I, do CPC"
+      ],
+      [
+       "83:16lpkwj",
+       "Art. 985, II, do CPC"
+      ],
+      [
+       "88:1kxtpyy",
+       "Art. 988, caput, do CPC"
+      ],
+      [
+       "32:m4i8cr",
+       "Art. 988, I, do CPC"
+      ],
+      [
+       "41:13wshda",
+       "Art. 988, II, do CPC"
+      ],
+      [
+       "82:1tbztun",
+       "Art. 988, III, do CPC"
+      ],
+      [
+       "87:q9okbf",
+       "Art. 988, IV, do CPC"
+      ],
+      [
+       "44:1s6oyx4",
+       "Art. 988, § 5º, I, do CPC"
+      ],
+      [
+       "130:18t3cin",
+       "Art. 988, § 5º, II, do CPC"
+      ],
+      [
+       "77:1c2bp90",
+       "Art. 989, I, do CPC"
+      ],
+      [
+       "76:1ec6gqe",
+       "Art. 989, III, do CPC"
+      ],
+      [
+       "51:dx1dil",
+       "Art. 990 do CPC"
+      ],
+      [
+       "87:9d69nf",
+       "Art. 988, § 6º, do CPC"
+      ],
+      [
+       "56:ih5pfk",
+       "Art. 2º da Lei 9.099/1995"
+      ],
+      [
+       "46:136f8ye",
+       "Art. 2º da Lei 9.099/1995"
+      ],
+      [
+       "67:1e46qk0",
+       "Art. 2º da Lei 9.099/1995"
+      ],
+      [
+       "68:1fqe9p",
+       "Art. 2º da Lei 9.099/1995"
+      ],
+      [
+       "48:17kfctu",
+       "Art. 2º da Lei 9.099/1995"
+      ],
+      [
+       "31:yyyt8f",
+       "Art. 3º, I, da Lei 9.099/1995"
+      ],
+      [
+       "29:1wsrp8w",
+       "Art. 3º, III, da Lei 9.099/1995"
+      ],
+      [
+       "55:1gvqu60",
+       "Art. 3º, IV, da Lei 9.099/1995"
+      ],
+      [
+       "98:ny4vcs",
+       "Art. 3º, II, da Lei 9.099/1995"
+      ],
+      [
+       "23:tr9y17",
+       "Art. 3º, § 1º, I, da Lei 9.099/1995"
+      ],
+      [
+       "56:75pomb",
+       "Art. 3º, § 1º, II, da Lei 9.099/1995"
+      ],
+      [
+       "41:uka9mr",
+       "Art. 3º, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "30:np5vdh",
+       "Art. 3º, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "31:1mtksrh",
+       "Art. 3º, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "21:17xaylk",
+       "Art. 3º, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "76:183u9bi",
+       "Art. 3º, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "67:y36ie9",
+       "Art. 3º, § 3º, da Lei 9.099/1995"
+      ],
+      [
+       "51:1rzcahz",
+       "Art. 3º, § 3º, da Lei 9.099/1995"
+      ],
+      [
+       "66:2lslic",
+       "Art. 3º, § 3º, da Lei 9.099/1995"
+      ],
+      [
+       "9:lrhqs7",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "7:1ec1eri",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "32:fcu4w6",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "23:1wuzpnh",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "13:10qdnot",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "17:14prtbj",
+       "Art. 8º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "75:1mw849n",
+       "Art. 8º, § 1º, I, da Lei 9.099/1995"
+      ],
+      [
+       "80:unna2c",
+       "Art. 8º, § 1º, II, da Lei 9.099/1995"
+      ],
+      [
+       "54:wcwypa",
+       "Art. 8º, § 1º, III, da Lei 9.099/1995"
+      ],
+      [
+       "39:11q87mz",
+       "Art. 8º, § 1º, IV, da Lei 9.099/1995"
+      ],
+      [
+       "52:15636lw",
+       "Art. 9º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "52:5w28jh",
+       "Art. 9º, caput, da Lei 9.099/1995"
+      ],
+      [
+       "65:1y1c6ys",
+       "Art. 41, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "145:o6no3o",
+       "Art. 10 da Lei 9.099/1995; Art. 1.062 do CPC",
+       1
+      ],
+      [
+       "64:kxjuqa",
+       "Art. 10 da Lei 9.099/1995"
+      ],
+      [
+       "76:tpyuu0",
+       "Art. 31, caput, da Lei 9.099/1995"
+      ],
+      [
+       "25:br1rw4",
+       "Art. 31, caput, da Lei 9.099/1995"
+      ],
+      [
+       "75:16v7kj8",
+       "Arts. 30 e 31, caput, da Lei 9.099/1995"
+      ],
+      [
+       "86:ivkq6i",
+       "Arts. 3º, I, e 31, caput, da Lei 9.099/1995"
+      ],
+      [
+       "85:1jifzoa",
+       "Art. 31, caput, da Lei 9.099/1995"
+      ],
+      [
+       "74:1ggnx4e",
+       "Art. 31, parágrafo único, da Lei 9.099/1995"
+      ],
+      [
+       "63:j4gonp",
+       "Art. 41, caput, da Lei 9.099/1995"
+      ],
+      [
+       "67:1gfiqik",
+       "Art. 41, caput, da Lei 9.099/1995"
+      ],
+      [
+       "49:ez6c73",
+       "Art. 41, § 1º, da Lei 9.099/1995"
+      ],
+      [
+       "73:kb8a6n",
+       "Art. 42, caput, da Lei 9.099/1995"
+      ],
+      [
+       "171:k3zizq",
+       "Art. 42, § 1º, da Lei 9.099/1995"
+      ],
+      [
+       "82:dkteiu",
+       "Art. 42, § 2º, da Lei 9.099/1995"
+      ],
+      [
+       "22:vzoq2",
+       "Art. 3º da Lei 7.347/1985"
+      ],
+      [
+       "43:ew248y",
+       "Art. 3º da Lei 7.347/1985"
+      ],
+      [
+       "94:isl5o6",
+       "Art. 2º, caput, da Lei 7.347/1985"
+      ],
+      [
+       "36:13x23nv",
+       "OJ 130, I, da SDI-2"
+      ],
+      [
+       "106:154uncs",
+       "OJ 130, II, da SDI-2"
+      ],
+      [
+       "96:dcupnt",
+       "OJ 130, III, da SDI-2"
+      ],
+      [
+       "53:jhkc5m",
+       "OJ 130, IV, da SDI-2"
+      ],
+      [
+       "19:sci0w2",
+       "Art. 5º, I, da Lei 7.347/1985"
+      ],
+      [
+       "19:qr82bb",
+       "Art. 5º, II, da Lei 7.347/1985"
+      ],
+      [
+       "34:1s8adry",
+       "Art. 5º, III, da Lei 7.347/1985"
+      ],
+      [
+       "63:prapft",
+       "Art. 5º, IV, da Lei 7.347/1985"
+      ],
+      [
+       "40:11x40gd",
+       "Art. 5º, V, da Lei 7.347/1985"
+      ],
+      [
+       "52:1whp59i",
+       "Art. 5º, V, \"a\", da Lei 7.347/1985"
+      ],
+      [
+       "270:1ktisi8",
+       "Art. 5º, V, \"b\", da Lei 7.347/1985"
+      ],
+      [
+       "124:1leh5zf",
+       "Art. 5º, § 4º, da Lei 7.347/1985"
+      ],
+      [
+       "102:a9gl3n",
+       "Art. 5º da Lei 7.347/1985; Doutrina"
+      ],
+      [
+       "61:8tn7a",
+       "Doutrina"
+      ],
+      [
+       "60:1vl64t0",
+       "Art. 5º, § 1º, da Lei 7.347/1985"
+      ],
+      [
+       "94:x0xrry",
+       "Art. 6º da Lei 7.347/1985"
+      ],
+      [
+       "45:1isj1cb",
+       "Art. 6º da Lei 7.347/1985"
+      ],
+      [
+       "97:4uvnyd",
+       "Art. 8º, caput, da Lei 7.347/1985"
+      ],
+      [
+       "38:u3hyr9",
+       "Art. 8º, caput, da Lei 7.347/1985"
+      ],
+      [
+       "144:1289d8",
+       "Art. 5º, LXIX, da CF; Art. 1º, caput, da Lei 12.016/2009"
+      ],
+      [
+       "60:1cjcwtk",
+       "Art. 1º, caput, da Lei 12.016/2009"
+      ],
+      [
+       "80:18vipqq",
+       "Art. 1º, caput, da Lei 12.016/2009"
+      ],
+      [
+       "44:11094z",
+       "Art. 1º, § 1º, da Lei 12.016/2009"
+      ],
+      [
+       "40:1nzgxoc",
+       "Art. 1º, § 1º, da Lei 12.016/2009"
+      ],
+      [
+       "115:sqputp",
+       "Art. 1º, § 1º, da Lei 12.016/2009"
+      ],
+      [
+       "99:1mwf7l4",
+       "Art. 1º, § 2º, da Lei 12.016/2009; ADI 4.296 do STF"
+      ],
+      [
+       "81:ydonip",
+       "Art. 5º, LXXVII, da CF"
+      ],
+      [
+       "52:9s4dz8",
+       "Art. 25 da Lei 12.016/2009"
+      ],
+      [
+       "87:1f8tg2f",
+       "Art. 5º, I, da Lei 12.016/2009"
+      ],
+      [
+       "59:1wq5inv",
+       "Art. 5º, II, da Lei 12.016/2009"
+      ],
+      [
+       "61:1dyhnl8",
+       "Art. 5º, III, da Lei 12.016/2009"
+      ],
+      [
+       "70:ygsnfu",
+       "Art. 5º, II, da Lei 12.016/2009"
+      ],
+      [
+       "100:s5manh",
+       "Súmula 415 do TST"
+      ],
+      [
+       "48:1160w61",
+       "Súmula 415 do TST"
+      ],
+      [
+       "55:68ufyz",
+       "Arts. 6º, § 5º, e 10, caput, da Lei 12.016/2009"
+      ],
+      [
+       "57:caypv2",
+       "Art. 5º, LXX, \"a\", da CF; Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "44:1jdibzx",
+       "Art. 5º, LXX, \"b\", da CF; Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "41:3tm286",
+       "Art. 5º, LXX, \"b\", da CF; Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "90:2bcoye",
+       "Art. 5º, LXX, \"b\", da CF; Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "91:7am0q2",
+       "Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "119:r0eapf",
+       "Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "34:14i2tp2",
+       "Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "54:1mrv37a",
+       "Art. 21, caput, da Lei 12.016/2009"
+      ],
+      [
+       "49:6c12ov",
+       "Art. 23 da Lei 12.016/2009"
+      ],
+      [
+       "72:nfirpx",
+       "Art. 23 da Lei 12.016/2009"
+      ],
+      [
+       "59:j9xfb5",
+       "Art. 219, parágrafo único, do CPC; Doutrina"
+      ],
+      [
+       "63:17dhya6",
+       "Doutrina"
+      ],
+      [
+       "112:1hk6sgu",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "58:5h1dry",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "73:la60ah",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "46:vbutvs",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "84:ojfdxa",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "77:r1uim1",
+       "Art. 1º, parágrafo único, da Lei 13.140/2015; Doutrina"
+      ],
+      [
+       "161:zz63n6",
+       "Art. 165, §§ 2º e 3º, do CPC; Doutrina"
+      ],
+      [
+       "170:1bsvix2",
+       "Art. 165, §§ 2º e 3º, do CPC; Doutrina"
+      ],
+      [
+       "153:1bpdygu",
+       "Doutrina"
+      ],
+      [
+       "77:zhq47f",
+       "Art. 2º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "25:1y74flz",
+       "Art. 2º, I, da Lei 13.140/2015"
+      ],
+      [
+       "22:etnov0",
+       "Art. 2º, II, da Lei 13.140/2015"
+      ],
+      [
+       "10:ol96id",
+       "Art. 2º, III, da Lei 13.140/2015"
+      ],
+      [
+       "14:4jeym3",
+       "Art. 2º, IV, da Lei 13.140/2015"
+      ],
+      [
+       "28:gb2doo",
+       "Art. 2º, V, da Lei 13.140/2015"
+      ],
+      [
+       "16:13cazz",
+       "Art. 2º, VI, da Lei 13.140/2015"
+      ],
+      [
+       "18:fxv7c0",
+       "Art. 2º, VII, da Lei 13.140/2015"
+      ],
+      [
+       "7:tpo6u",
+       "Art. 2º, VIII, da Lei 13.140/2015"
+      ],
+      [
+       "81:ggge00",
+       "Art. 2º, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "104:1qvf14c",
+       "Art. 2º, § 1º, da Lei 13.140/2015"
+      ],
+      [
+       "109:1aoj5t9",
+       "Art. 3º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "84:dmgca3",
+       "Art. 3º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "143:1xamatl",
+       "Art. 3º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "76:3xo8w0",
+       "Art. 3º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "55:h5u3pr",
+       "Art. 3º, § 1º, da Lei 13.140/2015"
+      ],
+      [
+       "32:12p5lyd",
+       "Art. 3º, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "50:vf3my5",
+       "Art. 3º, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "110:1ctzn3r",
+       "Arts. 4º a 8º da Lei 13.140/2015"
+      ],
+      [
+       "69:1cr09hp",
+       "Art. 4º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "105:qcea4h",
+       "Art. 5º, caput, da Lei 13.140/2015"
+      ],
+      [
+       "176:msu9ex",
+       "Art. 5º, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "123:eunreh",
+       "Art. 8º da Lei 13.140/2015"
+      ],
+      [
+       "73:ehdynj",
+       "Art. 4º, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "129:1syfb5f",
+       "Art. 6º da Lei 13.140/2015"
+      ],
+      [
+       "100:15a2yei",
+       "Art. 7º da Lei 13.140/2015"
+      ],
+      [
+       "127:1cbbtx7",
+       "Art. 7º da Lei 13.140/2015"
+      ],
+      [
+       "128:19bpy3k",
+       "Arts. 9º e 12 da Lei 13.140/2015"
+      ],
+      [
+       "188:1rdnyta",
+       "Arts. 9º e 11 da Lei 13.140/2015"
+      ],
+      [
+       "228:qko9yq",
+       "Arts. 9º e 11 da Lei 13.140/2015"
+      ],
+      [
+       "147:6mmdyz",
+       "Arts. 9º e 12 da Lei 13.140/2015"
+      ],
+      [
+       "108:1yvvdix",
+       "Arts. 4º e 25 da Lei 13.140/2015"
+      ],
+      [
+       "119:1qr8ipw",
+       "Arts. 4º, § 2º, e 13 da Lei 13.140/2015"
+      ],
+      [
+       "136:1wsjz3a",
+       "Arts. 10 e 26 da Lei 13.140/2015"
+      ],
+      [
+       "104:1vhj6w0",
+       "Art. 10, caput, da Lei 13.140/2015"
+      ],
+      [
+       "143:1iqapne",
+       "Art. 26, caput, da Lei 13.140/2015"
+      ],
+      [
+       "109:guo0mm",
+       "Art. 10, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "94:cxzp62",
+       "Art. 10, caput, da Lei 13.140/2015"
+      ],
+      [
+       "117:1uxytj",
+       "Art. 26, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "92:8dm5bo",
+       "Art. 17, caput, da Lei 13.140/2015"
+      ],
+      [
+       "104:7plaxl",
+       "Art. 18 da Lei 13.140/2015"
+      ],
+      [
+       "58:1kj7ye3",
+       "Art. 19 da Lei 13.140/2015"
+      ],
+      [
+       "117:1uenor2",
+       "Art. 15 da Lei 13.140/2015"
+      ],
+      [
+       "97:11vkl1x",
+       "Art. 46, caput, da Lei 13.140/2015"
+      ],
+      [
+       "118:1w4hnip",
+       "Art. 17, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "108:fj3yrd",
+       "Art. 19, § 2º, da Lei 9.307/1996"
+      ],
+      [
+       "143:2y979c",
+       "Art. 16, caput, da Lei 13.140/2015"
+      ],
+      [
+       "87:1aelyw3",
+       "Art. 16, § 1º, da Lei 13.140/2015"
+      ],
+      [
+       "71:1aswv5j",
+       "Art. 16, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "72:dh8u5r",
+       "Art. 20, caput, da Lei 13.140/2015"
+      ],
+      [
+       "26:b95xvg",
+       "Art. 20, caput, da Lei 13.140/2015"
+      ],
+      [
+       "126:198ivza",
+       "Art. 20, caput, da Lei 13.140/2015"
+      ],
+      [
+       "50:18q88e8",
+       "Art. 20, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "67:1kvdlmr",
+       "Art. 20, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "55:h4ckvg",
+       "Art. 21, caput, da Lei 13.140/2015"
+      ],
+      [
+       "49:1tsnom8",
+       "Art. 21, caput, da Lei 13.140/2015"
+      ],
+      [
+       "73:fkbuit",
+       "Art. 21, caput, da Lei 13.140/2015"
+      ],
+      [
+       "89:qndunn",
+       "Art. 21, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "86:1w31wsy",
+       "Art. 22, I, da Lei 13.140/2015"
+      ],
+      [
+       "24:12ve42d",
+       "Art. 22, II, da Lei 13.140/2015"
+      ],
+      [
+       "51:1ur6utu",
+       "Art. 22, III, da Lei 13.140/2015"
+      ],
+      [
+       "56:acyko2",
+       "Art. 22, IV, da Lei 13.140/2015"
+      ],
+      [
+       "91:wahdt",
+       "Art. 22, § 2º, I, da Lei 13.140/2015"
+      ],
+      [
+       "75:ey0w6y",
+       "Art. 22, § 2º, II, da Lei 13.140/2015"
+      ],
+      [
+       "131:5pughx",
+       "Art. 22, § 2º, III, da Lei 13.140/2015"
+      ],
+      [
+       "163:1ow9wcc",
+       "Art. 22, § 2º, IV, da Lei 13.140/2015"
+      ],
+      [
+       "132:1r3ik8f",
+       "Art. 23, caput, da Lei 13.140/2015"
+      ],
+      [
+       "132:p2u2i7",
+       "Art. 23, caput, da Lei 13.140/2015"
+      ],
+      [
+       "137:1i7phnn",
+       "Art. 23, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "46:1fk7a8w",
+       "Art. 27 da Lei 13.140/2015"
+      ],
+      [
+       "144:zbffyk",
+       "Art. 27 da Lei 13.140/2015"
+      ],
+      [
+       "115:22uw23",
+       "Art. 28, caput, da Lei 13.140/2015"
+      ],
+      [
+       "107:w5j4qv",
+       "Art. 28, parágrafo único, da Lei 13.140/2015"
+      ],
+      [
+       "107:csurx1",
+       "Art. 29 da Lei 13.140/2015"
+      ],
+      [
+       "152:1d7bum1",
+       "Art. 334, § 4º, I, do CPC"
+      ],
+      [
+       "128:1fix2wq",
+       "Art. 334, § 8º, do CPC"
+      ],
+      [
+       "175:4vvpxo",
+       "Art. 77, § 6º, do CPC"
+      ],
+      [
+       "94:cbv7ys",
+       "Art. 784, III, do CPC"
+      ],
+      [
+       "249:rt2yhs",
+       "Art. 784, IV, do CPC"
+      ],
+      [
+       "150:lh5bkx",
+       "Art. 30, caput, da Lei 13.140/2015"
+      ],
+      [
+       "91:1ata79w",
+       "Art. 30, caput, da Lei 13.140/2015"
+      ],
+      [
+       "141:g7dy8l",
+       "Art. 30, § 1º, da Lei 13.140/2015"
+      ],
+      [
+       "85:18spnoi",
+       "Art. 30, § 2º, da Lei 13.140/2015"
+      ],
+      [
+       "117:1ovonsi",
+       "Art. 31 da Lei 13.140/2015"
+      ],
+      [
+       "58:1sdvn87",
+       "Art. 30, caput, da Lei 13.140/2015"
+      ],
+      [
+       "37:t8e2vq",
+       "Art. 30, caput, da Lei 13.140/2015"
+      ],
+      [
+       "57:69za3v",
+       "Art. 30, caput, da Lei 13.140/2015"
+      ],
+      [
+       "49:zvkotq",
+       "Art. 30, § 3º, da Lei 13.140/2015"
+      ],
+      [
+       "88:69ozuh",
+       "Art. 30, § 4º, da Lei 13.140/2015"
+      ]
+     ]
     }
    ]
   }
