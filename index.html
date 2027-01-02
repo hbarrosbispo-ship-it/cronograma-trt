@@ -154,9 +154,11 @@
   .day-head .d-name{font-size:12px;color:#c9d7ec;}
   .day-head .d-badge{background:rgba(255,255,255,.18);padding:3px 10px;border-radius:12px;font-size:12px;}
   .day-head .d-badge-studied{background:#2E7D32;font-weight:bold;}
-  .day-head .d-studied-wrap{position:relative;display:inline-flex;}
-  .day-head .d-totals{position:absolute;right:calc(100% + 8px);top:0;white-space:nowrap;display:none;}
+  .day-head .d-studied-wrap{position:relative;display:inline-flex;gap:8px;}
+  .day-head .d-totals{order:-1;white-space:nowrap;display:none;}
   .day-head .d-badge-studied:hover + .d-totals{display:block;}
+  /* janela estreita: nao cabem as duas etiquetas, o total ocupa o lugar da outra enquanto aparece */
+  @media(max-width:1000px){.day-head .d-totals{position:absolute;right:calc(100% + 8px);top:0;} .day-head:has(.d-badge-studied:hover) > .d-badge{visibility:hidden;}}
   .btn-day-del{background:rgba(192,57,43,.25);border:1px solid rgba(255,255,255,.4);color:#fff;font-size:12px;line-height:1;cursor:pointer;padding:5px 10px;border-radius:12px;font-weight:bold;}
   .btn-day-del:hover{background:var(--red);border-color:var(--red);}
 
