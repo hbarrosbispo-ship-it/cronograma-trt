@@ -13,6 +13,9 @@
 // tirar_secao retira o título e todo o conteúdo dele, conferido por op.confere (só a pedido do usuário).
 // fundamentos (sem âncora) põe a base legal (span.fund) no fim da resposta de cada troca da banca, achada pelo texto da linha em
 // op.itens ([[marcaTexto, fundamento], ...]), e deixa a resposta com inicial maiúscula; só acrescenta, então vale também com grifo.
+// fontes (sem âncora) põe a fonte entre parênteses no fim de cada informação (item de lista, parágrafo ou 1ª célula da linha do quadro), antes
+// do ponto final, em op.itens ([[marcaTexto, fonte, 1 se troca o parêntese que já fecha o item], ...]); também só acrescenta, então vale com
+// grifo, e o item editado fica sem a fonte e entra no aviso, sem travar o pacote.
 // limpar_fim (sem âncora) tira as páginas em branco do fim do documento.
 // Súmulas, temas e afins ficam sempre abreviados na tela (SV 53, S. 331 do TST, p. único), no texto e no fundamento (span.fund); a forma
 // por extenso vai em data-cheio e a conferência aceita as duas. Os pacotes podem continuar trazendo tudo por extenso.
@@ -93,9 +96,18 @@
     const pulados = [];
     for (const op of p.ops || []) {
       const erro = aplicarOp(tmp, op);
-      if (erro && (p.parcial || op.flex)) pulados.push(erro); else if (erro) return { erro };
+      if (erro && erro.aviso) pulados.push(erro.aviso); else if (erro && (p.parcial || op.flex)) pulados.push(erro); else if (erro) return { erro };
     }
     return { html: tmp.innerHTML, pulados };
+  }
+  // Apaga os n últimos caracteres do texto de um elemento, sem mexer nas marcações do resto
+  function cortarFim(el, n) {
+    const w = document.createTreeWalker(el, 4), nos = []; let t; // 4 = só texto
+    while ((t = w.nextNode())) nos.push(t);
+    while (n > 0 && nos.length) {
+      t = nos.pop(); const c = Math.min(n, t.length); t.deleteData(t.length - c, c); n -= c;
+      while (t !== el && !t.textContent) { const p = t.parentNode; t.remove(); t = p; }
+    }
   }
   function aplicarOp(tmp, op) {
     if (op.tipo === 'limpar_fim') { // tira parágrafos e quebras de página vazios do fim do documento
@@ -124,6 +136,21 @@
       }
       const falta = base.size - achados.size;
       return falta ? falta + ' troca(s) da banca sem o fundamento, porque o texto foi editado depois da minha leitura' : undefined;
+    }
+    if (op.tipo === 'fontes') {
+      const base = new Map(); // o mesmo texto pode aparecer em mais de um lugar: as fontes saem na ordem do documento
+      for (const [m, fonte, troca] of op.itens || []) { if (!base.has(m)) base.set(m, []); base.get(m).push([fonte, troca]); }
+      for (const e of tmp.querySelectorAll('li,tr,p')) {
+        if (e.closest('ul.trocas,nav,p.obs,.ecq') || e.tagName === 'P' && e.closest('li,td') || e.querySelector('ul,ol,table')) continue;
+        const marca = formas.map(g => marcaTexto(g(e))).find(m => base.has(m) && base.get(m).length);
+        if (!marca) continue;
+        const [fonte, troca] = base.get(marca).shift(), alvo = e.tagName === 'TR' ? e.cells[0] : e;
+        const fim = /\s*(\.?)\s*$/.exec(alvo.textContent); cortarFim(alvo, fim[0].length);
+        if (troca) { const par = /\s*\([^()]*(?:\([^()]*\)[^()]*)*\)$/.exec(alvo.textContent); if (par) cortarFim(alvo, par[0].length); }
+        alvo.append(' (' + fonte + ')' + fim[1]);
+      }
+      const falta = [...base.values()].reduce((n, l) => n + l.length, 0);
+      return falta ? { aviso: falta + ' item(ns) sem a fonte no fim, porque o texto foi editado depois da minha leitura' } : undefined;
     }
     const h = acharTitulo(tmp, op.ancora || {}), nome = '"' + (op.ancora || {}).texto + '"';
     if (!h || h === 'várias') return (h ? 'mais de um título começa com ' : 'não achei o título ') + nome;
