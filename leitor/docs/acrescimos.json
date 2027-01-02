@@ -44764,6 +44764,32 @@
      "html": "<ul><li>Todos podem usar o bem de uso comum <b>sem autorização</b>. Só o uso <b>privativo</b> exige um título da Administração (Art. 99, I, do CC; Doutrina).</li><li>O uso comum pode ser <b>gratuito ou pago</b>, conforme a lei do ente que administra o bem (Art. 103 do CC).</li></ul><p class=\"obs\"><b>Na doutrina.</b> Há autores que só chamam de uso comum o uso gratuito. Para eles, o uso que depende de pagamento, como o da rodovia com pedágio, é uso especial.</p>"
     }
    ]
+  },
+  {
+   "id": "2027-01-02-DA Intervencao na Propriedade",
+   "titulo": "DA Intervenção na propriedade: três trocas a mais (outro imóvel aproveitável, escola e Município x Estado)",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "flex": true,
+     "ancora": {
+      "tag": "h3",
+      "texto": "Desapropriação: fundamentos, fases e indenização"
+     },
+     "confere": "370:i9j7es",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A desapropriação depende de o expropriado concordar com o preço.</span> <b class=\"ok\">Certo:</b> Ela <b>não depende</b> dessa concordância. <span class=\"fund\">Art. 5º, XXIV, da CF</span></li><li><span class=\"err\">Utilidade pública é a função social da propriedade.</span> <b class=\"ok\">Certo:</b> Utilidade pública é <b>conveniência</b>. A função social corresponde ao <b>interesse social</b>. <span class=\"fund\">Art. 5º, XXIV, da CF</span></li><li><span class=\"err\">A compra direta é a única via para o Estado obter o imóvel.</span> <b class=\"ok\">Certo:</b> Ele também pode usar a <b>desapropriação</b>. <span class=\"fund\">Art. 10 do DL 3.365/1941</span></li><li><span class=\"err\">Para desapropriar, a Administração precisa provar que não há outro imóvel aproveitável para a mesma finalidade.</span> <b class=\"ok\">Certo:</b> A lei <b>não exige</b> essa prova. Depois da declaração de utilidade pública, todos os bens podem ser desapropriados. <span class=\"fund\">Art. 2º, caput, do DL 3.365/1941</span></li><li><span class=\"err\">A desapropriação de terreno para construir escola depende de declaração de interesse social.</span> <b class=\"ok\">Certo:</b> Ela depende de declaração de <b>utilidade pública</b>, porque a obra é conveniente e não decorre do mau uso da propriedade. <span class=\"fund\">Art. 5º, m, do DL 3.365/1941; Doutrina</span></li></ul></div>"
+    },
+    {
+     "tipo": "trocar_no",
+     "flex": true,
+     "ancora": {
+      "tag": "h3",
+      "texto": "Desapropriação: quem desapropria"
+     },
+     "confere": "504:b9zbdx",
+     "html": "<div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Só a União desapropria bens de outros entes.</span> <b class=\"ok\">Certo:</b> Os <b>Estados</b> também podem desapropriar bens dos Municípios. <span class=\"fund\">Art. 2º, § 2º, do DL 3.365/1941</span></li><li><span class=\"err\">O Município desapropria bem do Estado, e o Estado desapropria bem da União.</span> <b class=\"ok\">Certo:</b> O inverso da hierarquia <b>não é permitido</b>. <span class=\"fund\">Art. 2º, § 2º, do DL 3.365/1941</span></li><li><span class=\"err\">A autorização legislativa é sempre exigida para desapropriar bem de outro ente.</span> <b class=\"ok\">Certo:</b> Ela é <b>dispensada</b> se houver acordo entre os entes. <span class=\"fund\">Art. 2º, § 2º-A, do DL 3.365/1941</span></li><li><span class=\"err\">A hierarquia da desapropriação vale também no tombamento.</span> <b class=\"ok\">Certo:</b> No tombamento, ela <b>não vale</b> (STF). <span class=\"fund\">ACO 1.208 do STF</span></li><li><span class=\"err\">O Município pode desapropriar terreno do Estado se provar o interesse público em ação judicial ou se tiver autorização da Assembleia Legislativa.</span> <b class=\"ok\">Certo:</b> O Município <b>não pode</b> desapropriar bem do Estado, nem com essa prova, nem com essa autorização. <span class=\"fund\">Art. 2º, § 2º, do DL 3.365/1941</span></li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dco": [
