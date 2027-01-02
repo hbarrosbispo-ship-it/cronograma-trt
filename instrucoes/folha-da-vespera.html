@@ -10,8 +10,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F4F7FC;border:1px so
 button{font:bold 16px Arial;background:#305496;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}button:hover{background:#24427a}
 @media(max-width:800px){main{margin:0;border-radius:0;padding:18px}}
 </style></head><body><main>
-<h1>Lembrete de 13/01 (quarta): montar a folha da véspera</h1>
-<p>Fazer depois de terminar a leitura de todos os Tudões. A folha é para ler no sábado, 16/01, véspera da prova.</p>
+<h1>Lembrete de 13/01 (quarta): completar a folha da véspera</h1>
+<p>A <a href="folha-16-01.html">folha da véspera</a> já está montada desde 02/01. Falta incluir o que você marcar durante a leitura dos Tudões. Ela é para ler no sábado, 16/01.</p>
 <h2>Durante a leitura dos Tudões (05 a 13/01)</h2>
 <ol>
 <li>Nos tópicos mais cobrados, tente lembrar antes de ler. Nos demais, leia normal.</li>
@@ -24,7 +24,7 @@ button{font:bold 16px Arial;background:#305496;color:#fff;border:0;border-radius
 <li>Copie e cole o texto abaixo para o Claude.</li>
 </ol>
 <button id="cp" type="button">Copiar o texto</button>
-<pre id="txt">Terminei de ler todos os Tudões. Monta a folha da véspera. Regras:
+<pre id="txt">Terminei de ler todos os Tudões. Completa a folha da véspera (instrucoes/folha-16-01.html, feita pelos textos da pasta Sistema do cronograma\folha-da-vespera). Mantém o que já está nela, inclui o que eu marquei com [NL] e atualiza o que mudou nos Tudões desde 02/01. Regras:
 1. Lê a versão mais recente de cada Tudão, a cópia que está no sistema com as minhas edições. Se faltar a cópia de algum ou ela estiver antiga, me avisa antes de montar.
 2. Faz uma página só, para ler na tela, com todas as matérias: DT, DCT, DPT, DPC, DA, DCO, DCI, Português, Direitos Humanos, Legislação, PCD, Informática e RLM. Põe um índice no topo para pular de uma matéria para outra.
 3. Não precisa caber em uma folha, porque não vou imprimir. Tem que ser sucinta, mas completa: uma linha por informação, sem deixar de fora prazo, número, percentual, quórum, competência ou exceção que já tenha sido cobrado.
@@ -37,7 +37,7 @@ button{font:bold 16px Arial;background:#305496;color:#fff;border:0;border-radius
 10. No fim, me diz quantos itens tem cada matéria, quantos minutos leva a leitura e o que ficou de fora.</pre>
 <h2>No sábado, 16/01</h2>
 <p>Comece pelo que você não lembrou, tentando responder antes de clicar. Depois leia o resto da folha. Os Tudões ficam só para consulta, se surgir dúvida.</p>
-<p>Combinado em 18/12/2026 e completado em 31/12/2026 e em 01/01/2027.</p>
+<p>Combinado em 18/12/2026 e completado em 31/12/2026 e em 01/01/2027. Folha montada em 02/01/2027.</p>
 </main><script>
 const b=document.getElementById('cp'),t=document.getElementById('txt');
 b.onclick=async()=>{try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copiado'}catch(e){const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado, use Ctrl+C'}setTimeout(()=>b.textContent='Copiar o texto',2500)};

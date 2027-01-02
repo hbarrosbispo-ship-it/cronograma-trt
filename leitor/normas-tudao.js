@@ -3,9 +3,9 @@
 // O reconhecimento está em citacoes.js; os textos, em leitor/normas/ (gerados por Sistema do cronograma/normas-tudao/gerar_normas.py).
 // O sublinhado é só visual (CSS Highlight API): nada é escrito no Tudão, então não entra no que é salvo nem atrapalha grifo, edição ou pacotes.
 (function () {
-  const doc = new URLSearchParams(location.search).get('doc') || '';
+  const CFG = window.NORMAS_CFG || {}, doc = CFG.doc || new URLSearchParams(location.search).get('doc') || ''; // NORMAS_CFG: páginas fora do leitor (revisão geral e folha da véspera)
   if (!/^tudao-/.test(doc) || !window.Citacoes) return;
-  const C = window.Citacoes, $id = i => document.getElementById(i), folha = $id('folha'), DIR = 'leitor/normas/';
+  const C = window.Citacoes, $id = i => document.getElementById(i), folha = $id('folha'), DIR = CFG.dir || 'leitor/normas/';
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const lei = t => esc(t).replace(/(\d)[o°](?![\wÀ-ú])/g, '$1º').replace(/\b([Nn])o (?=\d)/g, '$1º '); // o Planalto escreve "§ 1o" e "Lei no 13.467"
   let LE = {}, META = {}, JU = new Set(), porNo = new WeakMap(), arq = {};
@@ -175,6 +175,7 @@
   // ---- botão da norma da matéria
   const menu = document.createElement('div'); menu.id = 'citMenu'; menu.hidden = true; document.body.append(menu);
   function botao() {
+    if (!$id('btnRib')) return;
     const l = (PRINCIPAIS[doc] || []).filter(k => META[k] && META[k].url); if (!l.length) return;
     const b = document.createElement('button'); b.id = 'btnNorma'; b.innerHTML = '⚖️ ' + (l.length > 1 ? '<span>Normas </span>▾' : esc(META[l[0]].nome)); b.title = 'Abrir a norma da matéria no Planalto';
     menu.innerHTML = l.map(k => '<a href="' + META[k].url + '" target="_blank" rel="noopener">' + esc(META[k].nome + (ROTULO[k] ? ' (' + ROTULO[k] + ')' : '')) + ' ↗</a>').join('');
