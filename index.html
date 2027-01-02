@@ -201,6 +201,8 @@
   input[type=number].acertos{width:52px;padding:5px 6px;border-radius:6px;border:1px solid var(--border);background:var(--yellow);font-size:13px;text-align:center;}
   input[type=number].qtdedit,input[type=number].flashqtd{width:52px;padding:5px 6px;border-radius:6px;border:1px solid var(--border);background:#fff;font-size:13px;text-align:center;}
   .acertos-pair{display:flex;gap:4px;align-items:center;}
+  .auto-bal{font-size:10px;color:var(--gray);margin-top:3px;line-height:1.35;max-width:130px;}
+  .auto-bal button{font:bold 10px Arial,Helvetica,sans-serif;color:var(--blue-dark);background:#fff;border:1px solid var(--border);border-radius:5px;padding:2px 6px;cursor:pointer;margin-top:2px;}
   .acertos-pair label{font-size:9.5px;color:var(--gray);display:block;text-align:center;margin-bottom:2px;}
   input[type=number].acertosSeguros,input[type=number].acertosDuvida{width:48px;padding:5px 4px;border-radius:6px;border:1px solid var(--border);background:var(--yellow);font-size:12.5px;text-align:center;}
   input[type=number].studymin{width:64px;padding:5px 6px;border-radius:6px;border:1px solid var(--border);background:var(--yellow);font-size:13px;text-align:center;}
@@ -668,6 +670,7 @@ body > .wrap > .tab-bar{display:none}
 
 <script src="leitor/acrescimos.js?v=15"></script>
 <script src="editais.js?v=3"></script>
+<script src="aovivo.js?v=1"></script>
 <script>
 // ---------- Dados ----------
 // Quantidade de páginas conferida com os arquivos reais da pasta (não com o cronograma sugerido original).
@@ -2700,7 +2703,7 @@ function rowHtml(t, firstCol, draggableRow){
     <div class="acertos-pair">
       <span><label>Seguros</label><input type="number" min="0" max="${amt}" class="acertosSeguros" data-id="${t.id}" value="${acertosSeguros(t)}"></span>
       <span><label>C/ dúvida</label><input type="number" min="0" max="${amt}" class="acertosDuvida" data-id="${t.id}" value="${acertosDuvida(t)}"></span>
-    </div>
+    </div>${window.autoBalancoHtml ? autoBalancoHtml(t) : ''}
   ` : '<span class="dash">-</span>';
   return `
     <tr data-id="${t.id}" data-date="${effectiveDate(t)}" class="${rowClass}" ${draggableRow ? 'draggable="true"' : ''}>
@@ -3398,19 +3401,19 @@ function acCarregarErros(){
   if(acErrosCache!==null || acErrosLoading) return;
   acErrosLoading = true;
   const tipos = {};
-  const pCap = fetch(WEBAPP_URL + '?action=respostas&ak=' + encodeURIComponent(accessKey())).then(r=>r.json()).then(j=>{
-    const ls = (j && j.respostas) || [];
+  let vivo = null;
+  const pCap = AoVivo.linhas().then(ls=>{
     ls.forEach(c=>{ if(c[1] && c[10]) tipos[c[1]] = c[10]; });
-    const qs = {}; ls.forEach(c=>{ if(/^Q\d+$/.test(c[1])) qs[c[2]] = c[1]; });   // as primeiras capturas vieram sem o código Q
-    ls.forEach(c=>{ c[1] = qs[c[2]] || c[1]; });
+    vivo = AoVivo.mapear(ls);
     cnResp = ls.map(cnLer).filter(Boolean).sort((a,b)=>a.ts<b.ts ? -1 : a.ts>b.ts ? 1 : 0);
   }).catch(()=>{});
-  const pDados = fetch('compilado/dados-erros.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
+  // todas as questões dos compilados com o resultado de quando foram gerados; a resposta mais nova prevalece
+  const pDados = fetch('compilado/dados-respostas.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   // total de questões de cada caderno (e de cada lei › capítulo nele): base das porcentagens
   const pBase = fetch('compilado/dados-questoes.json', {cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   Promise.all([pDados, pCap, pBase]).then(([lista, , cadernos])=>{
     acBase = {}; cadernos.forEach(c=>{ acBase[c.m+'|'+c.f] = c; });
-    acErrosCache = lista.map(e=>({ ...e, tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
+    acErrosCache = lista.map(e=>{ const v = AoVivo.vale(vivo, e.c, e.r, e.d); return v.novo ? { ...e, r:v.r, d:v.t.slice(0,10) } : e; }).filter(e=>e.r==='erro' || e.r==='duvida').map(e=>({ ...e, tp: AC_SEM_TIPO.test(e.m) ? '' : acTipoNorm(tipos[e.c] || e.tp) }));
     acErrosLoading = false;
     try{ refreshEstatisticasIfVisible(); }catch(e){}
   });
@@ -4277,7 +4280,8 @@ boot();
 // Tudão ao backend, sem precisar abrir o Tudão. Roda depois de o cronograma carregar, sem atrasar nada.
 setTimeout(()=>{if(window.TudaoAcrescimos)TudaoAcrescimos.sincronizarTudo().catch(e=>console.warn('Tudões:',e))},4000);
 </script>
-<script src="incidencia.js?v=20261229b"></script>
+<script src="autobalanco.js?v=1"></script>
+<script src="incidencia.js?v=20270102"></script>
 <script>
 (function(){
   var orig = window.activateTab, ids = {cronograma:'sn-cronograma', desempenho:'sn-desempenho', edital:'sn-edital'};

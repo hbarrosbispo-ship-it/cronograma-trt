@@ -138,7 +138,10 @@
     const ler = (u)=>fetch(u).then(r=>r.ok ? r.json() : Promise.reject(r.status));
     const pronto = ()=>{ window.renderIncidencia(); window.renderPeso(); };
     ler('provas-peso.json?v=2').then(j=>{ W = j; if(D) pronto(); }).catch(()=>{});
-    ler('questoes-mapa.json?v=5').then(j=>{ j.q = j.q.filter(q=>!FORA.includes(q.m)); D = j; D.q.forEach(q=>{ q.b = banca(q); }); pronto(); }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); });
+    ler('questoes-mapa.json?v=6').then(j=>{ j.q = j.q.filter(q=>!FORA.includes(q.m)); D = j; D.q.forEach(q=>{ q.b = banca(q); });
+      let visto = false;   // respostas captadas depois da geração do mapa
+      AoVivo.usar(m=>{ let n = 0; D.q.forEach(q=>{ const v = AoVivo.vale(m, q.q, q.r, q.r ? q.rd : ''); if(v.novo){ const r = v.r[0]; if(q.r!==r) n++; q.r = r; q.rd = v.t; } }); if(n && visto) window.renderIncidencia(); });
+      pronto(); visto = true; }).catch(e=>{ erro = String(e); if(!D) window.renderIncidencia(); else console.error(e); });
   }
   window.renderPeso = function(){
     const box = document.getElementById('pesoBox'); if(!box) return;
