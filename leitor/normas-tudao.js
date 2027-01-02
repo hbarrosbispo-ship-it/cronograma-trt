@@ -11,7 +11,7 @@
   let LE = {}, META = {}, JU = new Set(), porNo = new WeakMap(), arq = {};
 
   // Norma principal de cada matéria: botão na barra de cima
-  const PRINCIPAIS = { 'tudao-dco': ['cf-1988', 'lei-9868', 'lei-9882'], 'tudao-dci': ['cc-2002', 'lindb', 'lei-8009'], 'tudao-dpc': ['cpc-2015', 'lei-9099', 'lei-12016', 'lei-7347'], 'tudao-dpt': ['clt', 'cpc-2015', 'lei-11419', 'lc-75'], 'tudao-dt': ['clt', 'cf-1988', 'lei-8036', 'lei-6019'],
+  const PRINCIPAIS = { 'tudao-revisao-dt-dpt': ['clt', 'cf-1988', 'lei-8036', 'lei-6019', 'lei-7783', 'lc-75', 'lei-11419'], 'tudao-dco': ['cf-1988', 'lei-9868', 'lei-9882'], 'tudao-dci': ['cc-2002', 'lindb', 'lei-8009'], 'tudao-dpc': ['cpc-2015', 'lei-9099', 'lei-12016', 'lei-7347'], 'tudao-dpt': ['clt', 'cpc-2015', 'lei-11419', 'lc-75'], 'tudao-dt': ['clt', 'cf-1988', 'lei-8036', 'lei-6019'],
     'tudao-dct': ['clt', 'lei-7783', 'cf-1988'], 'tudao-da': ['cf-1988', 'lei-8112', 'lei-14133', 'lei-9784', 'lei-8429', 'lei-13869', 'lei-12527', 'lei-13709', 'lei-13460', 'lei-13019'], 'tudao-pcd': ['lei-13146', 'lei-10098', 'lei-10048', 'lei-7853'], 'tudao-dh': ['cadh', 'pidcp', 'pidesc', 'roma'], 'tudao-leg': ['lei-11416'] };
 
   const css = document.createElement('style');

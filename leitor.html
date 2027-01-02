@@ -305,6 +305,16 @@ body.tud #folha>div:not(.band):not(.ecq){padding-bottom:8px}
 #folha ul.trocas>li>.fund{display:block;margin-top:.15em;font-size:.88em;color:#69727f}
 #folha .fonte{font-size:.88em;font-weight:normal;color:#69727f}
 #folha .ab{white-space:nowrap}
+/* Reta final: letra da lei com barra azul e etiquetas (errou, dúvida, capcioso, macete, mudou) */
+#folha p.lit,#folha.leiseca p.lit{margin:0;padding:.2em 0 .2em 14px;border-left:3px solid #305496;line-height:1.5;text-align:left}
+#folha p.lit.n1{padding-left:32px}#folha p.lit.n2{padding-left:48px}
+#folha p.lit.novo{margin-top:.9em}#folha h3+p.lit.novo{margin-top:.2em}
+#folha p.lit .ra{color:#1F3864;font-weight:bold}
+#folha p.lit+ul,#folha p.lit+table{margin-top:.9em}
+#folha .rt{display:inline-block;font:bold 8.5pt/1 Arial,sans-serif;border-radius:4px;padding:3px 6px;margin-right:2px;text-decoration:none;white-space:nowrap;vertical-align:1px;background:#E4EAF5;color:#1F3864}
+#folha .rt.e{background:#FBE1DD;color:#9C2B1F}#folha .rt.d{background:#FFF0C2;color:#6B4E00}#folha .rt.c{background:#E9DDF7;color:#5B2B86}#folha .rt.m{background:#DDF1E4;color:#14532A}#folha .rt.u{background:#F3E9FB;color:#5B2B86}
+#folha a.rt,#folha a.lq{cursor:pointer}#folha a.rt:hover{text-decoration:underline}
+body.tud #folha>div.ecq.pv{margin:.6em 0 .7em;padding:8px 14px}#folha>div.ecq.pv .ec-gab{margin-top:.4em}#folha>div.ecq.pv p{margin:0}#folha>div.ecq.pv .ec-gab-c{padding:8px 12px}
 /* Tudões: modo lembrar (cobre as respostas; um clique abre cada uma) */
 #lembra{position:absolute;left:0;top:0;width:100%;height:0;z-index:4}
 #lembra button{position:absolute;right:59px;border:1px solid #305496;background:#fff;color:#305496;border-radius:999px;font:700 9pt Arial,sans-serif;padding:3px 11px;cursor:pointer;white-space:nowrap}
@@ -454,17 +464,17 @@ body.tud #folha [data-lbt]{padding-right:130px}
 </div>
 
 <script src="leitor/busca.js?v=1"></script>
-<script src="leitor/acrescimos.js?v=13"></script>
+<script src="leitor/acrescimos.js?v=14"></script>
 <script src="leitor/dicionario.js?v=2" defer></script>
-<script src="leitor/citacoes.js?v=3" defer></script>
-<script src="leitor/normas-tudao.js?v=3" defer></script>
+<script src="leitor/citacoes.js?v=4" defer></script>
+<script src="leitor/normas-tudao.js?v=4" defer></script>
 <script>
 const $=s=>document.querySelector(s);
 const semAcento=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},raw(k){try{return localStorage.getItem(k)}catch(e){return null}}};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const ICONE={'Tudões':'🧠','Mudanças recentes':'🆕','Direito do Trabalho':'⚖️','Direito Processual do Trabalho':'👷','Direito Constitucional':'📜','Direito Administrativo':'🏛️','Direito Civil':'🏠','Direito Processual Civil':'🗂️','Direito Coletivo do Trabalho':'🤝','Estudo de Caso':'📝','Extras do curso':'⭐','Direitos Humanos':'🕊️','Noções de Legislação':'📑','Pessoas com Deficiência (PCD)':'♿','Informática':'💻','Jurisprudência':'🔨','Português':'📖','RLM':'🧮'};
-const ORDEM=['Tudões','Mudanças recentes','Direito do Trabalho','Direito Processual do Trabalho','Direito Constitucional','Direito Administrativo','Direito Civil','Direito Processual Civil','Direito Coletivo do Trabalho','Noções de Legislação','Direitos Humanos','Pessoas com Deficiência (PCD)'];
+const ICONE={'Reta final':'🏁','Tudões':'🧠','Mudanças recentes':'🆕','Direito do Trabalho':'⚖️','Direito Processual do Trabalho':'👷','Direito Constitucional':'📜','Direito Administrativo':'🏛️','Direito Civil':'🏠','Direito Processual Civil':'🗂️','Direito Coletivo do Trabalho':'🤝','Estudo de Caso':'📝','Extras do curso':'⭐','Direitos Humanos':'🕊️','Noções de Legislação':'📑','Pessoas com Deficiência (PCD)':'♿','Informática':'💻','Jurisprudência':'🔨','Português':'📖','RLM':'🧮'};
+const ORDEM=['Reta final','Tudões','Mudanças recentes','Direito do Trabalho','Direito Processual do Trabalho','Direito Constitucional','Direito Administrativo','Direito Civil','Direito Processual Civil','Direito Coletivo do Trabalho','Noções de Legislação','Direitos Humanos','Pessoas com Deficiência (PCD)'];
 
 let ATU={};
 async function carregarAtu(){try{ATU=await (await fetch('leitor/docs/atualizacoes.json',{cache:'no-cache'})).json()}catch(e){ATU={}}}
@@ -651,7 +661,7 @@ async function biblioteca(){
       const lista=mats[m].filter(d=>!t||alvo(d).includes(t)||AC.has(d.slug));if(!lista.length)return;
       const grupos={};lista.forEach(d=>(grupos[d.grupo]=grupos[d.grupo]||[]).push(d));
       const uni=UNI[chave(m)];
-      h+=`<details class="mat" ${t?'open':''}><summary><span class="ic">${ICONE[m]||'📘'}</span>${esc(m)}<span class="n">${lista.length} capítulo(s) · ${lista.reduce((z,d)=>z+(+d.paginas||0),0)} pág.</span>${mats[m].length>1&&!/extras|estudo de caso|tud[õo]es/i.test(m)?`<a class="uni" href="?doc=${encodeURIComponent('uni:'+m)}" title="Todos os PDFs desta matéria em um só texto, na ordem dos capítulos">Unificar PDFs</a>`:''}</summary>`;
+      h+=`<details class="mat" ${t?'open':''}><summary><span class="ic">${ICONE[m]||'📘'}</span>${esc(m)}<span class="n">${lista.length} capítulo(s) · ${lista.reduce((z,d)=>z+(+d.paginas||0),0)} pág.</span>${mats[m].length>1&&!/extras|estudo de caso|tud[õo]es|reta final/i.test(m)?`<a class="uni" href="?doc=${encodeURIComponent('uni:'+m)}" title="Todos os PDFs desta matéria em um só texto, na ordem dos capítulos">Unificar PDFs</a>`:''}</summary>`;
       const resol=g=>/resolu/i.test(g)?1:0;
       Object.keys(grupos).sort((x,y)=>resol(x)-resol(y)||x.localeCompare(y,'pt',{numeric:true})).forEach(g=>{
         if(g)h+=`<div class="grupo">${esc(g.split(' / ').join(' › '))}</div>`;
@@ -1340,6 +1350,7 @@ if(CANAL)CANAL.onmessage=async e=>{
   aoRolar()};
 // Estudos de Caso: clique no rótulo abre/fecha o padrão de resposta (o estado aberto não é salvo)
 // o mousedown é barrado para cliques seguidos (duplo, triplo) não selecionarem o texto da resolução
+folha.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.rt[href],a.lq[href]');if(!a||e.button)return;e.preventDefault();window.open(a.href,'_blank','noopener')});
 folha.addEventListener('mousedown',e=>{if(e.target.closest('.ec-gab-t')||alternativaNoCorte(e))e.preventDefault()});
 folha.addEventListener('click',e=>{const t=e.target.closest('.ec-gab-t');if(!t)return;e.preventDefault();const g=t.closest('.ec-gab');g.classList.toggle('aberto');
   const s=getSelection();if(s.rangeCount&&!s.isCollapsed&&s.getRangeAt(0).intersectsNode(g))s.removeAllRanges()});

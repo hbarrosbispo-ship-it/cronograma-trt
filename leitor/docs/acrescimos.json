@@ -5457,6 +5457,36 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2027-01-02-DPT IN 40 art 1-B e bem de familia",
+   "titulo": "DPT: agravo de instrumento contra negativa baseada no STF (IN 40, art. 1º-B) e bem de família contra a empregada doméstica",
+   "ops": [
+    {
+     "tipo": "tirar_secao",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Admissibilidade do recurso de revista: qual recurso usar"
+     },
+     "confere": "1007:c9i6p4"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos no TST e embargos de declaração"
+     },
+     "html": "<h3 data-inc=\"1\">Admissibilidade do recurso de revista: qual recurso usar (IN 40 do TST, Arts. 1º, 1º-A e 1º-B, e Res. 224/2024 e 226/2026)</h3><p><b>O recurso depende do que o TRT decidiu</b></p><ul><li>Se ele <b>deixou de examinar um tema</b>, cabem <b>embargos de declaração</b>, sob pena de preclusão <span class=\"fonte\">(Art. 1º, § 1º, da IN 40/2016 do TST)</span>.</li><li>Se ele <b>continuou omisso depois dos embargos</b>, a decisão é nula, e a recusa equivale a negar o recurso. Cabe <b>agravo de instrumento</b> <span class=\"fonte\">(Art. 1º,  2º e 3º, da IN 40/2016 do TST)</span>.</li><li>Se ele <b>admitiu só uma parte</b>, cabe <b>agravo de instrumento</b> contra a parte negada, sob pena de preclusão <span class=\"fonte\">(Art. 1º, caput, da IN 40/2016 do TST)</span>.</li><li>Se ele <b>negou porque o acórdão segue precedente do TST</b>, cabe <b>agravo interno</b>. O precedente é recurso repetitivo, IRDR ou assunção de competência <span class=\"fonte\">(Art. 1º-A, caput, da IN 40/2016 do TST)</span>.</li><li>Se ele <b>negou uma parte por precedente e outra por motivo diferente</b>, cabem os <b>dois agravos, ao mesmo tempo</b>. O interno é julgado primeiro <span class=\"fonte\">(Art. 1º-A,  1º e 2º, da IN 40/2016 do TST)</span>.</li><li>Se ele <b>negou com base em decisão vinculante do STF</b> em matéria constitucional, cabe <b>agravo de instrumento</b>. A regra é de abril de 2026 <span class=\"fonte\">(Art. 1º-B da IN 40/2016 do TST)</span>.</li></ul><p><b>O que o TRT faz com o agravo contra a negativa baseada no STF</b></p><ul><li>O TRT pode <b>reconsiderar</b> a decisão ou <b>remeter os autos ao TST</b> <span class=\"fonte\">(Art. 1º-B da IN 40/2016 do TST)</span>.</li><li>Não cabe o juízo de retratação do art. 1.030, II, do CPC <span class=\"fonte\">(Art. 1º-B da IN 40/2016 do TST)</span>.</li></ul><p><b>Depósito recursal</b></p><ul><li>O agravo de instrumento exige depósito, em regra. O agravo interno <b>não exige</b> <span class=\"fonte\">(Art. 899, § 7º, da CLT)</span>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">Contra a admissão parcial cabe agravo interno.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo de instrumento</b>. <span class=\"fund\">Art. 1º da IN 40 do TST</span></li><li><span class=\"err\">Contra a negativa fundada em precedente qualificado do TST cabe agravo de instrumento.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo interno</b>. <span class=\"fund\">Art. 1º-A da IN 40 do TST</span></li><li><span class=\"err\">Contra a negativa fundada em decisão vinculante do STF cabe agravo interno.</span> <b class=\"ok\">Certo:</b> Cabe <b>agravo de instrumento</b>. <span class=\"fund\">Art. 1º-B da IN 40 do TST</span></li></ul></div>"
+    },
+    {
+     "tipo": "antes",
+     "ancora": {
+      "tag": "h3",
+      "texto": "Embargos à execução e impugnação"
+     },
+     "html": "<h3>Bem de família na execução trabalhista (Lei 8.009/1990, Art. 3º, e LC 150/2015, Art. 46)</h3><ul><li>O imóvel em que a família mora <b>não pode ser penhorado</b> por dívida trabalhista, em regra <span class=\"fonte\">(Arts. 1º e 3º, caput, da Lei 8.009/1990)</span>.</li><li>A proteção vale até contra a <b>empregada doméstica</b> que trabalhou na própria residência. A lei tinha uma exceção para esse crédito, mas ela foi <b>revogada</b> <span class=\"fonte\">(Art. 46 da LC 150/2015)</span>.</li><li>A execução continua possível sobre os outros bens do patrão, como veículos, obras de arte e adornos suntuosos <span class=\"fonte\">(Art. 2º da Lei 8.009/1990)</span>.</li></ul><div><p><b>Trocas que a banca faz</b></p><ul class=\"trocas\"><li><span class=\"err\">A empregada doméstica pode penhorar a casa em que trabalhou, porque a lei abre exceção para os trabalhadores da própria residência.</span> <b class=\"ok\">Certo:</b> A casa é <b>impenhorável</b> também para ela, porque essa exceção foi revogada em 2015. <span class=\"fund\">Art. 46 da LC 150/2015</span></li></ul></div>"
+    }
+   ]
   }
  ],
  "tudao-dpc": [

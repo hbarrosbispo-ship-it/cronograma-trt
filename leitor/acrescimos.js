@@ -67,7 +67,7 @@
     }
     if (slug !== 'tudao-port') {
       const w = document.createTreeWalker(tmp, 4), nos = []; let t; // 4 = só texto
-      while ((t = w.nextNode())) if (!t.parentElement.closest('.fund,.ab,.ecq,nav')) nos.push(t);
+      while ((t = w.nextNode())) if (!t.parentElement.closest('.fund,.ab,.ecq,.lit,nav')) nos.push(t);
       for (const no of nos) {
         const tit = no.parentElement.closest('h1,h2,h3,h4'), re = tit ? RE_TIT : RE_CORPO, txt = no.data, fr = document.createDocumentFragment();
         let i = 0; re.lastIndex = 0;
@@ -87,7 +87,7 @@
     if (SEM_FONTE.includes(slug)) return null;
     const tmp = document.createElement('div'); tmp.innerHTML = html; let feitos = 0;
     for (const e of tmp.querySelectorAll('li,tr,p')) {
-      if (e.closest('ul.trocas,nav,p.obs,.ecq') || e.tagName === 'P' && e.closest('li,td') || e.querySelector('ul,ol,table,.fonte')) continue;
+      if (e.closest('ul.trocas,nav,p.obs,.ecq,.lit') || e.tagName === 'P' && e.closest('li,td') || e.querySelector('ul,ol,table,.fonte')) continue;
       const alvo = e.tagName === 'TR' ? e.cells[0] : e; if (!alvo) continue;
       const m = /\(([^()]*(?:\([^()]*\)[^()]*)*)\)(?=\.?\s*$)/.exec(alvo.textContent);
       if (e.tagName === 'P' && !/\.\s*$/.test(alvo.textContent)) continue; // rótulo de grupo, não é informação

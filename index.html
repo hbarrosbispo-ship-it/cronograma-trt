@@ -664,7 +664,7 @@ body > .wrap > .tab-bar{display:none}
   </div>
 </div>
 
-<script src="leitor/acrescimos.js?v=13"></script>
+<script src="leitor/acrescimos.js?v=14"></script>
 <script src="editais.js?v=3"></script>
 <script>
 // ---------- Dados ----------
@@ -1542,7 +1542,7 @@ const PLANO_REVISAO = [
 {"rid":"x026","de":null,"date":"31/12/2026","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou todos os filtros? Pedir ao Claude para escolher os cadernos a refazer em 01/01, 02/01 e 03/01 (texto pronto em Sistema do cronograma\\LEMBRETE_31-12_escolher_cadernos.md)","amount":null,"unit":""},
 {"rid":"x027","de":null,"date":"04/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: montar os cadernos de incidência com o Claude. Decidir antes: incluir as 2 questões que sobraram dos simulados cortados (TRT-6 e TRT-20)?","amount":null,"unit":"","inst":"instrucoes/cadernos-de-incidencia.html"},
 {"rid":"x025","de":null,"date":"13/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"LEMBRETE: terminou de ler todos os tudões? Pedir ao Claude para completar a folha da véspera com o que você marcou em Lembrar","amount":null,"unit":"","inst":"instrucoes/folha-da-vespera.html"},
-{"rid":"x028","de":null,"date":"16/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Folha da véspera (cerca de 60 min): primeiro o que você não lembrou, depois o resto. Tudões só para consulta, se surgir dúvida","amount":null,"unit":"","inst":"instrucoes/folha-16-01.html","bib":"tudao-dt,tudao-dct,tudao-dpt,tudao-dpc,tudao-da,tudao-dco,tudao-dci,tudao-port,tudao-dh,tudao-leg,tudao-pcd,tudao-inf,tudao-rlm"},
+{"rid":"x028","de":null,"date":"16/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Folha da véspera, por tema (42 páginas, cerca de 1h). Tudões só para consulta, se surgir dúvida","amount":null,"unit":"","bib":"tudao-folha-vespera,tudao-dt,tudao-dct,tudao-dpt,tudao-dpc,tudao-da,tudao-dco,tudao-dci,tudao-port,tudao-dh,tudao-leg,tudao-pcd,tudao-inf,tudao-rlm"},
 // Depois do TRT-8 (17/01): inscrições e datas da PGE-BA e do TRT-23
 {"rid":"y001","de":null,"date":"19/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"LEMBRETE: fazer a inscrição no TRT-23 (MT), cargo 01, R$ 120. Inscrição até 12/02, pagamento até 15/02","amount":null,"unit":""},
 {"rid":"y002","de":null,"date":"19/01/2027","mins":15,"subj":"-","type":"Leitura","desc":"LEMBRETE: fazer a inscrição na PGE-BA, cargo D04, R$ 190. Inscrição até 19/02, pagamento até 22/02","amount":null,"unit":""},
@@ -1595,7 +1595,7 @@ const PLANO_REVISAO = [
 {"rid":"z065","date":"16/01/2027","mins":27,"subj":"-","type":"Videoaula","desc":"Videoaula do Sobral (Módulo 02): Aula 06, Alteração do contrato de trabalho","amount":27,"unit":"minutos"},
 {"rid":"z036","date":"10/01/2027","mins":5,"subj":"-","type":"Leitura","desc":"Ler o padrão de resposta do Estudo de Caso TRT-15 (2018) AJAJ, questão 1: justa causa por perda da habilitação e verbas rescisórias","amount":null,"unit":"","bib":"estudos-de-caso-fcc"},
 {"rid":"z043","date":"12/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Ler o documento Mudanças que podem cair no TRT-8","amount":10,"unit":"páginas","bib":"mudancas-trt8"},
-{"rid":"z040","date":"15/01/2027","mins":90,"subj":"-","type":"Leitura","desc":"Revisão geral, 1: DT e DPT, lei seca e súmulas para a objetiva e o Estudo de Caso","amount":null,"unit":"","inst":"instrucoes/revisao-dt-dpt.html"},
+{"rid":"z040","date":"15/01/2027","mins":120,"subj":"-","type":"Leitura","desc":"Revisão geral, 1: DT e DPT, a letra da lei na ordem da CLT, com súmulas, erros e pegadinhas (51 páginas). Se faltar tempo, só os mais cobrados, listados no começo","amount":null,"unit":"","bib":"tudao-revisao-dt-dpt"},
 {"rid":"z041","date":"15/01/2027","mins":30,"subj":"-","type":"Leitura","desc":"Estudo de Caso: só o esqueleto da resposta de 3 casos (10 min cada, sem escrever o texto)","amount":null,"unit":"","inst":"instrucoes/revisao-15-01.html"},
 {"rid":"z042","date":"15/01/2027","mins":60,"subj":"-","type":"Leitura","desc":"Revisão geral, 2: as demais matérias, pelos tópicos mais cobrados e pelo que você marcou com [NL]","amount":null,"unit":"","inst":"instrucoes/revisao-15-01.html"},
 {"rid":"z007","date":"31/12/2026","mins":20,"subj":"-","type":"Leitura","desc":"Leitura do tudão: DPC, Mediação (Lei nº 13.140/2015)","amount":4,"unit":"páginas","bib":"tudao-dpc"},
@@ -2632,7 +2632,7 @@ const LEI_POR_DESC = [
   [/Conven[cç][aã]o 87|Instru[cç][aã]o Normativa|^IN \d|Seguro Garantia/i,[]]
 ];
 // Leituras do Tudão ("trechos" e revisões): a norma da matéria de cada Tudão entra no menu do botão direito, nunca como etiqueta na tarefa (pedido do usuário). Com um Tudão só, entram também as leis citadas na descrição.
-const LEI_TUDAO = {'tudao-dco':['CF'],'tudao-dci':['CC'],'tudao-dpc':['CPC'],'tudao-dpt':['CLT'],'tudao-dt':['CLT'],'tudao-dct':['CLT','GREVE'],'tudao-pcd':['LBI'],'tudao-da':['CF'],'tudao-leg':['L11416']};
+const LEI_TUDAO = {'tudao-revisao-dt-dpt':['CLT'],'tudao-dco':['CF'],'tudao-dci':['CC'],'tudao-dpc':['CPC'],'tudao-dpt':['CLT'],'tudao-dt':['CLT'],'tudao-dct':['CLT','GREVE'],'tudao-pcd':['LBI'],'tudao-da':['CF'],'tudao-leg':['L11416']};
 const LEI_TRECHO = [
   [/ADPF|9\.882/i,['L9882']],[/Controle de Constitucionalidade|ADI\b|ADC\b|9\.868/i,['L9868','L9882']],[/Servidor|8\.112|Agentes p/i,['L8112']],[/Licita|Contratos? administrativos?|14\.133/i,['L14133']],
   [/Processo administrativo|Atos administrativos|Controle da Administra|9\.784/i,['L9784']],[/Bens p[uú]blicos/i,['CC']],[/Interven[cç][aã]o na propriedade|Desapropria/i,['DL3365']],[/CNJ (n[ºo.]* ?)?400/i,['CNJ400']],[/Improbidade|8\.429/i,['L8429']],[/Abuso de autoridade/i,['L13869']],[/LGPD/i,['LGPD']],[/\bLAI\b|Acesso [àa] informa/i,['LAI']],[/Terceiro setor|OSC/i,['L13019']],[/Usu[aá]rios/i,['L13460']],
@@ -2674,7 +2674,7 @@ function rowHtml(t, firstCol, draggableRow){
   const offHtml = t.off ? ` <a href="${t.off}" target="_blank" rel="noopener" class="qc-link" title="Abrir o simulado offline (com gabarito comentado)">Offline ↗</a>` : '';
   const instHtml = t.inst ? ` <a href="${t.inst}" target="_blank" rel="noopener" class="qc-link" title="Abrir as instruções desta tarefa">Instruções ↗</a>` : '';
   const bibSlug = t.bib || (t.file && window.LEITOR_MAPA ? window.LEITOR_MAPA[t.file.split(String.fromCharCode(92)).pop().toLowerCase()] : null);
-  const bibHtml = !bibSlug ? '' : bibSlug.split(',').map((sl,_i,a)=>` <a href="leitor.html?doc=${sl}" target="_blank" rel="noopener" class="file-link-lib" title="Abrir na Biblioteca (editor com marcador, volta de onde você parou)">Biblioteca${a.length>1&&/^tudao-/.test(sl)?' · '+sl.slice(6).toUpperCase():''} ↗</a>`).join('');
+  const bibHtml = !bibSlug ? '' : bibSlug.split(',').map((sl,_i,a)=>` <a href="leitor.html?doc=${sl}" target="_blank" rel="noopener" class="file-link-lib" title="Abrir na Biblioteca (editor com marcador, volta de onde você parou)">Biblioteca${a.length>1&&/^tudao-/.test(sl)?' · '+({'tudao-folha-vespera':'Folha da véspera','tudao-revisao-dt-dpt':'Revisão DT e DPT'}[sl]||sl.slice(6).toUpperCase()):''} ↗</a>`).join('');
   const fileHtml0 = !t.file ? bibHtml : bibHtml + ` <a href="${fileUriChrome(t.file)}" class="file-link-chrome" title="Abrir o PDF no Google Chrome (só funciona neste computador)">Chrome ↗</a>`;
   const leiP = (LEI_POR_MATERIA[t.subj]||[]).filter(()=>t.type!=='Flashcards').map(k=>LEI_URL[k]);
   const leiHtml = leiP.map(([nome,url])=>` <a href="${url}" target="_blank" rel="noopener" class="lei-link" title="Abrir ${nome} (legislação principal da matéria)">${nome} ↗</a>`).join('');

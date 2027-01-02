@@ -158,7 +158,7 @@
     return [...mapa.values()];
   }
   const jurisDoTitulo = (t, ctx) => citar(t, ctx).filter(c => c.tipo === 'jur').flatMap(c => c.itens.map(n => c.pre + n.n));
-  const PADRAO = { 'tudao-dco': 'cf-1988', 'tudao-dpc': 'cpc-2015', 'tudao-dci': 'cc-2002', 'tudao-dt': 'clt', 'tudao-dpt': 'clt', 'tudao-dct': 'lei-7783', 'tudao-pcd': 'lei-13146' };
-  const TRIBP = { 'tudao-dt': 'tst', 'tudao-dpt': 'tst', 'tudao-dct': 'tst' };
+  const PADRAO = { 'tudao-dco': 'cf-1988', 'tudao-dpc': 'cpc-2015', 'tudao-dci': 'cc-2002', 'tudao-dt': 'clt', 'tudao-dpt': 'clt', 'tudao-dct': 'lei-7783', 'tudao-pcd': 'lei-13146', 'tudao-revisao-dt-dpt': 'clt' };
+  const TRIBP = { 'tudao-dt': 'tst', 'tudao-dpt': 'tst', 'tudao-dct': 'tst', 'tudao-revisao-dt-dpt': 'tst' };
   g.Citacoes = { citar, leisDoTitulo, jurisDoTitulo, nRom, PADRAO, TRIBP };
 })(typeof window === 'undefined' ? globalThis : window);
