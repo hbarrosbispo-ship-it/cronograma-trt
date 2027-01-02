@@ -34290,6 +34290,22 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2027-01-02-DA Uso comum gratuito ou pago",
+   "titulo": "DA Bens públicos: o uso comum pode ser gratuito ou pago (Art. 103 do CC)",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "flex": true,
+     "ancora": {
+      "tag": "h3",
+      "texto": "Uso de bens públicos por particulares"
+     },
+     "confere": "119:2qyau",
+     "html": "<ul><li>Todos podem usar o bem de uso comum <b>sem autorização</b>. Só o uso <b>privativo</b> exige um título da Administração (Art. 99, I, do CC; Doutrina).</li><li>O uso comum pode ser <b>gratuito ou pago</b>, conforme a lei do ente que administra o bem (Art. 103 do CC).</li></ul><p class=\"obs\"><b>Na doutrina.</b> Há autores que só chamam de uso comum o uso gratuito. Para eles, o uso que depende de pagamento, como o da rodovia com pedágio, é uso especial.</p>"
+    }
+   ]
   }
  ],
  "tudao-dco": [
