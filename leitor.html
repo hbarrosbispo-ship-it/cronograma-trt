@@ -266,7 +266,11 @@ body.tud #folha>div.ecq.tq{margin:.9em 0 1.3em;padding:10px 16px 12px;border:1px
 #folha>div.ecq.tq>ol>li.cortada .tqs{background:none}
 @media print{#folha>div.ecq.tq>ol>li::before{display:none}}
 #folha>div.ecq.tq .ec-gab-c>ul{margin:.3em 0 .6em}
-#folha>div.ecq.tq p.obs{margin:.5em 0 .2em;color:#374151;font-size:1em}
+/* Memorize em destaque: o quadro que abre cada capítulo de Português e a dica no fim de cada resolução (02/01/2027) */
+#folha>div.ecq.tq p.obs{margin:.8em 0 .3em;padding:.5em .8em;color:#1a1a1a;font-size:1em;background:#FFF3CC;border-left:4px solid #D9A400;border-radius:4px}
+#folha>div.ecq.tq p.obs>b:first-child{color:#7A5000}
+body.tud #folha>div.memo{margin:1.1em 0 1.5em;padding:12px 18px 12px;background:#FFF8E1;border:1px solid #E9C95C;border-left:5px solid #D9A400;border-radius:6px}
+#folha>div.memo>p{margin:0 0 .5em}#folha>div.memo>p>b{color:#7A5000;font-size:1.08em}#folha>div.memo>ul{margin:0}
 body.tud #folha>div:not(.band)+h4[data-num]{margin-top:1.3em}
 body.tud #folha li{margin-bottom:.45em}
 body.tud #folha li:last-child{margin-bottom:0}
