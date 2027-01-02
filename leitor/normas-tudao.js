@@ -31,8 +31,6 @@
 #citPop .tit{font-weight:bold}
 #citPop .av{background:#fdecec;color:#8c1d18;border-radius:5px;padding:5px 9px}
 #citPop .nota{color:#5b6472;font-size:13px}
-#citPop .pe{padding:7px 14px 9px;border-top:1px solid #e3e9f2;font-size:13.5px}
-#citPop .pe a{color:#1d4f91}
 #citMenu{position:fixed;z-index:891;background:#fff;border:1px solid #b9c4d6;border-radius:8px;box-shadow:0 8px 24px rgba(20,35,60,.25);padding:6px;max-height:70vh;overflow:auto}
 #citMenu a{display:block;padding:8px 14px;color:#1f3864;text-decoration:none;font:15px Arial,sans-serif;border-radius:5px}
 #citMenu a:hover,#citMenu a:focus{background:#eef3fb}
@@ -119,11 +117,10 @@
     return h + (cortou ? '<p><button class="mais">Ver o artigo inteiro</button></p>' : '');
   }
   const rotArt = a => { const m = /^(\d+)(.*)$/.exec(a), n = +m[1]; return (n < 10 ? n + 'º' : n.toLocaleString('pt-BR')) + m[2]; };
-  const ancora = a => '#art' + a.toLowerCase().replace('-', '');
   async function conteudo(alvo, inteiro) {
     if (alvo.jur) {
       const j = (await ler('juris'))[alvo.jur], it = new Set(alvo.it);
-      return { tit: j.r, txt: (j.c ? '<p class="av">Cancelada. Ela não vale mais.</p>' : '') + (j.t ? '<p class="tit">' + esc(j.t) + '</p>' : '') + j.x.map(p => { const m = /^([IVX]+)\b\s*[-–.)]/.exec(p); return '<p' + (m && it.has(m[1]) ? ' class="alvo"' : '') + '>' + esc(p) + '</p>'; }).join(''), pe: '' };
+      return { tit: j.r, txt: (j.c ? '<p class="av">Cancelada. Ela não vale mais.</p>' : '') + (j.t ? '<p class="tit">' + esc(j.t) + '</p>' : '') + j.x.map(p => { const m = /^([IVX]+)\b\s*[-–.)]/.exec(p); return '<p' + (m && it.has(m[1]) ? ' class="alvo"' : '') + '>' + esc(p) + '</p>'; }).join('') };
     }
     const d = await ler(alvo.lei), M = META[alvo.lei], chaves = Object.keys(d);
     let arts = [alvo.art], corte = 0;
@@ -133,8 +130,7 @@
     }
     return {
       tit: (alvo.ate ? 'Arts. ' + rotArt(alvo.art) + ' a ' + rotArt(alvo.ate) : 'Art. ' + rotArt(alvo.art)) + ' · ' + M.nome,
-      txt: (alvo.falta ? '<p class="nota">O trecho exato citado não foi achado no texto guardado. Veja o artigo.</p>' : '') + arts.map(a => artigo(rotArt(a), d[a], a === alvo.art ? alvo.subs : [], inteiro || arts.length > 1)).join('') + (corte ? '<p class="nota">Há mais ' + corte + ' artigos neste intervalo. Abra a norma para ver todos.</p>' : '') + (M.parcial ? '<p class="nota">Desta norma, só estão guardados os trechos já cobrados.</p>' : ''),
-      pe: M.url ? '<a href="' + M.url + ancora(alvo.art) + '" target="_blank" rel="noopener">Abrir ' + esc(M.nome) + ' no Planalto ↗</a>' : ''
+      txt: (alvo.falta ? '<p class="nota">O trecho exato citado não foi achado no texto guardado. Veja o artigo.</p>' : '') + arts.map(a => artigo(rotArt(a), d[a], a === alvo.art ? alvo.subs : [], inteiro || arts.length > 1)).join('') + (corte ? '<p class="nota">Há mais ' + corte + ' artigos neste intervalo.</p>' : '') + (M.parcial ? '<p class="nota">Desta norma, só estão guardados os trechos já cobrados.</p>' : '')
     };
   }
 
@@ -151,9 +147,9 @@
   async function abrir(s, x, y) {
     if (atual === s && !pop.hidden) return;
     atual = s; const v = ++vez, rs = [...s.r.getClientRects()]; let c;
-    try { c = await conteudo(s.alvo); } catch (e) { c = { tit: 'Sem conexão', txt: '<p>Não consegui carregar o texto agora. Tente de novo.</p>', pe: '' }; }
+    try { c = await conteudo(s.alvo); } catch (e) { c = { tit: 'Sem conexão', txt: '<p>Não consegui carregar o texto agora. Tente de novo.</p>' }; }
     if (v !== vez) return;
-    pop.innerHTML = '<div class="cab"><b>' + esc(c.tit) + '</b><button data-fecha aria-label="Fechar">✕</button></div><div class="txt">' + c.txt + '</div>' + (c.pe ? '<div class="pe">' + c.pe + '</div>' : '');
+    pop.innerHTML = '<div class="cab"><b>' + esc(c.tit) + '</b><button data-fecha aria-label="Fechar">✕</button></div><div class="txt">' + c.txt + '</div>';
     pop.hidden = false; lugar(x, y, rs);
     const a = pop.querySelector('.alvo'), t = pop.querySelector('.txt'); if (a && a.offsetTop - t.offsetTop + a.offsetHeight > t.clientHeight) t.scrollTop = a.offsetTop - t.offsetTop - 30;
   }
