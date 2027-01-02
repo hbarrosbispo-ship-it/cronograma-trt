@@ -29499,6 +29499,22 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2027-01-02-DT Banco de horas na rescisao",
+   "titulo": "DT Lei 14.457: o saldo negativo do banco de horas só é descontado no pedido de demissão (Art. 9º)",
+   "ops": [
+    {
+     "tipo": "trocar_no",
+     "flex": true,
+     "ancora": {
+      "tag": "h3",
+      "texto": "Tempo parcial, antecipação de férias e banco de horas para quem tem filhos (Lei 14.457/2022, Arts. 8º a 10)"
+     },
+     "confere": "404:1o21hrn",
+     "html": "<ul><li>O <b>tempo parcial</b> pode ser adotado até o <b>2º ano</b> do nascimento, da adoção ou da guarda. Ele vale também para quem tem filho com <b>deficiência</b> (Art. 8º, I, §§ 1º e 3º, da Lei 14.457/2022).</li><li>As <b>férias</b> podem ser antecipadas até o <b>2º ano</b>, <b>mesmo sem período aquisitivo completo</b>. Cada período tem no mínimo <b>5 dias corridos</b> (Art. 10, caput e parágrafo único, da Lei 14.457/2022).</li><li>Na rescisão, o saldo positivo do <b>banco de horas</b> é <b>pago</b>. O saldo negativo só é <b>descontado</b> das verbas quando a demissão é <b>a pedido</b> e as horas não são compensadas durante o aviso prévio (Art. 9º, I e II, da Lei 14.457/2022).</li></ul>"
+    }
+   ]
   }
  ],
  "tudao-dh": [
@@ -49367,6 +49383,3342 @@
      "confere": "397:8sofmy",
      "flex": true,
      "html": "<ul><li>A norma <b>institutiva</b>, ou organizativa, manda <b>organizar</b> órgãos, entidades ou institutos, que a lei vai estruturar. É o caso da criação, da transformação em Estado e da reintegração de Territórios, reguladas em lei complementar (art. 18, § 2º).</li><li>A norma <b>programática</b> traça <b>diretrizes e objetivos</b> para o poder público, sem comando direto e imediato. É o caso de erradicar a pobreza (art. 3º, III), da integração da América Latina (art. 4º, parágrafo único) e da colaboração entre os sistemas de ensino (art. 211).</li></ul>"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-DCO fontes em cada informacao",
+   "titulo": "DCO inteiro: a fonte no fim de cada informação",
+   "ops": [
+    {
+     "tipo": "fontes",
+     "itens": [
+      [
+       "99:1br0mfu",
+       "Doutrina"
+      ],
+      [
+       "67:1ey7xnj",
+       "Doutrina"
+      ],
+      [
+       "151:pmj1gb",
+       "Doutrina"
+      ],
+      [
+       "79:15mipih",
+       "Doutrina"
+      ],
+      [
+       "93:1q0sdwm",
+       "Doutrina"
+      ],
+      [
+       "140:e26ysf",
+       "Doutrina"
+      ],
+      [
+       "41:q1ibc5",
+       "Doutrina"
+      ],
+      [
+       "142:szsjn1",
+       "Doutrina"
+      ],
+      [
+       "47:1rba02r",
+       "Doutrina"
+      ],
+      [
+       "66:16rucju",
+       "Doutrina"
+      ],
+      [
+       "57:1jb7bjo",
+       "Doutrina"
+      ],
+      [
+       "78:1v0ix8s",
+       "Doutrina"
+      ],
+      [
+       "90:np1vog",
+       "Doutrina"
+      ],
+      [
+       "61:1f15ck1",
+       "Doutrina"
+      ],
+      [
+       "99:16elps3",
+       "Doutrina"
+      ],
+      [
+       "88:15u8rtd",
+       "Doutrina"
+      ],
+      [
+       "64:1p8f4ga",
+       "Doutrina"
+      ],
+      [
+       "60:1w0sw1r",
+       "Doutrina"
+      ],
+      [
+       "133:ivovw6",
+       "Doutrina"
+      ],
+      [
+       "88:1k3sulm",
+       "Doutrina"
+      ],
+      [
+       "41:hycdlx",
+       "Doutrina"
+      ],
+      [
+       "68:1ueyzc0",
+       "Doutrina"
+      ],
+      [
+       "90:zwbxds",
+       "Doutrina"
+      ],
+      [
+       "56:vaf0zv",
+       "Doutrina"
+      ],
+      [
+       "33:1ojht6a",
+       "Doutrina"
+      ],
+      [
+       "72:1xftcm8",
+       "Doutrina"
+      ],
+      [
+       "50:17nv6bf",
+       "Doutrina"
+      ],
+      [
+       "89:1o79hc",
+       "Doutrina"
+      ],
+      [
+       "74:1097u4i",
+       "Doutrina"
+      ],
+      [
+       "98:18kax9t",
+       "Doutrina"
+      ],
+      [
+       "196:15uql3o",
+       "Doutrina"
+      ],
+      [
+       "130:1i8hxya",
+       "Doutrina"
+      ],
+      [
+       "202:u036tw",
+       "Doutrina"
+      ],
+      [
+       "48:1jtpwdz",
+       "Doutrina"
+      ],
+      [
+       "71:1pmtp3w",
+       "Doutrina"
+      ],
+      [
+       "90:68iiqq",
+       "Doutrina"
+      ],
+      [
+       "80:h6rua7",
+       "Doutrina"
+      ],
+      [
+       "35:1037k5t",
+       "Doutrina"
+      ],
+      [
+       "81:yxpwx8",
+       "Doutrina"
+      ],
+      [
+       "42:n52a50",
+       "Doutrina"
+      ],
+      [
+       "84:u50tdd",
+       "Doutrina"
+      ],
+      [
+       "83:1ipdtwm",
+       "Doutrina"
+      ],
+      [
+       "65:uf73jg",
+       "Doutrina"
+      ],
+      [
+       "156:9de3c2",
+       "Doutrina"
+      ],
+      [
+       "80:1wdjek5",
+       "Doutrina"
+      ],
+      [
+       "49:8s3tbo",
+       "Doutrina"
+      ],
+      [
+       "77:15pgnr7",
+       "Doutrina"
+      ],
+      [
+       "138:16q7fqw",
+       "Art. 9º, caput e § 1º, da CF"
+      ],
+      [
+       "121:ohvp1x",
+       "Art. 37, VII, da CF"
+      ],
+      [
+       "204:1ryt034",
+       "Art. 18, § 2º, da CF",
+       1
+      ],
+      [
+       "215:rq00op",
+       "Doutrina"
+      ],
+      [
+       "10:vkfhfa",
+       "Art. 1º, I, da CF"
+      ],
+      [
+       "10:164s0lk",
+       "Art. 1º, II, da CF"
+      ],
+      [
+       "24:qb9j8b",
+       "Art. 1º, III, da CF"
+      ],
+      [
+       "43:v80xp6",
+       "Art. 1º, IV, da CF"
+      ],
+      [
+       "19:7not5t",
+       "Art. 1º, V, da CF"
+      ],
+      [
+       "85:1k5cxo",
+       "Art. 2º da CF"
+      ],
+      [
+       "43:15a94vl",
+       "Art. 3º, I, da CF"
+      ],
+      [
+       "33:4rlyvw",
+       "Art. 3º, II, da CF"
+      ],
+      [
+       "74:g8xsfb",
+       "Art. 3º, III, da CF"
+      ],
+      [
+       "52:1crv8uq",
+       "Art. 3º, IV, da CF"
+      ],
+      [
+       "101:1a8fau8",
+       "Art. 4º, I, III, IV e V, da CF"
+      ],
+      [
+       "50:1xn92cb",
+       "Art. 4º, VI e VII, da CF"
+      ],
+      [
+       "127:15zkqfj",
+       "Art. 4º, II, IX e X, da CF"
+      ],
+      [
+       "49:nynpqx",
+       "Art. 4º, VIII, da CF"
+      ],
+      [
+       "86:1j9o1l6",
+       "Art. 4º, parágrafo único, da CF"
+      ],
+      [
+       "133:111ndwz",
+       "Art. 5º, VII, da CF"
+      ],
+      [
+       "115:6wgmn6",
+       "Art. 5º, VIII, da CF"
+      ],
+      [
+       "126:rssn1q",
+       "Art. 5º, VIII, da CF"
+      ],
+      [
+       "83:1yk46zd",
+       "Art. 5º, X, da CF"
+      ],
+      [
+       "69:tj8umw",
+       "Art. 5º, XI, da CF"
+      ],
+      [
+       "39:1j8osjy",
+       "Art. 5º, XI, da CF"
+      ],
+      [
+       "101:1ibpwea",
+       "Art. 5º, XIII, da CF"
+      ],
+      [
+       "99:1nelvyl",
+       "Art. 5º, XVI, da CF"
+      ],
+      [
+       "95:12odm8f",
+       "Art. 5º, XVI, da CF"
+      ],
+      [
+       "64:6aft7a",
+       "Art. 5º, XVII, da CF"
+      ],
+      [
+       "87:p38t6x",
+       "Art. 5º, XVIII, da CF"
+      ],
+      [
+       "65:1u80av6",
+       "Art. 5º, XIX, da CF"
+      ],
+      [
+       "75:1yeyp9w",
+       "Art. 5º, XIX, da CF"
+      ],
+      [
+       "81:o204r9",
+       "Art. 5º, XXI, da CF"
+      ],
+      [
+       "84:wdi3hk",
+       "Art. 5º, XXIV, da CF"
+      ],
+      [
+       "105:1viu3hh",
+       "Art. 5º, XXV, da CF"
+      ],
+      [
+       "101:eq8r29",
+       "Art. 5º, XXVI, da CF"
+      ],
+      [
+       "59:1jfd8fq",
+       "Art. 5º, XXIX, da CF"
+      ],
+      [
+       "166:1tt7q89",
+       "Art. 5º, XXXI, da CF"
+      ],
+      [
+       "96:p7upx8",
+       "Art. 5º, XXXVII, da CF"
+      ],
+      [
+       "19:169ykl6",
+       "Art. 5º, XXXVIII, \"a\", da CF"
+      ],
+      [
+       "19:4efoaq",
+       "Art. 5º, XXXVIII, \"b\", da CF"
+      ],
+      [
+       "24:aug8yp",
+       "Art. 5º, XXXVIII, \"c\", da CF"
+      ],
+      [
+       "49:4z4c2g",
+       "Art. 5º, XXXVIII, \"d\", da CF"
+      ],
+      [
+       "60:1udeame",
+       "Art. 5º, XLII, da CF"
+      ],
+      [
+       "95:naq21q",
+       "Art. 5º, XLIII, da CF"
+      ],
+      [
+       "85:1pk0mq8",
+       "Art. 5º, XLIII, da CF"
+      ],
+      [
+       "138:fgf93d",
+       "Art. 5º, XLV, da CF"
+      ],
+      [
+       "47:110mhiz",
+       "Art. 5º, XLVII, \"a\", da CF"
+      ],
+      [
+       "33:1let6bo",
+       "Art. 5º, LI, da CF"
+      ],
+      [
+       "96:88lg3i",
+       "Art. 5º, LI, da CF"
+      ],
+      [
+       "99:1grnt91",
+       "Art. 5º, LI, da CF"
+      ],
+      [
+       "61:1tv6t6x",
+       "Art. 5º, LII, da CF"
+      ],
+      [
+       "74:ibzjce",
+       "Art. 5º, LV, da CF"
+      ],
+      [
+       "50:5khd",
+       "Art. 5º, LXVII, da CF"
+      ],
+      [
+       "68:1d6cdvy",
+       "Art. 5º, XXXIV, da CF"
+      ],
+      [
+       "98:14falh4",
+       "Art. 5º, LXIX, da CF"
+      ],
+      [
+       "96:7f87el",
+       "Art. 5º, LXIX, da CF"
+      ],
+      [
+       "52:qftot7",
+       "Art. 5º, LXX, \"a\", da CF"
+      ],
+      [
+       "51:4wlrot",
+       "Art. 5º, LXX, \"b\", da CF"
+      ],
+      [
+       "64:1kv5vr",
+       "Art. 5º, LXX, \"b\", da CF"
+      ],
+      [
+       "60:1dj4enh",
+       "Art. 5º, LXX, da CF"
+      ],
+      [
+       "106:167h20f",
+       "Art. 5º, XXXIV, \"b\", e LXIX, da CF"
+      ],
+      [
+       "65:1ckxlv1",
+       "Art. 5º, LXXII, \"a\", da CF"
+      ],
+      [
+       "101:73eerz",
+       "Art. 5º, XXXIII e LXIX, da CF"
+      ],
+      [
+       "90:1awkdx3",
+       "Art. 5º, LXXII, da CF"
+      ],
+      [
+       "58:1johcv0",
+       "HD 90 AgR do STF"
+      ],
+      [
+       "106:1jpcn3n",
+       "Art. 5º, LXXI, da CF"
+      ],
+      [
+       "95:1irtteo",
+       "Art. 102, I, \"d\", da CF"
+      ],
+      [
+       "71:1fvlm4i",
+       "Art. 105, I, \"b\", da CF"
+      ],
+      [
+       "33:srvwlg",
+       "Art. 5º, LXXIII, da CF"
+      ],
+      [
+       "71:1uilmp3",
+       "Art. 5º, LXXIII, da CF"
+      ],
+      [
+       "108:cl0kkp",
+       "Art. 5º, LXXIII, da CF"
+      ],
+      [
+       "64:1xljck5",
+       "Art. 5º, LXXIII, da CF"
+      ],
+      [
+       "76:5zd3ab",
+       "Art. 5º, LXXVIII, da CF"
+      ],
+      [
+       "71:5ipi2f",
+       "Art. 5º, LXXIX, da CF"
+      ],
+      [
+       "29:12dtk8b",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "21:1jdjxzg",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "43:1yq4wbu",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "58:120w2zy",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "28:dl4oxx",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "18:dfmxq7",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "14:zil2yy",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "13:1wd7j7n",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "15:e3bd9h",
+       "Art. 6º, caput, da CF"
+      ],
+      [
+       "81:hz6ozg",
+       "Art. 6º, parágrafo único, da CF"
+      ],
+      [
+       "73:1y5t8kf",
+       "Art. 6º, parágrafo único, da CF"
+      ],
+      [
+       "80:gtybjt",
+       "Art. 6º, parágrafo único, da CF"
+      ],
+      [
+       "52:1hm9ehu",
+       "Art. 7º, II, da CF"
+      ],
+      [
+       "41:1i1b42s",
+       "Art. 7º, III, da CF"
+      ],
+      [
+       "61:up4yj1",
+       "Art. 7º, XXI, da CF"
+      ],
+      [
+       "127:56ijbr",
+       "Art. 7º, IV, da CF"
+      ],
+      [
+       "60:8x80vt",
+       "Art. 7º, V, da CF"
+      ],
+      [
+       "65:5f8kkf",
+       "Art. 7º, VIII, da CF"
+      ],
+      [
+       "48:u6a9o5",
+       "Art. 7º, IX, da CF"
+      ],
+      [
+       "122:j7pp11",
+       "Art. 7º, XI, da CF"
+      ],
+      [
+       "61:kp8fol",
+       "Art. 7º, XII, da CF"
+      ],
+      [
+       "44:byrid0",
+       "Art. 7º, XIII, da CF"
+      ],
+      [
+       "78:vuqo30",
+       "Art. 7º, XIV, da CF"
+      ],
+      [
+       "41:1rj0za3",
+       "Art. 7º, XVI, da CF"
+      ],
+      [
+       "70:10u1xff",
+       "Art. 7º, XV, da CF"
+      ],
+      [
+       "62:1gni8my",
+       "Art. 7º, XVII, da CF"
+      ],
+      [
+       "29:1990qnu",
+       "Art. 7º, XVIII, da CF"
+      ],
+      [
+       "99:1pf9c6e",
+       "Art. 7º, § 2º, da CF"
+      ],
+      [
+       "60:1ao4mtt",
+       "Art. 7º, § 3º, da CF"
+      ],
+      [
+       "208:mdps3q",
+       "Art. 8º, caput e § 1º, da EC 141/2026",
+       1
+      ],
+      [
+       "35:ld4uoh",
+       "Art. 10, I, da EC 141/2026"
+      ],
+      [
+       "67:838vor",
+       "Art. 6º, I e II, da EC 141/2026"
+      ],
+      [
+       "69:1muhyiw",
+       "Art. 7º da EC 141/2026"
+      ],
+      [
+       "63:1oxxazl",
+       "Art. 2º da EC 141/2026"
+      ],
+      [
+       "79:1tr18m",
+       "Art. 3º da EC 141/2026"
+      ],
+      [
+       "90:3u8t0t",
+       "Art. 9º, caput, da EC 141/2026"
+      ],
+      [
+       "70:1ngk3x8",
+       "Art. 7º, XXII, da CF"
+      ],
+      [
+       "75:vh2fmm",
+       "Art. 7º, XXIII, da CF"
+      ],
+      [
+       "105:e1u1uq",
+       "Art. 7º, XXVIII, da CF"
+      ],
+      [
+       "70:1vt923b",
+       "Art. 7º, XXV, da CF"
+      ],
+      [
+       "96:7dv33f",
+       "Art. 7º, XXIX, da CF"
+      ],
+      [
+       "46:fpgimq",
+       "Art. 7º, XXIX, da CF"
+      ],
+      [
+       "125:kpt3oz",
+       "Art. 7º, XXXIV, da CF"
+      ],
+      [
+       "62:8b4c3u",
+       "Art. 7º, XXXIII, da CF"
+      ],
+      [
+       "66:omtf15",
+       "Art. 7º, XXXIII, da CF"
+      ],
+      [
+       "61:1e9abhm",
+       "Art. 7º, XX, da CF"
+      ],
+      [
+       "53:95kwk7",
+       "Art. 7º, § 1º, da CF"
+      ],
+      [
+       "5:1lz8z2",
+       "Art. 7º, § 1º, da CF"
+      ],
+      [
+       "33:180focj",
+       "Art. 7º, § 1º, da CF"
+      ],
+      [
+       "39:hyevvd",
+       "Art. 7º, § 1º, da CF"
+      ],
+      [
+       "48:1xxo30y",
+       "Art. 7º, § 1º, da CF"
+      ],
+      [
+       "52:1db8vdh",
+       "Art. 7º, § 1º, da CF"
+      ],
+      [
+       "95:o0aulo",
+       "Art. 8º, I, da CF"
+      ],
+      [
+       "63:1gkynq6",
+       "Art. 8º, I, da CF"
+      ],
+      [
+       "120:smlr2m",
+       "Art. 8º, II, da CF"
+      ],
+      [
+       "62:ibojah",
+       "Doutrina"
+      ],
+      [
+       "97:1xwd304",
+       "Art. 8º, III, da CF"
+      ],
+      [
+       "57:1uu5x9x",
+       "Art. 8º, VI, da CF"
+      ],
+      [
+       "58:x4wtjs",
+       "Art. 8º, V, da CF"
+      ],
+      [
+       "38:viwvcv",
+       "Art. 8º, VII, da CF"
+      ],
+      [
+       "162:ir58u4",
+       "Art. 8º, VIII, da CF"
+      ],
+      [
+       "51:1wgzdt",
+       "Art. 5º, XXI, da CF"
+      ],
+      [
+       "69:3kfvhz",
+       "Art. 8º, III, da CF"
+      ],
+      [
+       "74:1o5xkuo",
+       "Art. 11 da CF"
+      ],
+      [
+       "72:l2mqsr",
+       "Art. 11 da CF"
+      ],
+      [
+       "101:19884s4",
+       "Art. 12, I, \"a\", da CF"
+      ],
+      [
+       "64:1le7wm7",
+       "Art. 12, I, \"b\", da CF"
+      ],
+      [
+       "100:dtbhay",
+       "Art. 12, I, \"c\", da CF"
+      ],
+      [
+       "123:1niqwna",
+       "Art. 12, I, \"c\", da CF"
+      ],
+      [
+       "82:1j3jm21",
+       "Tema 1.253 RG do STF",
+       1
+      ],
+      [
+       "62:1c8ty3g",
+       "Art. 12, II, \"a\", da CF"
+      ],
+      [
+       "100:ednfcr",
+       "Art. 12, II, \"b\", da CF"
+      ],
+      [
+       "39:1dgdwzu",
+       "Art. 12, § 3º, da CF"
+      ],
+      [
+       "14:cv7hgp",
+       "Art. 12, § 3º, IV, da CF"
+      ],
+      [
+       "81:sj5x1s",
+       "Art. 12, § 3º, I a III, da CF"
+      ],
+      [
+       "20:zp7ux6",
+       "Art. 12, § 3º, V, da CF"
+      ],
+      [
+       "24:niu3ss",
+       "Art. 12, § 3º, VI, da CF"
+      ],
+      [
+       "17:1761gxa",
+       "Art. 12, § 3º, VII, da CF"
+      ],
+      [
+       "171:1ndn83p",
+       "Art. 12, § 4º, I, da CF"
+      ],
+      [
+       "114:1ux523b",
+       "Art. 12, § 4º, II, da CF"
+      ],
+      [
+       "55:182nkd9",
+       "Art. 12, § 4º, da CF"
+      ],
+      [
+       "76:5p6yxt",
+       "Art. 12, § 5º, da CF"
+      ],
+      [
+       "89:upw795",
+       "Art. 14, caput, da CF"
+      ],
+      [
+       "58:f4ihfx",
+       "Art. 14, I a III, da CF"
+      ],
+      [
+       "55:cnfauo",
+       "Art. 14, § 1º, I, da CF"
+      ],
+      [
+       "99:n0l971",
+       "Art. 14, § 1º, II, da CF"
+      ],
+      [
+       "90:7ep84h",
+       "Art. 14, § 2º, da CF"
+      ],
+      [
+       "69:xkdkn4",
+       "Art. 14, § 3º, I e II, da CF"
+      ],
+      [
+       "24:1o7bshx",
+       "Art. 14, § 3º, III, da CF"
+      ],
+      [
+       "54:11t4lpo",
+       "Art. 14, § 3º, IV, da CF"
+      ],
+      [
+       "22:y2rmau",
+       "Art. 14, § 3º, V, da CF"
+      ],
+      [
+       "23:6zzj3j",
+       "Art. 14, § 3º, VI, da CF"
+      ],
+      [
+       "53:4b8e0d",
+       "Art. 14, § 3º, VI, \"a\", da CF"
+      ],
+      [
+       "34:1em6nz1",
+       "Art. 14, § 3º, VI, \"b\", da CF"
+      ],
+      [
+       "50:38xudy",
+       "Art. 14, § 3º, VI, \"c\", da CF"
+      ],
+      [
+       "16:367vb8",
+       "Art. 14, § 3º, VI, \"d\", da CF"
+      ],
+      [
+       "84:hz54gs",
+       "Art. 14, § 4º, da CF"
+      ],
+      [
+       "74:1oiowx5",
+       "Art. 14, § 5º, da CF"
+      ],
+      [
+       "79:6zmq8e",
+       "Art. 14, § 6º, da CF"
+      ],
+      [
+       "96:1jefux5",
+       "Art. 14, § 7º, da CF"
+      ],
+      [
+       "51:9ax3zd",
+       "Art. 14, § 7º, da CF"
+      ],
+      [
+       "59:1rke32b",
+       "Tema 678 RG do STF"
+      ],
+      [
+       "78:11b9rkg",
+       "Art. 14, § 8º, I, da CF"
+      ],
+      [
+       "118:13nrkg0",
+       "Art. 14, § 8º, II, da CF"
+      ],
+      [
+       "69:9yliwf",
+       "Art. 14, § 10, da CF"
+      ],
+      [
+       "62:hth1xr",
+       "Art. 14, § 10, da CF"
+      ],
+      [
+       "33:11ciimt",
+       "Art. 14, § 11, da CF"
+      ],
+      [
+       "52:sgoxp9",
+       "Art. 14, § 11, da CF"
+      ],
+      [
+       "66:q1o8c2",
+       "Art. 14, § 12, da CF"
+      ],
+      [
+       "35:zsfhgw",
+       "Art. 14, § 12, da CF"
+      ],
+      [
+       "67:1nfxruw",
+       "Art. 14, § 12, da CF"
+      ],
+      [
+       "97:ok2qp3",
+       "Art. 14, § 13, da CF"
+      ],
+      [
+       "78:ij7jdv",
+       "Art. 15, caput, da CF"
+      ],
+      [
+       "58:yz80yy",
+       "Art. 15, I, da CF"
+      ],
+      [
+       "26:1tbjwv4",
+       "Art. 15, II, da CF"
+      ],
+      [
+       "67:1ma44gn",
+       "Art. 15, III, da CF"
+      ],
+      [
+       "59:1gw7kf",
+       "Art. 15, III-A, da CF; EC 142/2026",
+       1
+      ],
+      [
+       "61:19p55h0",
+       "Art. 15, IV, da CF"
+      ],
+      [
+       "26:1q8vk52",
+       "Art. 15, V, da CF"
+      ],
+      [
+       "62:1r0g6f5",
+       "Art. 16 da CF"
+      ],
+      [
+       "71:30q06q",
+       "Art. 16 da CF"
+      ],
+      [
+       "57:165ck2j",
+       "Art. 17, caput, da CF"
+      ],
+      [
+       "104:1ib9drd",
+       "Art. 17, caput, da CF"
+      ],
+      [
+       "83:s7kakt",
+       "Art. 17, II, da CF"
+      ],
+      [
+       "103:1am4dpu",
+       "Art. 17, § 6º, da CF"
+      ],
+      [
+       "86:1kppcfx",
+       "Art. 17, § 7º, da CF"
+      ],
+      [
+       "60:48s0hg",
+       "Art. 17, § 8º, da CF"
+      ],
+      [
+       "89:1dnnc6r",
+       "Arts. 22 e 24 da CF"
+      ],
+      [
+       "102:hdpdb1",
+       "Arts. 21 e 23 da CF"
+      ],
+      [
+       "115:1c88pqh",
+       "Art. 21 da CF"
+      ],
+      [
+       "128:r06rbj",
+       "Art. 23 da CF"
+      ],
+      [
+       "106:1fhttga",
+       "Art. 22, caput e parágrafo único, da CF"
+      ],
+      [
+       "92:1gxqfuk",
+       "Art. 24, caput, da CF"
+      ],
+      [
+       "34:1ornvoo",
+       "Art. 23, caput, da CF"
+      ],
+      [
+       "43:fwxvif",
+       "Art. 24, caput, da CF"
+      ],
+      [
+       "97:1jhg0ju",
+       "Art. 21, V, da CF",
+       1
+      ],
+      [
+       "93:d579oi",
+       "Art. 23, VIII, da CF",
+       1
+      ],
+      [
+       "122:1tc48tp",
+       "Art. 21, XI e XII, da CF",
+       1
+      ],
+      [
+       "70:1mfn650",
+       "Art. 30, V, da CF",
+       1
+      ],
+      [
+       "79:1r85kp6",
+       "Art. 25, § 2º, da CF",
+       1
+      ],
+      [
+       "112:b1o4fx",
+       "Art. 21, I e II, da CF",
+       1
+      ],
+      [
+       "60:1p7uzeb",
+       "Art. 21, VI, da CF",
+       1
+      ],
+      [
+       "46:1fmmmwt",
+       "Art. 21, X, da CF",
+       1
+      ],
+      [
+       "90:7mroju",
+       "Art. 21, XIII, da CF",
+       1
+      ],
+      [
+       "76:1o9xpzp",
+       "Art. 21, XVI, da CF",
+       1
+      ],
+      [
+       "51:7ifj3p",
+       "Art. 21, XXIV, da CF",
+       1
+      ],
+      [
+       "107:o339sx",
+       "Art. 21, XVIII, da CF",
+       1
+      ],
+      [
+       "105:9x74zz",
+       "Art. 21, XX, da CF",
+       1
+      ],
+      [
+       "85:1307g8y",
+       "Art. 21, XXIII, \"a\", da CF",
+       1
+      ],
+      [
+       "61:111d823",
+       "Art. 21, XXIII, \"d\", da CF",
+       1
+      ],
+      [
+       "5:1kd6gj",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "7:1hocf8j",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "5:1rfs3o",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "11:itnznm",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "9:16plrzz",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "9:1t3a6mv",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "8:kzov0x",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "8:10lk434",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "42:1b4sgk5",
+       "Art. 22, II, da CF"
+      ],
+      [
+       "10:6zdcb5",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "8:42795u",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "93:1oz71as",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "110:u70n5l",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "128:14377qw",
+       "Art. 24, I e II, da CF"
+      ],
+      [
+       "53:1oy50mc",
+       "Art. 22, XXIII, da CF",
+       1
+      ],
+      [
+       "58:iqymsh",
+       "Art. 22, VI, da CF",
+       1
+      ],
+      [
+       "66:1qx8c1g",
+       "Art. 22, XI, da CF"
+      ],
+      [
+       "69:vlkz85",
+       "Art. 22, XIII e XIV, da CF",
+       1
+      ],
+      [
+       "34:gpa2du",
+       "Art. 22, XX, da CF",
+       1
+      ],
+      [
+       "105:1wksdpl",
+       "Art. 22, XXI, da CF",
+       1
+      ],
+      [
+       "26:1d2qlqo",
+       "Art. 22, XXIX, da CF",
+       1
+      ],
+      [
+       "40:64dye5",
+       "Art. 22, XXX, da CF",
+       1
+      ],
+      [
+       "154:nukj1c",
+       "Art. 22, parágrafo único, da CF"
+      ],
+      [
+       "204:6k952a",
+       "Art. 22, I e XXI, da CF"
+      ],
+      [
+       "129:12bpi72",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "96:7cmyr0",
+       "Art. 23, caput, da CF"
+      ],
+      [
+       "42:1ehoqh9",
+       "Art. 23 da CF"
+      ],
+      [
+       "97:19od9q3",
+       "Art. 23, I, da CF",
+       1
+      ],
+      [
+       "83:1po1dcl",
+       "Art. 23, II, da CF",
+       1
+      ],
+      [
+       "127:ak6mrc",
+       "Art. 23, III, da CF",
+       1
+      ],
+      [
+       "90:1yh37zh",
+       "Art. 23, V, da CF",
+       1
+      ],
+      [
+       "40:1iqc8ve",
+       "Art. 23, VII, da CF",
+       1
+      ],
+      [
+       "69:1956zuw",
+       "Art. 23, VIII, da CF",
+       1
+      ],
+      [
+       "55:17m3g6o",
+       "Art. 23, X, da CF",
+       1
+      ],
+      [
+       "69:10qv5w1",
+       "Art. 23, XII, da CF",
+       1
+      ],
+      [
+       "13:9ubqei",
+       "Art. 24, I, da CF"
+      ],
+      [
+       "11:sypw2l",
+       "Art. 24, I, da CF"
+      ],
+      [
+       "10:158ypn0",
+       "Art. 24, I, da CF"
+      ],
+      [
+       "9:ps6hp6",
+       "Art. 24, I, da CF"
+      ],
+      [
+       "10:r1ipl9",
+       "Art. 24, I, da CF"
+      ],
+      [
+       "9:1bwycxc",
+       "Art. 24, II, da CF"
+      ],
+      [
+       "52:gyj9qj",
+       "Art. 24, III e IV, da CF",
+       1
+      ],
+      [
+       "20:oey613",
+       "Art. 24, V, da CF",
+       1
+      ],
+      [
+       "67:w96pfg",
+       "Art. 24, VII, da CF",
+       1
+      ],
+      [
+       "121:kr18mi",
+       "Art. 24, VIII, da CF",
+       1
+      ],
+      [
+       "90:bwtvaw",
+       "Art. 24, IX, da CF",
+       1
+      ],
+      [
+       "64:1w7482v",
+       "Art. 24, X e XI, da CF",
+       1
+      ],
+      [
+       "67:37y4de",
+       "Art. 24, XII, da CF",
+       1
+      ],
+      [
+       "55:191qwhb",
+       "Art. 24, XIV, da CF",
+       1
+      ],
+      [
+       "32:1o47cba",
+       "Arts. 22, I, e 24, I, da CF"
+      ],
+      [
+       "73:mz8mel",
+       "Arts. 22, I, e 24, X e XI, da CF"
+      ],
+      [
+       "52:1q2ycim",
+       "Arts. 22, I e XXIX, e 24, III, da CF"
+      ],
+      [
+       "56:ned9l4",
+       "Arts. 22, XXIII, e 24, XII, da CF"
+      ],
+      [
+       "56:1h52itp",
+       "Arts. 22, IV, e 24, IX, da CF"
+      ],
+      [
+       "61:6i10u7",
+       "Arts. 22, XXI, e 24, XVI, da CF"
+      ],
+      [
+       "35:18px2gx",
+       "Arts. 22, XX, e 24, V, da CF"
+      ],
+      [
+       "87:wmdraq",
+       "Art. 24, caput, da CF"
+      ],
+      [
+       "31:abqho0",
+       "Art. 24, § 1º, da CF",
+       1
+      ],
+      [
+       "101:17su9b7",
+       "Art. 24, § 2º, da CF",
+       1
+      ],
+      [
+       "106:1bspnoq",
+       "Art. 24, § 3º, da CF",
+       1
+      ],
+      [
+       "145:xr1ui0",
+       "Art. 24, § 4º, da CF"
+      ],
+      [
+       "67:lm39hz",
+       "Art. 22, I, da CF"
+      ],
+      [
+       "103:zk9gb8",
+       "Art. 34, IV, da CF"
+      ],
+      [
+       "96:a1yvxa",
+       "Art. 36, I, da CF"
+      ],
+      [
+       "67:ztlhln",
+       "Art. 36, I, da CF"
+      ],
+      [
+       "68:glocdh",
+       "Art. 37, III, da CF"
+      ],
+      [
+       "136:10jotsn",
+       "S. 683 do STF"
+      ],
+      [
+       "62:1k86wa9",
+       "Art. 37, V, da CF"
+      ],
+      [
+       "122:1p3g6ro",
+       "Art. 37, V, da CF"
+      ],
+      [
+       "65:1o5bt5",
+       "Art. 37, V, da CF"
+      ],
+      [
+       "69:q7kl7d",
+       "Tema 1.010 RG do STF"
+      ],
+      [
+       "62:xg0h80",
+       "Tema 1.010 RG do STF"
+      ],
+      [
+       "69:3wh6ti",
+       "Tema 1.010 RG do STF"
+      ],
+      [
+       "58:tddghx",
+       "Tema 1.010 RG do STF"
+      ],
+      [
+       "84:bdf68u",
+       "Art. 37, VI, da CF"
+      ],
+      [
+       "109:zvsdbm",
+       "Art. 37, XIV, da CF"
+      ],
+      [
+       "43:qstv7k",
+       "Art. 37, XVI, da CF"
+      ],
+      [
+       "130:1e3c31",
+       "Art. 37, XVII, da CF"
+      ],
+      [
+       "22:9fn87g",
+       "Art. 37, XVI, \"a\", da CF"
+      ],
+      [
+       "57:1tenh9e",
+       "Art. 37, XVI, \"b\", da CF; EC 138/2025",
+       1
+      ],
+      [
+       "81:15ijl09",
+       "Art. 37, XVI, \"c\", da CF"
+      ],
+      [
+       "95:1bnpuf0",
+       "Art. 37, § 10, da CF"
+      ],
+      [
+       "73:1drf72w",
+       "Art. 37, § 10, da CF"
+      ],
+      [
+       "30:12xe0dq",
+       "Art. 37, § 4º, da CF"
+      ],
+      [
+       "21:25auxr",
+       "Art. 37, § 4º, da CF"
+      ],
+      [
+       "25:ooczs3",
+       "Art. 37, § 4º, da CF"
+      ],
+      [
+       "22:19qv27p",
+       "Art. 37, § 4º, da CF"
+      ],
+      [
+       "78:1u7lv26",
+       "Art. 37, § 4º, da CF"
+      ],
+      [
+       "104:hcnqxh",
+       "Art. 37, XIX, da CF"
+      ],
+      [
+       "81:1lx763y",
+       "ADPF 486 do STF"
+      ],
+      [
+       "111:1jhdab3",
+       "ADPF 486 do STF"
+      ],
+      [
+       "84:1je0393",
+       "Art. 38, I, da CF"
+      ],
+      [
+       "84:tpcsnx",
+       "Art. 38, II, da CF"
+      ],
+      [
+       "110:1maua90",
+       "Art. 38, III, da CF"
+      ],
+      [
+       "75:1u6ajb8",
+       "Art. 38, III, da CF"
+      ],
+      [
+       "72:uoqn5u",
+       "Art. 38, IV, da CF"
+      ],
+      [
+       "76:17znxyd",
+       "Art. 38, V, da CF"
+      ],
+      [
+       "71:1scda86",
+       "Art. 39, § 1º, I, da CF"
+      ],
+      [
+       "29:1a8jduv",
+       "Art. 39, § 1º, II, da CF"
+      ],
+      [
+       "26:1ax6lxe",
+       "Art. 39, § 1º, III, da CF"
+      ],
+      [
+       "22:1200op3",
+       "Art. 39, § 1º, da CF"
+      ],
+      [
+       "16:14yuj86",
+       "Art. 39, § 1º, da CF"
+      ],
+      [
+       "24:ezk7mz",
+       "Art. 39, § 1º, da CF"
+      ],
+      [
+       "81:1o5yu0f",
+       "Art. 39, § 7º, da CF"
+      ],
+      [
+       "155:ewa2qw",
+       "Art. 39, § 7º, da CF"
+      ],
+      [
+       "127:bw55xe",
+       "Art. 39, § 9º, da CF"
+      ],
+      [
+       "24:960avp",
+       "Art. 40, § 1º, III, da CF; Art. 201, § 7º, I, da CF"
+      ],
+      [
+       "24:10n92x0",
+       "Art. 40, § 5º, da CF; Art. 201, § 8º, da CF"
+      ],
+      [
+       "25:1l5yxic",
+       "Art. 201, § 7º, II, da CF"
+      ],
+      [
+       "78:21xq4d",
+       "Art. 40, § 1º, II, da CF"
+      ],
+      [
+       "115:1svpl5m",
+       "Art. 40, § 1º, III, da CF"
+      ],
+      [
+       "76:mhnol2",
+       "Art. 40, § 1º, II, da CF"
+      ],
+      [
+       "79:amz57t",
+       "Art. 40, § 5º, da CF"
+      ],
+      [
+       "93:1l8cpar",
+       "Art. 40, § 1º, III, da CF"
+      ],
+      [
+       "85:1b237g",
+       "Art. 40, § 1º, I, da CF"
+      ],
+      [
+       "60:1fcxztp",
+       "Art. 40, § 1º, I, da CF"
+      ],
+      [
+       "132:1ewryx0",
+       "Art. 40, § 1º, I, da CF"
+      ],
+      [
+       "58:dbodxf",
+       "Art. 40, § 4º-A, da CF"
+      ],
+      [
+       "50:1kgcrsj",
+       "Art. 40, § 4º-B, da CF"
+      ],
+      [
+       "127:1w56tsi",
+       "Art. 40, § 4º-C, da CF"
+      ],
+      [
+       "96:1wqhanh",
+       "Art. 40, § 19, da CF"
+      ],
+      [
+       "70:17p3946",
+       "Art. 40, § 19, da CF"
+      ],
+      [
+       "66:kfbfoz",
+       "Art. 40, § 19, da CF"
+      ],
+      [
+       "32:gtyfd2",
+       "Art. 40, § 19, da CF"
+      ],
+      [
+       "93:eku39d",
+       "Art. 41, caput, da CF"
+      ],
+      [
+       "39:5ha9ta",
+       "Art. 41, § 1º, I, da CF"
+      ],
+      [
+       "47:1n0iaz3",
+       "Art. 41, § 1º, II, da CF"
+      ],
+      [
+       "80:j6c49f",
+       "Art. 41, § 1º, III, da CF"
+      ],
+      [
+       "49:an9iiw",
+       "Art. 41, § 2º, da CF"
+      ],
+      [
+       "98:1yxgyvu",
+       "Art. 41, § 2º, da CF"
+      ],
+      [
+       "85:18wuqdq",
+       "Art. 41, § 2º, da CF"
+      ],
+      [
+       "90:gpyxvy",
+       "Art. 41, § 3º, da CF"
+      ],
+      [
+       "62:n53xhd",
+       "Art. 41, § 3º, da CF"
+      ],
+      [
+       "57:bv900u",
+       "Art. 41, § 3º, da CF"
+      ],
+      [
+       "60:13ddze",
+       "Art. 48, caput, da CF"
+      ],
+      [
+       "49:v01lun",
+       "Art. 48, caput, da CF"
+      ],
+      [
+       "51:1h1zrwq",
+       "Art. 48, I, da CF"
+      ],
+      [
+       "45:194nubl",
+       "Art. 48, III, da CF"
+      ],
+      [
+       "61:8iyzg0",
+       "Art. 48, V, da CF"
+      ],
+      [
+       "19:1tykqss",
+       "Art. 48, VIII, da CF"
+      ],
+      [
+       "99:1smdc7v",
+       "Art. 48, IX, da CF"
+      ],
+      [
+       "86:f4bf32",
+       "Doutrina"
+      ],
+      [
+       "131:fwiwms",
+       "Art. 49, X, da CF",
+       1
+      ],
+      [
+       "97:q7mt82",
+       "Art. 49, XIII, da CF; Art. 73, § 2º, da CF"
+      ],
+      [
+       "56:1n3krnf",
+       "Art. 49, XV, da CF",
+       1
+      ],
+      [
+       "103:19czcpt",
+       "Art. 49, IX, da CF; Art. 71, I, da CF"
+      ],
+      [
+       "81:1nf7abx",
+       "Doutrina"
+      ],
+      [
+       "75:kanfmu",
+       "Doutrina"
+      ],
+      [
+       "113:1tpml4f",
+       "Art. 51, I, da CF"
+      ],
+      [
+       "103:1diyg7c",
+       "Art. 86, caput, da CF"
+      ],
+      [
+       "63:1px6ljl",
+       "Art. 51, II, da CF"
+      ],
+      [
+       "96:1k8260k",
+       "Art. 52, IV, da CF"
+      ],
+      [
+       "113:1bfbry3",
+       "Art. 52, XI, da CF"
+      ],
+      [
+       "70:1hk6z60",
+       "Art. 52, XV, da CF"
+      ],
+      [
+       "40:kry637",
+       "Art. 60, I, da CF"
+      ],
+      [
+       "23:16c39ay",
+       "Art. 60, II, da CF"
+      ],
+      [
+       "79:ocr420",
+       "Art. 60, III, da CF"
+      ],
+      [
+       "83:vpeahw",
+       "Art. 60, § 2º, da CF"
+      ],
+      [
+       "65:rouuj0",
+       "Art. 60, § 3º, da CF"
+      ],
+      [
+       "131:lfjqkc",
+       "Art. 60, § 1º, da CF"
+      ],
+      [
+       "78:c84ld7",
+       "Art. 60, § 5º, da CF"
+      ],
+      [
+       "25:kb6tp8",
+       "Art. 60, § 4º, I, da CF"
+      ],
+      [
+       "75:1rw9az9",
+       "Art. 60, § 4º, II, da CF"
+      ],
+      [
+       "21:1o0b92w",
+       "Art. 60, § 4º, III, da CF"
+      ],
+      [
+       "49:13lmpsr",
+       "Art. 60, § 4º, IV, da CF"
+      ],
+      [
+       "55:5jo5gr",
+       "Art. 61, caput, da CF"
+      ],
+      [
+       "23:16c39ay",
+       "Art. 61, caput, da CF"
+      ],
+      [
+       "27:11iuskn",
+       "Art. 61, caput, da CF"
+      ],
+      [
+       "29:4nltcw",
+       "Art. 61, caput, da CF"
+      ],
+      [
+       "11:14ti81y",
+       "Art. 61, caput, da CF"
+      ],
+      [
+       "100:611gkg",
+       "Art. 61, § 1º, II, \"a\", da CF"
+      ],
+      [
+       "96:1njxukq",
+       "Art. 61, § 1º, II, \"c\", da CF"
+      ],
+      [
+       "92:tp8kb8",
+       "Art. 61, § 1º, II, \"d\", da CF"
+      ],
+      [
+       "113:t7nrwe",
+       "Doutrina"
+      ],
+      [
+       "40:tfbmg0",
+       "Art. 61, § 2º, da CF"
+      ],
+      [
+       "115:1au8h86",
+       "Art. 61, § 2º, da CF"
+      ],
+      [
+       "56:aekto2",
+       "Art. 61, § 2º, da CF"
+      ],
+      [
+       "119:2vkz7j",
+       "Doutrina"
+      ],
+      [
+       "59:zuv9r7",
+       "Art. 29, XIII, da CF",
+       1
+      ],
+      [
+       "71:196mzht",
+       "Art. 64, caput, da CF",
+       1
+      ],
+      [
+       "42:1otyrnt",
+       "Art. 61, § 2º, da CF",
+       1
+      ],
+      [
+       "33:1lfyi6r",
+       "Art. 62, § 8º, da CF",
+       1
+      ],
+      [
+       "52:1fa5p9u",
+       "Doutrina"
+      ],
+      [
+       "63:6luqv6",
+       "Art. 64, § 1º, da CF",
+       1
+      ],
+      [
+       "65:sqydzz",
+       "Art. 62, caput, da CF"
+      ],
+      [
+       "81:5z4jmz",
+       "Art. 62, caput, da CF"
+      ],
+      [
+       "86:3thqz7",
+       "Art. 62, §§ 8º e 9º, da CF"
+      ],
+      [
+       "77:1dw9lfb",
+       "Art. 62, § 1º, I, \"a\", da CF"
+      ],
+      [
+       "97:1jzrkyd",
+       "Art. 62, § 1º, I, \"b\", da CF"
+      ],
+      [
+       "82:16efajw",
+       "Art. 62, § 1º, I, \"c\", da CF"
+      ],
+      [
+       "130:vdojr7",
+       "Art. 62, § 1º, I, \"d\", da CF; Art. 167, § 3º, da CF",
+       1
+      ],
+      [
+       "76:vwhrmd",
+       "Art. 62, § 1º, II, da CF"
+      ],
+      [
+       "78:ipuk5z",
+       "Art. 62, § 1º, III, da CF"
+      ],
+      [
+       "68:1qfywio",
+       "Art. 62, § 1º, IV, da CF"
+      ],
+      [
+       "97:1b8ybct",
+       "Art. 62, § 2º, da CF"
+      ],
+      [
+       "65:nfczke",
+       "Art. 62, § 2º, da CF"
+      ],
+      [
+       "65:5hlqqj",
+       "Art. 62, §§ 3º e 7º, da CF"
+      ],
+      [
+       "117:1ip2k00",
+       "Art. 62, § 3º, da CF"
+      ],
+      [
+       "63:1e7rdnw",
+       "Art. 62, § 6º, da CF"
+      ],
+      [
+       "84:1rti0kn",
+       "Art. 63, I, da CF"
+      ],
+      [
+       "146:iowx29",
+       "Art. 63, II, da CF"
+      ],
+      [
+       "37:1lgsru8",
+       "Art. 65, caput, da CF"
+      ],
+      [
+       "46:1czbphk",
+       "Art. 65, caput, da CF"
+      ],
+      [
+       "33:lxrkaj",
+       "Art. 65, caput, da CF"
+      ],
+      [
+       "42:1evq9nw",
+       "Art. 65, parágrafo único, da CF"
+      ],
+      [
+       "116:187gji",
+       "Art. 67 da CF"
+      ],
+      [
+       "84:1h9hv7p",
+       "Art. 66, caput, da CF"
+      ],
+      [
+       "65:klvtzj",
+       "Art. 66, § 1º, da CF"
+      ],
+      [
+       "76:1bwgzxo",
+       "Art. 66, § 1º, da CF"
+      ],
+      [
+       "101:7h0sv0",
+       "Art. 66, § 1º, da CF"
+      ],
+      [
+       "64:zyyzzy",
+       "Art. 66, § 1º, da CF"
+      ],
+      [
+       "109:7okzsr",
+       "Art. 66, § 2º, da CF"
+      ],
+      [
+       "64:bxl9x0",
+       "Art. 66, § 4º, da CF"
+      ],
+      [
+       "72:3q01sl",
+       "Art. 66, § 6º, da CF"
+      ],
+      [
+       "68:1ltsfr9",
+       "Art. 66, § 4º, da CF"
+      ],
+      [
+       "45:gefxn0",
+       "Art. 66, § 5º, da CF"
+      ],
+      [
+       "60:1ec1gg",
+       "Art. 66, § 7º, da CF"
+      ],
+      [
+       "72:1krdln7",
+       "Art. 66, § 7º, da CF"
+      ],
+      [
+       "83:95vhwi",
+       "Art. 77, § 1º, da CF"
+      ],
+      [
+       "87:368r52",
+       "Art. 77, § 2º, da CF"
+      ],
+      [
+       "86:110mtqo",
+       "Art. 77, § 3º, da CF"
+      ],
+      [
+       "74:46bdho",
+       "Art. 77, § 3º, da CF"
+      ],
+      [
+       "90:18meay9",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "54:1f7hm3w",
+       "Art. 84, XXV e parágrafo único, da CF",
+       1
+      ],
+      [
+       "34:8dltr8",
+       "Art. 84, VI e parágrafo único, da CF",
+       1
+      ],
+      [
+       "40:qx1b55",
+       "Art. 84, XII e parágrafo único, da CF",
+       1
+      ],
+      [
+       "28:auy035",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "22:7mmrls",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "18:rg65zd",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "54:z9aecq",
+       "Art. 84, parágrafo único, da CF"
+      ],
+      [
+       "116:2opksa",
+       "Art. 68, § 1º, da CF"
+      ],
+      [
+       "75:twiwtj",
+       "Doutrina"
+      ],
+      [
+       "67:5k2e9d",
+       "Art. 84, caput e parágrafo único, da CF"
+      ],
+      [
+       "89:1w1sdxu",
+       "Art. 68, § 1º, da CF",
+       1
+      ],
+      [
+       "51:36tb0o",
+       "Art. 48, XI, da CF; Art. 88 da CF"
+      ],
+      [
+       "82:nsdveo",
+       "Art. 48, X, da CF; Art. 84, VI, \"b\", da CF"
+      ],
+      [
+       "66:1safjbp",
+       "Art. 84, VI, \"b\", da CF"
+      ],
+      [
+       "135:brvyf2",
+       "Art. 84, VI, \"a\", da CF"
+      ],
+      [
+       "92:z4hd87",
+       "Art. 61, § 1º, II, \"e\", da CF"
+      ],
+      [
+       "99:1fbh71",
+       "Art. 84, VIII, da CF",
+       1
+      ],
+      [
+       "91:t8fxv4",
+       "Art. 84, XI, da CF",
+       1
+      ],
+      [
+       "114:14etm2x",
+       "Art. 84, XXIV, da CF",
+       1
+      ],
+      [
+       "95:16ne9w6",
+       "Art. 84, XIX e XX, da CF",
+       1
+      ],
+      [
+       "73:o1zy51",
+       "Art. 84, XXIII, da CF",
+       1
+      ],
+      [
+       "89:j8gdfj",
+       "Art. 84, XXVIII, da CF",
+       1
+      ],
+      [
+       "38:17emsur",
+       "Art. 84, XIV, da CF"
+      ],
+      [
+       "26:9lwb60",
+       "Art. 84, XIV, da CF"
+      ],
+      [
+       "28:auy035",
+       "Art. 84, XIV, da CF"
+      ],
+      [
+       "35:1pvpufw",
+       "Art. 84, XIV, da CF"
+      ],
+      [
+       "40:17rulia",
+       "Art. 84, XIV, da CF"
+      ],
+      [
+       "87:1i0uhhg",
+       "Art. 84, II, da CF"
+      ],
+      [
+       "55:1fdrsn7",
+       "Art. 84, V, da CF"
+      ],
+      [
+       "46:1mixc2g",
+       "Art. 84, X, da CF"
+      ],
+      [
+       "131:tt7gp3",
+       "Art. 51, I, da CF; Art. 86, caput, da CF"
+      ],
+      [
+       "41:1ld5uby",
+       "Art. 86, caput, da CF"
+      ],
+      [
+       "64:19hjqn1",
+       "Art. 86, caput, da CF"
+      ],
+      [
+       "57:emykgg",
+       "Art. 86, caput, da CF; Art. 102, I, \"b\", da CF"
+      ],
+      [
+       "62:jrc1xl",
+       "Art. 102, I, \"b\", da CF"
+      ],
+      [
+       "19:lzka6h",
+       "Art. 85, I, da CF"
+      ],
+      [
+       "17:vcy3rr",
+       "Art. 85, VI, da CF"
+      ],
+      [
+       "24:x01bv9",
+       "Art. 85, IV, da CF"
+      ],
+      [
+       "26:1pvnjor",
+       "Art. 85, V, da CF"
+      ],
+      [
+       "51:1a9z3b2",
+       "Art. 85, III, da CF"
+      ],
+      [
+       "41:1hd84u6",
+       "Art. 85, VII, da CF"
+      ],
+      [
+       "95:msfojp",
+       "Art. 85, II, da CF"
+      ],
+      [
+       "87:2vmub5",
+       "Art. 86, § 1º, I, da CF"
+      ],
+      [
+       "75:12kkc9k",
+       "Art. 86, § 1º, II, da CF"
+      ],
+      [
+       "74:7xr0zc",
+       "Art. 86, § 2º, da CF"
+      ],
+      [
+       "16:1xy85k9",
+       "Art. 92, I, I-A, II e II-A, da CF"
+      ],
+      [
+       "20:1tpzkcx",
+       "Art. 92, III, da CF"
+      ],
+      [
+       "48:1ibbzem",
+       "Art. 92, IV a VI, da CF"
+      ],
+      [
+       "32:9ud79",
+       "Art. 92, VII, da CF"
+      ],
+      [
+       "108:14p3lrv",
+       "Arts. 127, 130-A, 131 e 134 da CF"
+      ],
+      [
+       "87:10djhim",
+       "Art. 103-B, § 4º, da CF"
+      ],
+      [
+       "55:1pc9v3i",
+       "Art. 92, § 1º, da CF"
+      ],
+      [
+       "105:i1ev3w",
+       "Art. 92, § 2º, da CF"
+      ],
+      [
+       "69:fgj6t2",
+       "Art. 93, caput, da CF"
+      ],
+      [
+       "32:j2jxuj",
+       "Art. 93, I, da CF"
+      ],
+      [
+       "78:kwg6j3",
+       "Art. 93, I, da CF"
+      ],
+      [
+       "102:1agguuw",
+       "Art. 93, I, da CF"
+      ],
+      [
+       "60:1wf438i",
+       "Art. 93, II, da CF"
+      ],
+      [
+       "89:1jvcc2e",
+       "Art. 93, II, \"a\", da CF"
+      ],
+      [
+       "181:m6sad8",
+       "Art. 93, II, \"b\", da CF"
+      ],
+      [
+       "98:vd5j6l",
+       "Art. 93, II, \"d\", da CF"
+      ],
+      [
+       "59:d1cane",
+       "Art. 93, II, \"e\", da CF"
+      ],
+      [
+       "116:1mxaqhm",
+       "Art. 93, III, da CF"
+      ],
+      [
+       "123:17v6b8i",
+       "Art. 93, VIII, da CF"
+      ],
+      [
+       "73:1gp2sj0",
+       "Art. 93, X, da CF"
+      ],
+      [
+       "52:1f8yhs1",
+       "Art. 93, X, da CF"
+      ],
+      [
+       "46:1iv22ra",
+       "Art. 93, II, \"d\", da CF"
+      ],
+      [
+       "145:xbyuht",
+       "Art. 102, I, \"a\", da CF"
+      ],
+      [
+       "174:wpnycf",
+       "Art. 102, I, \"e\", da CF; Art. 105, II, \"c\", da CF"
+      ],
+      [
+       "136:13jh3h9",
+       "Art. 102, I, \"n\" e \"r\", da CF"
+      ],
+      [
+       "84:zbakr0",
+       "Art. 102, I, \"a\", da CF"
+      ],
+      [
+       "166:b87sy9",
+       "Art. 102, I, \"e\", da CF; Art. 105, II, \"c\", da CF"
+      ],
+      [
+       "112:d11rfe",
+       "Art. 102, I, \"n\" e \"r\", da CF"
+      ],
+      [
+       "127:18o9jdp",
+       "Art. 102, I, \"d\", da CF; Art. 105, I, \"b\", da CF"
+      ],
+      [
+       "239:da2524",
+       "Art. 102, I, \"d\", da CF; Art. 105, I, \"c\", da CF"
+      ],
+      [
+       "113:ut7w5r",
+       "Art. 102, I, \"i\", da CF; Art. 105, I, \"c\", da CF"
+      ],
+      [
+       "116:y4y4au",
+       "Art. 102, III, \"d\", da CF; Art. 105, III, \"b\", da CF"
+      ],
+      [
+       "199:4qou9e",
+       "Art. 102, I, \"o\", da CF; Art. 105, I, \"d\" e \"g\", da CF"
+      ],
+      [
+       "61:v4pp2p",
+       "Art. 105, I, \"i\", da CF"
+      ],
+      [
+       "92:1bj174p",
+       "Art. 102, I, \"d\", da CF"
+      ],
+      [
+       "96:12ipdgl",
+       "Art. 105, I, \"b\", da CF"
+      ],
+      [
+       "27:1sxywgp",
+       "Art. 125, § 1º, da CF"
+      ],
+      [
+       "75:espwqu",
+       "Doutrina"
+      ],
+      [
+       "248:1nfu3uq",
+       "Art. 102, I, \"d\", da CF"
+      ],
+      [
+       "46:gbt0jb",
+       "Art. 102, I, \"i\", da CF"
+      ],
+      [
+       "74:od8ows",
+       "Art. 105, I, \"c\", da CF"
+      ],
+      [
+       "108:r7wutx",
+       "Art. 105, I, \"c\", da CF"
+      ],
+      [
+       "41:acqnay",
+       "Art. 125, § 1º, da CF"
+      ],
+      [
+       "148:1dxlskn",
+       "Art. 102, III, \"d\", da CF",
+       1
+      ],
+      [
+       "129:trgu20",
+       "Art. 105, III, \"b\", da CF",
+       1
+      ],
+      [
+       "90:1b2ei4t",
+       "Art. 102, III, da CF; Art. 105, III, da CF"
+      ],
+      [
+       "136:jbm4ba",
+       "Art. 102, II, \"a\", da CF"
+      ],
+      [
+       "89:d6nkw",
+       "Art. 105, II, \"a\", da CF"
+      ],
+      [
+       "87:1ax9h4a",
+       "Art. 105, II, \"b\", da CF"
+      ],
+      [
+       "104:1pcyq8w",
+       "Art. 105, II, \"c\", da CF"
+      ],
+      [
+       "45:1u6emfh",
+       "Art. 102, I, \"d\" e \"i\", da CF"
+      ],
+      [
+       "78:y026un",
+       "Art. 102, II, \"a\", da CF"
+      ],
+      [
+       "24:aym2k",
+       "Art. 102, I, \"r\", da CF"
+      ],
+      [
+       "56:3k6zyl",
+       "Art. 102, I, \"n\", da CF"
+      ],
+      [
+       "86:1r0mfzh",
+       "Art. 102, I, \"n\", da CF"
+      ],
+      [
+       "113:hvc3z1",
+       "Art. 102, I, \"o\", da CF"
+      ],
+      [
+       "75:tsb0pu",
+       "Art. 105, I, \"g\", da CF"
+      ],
+      [
+       "92:13jcsjn",
+       "Art. 105, I, \"i\", da CF"
+      ],
+      [
+       "77:1ffi3u2",
+       "Art. 109, IV, da CF; Art. 102, II, \"b\", da CF"
+      ],
+      [
+       "72:ppmw8k",
+       "Art. 103-A, caput, da CF"
+      ],
+      [
+       "61:1gozdb4",
+       "Art. 103-A, caput, da CF"
+      ],
+      [
+       "93:fv3owo",
+       "Art. 103-A, caput, da CF"
+      ],
+      [
+       "49:1gpwlm3",
+       "Art. 103-A, caput, da CF; Doutrina"
+      ],
+      [
+       "79:139to93",
+       "Art. 103-A, § 3º, da CF"
+      ],
+      [
+       "35:wnsjhn",
+       "Art. 103-A, § 2º, da CF"
+      ],
+      [
+       "113:wig2ep",
+       "Art. 3º, VI e XI, da Lei 11.417/2006"
+      ],
+      [
+       "79:1ulllzw",
+       "Art. 3º, § 1º, da Lei 11.417/2006"
+      ],
+      [
+       "102:6e20nb",
+       "Art. 103-B, I, IV e V, da CF"
+      ],
+      [
+       "76:q4uzaq",
+       "Art. 103-B, II, VI e VII, da CF"
+      ],
+      [
+       "72:1szummm",
+       "Art. 103-B, III, VIII e IX, da CF"
+      ],
+      [
+       "50:1s12qb0",
+       "Art. 103-B, X e XI, da CF"
+      ],
+      [
+       "72:1ei3be3",
+       "Art. 103-B, XII, da CF"
+      ],
+      [
+       "104:1vyjoju",
+       "Art. 103-B, XIII, da CF"
+      ],
+      [
+       "149:9glihy",
+       "Art. 103-B, §§ 1º e 2º, da CF",
+       1
+      ],
+      [
+       "55:12jp98d",
+       "Art. 12, § 3º, da CF; Art. 103-B, caput, da CF"
+      ],
+      [
+       "91:lqtfnb",
+       "Art. 103-B, § 4º, VI, da CF"
+      ],
+      [
+       "31:11wjhhw",
+       "Art. 103-B, § 4º, VII, da CF"
+      ],
+      [
+       "133:14upcxw",
+       "Art. 103-B, § 4º, III, da CF"
+      ],
+      [
+       "104:1xx0032",
+       "Art. 103-B, § 4º, III, da CF"
+      ],
+      [
+       "82:82dhat",
+       "Art. 103-B, § 4º, V, da CF"
+      ],
+      [
+       "94:1ou9lxi",
+       "Art. 103-B, § 4º, IV, da CF"
+      ],
+      [
+       "23:1ba1x63",
+       "Art. 103-B, § 7º, da CF"
+      ],
+      [
+       "94:8dempl",
+       "Art. 103-B, § 7º, da CF"
+      ],
+      [
+       "70:121iosr",
+       "Art. 165, caput, do CPC"
+      ],
+      [
+       "80:go6g0j",
+       "Art. 109, IX, da CF"
+      ],
+      [
+       "114:23bgur",
+       "Art. 109, II, da CF; Art. 105, II, \"c\", da CF"
+      ],
+      [
+       "106:1snxodj",
+       "Art. 109, VI, da CF"
+      ],
+      [
+       "98:upcrw8",
+       "Art. 108, I, \"c\" e \"d\", da CF"
+      ],
+      [
+       "58:1waadig",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "82:19cbm0k",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "59:zsvpwn",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "20:1vfj1l5",
+       "Art. 109, § 5º, da CF"
+      ],
+      [
+       "53:2kljcd",
+       "Art. 109, § 2º, da CF"
+      ],
+      [
+       "59:135nt22",
+       "Art. 109, § 2º, da CF"
+      ],
+      [
+       "40:578yjp",
+       "Art. 109, § 2º, da CF"
+      ],
+      [
+       "59:15dky3y",
+       "Art. 111 da CF"
+      ],
+      [
+       "55:2x471n",
+       "Art. 116 da CF"
+      ],
+      [
+       "110:ddjrp8",
+       "Art. 112 da CF",
+       1
+      ],
+      [
+       "99:e4y9jo",
+       "Art. 111-A, § 3º, da CF"
+      ],
+      [
+       "66:i4xlyn",
+       "Art. 111-A, § 2º, I, da CF"
+      ],
+      [
+       "161:v8njlp",
+       "Art. 111-A, § 2º, II, da CF"
+      ],
+      [
+       "56:fvm9sr",
+       "Art. 111-A, § 2º, II, da CF"
+      ],
+      [
+       "26:gtyvc0",
+       "Art. 115, caput, da CF"
+      ],
+      [
+       "27:pj8knu",
+       "Art. 111-A, caput, da CF"
+      ],
+      [
+       "41:h51urm",
+       "Arts. 111-A, caput, e 115, caput, da CF"
+      ],
+      [
+       "84:1g6apu6",
+       "Arts. 111-A, caput, e 115, caput, da CF"
+      ],
+      [
+       "98:1pa5eic",
+       "Arts. 111-A, caput, e 115, caput, da CF"
+      ],
+      [
+       "94:5ofgrf",
+       "Arts. 111-A, I, e 115, I, da CF"
+      ],
+      [
+       "137:1hl7gy1",
+       "Arts. 111-A, II, e 115, II, da CF"
+      ],
+      [
+       "62:invzab",
+       "Arts. 111-A, I, e 115, I, da CF"
+      ],
+      [
+       "78:1rk1tuu",
+       "Arts. 111-A, caput, e 115, caput, da CF"
+      ],
+      [
+       "49:l3i9x0",
+       "Arts. 94, 111-A, I, e 115, I, da CF"
+      ],
+      [
+       "44:qhzddw",
+       "Art. 104, caput e parágrafo único, da CF"
+      ],
+      [
+       "107:528urx",
+       "Art. 115, § 1º, da CF"
+      ],
+      [
+       "97:d21glz",
+       "Art. 115, § 1º, da CF"
+      ],
+      [
+       "79:m18uw7",
+       "Art. 115, § 2º, da CF"
+      ],
+      [
+       "115:xc9xus",
+       "Art. 114, I, da CF"
+      ],
+      [
+       "61:1tlyvb4",
+       "Art. 114, VI, da CF"
+      ],
+      [
+       "104:fl6o0j",
+       "Art. 114, IV, da CF"
+      ],
+      [
+       "88:cmo2v7",
+       "Art. 114, VII, da CF"
+      ],
+      [
+       "93:187898j",
+       "Art. 114, VIII, da CF; SV 53",
+       1
+      ],
+      [
+       "109:kv1fjh",
+       "Art. 114, III, da CF"
+      ],
+      [
+       "114:167d6bn",
+       "Art. 114, II, da CF; SV 23",
+       1
+      ],
+      [
+       "121:ve4xmw",
+       "Art. 114, § 3º, da CF"
+      ],
+      [
+       "63:m3phue",
+       "Art. 114, § 1º, da CF"
+      ],
+      [
+       "136:7oa32n",
+       "Art. 114, § 2º, da CF"
+      ],
+      [
+       "75:cqe68f",
+       "Art. 109, VI, da CF; ADI 3.684 do STF"
+      ],
+      [
+       "72:4uplqg",
+       "ADI 3.395 do STF",
+       1
+      ],
+      [
+       "25:c6gakn",
+       "Art. 808, \"a\", da CLT"
+      ],
+      [
+       "31:1c11zh",
+       "Art. 808, \"b\", da CLT"
+      ],
+      [
+       "14:1a7ms0w",
+       "Art. 808, \"b\", da CLT"
+      ],
+      [
+       "35:yjcgru",
+       "Art. 808, \"b\", da CLT"
+      ],
+      [
+       "21:kkybc7",
+       "Art. 105, I, \"d\", da CF"
+      ],
+      [
+       "50:1iz1nsc",
+       "Art. 105, I, \"d\", da CF"
+      ],
+      [
+       "32:15jftid",
+       "Art. 102, I, \"o\", da CF"
+      ],
+      [
+       "78:nakjcn",
+       "S. 420 do TST"
+      ],
+      [
+       "44:1f7kivi",
+       "Doutrina"
+      ],
+      [
+       "63:19wst0i",
+       "Doutrina"
+      ],
+      [
+       "47:fawaet",
+       "Art. 674 da CLT, com as leis posteriores que criaram as demais regiões"
+      ],
+      [
+       "65:6624ud",
+       "Art. 674 da CLT, com as leis posteriores que criaram as demais regiões"
+      ],
+      [
+       "67:1ffxg6",
+       "Art. 674 da CLT; Lei 7.520/1986"
+      ],
+      [
+       "68:ps45iy",
+       "Art. 128, I e II, da CF"
+      ],
+      [
+       "34:pakm1o",
+       "Art. 128, I, da CF"
+      ],
+      [
+       "79:18unv1",
+       "Art. 127, caput, da CF"
+      ],
+      [
+       "89:kad0np",
+       "Art. 127, caput, da CF"
+      ],
+      [
+       "42:1cjsjo2",
+       "Doutrina"
+      ],
+      [
+       "8:1tyangg",
+       "Art. 127, § 1º, da CF"
+      ],
+      [
+       "17:nhv7tl",
+       "Art. 127, § 1º, da CF"
+      ],
+      [
+       "23:536hi8",
+       "Art. 127, § 1º, da CF"
+      ],
+      [
+       "55:4ro2ll",
+       "Art. 127, § 2º, da CF"
+      ],
+      [
+       "77:1kvz2vu",
+       "Art. 127, § 2º, da CF"
+      ],
+      [
+       "19:1mdfjgv",
+       "Art. 128, §§ 1º e 3º, da CF"
+      ],
+      [
+       "161:ovs6b",
+       "Art. 128, §§ 1º e 3º, da CF"
+      ],
+      [
+       "108:1u60zxp",
+       "Art. 128, §§ 1º e 3º, da CF"
+      ],
+      [
+       "61:1or4bfe",
+       "Art. 128, §§ 1º e 3º, da CF"
+      ],
+      [
+       "161:msbpcr",
+       "Art. 128, §§ 2º e 4º, da CF"
+      ],
+      [
+       "115:1c0ukot",
+       "Art. 128, § 5º, I, \"a\", da CF"
+      ],
+      [
+       "146:xn69u0",
+       "Art. 128, § 5º, I, \"b\", da CF"
+      ],
+      [
+       "53:1rbii5m",
+       "Art. 128, § 5º, I, \"c\", da CF"
+      ],
+      [
+       "50:nappkj",
+       "Art. 128, § 5º, II, \"a\", da CF"
+      ],
+      [
+       "18:19l5fi6",
+       "Art. 128, § 5º, II, \"b\", da CF"
+      ],
+      [
+       "44:t88i8t",
+       "Art. 128, § 5º, II, \"c\", da CF"
+      ],
+      [
+       "73:1nqn06",
+       "Art. 128, § 5º, II, \"d\", da CF"
+      ],
+      [
+       "36:1hzbrq6",
+       "Art. 128, § 5º, II, \"e\", da CF"
+      ],
+      [
+       "78:7byjko",
+       "Art. 128, § 5º, II, \"f\", da CF"
+      ],
+      [
+       "92:o4w7hv",
+       "Art. 130 da CF"
+      ],
+      [
+       "59:befa79",
+       "Art. 129, I, da CF"
+      ],
+      [
+       "129:6dwp9q",
+       "Art. 129, III, da CF"
+      ],
+      [
+       "67:1g4i51f",
+       "Art. 129, V, da CF"
+      ],
+      [
+       "106:1o9y3do",
+       "Art. 129, II, da CF"
+      ],
+      [
+       "76:1ypxxa1",
+       "Art. 129, VIII, da CF"
+      ],
+      [
+       "64:d23ct6",
+       "Art. 129, IX, da CF"
+      ],
+      [
+       "80:129q6rc",
+       "Art. 129, IX, da CF"
+      ],
+      [
+       "103:wk95u2",
+       "Art. 27 da Lei 13.327/2016"
+      ],
+      [
+       "55:1dkvp8",
+       "Art. 132, caput, da CF; Doutrina"
+      ],
+      [
+       "33:1t7md3y",
+       "Art. 131, § 1º, da CF"
+      ],
+      [
+       "37:1atcwof",
+       "Art. 132, caput, da CF"
+      ],
+      [
+       "43:470xq5",
+       "Doutrina"
+      ],
+      [
+       "61:1tuzfm7",
+       "Art. 131, § 1º, da CF"
+      ],
+      [
+       "82:1rcguxi",
+       "Art. 131, § 1º, da CF"
+      ],
+      [
+       "78:9a73wm",
+       "Art. 131, caput, da CF"
+      ],
+      [
+       "60:uitoqp",
+       "Art. 131, caput, da CF"
+      ],
+      [
+       "86:1wjqdul",
+       "Art. 131, § 3º, da CF"
+      ],
+      [
+       "80:1a2060f",
+       "Art. 131, § 2º, da CF"
+      ],
+      [
+       "76:u4yeqt",
+       "Art. 132, caput, da CF"
+      ],
+      [
+       "70:1xgaubn",
+       "Art. 132, caput, da CF"
+      ],
+      [
+       "109:e80o2w",
+       "Art. 132, parágrafo único, da CF"
+      ],
+      [
+       "47:ddibgg",
+       "Art. 133 da CF"
+      ],
+      [
+       "78:1viztva",
+       "Art. 133 da CF"
+      ],
+      [
+       "72:1raa9v",
+       "Art. 6º da LC 80/1994"
+      ],
+      [
+       "90:1dhoeis",
+       "Art. 99 da LC 80/1994"
+      ],
+      [
+       "48:b17hf0",
+       "Art. 134, § 3º, da CF"
+      ],
+      [
+       "116:sh56ji",
+       "Art. 134, caput, da CF"
+      ],
+      [
+       "52:efbgfh",
+       "Art. 134, caput, da CF"
+      ],
+      [
+       "65:601bvm",
+       "Art. 134, caput, da CF"
+      ],
+      [
+       "107:8k8im",
+       "Art. 134, § 2º, da CF"
+      ],
+      [
+       "85:qm09n5",
+       "Art. 134, §§ 2º e 3º, da CF"
+      ],
+      [
+       "47:1e6si9h",
+       "Art. 103, I, da CF"
+      ],
+      [
+       "51:13cdnh5",
+       "Art. 103, V, da CF"
+      ],
+      [
+       "61:1adsmay",
+       "Art. 103, VI, da CF"
+      ],
+      [
+       "25:1on087x",
+       "Art. 103, III, da CF"
+      ],
+      [
+       "20:1ajvo6q",
+       "Art. 103, II, da CF"
+      ],
+      [
+       "53:dgol2w",
+       "Art. 103, IV, da CF"
+      ],
+      [
+       "21:sr7qbd",
+       "Art. 103, VII, da CF"
+      ],
+      [
+       "51:z2aox6",
+       "Art. 103, VIII, da CF"
+      ],
+      [
+       "55:kb9fp7",
+       "Art. 103, IX, da CF"
+      ],
+      [
+       "33:1sgff20",
+       "Art. 36, III, da CF"
+      ],
+      [
+       "79:1bmknxr",
+       "Art. 103-A, § 2º, da CF; Art. 3º da Lei 11.417/2006"
+      ],
+      [
+       "54:1xy860j",
+       "Art. 103, IV, da CF; Doutrina"
+      ],
+      [
+       "12:1kvx9k6",
+       "Art. 103, V, da CF; Doutrina"
+      ],
+      [
+       "56:1vnoshw",
+       "Art. 103, IX, da CF; Doutrina"
+      ],
+      [
+       "17:13gt44f",
+       "Doutrina"
+      ],
+      [
+       "40:1oaftp2",
+       "Doutrina"
+      ],
+      [
+       "119:1qc61dl",
+       "Art. 103, § 1º, da CF"
+      ],
+      [
+       "51:19k089h",
+       "Art. 103, § 3º, da CF"
+      ],
+      [
+       "40:1cpta0z",
+       "Art. 12-E, § 2º, da Lei 9.868/1999"
+      ],
+      [
+       "45:iozlff",
+       "Art. 102, I, \"a\", da CF"
+      ],
+      [
+       "34:730kbo",
+       "Art. 102, I, \"a\", da CF"
+      ],
+      [
+       "54:1k7nqxi",
+       "Art. 102, § 1º, da CF; Art. 1º, parágrafo único, I, da Lei 9.882/1999"
+      ],
+      [
+       "82:142jpel",
+       "Art. 125, § 2º, da CF"
+      ],
+      [
+       "3:2g4r",
+       "Doutrina"
+      ],
+      [
+       "16:1jvaaab",
+       "Doutrina"
+      ],
+      [
+       "12:o4y1dn",
+       "Doutrina"
+      ],
+      [
+       "31:4vn9st",
+       "Doutrina"
+      ],
+      [
+       "74:1ko4rkc",
+       "Doutrina"
+      ],
+      [
+       "21:hi78q6",
+       "Art. 102, § 1º, da CF"
+      ],
+      [
+       "83:zpvx0a",
+       "Art. 1º, caput, da Lei 9.882/1999"
+      ],
+      [
+       "137:dgdjs8",
+       "Art. 1º, parágrafo único, I, da Lei 9.882/1999"
+      ],
+      [
+       "68:1596eyi",
+       "Art. 102, I, \"a\", da CF; Art. 4º, § 1º, da Lei 9.882/1999"
+      ],
+      [
+       "72:1sfv53y",
+       "Art. 102, I, \"a\", da CF; Art. 4º, § 1º, da Lei 9.882/1999"
+      ],
+      [
+       "42:10u5pxa",
+       "Art. 102, I, \"a\", da CF; Art. 1º, parágrafo único, I, da Lei 9.882/1999"
+      ],
+      [
+       "77:hzo08l",
+       "Art. 102, I, \"a\", da CF; Art. 1º, parágrafo único, I, da Lei 9.882/1999"
+      ],
+      [
+       "78:1t1ogw",
+       "Doutrina"
+      ],
+      [
+       "66:1t01ke1",
+       "Doutrina"
+      ],
+      [
+       "60:1vr4go",
+       "Doutrina"
+      ],
+      [
+       "66:13b5die",
+       "Art. 103-A, § 2º, da CF",
+       1
+      ],
+      [
+       "30:1vl4bmp",
+       "Doutrina"
+      ],
+      [
+       "72:cxphl1",
+       "Art. 4º, § 1º, da Lei 9.882/1999"
+      ],
+      [
+       "96:192cwdx",
+       "Doutrina"
+      ],
+      [
+       "151:mmqxg2",
+       "Art. 2º, I, da Lei 9.882/1999"
+      ],
+      [
+       "157:1k7qzb7",
+       "Art. 5º, caput e § 1º, da Lei 9.882/1999"
+      ],
+      [
+       "55:xwrgi1",
+       "Art. 8º, caput, da Lei 9.882/1999"
+      ],
+      [
+       "100:1nrtq3h",
+       "Art. 10, § 3º, da Lei 9.882/1999; Art. 13 da Lei 9.882/1999"
+      ],
+      [
+       "82:aco3e8",
+       "Art. 12 da Lei 9.882/1999"
+      ],
+      [
+       "40:1hfiom",
+       "Art. 103, § 2º, da CF"
+      ],
+      [
+       "108:1emazlx",
+       "Art. 12-H, § 1º, da Lei 9.868/1999"
+      ],
+      [
+       "65:1f2isbz",
+       "Doutrina"
+      ],
+      [
+       "18:ahz9eu",
+       "Art. 103, § 1º, da CF; Art. 12-E, § 3º, da Lei 9.868/1999"
+      ],
+      [
+       "24:u6heed",
+       "Art. 12-E, § 2º, da Lei 9.868/1999"
+      ],
+      [
+       "82:q4dv1",
+       "Arts. 6º, parágrafo único, e 12-E, caput, da Lei 9.868/1999",
+       1
+      ],
+      [
+       "71:5uejmj",
+       "Arts. 5º, caput, 12-D e 16 da Lei 9.868/1999"
+      ],
+      [
+       "125:j4f3x4",
+       "Art. 102, § 2º, da CF; Art. 28, parágrafo único, da Lei 9.868/1999"
+      ],
+      [
+       "59:1m5yvk5",
+       "Doutrina"
+      ],
+      [
+       "73:kauree",
+       "Art. 102, § 2º, da CF; Doutrina"
+      ],
+      [
+       "91:8fqker",
+       "Doutrina"
+      ],
+      [
+       "54:ya9g5p",
+       "Art. 22 da Lei 9.868/1999"
+      ],
+      [
+       "93:1yn01sj",
+       "Art. 23, caput, da Lei 9.868/1999"
+      ],
+      [
+       "85:ose983",
+       "Art. 27 da Lei 9.868/1999"
+      ],
+      [
+       "80:1epn29v",
+       "Art. 24 da Lei 9.868/1999"
+      ],
+      [
+       "77:2w5fuc",
+       "MS 32.033 do STF"
+      ],
+      [
+       "79:19dwlg2",
+       "MS 32.033 do STF"
+      ],
+      [
+       "61:11pr4i9",
+       "Art. 21, caput, da Lei 9.868/1999"
+      ],
+      [
+       "58:1a83v1e",
+       "Art. 21, caput, da Lei 9.868/1999"
+      ],
+      [
+       "70:1byny2w",
+       "Art. 21, parágrafo único, da Lei 9.868/1999"
+      ],
+      [
+       "82:u6fnlh",
+       "Art. 195, I, da CF"
+      ],
+      [
+       "76:9qh9x0",
+       "Art. 195, II, da CF"
+      ],
+      [
+       "71:1bgclv5",
+       "Art. 195, § 8º, da CF"
+      ],
+      [
+       "77:18bpxxy",
+       "Art. 195, III, da CF"
+      ],
+      [
+       "125:1p3q959",
+       "Art. 201, I a III e V, da CF"
+      ],
+      [
+       "44:10uqhnl",
+       "Art. 201, caput, da CF"
+      ],
+      [
+       "162:15sojjq",
+       "Art. 201, § 1º, da CF"
+      ],
+      [
+       "54:xtkdx7",
+       "Art. 202, caput, da CF"
+      ],
+      [
+       "60:e7jtb",
+       "Art. 202, caput, da CF"
+      ]
+     ]
     }
    ]
   }
